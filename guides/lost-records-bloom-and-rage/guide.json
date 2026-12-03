@@ -10,7 +10,7 @@
     "playthroughs": "One, then scene replays for anything missed",
     "onlineTrophies": "None",
     "missableTrophies": "Many are tied to one scene, but you can replay scenes from the pause menu (scene select). Replaying a scene in Story Mode locks later scenes until you replay them too, so use collectible mode for clean-up",
-    "notes": "Sources were thin for this game. The memoir editing trophies (Memory Remix, Director's Cut, Cinema Paradiso, Producer's Cut), Butterfly Effect, Lights Out and Geez-o-Meow are marked \"Location not confirmed\". The Tape 1 memoir list is near complete; the Tape 2 list only covers scenes 3 to 9 and 18. Friendship levels are in Extras on the main menu."
+    "notes": "Sources were thin for this game. The four memoir editing trophies are all done in the camcorder menu (checked against Destructoid). Butterfly Effect, Lights Out and Geez-o-Meow are still marked \"Location not confirmed\". The Tape 1 memoir list is near complete; the Tape 2 list only covers scenes 3 to 9 and 18. Friendship levels are in Extras on the main menu."
   },
   "roadmap": [
     {
@@ -51,7 +51,7 @@
         },
         {
           "id": "s3-2",
-          "text": "Try the memoir editing trophies in the memoir menu."
+          "text": "Do the four editing trophies in the camcorder menu (swap a clip, edit after watching, 10 hearts, delete a spare clip)."
         }
       ]
     }
@@ -240,41 +240,37 @@
           "id": "remix",
           "kind": "trophy",
           "name": "Memory Remix",
-          "where": "Replace a piece of footage in a memoir. No guide covered this one, so the exact steps are not confirmed.",
+          "where": "Open the camcorder menu and pick a memoir. Swap one of its clips for a different clip you filmed.",
           "trophyIds": [
             20
-          ],
-          "locationConfirmed": false
+          ]
         },
         {
           "id": "directors",
           "kind": "trophy",
           "name": "Director's Cut",
-          "where": "Edit a memoir after watching its finished compilation. No guide covered this one, so the exact steps are not confirmed.",
+          "where": "Open the camcorder menu and pick a memoir. Watch its finished compilation first, then go back and change a clip in it.",
           "trophyIds": [
             22
-          ],
-          "locationConfirmed": false
+          ]
         },
         {
           "id": "favourites",
           "kind": "trophy",
           "name": "Cinema Paradiso",
-          "where": "Mark 10 pieces of footage as favourites. No guide covered this one, so the exact steps are not confirmed.",
+          "where": "In the camcorder menu, press the heart icon on 10 different clips to mark them as favourites.",
           "trophyIds": [
             24
-          ],
-          "locationConfirmed": false
+          ]
         },
         {
           "id": "delete",
           "kind": "trophy",
           "name": "Producer's Cut",
-          "where": "Delete a piece of footage. No guide covered this one, so the exact steps are not confirmed.",
+          "where": "In the camcorder menu, delete any one clip. Pick a spare clip so no memoir loses footage.",
           "trophyIds": [
             25
-          ],
-          "locationConfirmed": false
+          ]
         },
         {
           "id": "memoirs-20",
@@ -1778,6 +1774,11 @@
     }
   ],
   "sources": [
+    {
+      "title": "Destructoid: achievement guide (editing trophies)",
+      "url": "https://www.destructoid.com/achievement-guide-for-lost-records-bloom-rage/",
+      "kind": "guide"
+    },
     {
       "title": "Gamer Social Club: all Tape 1 memoirs",
       "url": "https://gamersocialclub.ca/2025/03/09/lost-records-bloom-rage-all-tape-1-memoirs/",

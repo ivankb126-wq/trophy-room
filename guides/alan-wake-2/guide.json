@@ -11,7 +11,7 @@
     "onlineTrophies": "None",
     "missableTrophies": "The Koskela Brothers, The Trail of the Writer and All Smiles in the main game, plus most Lake House trophies. There is no chapter select",
     "glitchyTrophies": "All Accounted For was fixed in patch 1.000.005. Shape of a Man is reported to need Quality mode",
-    "notes": "Chapter order: Return 1, Return 2, then Initiation 1 to 3, then you can switch at Break Room puddles. Saga's point of no return is the end of Return 6, Alan's is the end of Initiation 8. Some later collectible descriptions came from a summary of the PowerPyx guide, and the guides disagree on two things: the number of charms (14 or 18; duplicate Coffee Mug charms do not count) and on the Koskela 1 deadline. If an entry does not match what you see, check the PowerPyx collectible page."
+    "notes": "Chapter order: Return 1, Return 2, then Initiation 1 to 3, then you can switch at Break Room puddles. Saga's point of no return is the end of Return 6, Alan's is the end of Initiation 8. Some later collectible descriptions came from a summary of the PowerPyx guide, Rustic Charm needs 18 different charms (checked against several guides in December 2026; duplicate Coffee Mug charms do not count). Koskela commercial 1 can be picked up until the end of Return 3. If an entry does not match what you see, check the PowerPyx collectible page."
   },
   "roadmap": [
     {
@@ -68,7 +68,7 @@
           "kind": "collectible",
           "category": "Koskela commercial",
           "name": "Koskela commercial 1",
-          "where": "Return 1, Bright Falls police station: walk into the staff lounge to start it. Sources disagree on the deadline: before you first leave Bright Falls (trophy guide) or until the end of Return 3 (collectible guide).",
+          "where": "Return 1, Bright Falls police station: walk into the staff lounge to start it. If you miss it on the first visit, several guides say you get one last chance when you come back in Return 3. After Return 3 it is gone. You must step fully into the room; opening the door is not enough.",
           "trophyIds": [
             11
           ],
@@ -1772,6 +1772,16 @@
     }
   ],
   "sources": [
+    {
+      "title": "Destructoid: all Koskela commercials",
+      "url": "https://www.destructoid.com/all-koskela-brother-commercials-locations-in-alan-wake-2/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamepressure: all Koskela ads",
+      "url": "https://www.gamepressure.com/alan-wake-2/all-koskelas-ads/zc110f4",
+      "kind": "guide"
+    },
     {
       "title": "PowerPyx: Alan Wake 2 trophy guide",
       "url": "https://www.powerpyx.com/alan-wake-2-trophy-guide-roadmap/",

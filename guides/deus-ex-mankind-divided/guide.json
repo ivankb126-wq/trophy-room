@@ -11,7 +11,7 @@
     "onlineTrophies": "Breach needs a connection. Whether its servers still work in 2026 is not confirmed",
     "missableTrophies": "Many: there is no mission select. Each missable item says when it is lost",
     "difficultyTrophies": "I Never Asked For This (hardest, permadeath)",
-    "notes": "The DLC trophies (System Rift, A Criminal Past and the Breach DLC) have no guide that I could reach: they are listed with their trophy text only, marked \"Location not confirmed\". Helle's side story (01011000) is also not covered."
+    "notes": "The DLC trophies (System Rift, A Criminal Past and the Breach DLC) have no guide that I could reach: they are listed with their trophy text only, marked \"Location not confirmed\". Helle's side story (01011000) now has steps from Gamer Guides."
   },
   "roadmap": [
     {
@@ -316,11 +316,10 @@
           "id": "helle",
           "kind": "trophy",
           "name": "01011000",
-          "where": "Find out who the mysterious contact is and help Helle remember. Location not confirmed: the guide read did not cover this side story.",
+          "where": "Side mission 6, Prague at night. 1) Look at a flickering ad panel in Prague (one is near Zelen Apartments) to start \"The Glitch\". 2) Use the messenger computer in the pawn shop basement to talk to Helle and agree to help. 3) Go into the closed tourism centre down the alley north of Zelen, deal with the mercenaries, open the keypad with 1591 and take the Memory Disk. 4) Go to the Future-Past Antiky shop in north Prague and, in the basement, choose \"You're in danger\" and then \"You can walk\". 5) In your apartment, install the Memory Disk Reader, use the disk, then fight off the mercenaries in the apartment, stairwell and courtyard. The guide does not say when this stops being available, so do it on your first night in Prague.",
           "trophyIds": [
             39
-          ],
-          "locationConfirmed": false
+          ]
         },
         {
           "id": "cloak",
@@ -790,6 +789,11 @@
     }
   ],
   "sources": [
+    {
+      "title": "Gamer Guides: MS06 01011000 walkthrough",
+      "url": "https://www.gamerguides.com/deus-ex-mankind-divided/guide/walkthrough/prague-at-night/ms06-01011000",
+      "kind": "guide"
+    },
     {
       "title": "PowerPyx: Deus Ex Mankind Divided trophy guide",
       "url": "https://www.powerpyx.com/deus-ex-mankind-divided-trophy-guide-roadmap/",
