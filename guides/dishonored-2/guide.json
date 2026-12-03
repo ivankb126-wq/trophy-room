@@ -1,0 +1,970 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Dishonored 2",
+  "npCommunicationId": "NPWR10201_00",
+  "platform": "PS4",
+  "sectionLabel": "Missions",
+  "overview": {
+    "difficulty": "4 of 10 (PowerPyx)",
+    "time": "About 20 hours for everything; your remaining trophies need one full run plus a quick one",
+    "playthroughs": "You have done one. Left: an Emily run with powers in high chaos, and a quick no-powers run",
+    "missableTrophies": "Almost all are missable: there is no mission select. Save at the start of every mission and after each collectible",
+    "onlineTrophies": "None",
+    "glitchyTrophies": "None known",
+    "difficultyTrophies": "None: any difficulty works",
+    "notes": "This guide is built around the 15 trophies you still need. Each painting and souvenir has a video button that jumps to that mission in the PowerPyx video."
+  },
+  "playlist": {
+    "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+    "credit": "PowerPyx (all paintings)"
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Run 1: Emily, with powers, high chaos",
+      "steps": [
+        {
+          "id": "r1-emily",
+          "text": "Start a new game and choose Emily (The Empress). Easy difficulty is fine."
+        },
+        {
+          "id": "r1-chaos",
+          "text": "Play lethally: kill more than about 20% of the people you meet for Empire in Chaos."
+        },
+        {
+          "id": "r1-collect",
+          "text": "Follow the Missions tab: all 27 paintings, all 10 souvenirs and the 3 clockwork plates. There is no mission select, so save at each mission start."
+        },
+        {
+          "id": "r1-missables",
+          "text": "Do the mission trophies as you go: Sliding Marksman and Galvani (1), Heartbeat Reaper (2), Paolo (4 and 6), the Howlers (6), Galvani again (9)."
+        },
+        {
+          "id": "r1-powers",
+          "text": "From Mission 2: get Domino for The Lovers, Reflexes with Superior Deflection for Fatal Redirect, and Bonecharm Crafting for Occult Carver."
+        },
+        {
+          "id": "r1-loot",
+          "text": "Loot everything you pass for Well Funded (paintings alone are worth 200 each)."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Run 2: no powers",
+      "steps": [
+        {
+          "id": "r2-reject",
+          "text": "Start a new game (either character). At the start of Mission 2, reject the Outsider's mark."
+        },
+        {
+          "id": "r2-rush",
+          "text": "Rush through to the end without powers for Flesh and Steel. No collectibles needed."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mission-1",
+      "short": "1",
+      "title": "Mission 1: A Long Day in Dunwall",
+      "items": [
+        {
+          "id": "m1-emily",
+          "kind": "step",
+          "heading": "Dunwall Tower",
+          "name": "Choose Emily",
+          "where": "After the opening scenes in the throne room, pick Emily and play the whole story with her.",
+          "trophyIds": [
+            43
+          ]
+        },
+        {
+          "id": "m1-souvenir",
+          "kind": "collectible",
+          "category": "Souvenir",
+          "name": "Souvenir: Samuel's boat carving",
+          "where": "In the Imperial Safe Room, on the small shelf with books above the mattress in the little living area.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=I6MHN-t0XW4",
+            "startSeconds": 5,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            33
+          ]
+        },
+        {
+          "id": "m1-pistol",
+          "kind": "optional",
+          "name": "Take the pistol",
+          "where": "Grab the pistol in the safe room. You need it for Sliding Marksman."
+        },
+        {
+          "id": "m1-painting-1",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: Custis, Morgan, and the Postulated Child",
+          "where": "Right after you leave the safe house through the escape door (the one that needs the royal signet ring), look at the wall on your right.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 5,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m1-sliding",
+          "kind": "trophy",
+          "heading": "Dunwall streets",
+          "name": "Sliding Marksman",
+          "where": "With the pistol equipped, sprint, slide towards a guard and land a headshot while still sliding. Turning auto-aim off makes it easier. Reload and retry if you miss.",
+          "trophyIds": [
+            48
+          ]
+        },
+        {
+          "id": "m1-painting-2",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: Obtuse Arguments of Lady Boyle",
+          "where": "Once you drop down from the Tower to the streets, the first house on the left you can enter is Dr. Galvani's. Go up the small stair into the manor; in the first room on the left (one guard) the painting hangs above the fireplace.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 5,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m1-galvani",
+          "kind": "step",
+          "name": "Rob Galvani's safe (1 of 2)",
+          "where": "The safe is in the same room as the painting. The combination is written on the back of the painting, so take the painting first, then open the safe.",
+          "trophyIds": [
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mission-2",
+      "short": "2",
+      "title": "Mission 2: Edge of the World",
+      "items": [
+        {
+          "id": "m2-mark",
+          "kind": "optional",
+          "heading": "The Outsider",
+          "name": "Accept the Outsider's mark",
+          "where": "In this run, accept the mark so you have powers (Domino, Far Reach, Bonecharm Crafting). The no-powers trophy comes in a separate quick run."
+        },
+        {
+          "id": "m2-painting-1",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: The Isometry of High Overseer Thaddeus Campbell",
+          "where": "From the start at the docks, find the building with Delilah's big banner. Reach the small balcony under it (use the black metal lantern mast or Far Reach) and go in: the art studio holds the painting.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 58,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m2-painting-2",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: The Outsider in Conditional Dreams",
+          "where": "Past the wall of light that blocks Canal Square, go upstairs into the apartment where Overseers are sending a woman away. The painting (and a rune) are in the bathroom.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 58,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m2-painting-3",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: The Vice Overseer's Predicate Logic",
+          "where": "In the Overseer Outpost, go up to the office on the third floor.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 58,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m2-painting-4",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: Hypatia's Projective Gaze",
+          "where": "Find Winslow's safe shop across from Addermire Station. Take Dr. Hypatia's apartment key from the desk in the back room, then use the stairs behind the shop to her apartment.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 58,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m2-souvenir",
+          "kind": "collectible",
+          "category": "Souvenir",
+          "name": "Souvenir: Elite's helmet",
+          "where": "Take down an Elite guard (red uniform). Killing or knocking him out both work; the helmet is collected from him.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=I6MHN-t0XW4",
+            "startSeconds": 37,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            33
+          ]
+        },
+        {
+          "id": "m2-heartbeat",
+          "kind": "trophy",
+          "heading": "Addermire Station",
+          "name": "Heartbeat Reaper",
+          "where": "Take the grenades from the armory behind the registration desk. Get spotted, lure the guards into a tight group (the armory works well) and throw a grenade: 6 kills within 1.5 seconds. Save first and retry if needed.",
+          "trophyIds": [
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mission-3",
+      "short": "3",
+      "title": "Mission 3: The Good Doctor",
+      "items": [
+        {
+          "id": "m3-painting-1",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: Duke Abele's Propositional State",
+          "where": "In the Addermire Institute lobby, on the wall at the side of the big wall of light.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 158,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m3-painting-2",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: I Regard Her, Within and Without",
+          "where": "From the third-floor elevator, cross the Recuperation Area past the bloodfly nests to a back door, through the double doors, left and down the steps. Break the window into the office: the painting is on the left wall, next to a corrupted bonecharm.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 158,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m3-painting-3",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: Anton Sokolov in Subtractive Light",
+          "where": "Ride the elevator to the top, climb out through the hatch and press the red button, then go into the attic and shoot the two counterweight wires so the car drops to the basement. The painting is in the side room on the left at the bottom.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 158,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m3-souvenir",
+          "kind": "collectible",
+          "category": "Souvenir",
+          "name": "Souvenir: Syringe",
+          "where": "Comes with curing Dr. Hypatia (the non-lethal way to deal with the Crown Killer). Talk to her assistant, open Vasco's vault with the code he gives, take blood from a corpse, finish the serum in the lab (light the burner) and give it to Hypatia.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=I6MHN-t0XW4",
+            "startSeconds": 70,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mission-4",
+      "short": "4",
+      "title": "Mission 4: The Clockwork Mansion",
+      "items": [
+        {
+          "id": "m4-paolo",
+          "kind": "step",
+          "heading": "Lower Aventa",
+          "headingNote": "Paolo only shows up here at the very start. Make a manual save when the mission begins.",
+          "name": "Kill Paolo (1 of 3)",
+          "where": "Visit the black market shop at the start of the mission. When you step out, Paolo confronts you: kill him here.",
+          "trophyIds": [
+            14
+          ]
+        },
+        {
+          "id": "m4-painting-1",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: Ramsey's Stochastic Eyes",
+          "where": "Left of the Carriage Station, a dim alley has pipes up to a balcony with an open door. Climb up: the painting hangs above the sofa inside.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 226,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m4-painting-2",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: The Spymaster's Axis of Asymmetry",
+          "where": "Across from the Carriage Station, a third-floor balcony door stands open. Get there from the low roof (Far Reach helps); the painting is inside on the left.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 226,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m4-painting-3",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: Jindosh Considers an Odd Numerator",
+          "where": "In upper Aventa, follow the stone ledge towards the crane with the mansion in view. At the crane, an open window on the left leads into an abandoned studio (a red building) with the painting.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 226,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m4-plate-1",
+          "kind": "collectible",
+          "category": "Clockwork plate",
+          "heading": "Inside the mansion",
+          "headingNote": "Clockwork Soldiers: shoot or strike the head off first, then hit the body until the yellow armour falls away. It self-destructs and leaves a numbered plate in the rubble.",
+          "name": "Clockwork plate 1",
+          "where": "Destroy any hostile Clockwork Soldier and pick up the plate from its rubble.",
+          "trophyIds": [
+            37
+          ]
+        },
+        {
+          "id": "m4-plate-2",
+          "kind": "collectible",
+          "category": "Clockwork plate",
+          "name": "Clockwork plate 2",
+          "where": "A second Clockwork Soldier, same method.",
+          "trophyIds": [
+            37
+          ]
+        },
+        {
+          "id": "m4-plate-3",
+          "kind": "collectible",
+          "category": "Clockwork plate",
+          "name": "Clockwork plate 3",
+          "where": "A third Clockwork Soldier, same method.",
+          "trophyIds": [
+            37
+          ]
+        },
+        {
+          "id": "m4-souvenir",
+          "kind": "collectible",
+          "category": "Souvenir",
+          "name": "Souvenir: Clockwork head",
+          "where": "Comes from destroying a Clockwork Soldier after taking its head off, so you get it with the plates.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=I6MHN-t0XW4",
+            "startSeconds": 167,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            33
+          ]
+        },
+        {
+          "id": "m4-painting-4",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: Light Along the Inverse Curve",
+          "where": "In Jindosh's round workshop, get to the upper floor (lift or Far Reach): the painting is behind his desk.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 226,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m4-painting-5",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: I Look Upon the Craftsman",
+          "where": "In the mansion, one of the rooms that changes shape with a lever turns into a bathroom with a tub (near Jindosh's bedroom). The painting hangs on its wall.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 226,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m4-painting-6",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: The Blood Topology of Grim Alex",
+          "where": "In the test room where Anton Sokolov is held.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 226,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mission-5",
+      "short": "5",
+      "title": "Mission 5: The Royal Conservatory",
+      "items": [
+        {
+          "id": "m5-painting-1",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: Ashworth Within an Existential Graph",
+          "where": "Across from the Conservatory entrance (past the wall of light), an abandoned building has a boarded balcony door on an upper floor. Break in: the painting is near the desk.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 386,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m5-painting-2",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: My Fires Burn Within Breanna's Marrow",
+          "where": "In Breanna Ashworth's office on the third floor, on the stair landing. Take the key from her desk while you are there.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 386,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m5-souvenir",
+          "kind": "collectible",
+          "category": "Souvenir",
+          "name": "Souvenir: Witch's whalebone sword",
+          "where": "In a display case on the upper level of Breanna's office, by the door out to the roof. Go up the stairs, look right and open the case.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=I6MHN-t0XW4",
+            "startSeconds": 228,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            33
+          ]
+        },
+        {
+          "id": "m5-painting-3",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: Her Heart I Bathed in Poison",
+          "where": "Use Breanna's desk key on the locked metal gate in the underground archive storage. Climb the tall shelves and drop into the closed compartment opposite the gate.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 386,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mission-6",
+      "short": "6",
+      "title": "Mission 6: Dust District",
+      "missableNote": "Save at the start of this mission. Paolo dies twice here for Place of Three Deaths, and you also need to side with the Howlers. Two Souvenirs are here too.",
+      "items": [
+        {
+          "id": "m6-save",
+          "kind": "optional",
+          "heading": "Paolo and the Howlers",
+          "headingNote": "The guides I read do not say whether siding with the Howlers still works after you kill Paolo (or the other way round). Keep a save from before either, and reload if one closes off the other.",
+          "name": "Make a manual save",
+          "where": "Before going after Paolo or Vice Overseer Byrne."
+        },
+        {
+          "id": "m6-howlers",
+          "kind": "trophy",
+          "name": "Howlers 'til the End",
+          "where": "Side with the Howlers: take out Vice Overseer Byrne and carry his body to Paolo.",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "m6-paolo-2",
+          "kind": "step",
+          "name": "Kill Paolo (2 of 3)",
+          "where": "In the Howlers' hideout (the Crone's Hand Saloon), kill Paolo. He turns into rats and comes back upstairs by his shrine.",
+          "trophyIds": [
+            14
+          ]
+        },
+        {
+          "id": "m6-paolo-3",
+          "kind": "trophy",
+          "name": "Place of Three Deaths",
+          "where": "Go upstairs to the shrine and kill Paolo again. One guide says you also have to take away the \"hand\" that lets him come back.",
+          "trophyIds": [
+            14
+          ]
+        },
+        {
+          "id": "m6-painting-1",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: Paolo and the Inaccessible Cardinal",
+          "where": "In the Crone's Hand Saloon, Paolo's office upstairs: on the wall behind the desk.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 498,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m6-painting-2",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: Vera Moray and the Affix of Her Skin",
+          "where": "Also in the saloon, in the washroom right next to Paolo's rooms.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 498,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m6-painting-3",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: Indiscrete Time Finds Aramis Stilton",
+          "where": "In the Overseer Outpost, climb from the Vice Overseer's office out onto the upper balcony ledge (top floor) into a dusty room.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 498,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m6-souvenir-1",
+          "kind": "collectible",
+          "category": "Souvenir",
+          "name": "Souvenir: Skiff Approaching Dockyard",
+          "where": "A small picture in a closed shop on the street between the Howler side and the Overseer side, on the left. Smash a window to get in; it is on the back right wall.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=I6MHN-t0XW4",
+            "startSeconds": 270,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            33
+          ]
+        },
+        {
+          "id": "m6-souvenir-2",
+          "kind": "collectible",
+          "category": "Souvenir",
+          "name": "Souvenir: Blade Verbena trophy",
+          "where": "Corvo's old home: take the road left of the Overseer Outpost to a dead-end alley on the left, Far Reach up to the boarded window and smash it. In the back right room, pull the loose bricks out of the wall.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=I6MHN-t0XW4",
+            "startSeconds": 270,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mission-7",
+      "short": "7",
+      "title": "Mission 7: A Crack in the Slab",
+      "items": [
+        {
+          "id": "m7-souvenir",
+          "kind": "collectible",
+          "category": "Souvenir",
+          "name": "Souvenir: Calendar from 1849",
+          "where": "Once you have the Timepiece, go to the past: in the piano parlour (where Aramis is held in the present), on an end table right of the exit door.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=I6MHN-t0XW4",
+            "startSeconds": 364,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            33
+          ]
+        },
+        {
+          "id": "m7-painting-1",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: The Commutative Rats and the Weeper",
+          "where": "From the dining room, take the hallway on the right to the vault. The painting only exists in the past; switch to the present to get past the vault door, then back.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 608,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m7-painting-2",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: The Torturer's Quaternionic Groan",
+          "where": "Get to the courtyard (through the kitchen or a second-floor window). In the past, shoot the two red ropes so a path appears in the present, climb to the upper room, then switch to the past: the painting is by the window.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 608,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mission-8",
+      "short": "8",
+      "title": "Mission 8: The Grand Palace",
+      "items": [
+        {
+          "id": "m8-painting-1",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: Daud and the Parabola of the Lost Seasons",
+          "where": "Before the palace, right of the entrance: an open third-floor balcony door leads into a condemned apartment (a building with a windmill). The painting is in the back bedroom.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 756,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m8-painting-2",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: Her Face Is My Smile",
+          "where": "Inside the palace, from the dining room go up through the doors on the right to the third floor and into the room with the piano: the painting is next to the piano.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 756,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m8-painting-3",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: My Name on Their Lips",
+          "where": "Same floor: the dim office with a fireplace off the stair hall. The painting is above the fireplace.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 756,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m8-souvenir",
+          "kind": "collectible",
+          "category": "Souvenir",
+          "name": "Souvenir: Broken gazelle ornament",
+          "where": "In the heart of the palace, right behind Delilah's effigy that you have to destroy, on a small display table.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=I6MHN-t0XW4",
+            "startSeconds": 405,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mission-9",
+      "short": "9",
+      "title": "Mission 9: Death to the Empress",
+      "items": [
+        {
+          "id": "m9-galvani",
+          "kind": "trophy",
+          "name": "Familiarity Breeds Contempt",
+          "where": "Rob Galvani's safe a second time: same house and room as in Mission 1 (you arrive from the harbour this time).",
+          "trophyIds": [
+            25
+          ]
+        },
+        {
+          "id": "m9-painting",
+          "kind": "collectible",
+          "category": "Painting",
+          "name": "Painting: Lucia, His Eyes Upon Me",
+          "where": "In the Dunwall Tower gardens before you go inside: from the terrace head into the garden. The painting (a colour portrait) is by the ledge one level below the gazebo. One guide mentions guard dogs nearby.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+            "startSeconds": 863,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "m9-souvenir",
+          "kind": "collectible",
+          "category": "Souvenir",
+          "name": "Souvenir: Mrs. Pilsen (doll)",
+          "where": "In the throne room, do not talk to Delilah yet. Take the door at the back left behind the throne, go up to the Safe Room from Mission 1, and look under the sink in the little living area.",
+          "video": {
+            "url": "https://www.youtube.com/watch?v=I6MHN-t0XW4",
+            "startSeconds": 434,
+            "credit": "PowerPyx"
+          },
+          "trophyIds": [
+            33
+          ]
+        },
+        {
+          "id": "m9-end",
+          "kind": "trophy",
+          "name": "Finish as Emily in high chaos",
+          "where": "Finish the story. With Emily you get The Empress; with more than about 20% of people killed you get Empire in Chaos. Check the chaos level on the save screen before the last mission.",
+          "trophyIds": [
+            43,
+            45
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 14,
+      "tip": "Kill Paolo three times: once at the very start of Mission 4 (step out of the black market shop) and twice in Mission 6 at the Howler hideout. Killing him rules out Clean Hands, which you already have.",
+      "missable": true
+    },
+    {
+      "trophyId": 17,
+      "tip": "In Mission 6, side with the Howlers by taking out Vice Overseer Byrne and bringing his body to Paolo. Save first.",
+      "missable": true
+    },
+    {
+      "trophyId": 25,
+      "tip": "Open Galvani's safe in Mission 1 and again in Mission 9, in the same room. The combination is on the back of the painting in that room.",
+      "missable": true
+    },
+    {
+      "trophyId": 26,
+      "tip": "Needs powers. Buy Bonecharm Crafting (and Craft Runes for whalebone), break down a bonecharm to learn its trait, then craft 10 bonecharms. Cheap ones are fine, and you can break them down again for material."
+    },
+    {
+      "trophyId": 27,
+      "tip": "Mission 2, Addermire Station: take the grenades from the armory behind the registration desk, lure a group of guards together and kill 6 within 1.5 seconds with one grenade.",
+      "missable": true
+    },
+    {
+      "trophyId": 28,
+      "tip": "Buy Reflexes and Superior Deflection (3 runes). Block a gunman's shot so it flies back and kills him. Clear the others first so the deflected bullet goes to him."
+    },
+    {
+      "trophyId": 33,
+      "tip": "All 10 decorative objects for the Dreadful Wale: one per mission, two in Mission 6. They appear on the shelf in the first room of the ship.",
+      "missable": true
+    },
+    {
+      "trophyId": 34,
+      "tip": "Find 60% of the loot in one run. Check the money total in the Stats screen. Paintings (200 each), safes and searching bodies add up quickly."
+    },
+    {
+      "trophyId": 36,
+      "tip": "All 27 paintings in one run: 2, 4, 3, 6, 3, 3, 2, 3, 1 per mission. Save after each one.",
+      "missable": true
+    },
+    {
+      "trophyId": 37,
+      "tip": "Mission 4: destroy 3 Clockwork Soldiers (head first, then the body until the armour drops) and take the numbered plate from each wreck.",
+      "missable": true
+    },
+    {
+      "trophyId": 41,
+      "tip": "A separate quick run: reject the Outsider's mark at the start of Mission 2 and finish without powers.",
+      "missable": true
+    },
+    {
+      "trophyId": 43,
+      "tip": "Choose Emily at the start and finish the story with her."
+    },
+    {
+      "trophyId": 45,
+      "tip": "Finish with high chaos: kill more than about 20% of the people you meet. The save screen shows your chaos level."
+    },
+    {
+      "trophyId": 46,
+      "tip": "Emily's Domino (from Mission 2): link two enemies, then make one kill the other at the moment it happens, for example choke one just as the linked one is attacked."
+    },
+    {
+      "trophyId": 48,
+      "tip": "Take the pistol from the safe room in Mission 1, then slide into a guard and land a headshot mid-slide."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Dishonored 2 trophy roadmap",
+      "url": "https://www.powerpyx.com/dishonored-2-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all painting locations (video)",
+      "url": "https://www.powerpyx.com/dishonored-2-all-collectible-painting-locations-art-collector-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all decorative objects (video)",
+      "url": "https://www.powerpyx.com/dishonored-2-guide-all-decorative-objects-locations-for-dreadful-wale/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Clockwork Collector",
+      "url": "https://www.powerpyx.com/dishonored-2-numbered-clockwork-plate-locations-clockwork-collector/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Place of Three Deaths",
+      "url": "https://www.powerpyx.com/dishonored-2-place-of-three-deaths-trophy-achievement-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "DTGRE: all paintings",
+      "url": "https://www.dtgre.com/2016/11/dishonored-2-find-all-paintings.html",
+      "kind": "guide"
+    },
+    {
+      "title": "Gameranx: painting locations by mission",
+      "url": "https://gameranx.com/features/id/81435/article/dishonored-2-painting-locations-collectibles-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gameranx: ship decoration (souvenir) locations",
+      "url": "https://gameranx.com/features/id/81768/article/dishonored-2-all-ship-decoration-locations-souvenirs-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "iTechPost: all 10 souvenirs",
+      "url": "https://www.itechpost.com/articles/59978/20161130/dishonored-2-guide-all-10-souvenirs-location.htm",
+      "kind": "guide"
+    },
+    {
+      "title": "Prima Games: trophies and achievements",
+      "url": "https://primagames.com/eguides/dishonored-2-eguide/trophies-and-achievements",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx video: all paintings",
+      "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",
+      "kind": "video"
+    },
+    {
+      "title": "PowerPyx video: all decorative objects",
+      "url": "https://www.youtube.com/watch?v=I6MHN-t0XW4",
+      "kind": "video"
+    }
+  ]
+}
