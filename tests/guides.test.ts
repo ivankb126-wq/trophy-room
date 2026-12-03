@@ -67,6 +67,15 @@ describe('guide validation', () => {
     expect(e.missableItemCount).toBe(2);
     expect(e.missableTrophyIds).toEqual([31, 32]);
     expect(e.itemCount).toBe(7);
+    expect(e.onlineTrophyIds).toEqual([]);
+    expect(e.coopOnly).toBe(false);
+    const online = indexEntry('x', { ...demo, onlineTrophyIds: [9, 3], coopOnly: true });
+    expect(online.onlineTrophyIds).toEqual([3, 9]);
+    expect(online.coopOnly).toBe(true);
+  });
+
+  it('rejects an online trophy id that is not in the trophy list', () => {
+    expect(validateGuide({ ...demo, onlineTrophyIds: [9999] }, ctx).errors.join()).toContain('onlineTrophyIds');
   });
 });
 

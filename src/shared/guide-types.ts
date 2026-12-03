@@ -109,6 +109,10 @@ export interface Guide {
   playlist?: GuideVideo;
   roadmap: RoadmapStage[];
   sections: GuideSection[];
+  /** Trophies that need online play (multiplayer, online co-op, a game server). */
+  onlineTrophyIds?: number[];
+  /** The whole game needs a second player (couch or online co-op). */
+  coopOnly?: boolean;
   trophyTips?: TrophyTip[];
   sources: GuideSource[];
 }
@@ -121,6 +125,10 @@ export interface GuideIndexEntry {
   sectionLabel: string;
   missableItemCount: number;
   missableTrophyIds: number[];
+  /** Trophies that need online play. */
+  onlineTrophyIds: number[];
+  /** The whole game needs a second player. */
+  coopOnly: boolean;
   itemCount: number;
 }
 

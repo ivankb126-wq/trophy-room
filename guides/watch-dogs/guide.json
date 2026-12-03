@@ -502,6 +502,14 @@
       ]
     }
   ],
+  "onlineTrophyIds": [
+    32,
+    33,
+    34,
+    36,
+    38,
+    47
+  ],
   "trophyTips": [
     {
       "trophyId": 30,

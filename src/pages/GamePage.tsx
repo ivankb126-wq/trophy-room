@@ -1,9 +1,9 @@
 import type { TitlesFile, TrackedGame } from '../shared/psn-types.ts';
-import { BackIcon, Cover } from '../components/ui.tsx';
+import { BackIcon, Cover, PinIcon } from '../components/ui.tsx';
 import { useGameContext } from '../lib/game-context.ts';
 import { hasData, total } from '../lib/games.ts';
 import { guideFor } from '../lib/guides.ts';
-import { manualTicksFor, useStore } from '../lib/store.ts';
+import { isPinned, manualTicksFor, setPinned, useStore } from '../lib/store.ts';
 import { pendingManualIds } from '../lib/trophies.ts';
 import { ChaptersTab, CollectiblesTab, RoadmapTab } from './GuideTabs.tsx';
 import { TrophiesTab } from './TrophiesTab.tsx';
@@ -54,6 +54,7 @@ export function GamePage({ data, slug, tab, sub = [] }: { data: TitlesFile; slug
   const pending = game.npCommunicationId
     ? pendingManualIds(manualTicksFor(game.npCommunicationId).keys(), game.earnedIds).length
     : 0;
+  const pinned = isPinned(slug);
   const labels: Record<GameTab, string> = {
     roadmap: 'Roadmap',
     chapters: guide?.sectionLabel ?? 'Chapters',
@@ -75,6 +76,15 @@ export function GamePage({ data, slug, tab, sub = [] }: { data: TitlesFile; slug
             {pending ? <span class="pending"> +{pending} not synced</span> : null}
           </p>
         </div>
+        <button
+          type="button"
+          class={`icon-button pin-button${pinned ? ' pinned' : ''}`}
+          aria-pressed={pinned}
+          aria-label={pinned ? 'Unpin: not playing this now' : 'Pin: playing this now'}
+          onClick={() => setPinned(slug, !pinned)}
+        >
+          <PinIcon filled={pinned} />
+        </button>
       </header>
 
       <nav class="segmented" aria-label="Game sections">

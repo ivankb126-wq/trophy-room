@@ -164,9 +164,11 @@ export interface Settings {
   lastBackupAt: string | null;
   /** When the ticks from the old Mafia tracker were brought over. */
   oldTrackerImportedAt: string | null;
+  /** Games Ivan is playing right now, shown first (slugs, in the order he pinned them). */
+  pinnedGames: string[];
 }
 
-const DEFAULTS: Settings = { showSpoilers: false, gamesSort: 'closest', lastBackupAt: null, oldTrackerImportedAt: null };
+const DEFAULTS: Settings = { showSpoilers: false, gamesSort: 'closest', lastBackupAt: null, oldTrackerImportedAt: null, pinnedGames: [] };
 
 export function getSetting<K extends keyof Settings>(name: K): Settings[K] {
   const v = records.get(`setting:${name}`);
@@ -175,6 +177,15 @@ export function getSetting<K extends keyof Settings>(name: K): Settings[K] {
 
 export function setSetting<K extends keyof Settings>(name: K, value: Settings[K]): void {
   save(`setting:${name}`, value);
+}
+
+export function isPinned(slug: string): boolean {
+  return getSetting('pinnedGames').includes(slug);
+}
+
+export function setPinned(slug: string, on: boolean): void {
+  const rest = getSetting('pinnedGames').filter((s) => s !== slug);
+  setSetting('pinnedGames', on ? [...rest, slug] : rest);
 }
 
 // ---- Backup ----------------------------------------------------------------

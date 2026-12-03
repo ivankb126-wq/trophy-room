@@ -52,6 +52,10 @@ describe('filterTrophies', () => {
     expect(filterTrophies(list, 'missable', manual, new Set([2])).map((t) => t.id)).toEqual([2]);
     expect(filterTrophies(list, 'all', manual)).toHaveLength(5);
   });
+  it('online shows only trophies the guide marks as online', () => {
+    expect(filterTrophies(list, 'online', manual, new Set(), new Set([3, 4])).map((t) => t.id)).toEqual([3, 4]);
+    expect(filterTrophies(list, 'online', manual)).toEqual([]);
+  });
 });
 
 describe('progress counting', () => {

@@ -1737,3 +1737,28 @@ a.polaroid-link {
 a.polaroid-link .polaroid-photo {
   background: var(--surface);
 }
+
+/* Trophies that need online play */
+.online-tag {
+  color: #c4a8ff;
+}
+
+/* Pin a game you are playing now */
+.game-header .game-header-text {
+  flex: 1;
+}
+
+.pin-button {
+  padding: 0;
+  cursor: pointer;
+  color: var(--muted);
+}
+
+.pin-button.pinned {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.pinned-mark {
+  color: var(--accent);
+}

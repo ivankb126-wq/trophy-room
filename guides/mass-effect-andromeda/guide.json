@@ -242,6 +242,9 @@
       ]
     }
   ],
+  "onlineTrophyIds": [
+    22
+  ],
   "trophyTips": [
     {
       "trophyId": 55,

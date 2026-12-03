@@ -21,14 +21,19 @@ export function UpNextPage({ data }: { data: TitlesFile }) {
   const [loading, setLoading] = useState(true);
 
   const gamesBySlug = new Map(data.games.map((g) => [g.slug, g]));
-  const guided = allGuideEntries().filter((e) => gamesBySlug.has(e.slug));
+  const allGuided = allGuideEntries().filter((e) => gamesBySlug.has(e.slug));
+  const pinnedSlugs = getSetting('pinnedGames');
+  const [showAll, setShowAll] = useState(false);
+  const pinnedGuided = pinnedSlugs.map((s) => allGuided.find((e) => e.slug === s)).filter((e): e is (typeof allGuided)[number] => Boolean(e));
+  // With games pinned, the missables and cleanup lists only show those games (unless he asks for all).
+  const guided = pinnedGuided.length && !showAll ? pinnedGuided : allGuided;
   const candidates = data.games.filter((g) => hasData(g) && !hasPlatinum(g) && (g.defined?.platinum ?? 0) > 0);
 
   useEffect(() => {
     let alive = true;
-    const guideJobs = guided.map((e) => loadGuide(e.slug).then((g) => [e.slug, g] as const));
+    const guideJobs = allGuided.map((e) => loadGuide(e.slug).then((g) => [e.slug, g] as const));
     const fileJobs = data.games
-      .filter((g) => g.npCommunicationId && (candidates.includes(g) || guided.some((e) => e.slug === g.slug)))
+      .filter((g) => g.npCommunicationId && (candidates.includes(g) || allGuided.some((e) => e.slug === g.slug)))
       .map((g) => loadGameTrophies(g.npCommunicationId!).then((f) => [g.npCommunicationId!, f] as const));
     Promise.allSettled([...guideJobs, ...fileJobs]).then((results) => {
       if (!alive) return;
@@ -68,6 +73,17 @@ export function UpNextPage({ data }: { data: TitlesFile }) {
     <main class="page has-tabbar">
       <h1 class="app-title">Up next</h1>
       <p class="subtitle">What to do in your next session.</p>
+
+      {pinnedGuided.length ? (
+        <p class="section-note">
+          {showAll ? 'Showing every game. ' : 'Showing the games you pinned. '}
+          <button type="button" class="link-button" onClick={() => setShowAll(!showAll)}>
+            {showAll ? 'Only pinned games' : `Show all ${allGuided.length} games`}
+          </button>
+        </p>
+      ) : (
+        <p class="section-note">Tip: pin the games you are playing (the pin at the top of a game page) and this page shows only those.</p>
+      )}
 
       <h2 class="section-title">Missables coming up</h2>
       {!guided.length ? (

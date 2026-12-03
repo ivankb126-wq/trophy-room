@@ -78,6 +78,8 @@ export function validateGuide(data: unknown, ctx: GuideContext): GuideReport {
     }
   }
 
+  for (const t of guide.onlineTrophyIds ?? []) referenced.push({ id: t, where: 'onlineTrophyIds' });
+
   if (ctx.trophyIds) {
     for (const r of referenced) {
       if (!ctx.trophyIds.has(r.id)) errors.push(`trophy id ${r.id} (${r.where}) is not in the synced trophy list.`);
@@ -100,6 +102,8 @@ export function indexEntry(slug: string, guide: Guide): GuideIndexEntry {
     sectionLabel: guide.sectionLabel ?? 'Chapters',
     missableItemCount: items.filter((i) => i.missable).length,
     missableTrophyIds: [...missableTrophyIds].sort((a, b) => a - b),
+    onlineTrophyIds: [...(guide.onlineTrophyIds ?? [])].sort((a, b) => a - b),
+    coopOnly: guide.coopOnly ?? false,
     itemCount: items.length,
   };
 }

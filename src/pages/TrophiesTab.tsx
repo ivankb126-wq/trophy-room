@@ -29,7 +29,7 @@ function TrophyIcon({ t, size }: { t: TrophyInfo; size: number }) {
   );
 }
 
-function TrophyMeta({ t, manual }: { t: TrophyInfo; manual: boolean }) {
+function TrophyMeta({ t, manual, online }: { t: TrophyInfo; manual: boolean; online: boolean }) {
   const rarity = formatRarity(t.rarity);
   const state = trophyState(t, manual);
   return (
@@ -39,6 +39,7 @@ function TrophyMeta({ t, manual }: { t: TrophyInfo; manual: boolean }) {
       {state === 'synced' && t.earnedAt ? <span class="done">earned {formatDay(t.earnedAt)}</span> : null}
       {state === 'manual' ? <span class="pending">not synced yet</span> : null}
       {t.groupId !== 'default' ? <span>DLC</span> : null}
+      {online ? <span class="online-tag">needs online</span> : null}
     </p>
   );
 }
@@ -77,14 +78,15 @@ export function TrophiesTab({ game, openTrophyId }: { game: TrackedGame; openTro
   const manual = manualTicksFor(gameId);
   const manualIds = new Set(manual.keys());
   const missableIds = new Set(guideFor(game.slug)?.missableTrophyIds ?? []);
+  const onlineIds = new Set(guideFor(game.slug)?.onlineTrophyIds ?? []);
   const hasDlc = file.groups.length > 1;
 
   const setFilter = (f: TrophyFilter) => {
     filterMemory.set(game.slug, f);
     setFilterState(f);
   };
-  const count = (f: TrophyFilter) => filterTrophies(file.trophies, f, manualIds, missableIds).length;
-  const shown = filterTrophies(file.trophies, filter, manualIds, missableIds);
+  const count = (f: TrophyFilter) => filterTrophies(file.trophies, f, manualIds, missableIds, onlineIds).length;
+  const shown = filterTrophies(file.trophies, filter, manualIds, missableIds, onlineIds);
 
   const isHidden = (t: TrophyInfo) =>
     t.hidden && !t.earned && !manualIds.has(t.id) && !showSpoilers && !revealed.has(`${gameId}:${t.id}`);
@@ -112,6 +114,11 @@ export function TrophiesTab({ game, openTrophyId }: { game: TrackedGame; openTro
         <Chip active={filter === 'missable'} onClick={() => setFilter('missable')}>
           Missable {missableIds.size ? count('missable') : ''}
         </Chip>
+        {onlineIds.size ? (
+          <Chip active={filter === 'online'} onClick={() => setFilter('online')}>
+            Online {count('online')}
+          </Chip>
+        ) : null}
         {hasDlc ? (
           <Chip active={filter === 'dlc'} onClick={() => setFilter('dlc')}>
             DLC {count('dlc')}
@@ -130,7 +137,9 @@ export function TrophiesTab({ game, openTrophyId }: { game: TrackedGame; openTro
               ? guideFor(game.slug)
                 ? 'The guide lists no missable trophies.'
                 : 'Missable trophies are marked by the guide, and this game has no guide yet.'
-              : filter === 'earned'
+              : filter === 'online'
+                ? 'No trophies here need online play.'
+                : filter === 'earned'
                 ? 'No trophies earned yet.'
                 : 'No trophies here.'}
         </p>
@@ -173,7 +182,7 @@ export function TrophiesTab({ game, openTrophyId }: { game: TrackedGame; openTro
                           <p class="trophy-detail">{t.detail}</p>
                         </>
                       )}
-                      <TrophyMeta t={t} manual={manualIds.has(t.id)} />
+                      <TrophyMeta t={t} manual={manualIds.has(t.id)} online={onlineIds.has(t.id)} />
                     </div>
                   </li>
                 );
@@ -268,12 +277,17 @@ function TipBox(props: { t: TrophyInfo; gameId: string; slug: string; guide: Gui
     );
   }
   const tip = guide.trophyTips?.find((x) => x.trophyId === t.id);
+  const online = guide.onlineTrophyIds?.includes(t.id) ?? false;
   const linked = itemsForTrophy(guide, t.id);
   const lookup = makeLookup(props.slug, props.gameId, new Map(props.trophies.map((x) => [x.id, x])));
   const doneCount = linked.filter((l) => isDone(itemStatus(l.item, lookup))).length;
   return (
     <div class="tip-box">
-      <p class="tip-title">How to get it{tip?.missable ? <span class="warn-text"> · missable</span> : null}</p>
+      <p class="tip-title">
+        How to get it{tip?.missable ? <span class="warn-text"> · missable</span> : null}
+        {online ? <span class="online-tag"> · needs online play</span> : null}
+      </p>
+      {online && guide.overview.onlineTrophies ? <p class="small">{guide.overview.onlineTrophies.replace(/\.$/, '')}.</p> : null}
       {props.hidden ? <p>Reveal the trophy to see the tip.</p> : <p>{tip?.tip ?? 'The guide has no tip for this trophy yet.'}</p>}
       {linked.length && !props.hidden ? (
         <>

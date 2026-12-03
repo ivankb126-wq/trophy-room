@@ -155,6 +155,19 @@
         }
       }
     },
+    "onlineTrophyIds": {
+      "description": "Trophies that need online play (multiplayer, online co-op, a game server).",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "coopOnly": {
+      "description": "The whole game needs a second player (couch or online co-op).",
+      "type": "boolean"
+    },
     "trophyTips": {
       "type": "array",
       "items": {

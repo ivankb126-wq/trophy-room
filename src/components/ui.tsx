@@ -57,6 +57,12 @@ export const SlidersIcon = ({ size = 24 }: IconProps) =>
       <circle cx="9" cy="16" r="2" />
     </>,
   );
+export const PinIcon = ({ size = 22, filled = false }: IconProps & { filled?: boolean }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill={filled ? 'currentColor' : 'none'} stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M9 3h6l-1 6 4 4H6l4-4-1-6Z" />
+    <path d="M12 13v8" fill="none" />
+  </svg>
+);
 export const BackIcon = ({ size = 22 }: IconProps) => svg(size, <path d="m15 5-7 7 7 7" />);
 export const CheckIcon = ({ size = 18 }: IconProps) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">

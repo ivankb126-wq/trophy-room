@@ -39,6 +39,8 @@ function GameCard({ game, synced }: { game: TrackedGame; synced: boolean }) {
   const pending = game.npCommunicationId
     ? pendingManualIds(manualTicksFor(game.npCommunicationId).keys(), game.earnedIds).length
     : 0;
+  const earned = new Set(game.earnedIds ?? []);
+  const onlineLeft = (guide?.onlineTrophyIds ?? []).filter((id) => !earned.has(id)).length;
   const played = game.lastPlayedAt ? `played ${formatDay(game.lastPlayedAt)}` : null;
 
   return (
@@ -60,9 +62,10 @@ function GameCard({ game, synced }: { game: TrackedGame; synced: boolean }) {
             ))}
           </p>
           <p class="tag">
-            {hasPlatinum(game) ? <span class="done">platinum earned Â· </span> : null}
+            {hasPlatinum(game) ? <span class="done">platinum earned · </span> : null}
             {guide ? <span class="done">guide ready</span> : <span>no guide yet</span>}
-            {played ? ` Â· ${played}` : null}
+            {guide?.coopOnly ? <span class="online-tag"> · co-op game</span> : onlineLeft ? <span class="online-tag"> · {onlineLeft} online left</span> : null}
+            {played ? ` · ${played}` : null}
           </p>
         </div>
         <Ring game={game} />
@@ -77,7 +80,10 @@ export function GamesPage({ data }: { data: TitlesFile }) {
   const [onlyGuides, setOnlyGuides] = useState(false);
   const [onlyMissables, setOnlyMissables] = useState(false);
 
-  let games = sortGames(data.games, sort);
+  const pinnedSlugs = getSetting('pinnedGames');
+  const pinnedGames = pinnedSlugs.map((s) => data.games.find((g) => g.slug === s)).filter((g): g is TrackedGame => Boolean(g));
+
+  let games = sortGames(data.games, sort).filter((g) => !pinnedSlugs.includes(g.slug));
   if (onlyGuides) games = games.filter((g) => guideFor(g.slug));
   if (onlyMissables) games = games.filter((g) => (guideFor(g.slug)?.missableItemCount ?? 0) > 0);
 
@@ -91,8 +97,8 @@ export function GamesPage({ data }: { data: TitlesFile }) {
         <div>
           <h1 class="app-title">Trophy Room</h1>
           <p class="subtitle">
-            {data.profile.onlineId} Â· {data.syncedAt ? `synced ${formatSyncTime(data.syncedAt)}` : 'not synced yet'}
-            {data.fixture ? ' Â· test data' : ''}
+            {data.profile.onlineId} · {data.syncedAt ? `synced ${formatSyncTime(data.syncedAt)}` : 'not synced yet'}
+            {data.fixture ? ' · test data' : ''}
           </p>
         </div>
         <a class="icon-button" href="#/settings" aria-label="Settings">
@@ -134,11 +140,27 @@ export function GamesPage({ data }: { data: TitlesFile }) {
         </p>
       ) : null}
 
+      {pinnedGames.length ? (
+        <>
+          <h2 class="section-title">Playing now</h2>
+          <ul class="game-list">
+            {pinnedGames.map((g) => (
+              <GameCard game={g} key={g.slug} synced={Boolean(data.syncedAt)} />
+            ))}
+          </ul>
+          <h2 class="section-title">All games</h2>
+        </>
+      ) : (
+        <p class="section-note">Tip: open a game and tap the pin at the top right to keep it here while you play it.</p>
+      )}
+
       {games.length === 0 ? (
         <p class="empty">
           {onlyMissables
             ? 'No game with a guide lists missables yet.'
-            : 'No game has a guide yet. The first one, Mafia: The Old Country, comes soon.'}
+            : pinnedGames.length
+              ? 'Every game here is pinned above.'
+              : 'No game matches these filters.'}
         </p>
       ) : (
         <ul class="game-list">

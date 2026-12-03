@@ -227,6 +227,7 @@
       ]
     }
   ],
+  "coopOnly": true,
   "trophyTips": [
     {
       "trophyId": 6,

@@ -14,7 +14,7 @@ export function trophyState(t: Pick<TrophyInfo, 'earned'>, manual: boolean): Tro
   return manual ? 'manual' : 'missing';
 }
 
-export type TrophyFilter = 'missing' | 'earned' | 'missable' | 'dlc' | 'all';
+export type TrophyFilter = 'missing' | 'earned' | 'missable' | 'online' | 'dlc' | 'all';
 
 /**
  * Missing: everything Sony has not confirmed (manual ticks stay visible, struck through).
@@ -25,6 +25,7 @@ export function filterTrophies(
   filter: TrophyFilter,
   manualIds: Set<number>,
   missableIds: Set<number> = new Set(),
+  onlineIds: Set<number> = new Set(),
 ): TrophyInfo[] {
   switch (filter) {
     case 'missing':
@@ -33,6 +34,8 @@ export function filterTrophies(
       return trophies.filter((t) => t.earned || manualIds.has(t.id));
     case 'missable':
       return trophies.filter((t) => missableIds.has(t.id));
+    case 'online':
+      return trophies.filter((t) => onlineIds.has(t.id));
     case 'dlc':
       return trophies.filter((t) => t.groupId !== 'default');
     default:
