@@ -1,0 +1,988 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "The Outer Worlds 2",
+  "npCommunicationId": "NPWR45500_00",
+  "platform": "PS5",
+  "sectionLabel": "Areas",
+  "overview": {
+    "difficulty": "4 of 10 (PowerPyx)",
+    "time": "75 to 125 hours for everything (PowerPyx)",
+    "playthroughs": "You have finished once. Left: a Story-difficulty run that spends nothing, and a Very Hard run",
+    "missableTrophies": "Many: there is no free roam after the story and no New Game+. Keep manual saves (50 slots)",
+    "onlineTrophies": "None",
+    "glitchyTrophies": "None after patch 1.1.0.0 (PowerPyx); some readers report quest problems",
+    "difficultyTrophies": "Hard and Very Hard: one Very Hard finish gives both. Never lower the difficulty",
+    "notes": "Built around the 36 trophies you still need. The 125 Pitchball/Tossball cards are not listed one by one: use the PowerPyx card page (in Sources). Areas are grouped by planet, not strictly in story order."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Run 1: Story difficulty, spend nothing",
+      "steps": [
+        {
+          "id": "r1-zero",
+          "text": "Never spend a single bit: no shops, vending machines, bribes or paid healing (Anti-Consumerist). Craft and steal instead; Sneak, Engineering and Science help."
+        },
+        {
+          "id": "r1-traits",
+          "text": "Take the Psychopath and Serial Killer traits and collect 20 human hearts from kills (Winning Hearts and Heads)."
+        },
+        {
+          "id": "r1-companions",
+          "text": "Recruit all six companions and finish every companion quest (One for All, All for One)."
+        },
+        {
+          "id": "r1-collect",
+          "text": "Open all 33 rifts once you have the Rift Anomaly Modulator, and pick up 100 of the 125 cards (PowerPyx card page)."
+        },
+        {
+          "id": "r1-weapons",
+          "text": "Get Gary, the Shrink Ray, the Automech Suit, Armageddon and the Dance Saber (steal it), and level Rookie's Reward to 30."
+        },
+        {
+          "id": "r1-misc",
+          "text": "Along the way: accept 3 flaws, raise one skill to 20, shoot 3 different grenade types out of the air, hit one enemy with all six damage types."
+        },
+        {
+          "id": "r1-factions",
+          "text": "Capture the Archive without backup, then use the branch save for both faction trophies, and Destroyer of Worlds last."
+        },
+        {
+          "id": "r1-end",
+          "text": "Final mission: kill the Consul in plain clothes (Well Dressed). Before the finale, lose every companion except VALERIE for All for None."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Run 2: Very Hard",
+      "steps": [
+        {
+          "id": "r2-start",
+          "text": "New game on Very Hard; never lower it. PowerPyx suggests the Lucky and Brawny traits and avoiding Sickly."
+        },
+        {
+          "id": "r2-popup",
+          "text": "Buy the Popup Gun at the ACS Undisputed Claim before Auntie's Choice turns hostile and do Ad Hominem Homicide (save and reload)."
+        },
+        {
+          "id": "r2-finish",
+          "text": "Finish the story for Very Hard and Hard together."
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "title": "DLC: Side Effects Guaranteed",
+      "steps": [
+        {
+          "id": "r3-dlc",
+          "text": "Play the DLC in Elysium Valley. Locations are not confirmed yet (it is brand new); ask for a guide update later."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "paradise-island",
+      "short": "PI",
+      "title": "Paradise Island (Eden, Fairfield)",
+      "items": [
+        {
+          "id": "pi-inez",
+          "kind": "step",
+          "heading": "Companions",
+          "name": "Recruit Inez",
+          "where": "At the Ministry of Accuracy (quest \"A Refreshing Bit of News\"), then talk her round in Fairfield by promising to help with her grafts.",
+          "trophyIds": [
+            15
+          ]
+        },
+        {
+          "id": "pi-shrink-ray",
+          "kind": "step",
+          "heading": "Weapons",
+          "name": "Shrink Ray (for Stompy)",
+          "where": "Crabble Spawning Grounds: a locker on the roof of the sealed research lab. Climb the platforms there once you have the Rift Anomaly Modulator.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "pi-stompy",
+          "kind": "trophy",
+          "name": "Stompy",
+          "where": "Charge the Shrink Ray (hold R2), shrink an enemy (strong ones need several shots) and walk over it. 5 stomp kills.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "pi-gary",
+          "kind": "step",
+          "name": "Gary (for Scary GARY Adversary)",
+          "where": "North of Fairfield, two Auntie's Choice troopers are playing with a rift. Open it with the Modulator: Gary's body floats inside. Interact to get his armour.",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "pi-gary-kills",
+          "kind": "trophy",
+          "name": "Scary GARY Adversary",
+          "where": "Wear Gary in fights. Only kills by Gary's tendrils count, so soften enemies with your gun first and let him finish them. 5 kills.",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "rift-1",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 1",
+          "where": "Crabble Spawning Grounds, the first of two here.",
+          "trophyIds": [
+            18
+          ],
+          "heading": "Rifts",
+          "headingNote": "Rifts open with the Rift Anomaly Modulator (from the 7th main quest). Interact with each one; walking into an open rift kills you. They are marked on the map once you are close."
+        },
+        {
+          "id": "rift-2",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 2",
+          "where": "Crabble Spawning Grounds, the second of two here.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "rift-3",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 3",
+          "where": "North of Fairfield: Gary's rift (the same one as above).",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "rift-4",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 4",
+          "where": "South, across the river from the Vox Relay.",
+          "trophyIds": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "free-market",
+      "short": "FM",
+      "title": "Free Market Station",
+      "items": [
+        {
+          "id": "fm-tristan",
+          "kind": "step",
+          "heading": "Companions",
+          "name": "Recruit Tristan",
+          "where": "In the 2nd Choice Saloon (quest \"Arbitrary Measures\"). Keep him alive during the ambush at the refugee camp.",
+          "trophyIds": [
+            15
+          ]
+        },
+        {
+          "id": "fm-saber",
+          "kind": "step",
+          "heading": "Weapons",
+          "name": "Spectrum Dance Saber",
+          "where": "Upstairs in the 2nd Choice Saloon: show Fiona F. Walker 15 or more Pitchball/Tossball cards to finish \"A Collection of Rogues\". She then sells the saber. In the no-spending run, steal it instead while wearing the Battle Helm of Ptero-Bane (Incognito).",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "fm-saber-kills",
+          "kind": "trophy",
+          "name": "Dance Dance Disfiguration",
+          "where": "Hit in time with the beat 8 times to switch on Spectrum Rainbow mode, then get 10 kills in that mode (they add up).",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "rift-5",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 5",
+          "where": "In a side alley on the south-west side of the station.",
+          "trophyIds": [
+            18
+          ],
+          "heading": "Rifts",
+          "headingNote": "Rifts open with the Rift Anomaly Modulator (from the 7th main quest). Interact with each one; walking into an open rift kills you. They are marked on the map once you are close."
+        }
+      ]
+    },
+    {
+      "id": "golden-ridge",
+      "short": "GR",
+      "title": "Golden Ridge (Dorado)",
+      "items": [
+        {
+          "id": "gr-aza",
+          "kind": "step",
+          "heading": "Companions",
+          "name": "Recruit Aza",
+          "where": "Free her from the locked room in the Extractorium.",
+          "trophyIds": [
+            15
+          ]
+        },
+        {
+          "id": "gr-marisol",
+          "kind": "step",
+          "name": "Recruit Marisol",
+          "where": "Quest \"Beginning at the Endpoint\": side with Initiate Alva, not Proctor Svoboda.",
+          "trophyIds": [
+            15
+          ]
+        },
+        {
+          "id": "rift-6",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 6",
+          "where": "Right outside Alexandra Station.",
+          "trophyIds": [
+            18
+          ],
+          "heading": "Rifts",
+          "headingNote": "Rifts open with the Rift Anomaly Modulator (from the 7th main quest). Interact with each one; walking into an open rift kills you. They are marked on the map once you are close."
+        },
+        {
+          "id": "rift-7",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 7",
+          "where": "At the east end of the trench north of Alexandra Station.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "rift-8",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 8",
+          "where": "In the valley east of the Extractorium, the first of three.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "rift-9",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 9",
+          "where": "In the valley east of the Extractorium, the second of three.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "rift-10",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 10",
+          "where": "In the valley east of the Extractorium, the third of three.",
+          "trophyIds": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "praetor",
+      "short": "PR",
+      "title": "Praetor",
+      "items": [
+        {
+          "id": "pr-suit",
+          "kind": "step",
+          "heading": "Weapons",
+          "name": "Zyranium Automech Suit",
+          "where": "Automech Production Facility, second floor at the end of a long hallway: in a tank that a nearby console opens.",
+          "trophyIds": [
+            25
+          ]
+        },
+        {
+          "id": "pr-hover",
+          "kind": "trophy",
+          "name": "Float Like A Butterfly, Sting Like A Bee",
+          "where": "Wearing the suit, jump, then press and hold jump again to hover. Get 5 kills while hovering (they add up over several hovers).",
+          "trophyIds": [
+            25
+          ]
+        },
+        {
+          "id": "pr-armageddon",
+          "kind": "step",
+          "name": "Armageddon",
+          "where": "Interstitial Reconfiguration Center, first floor: open the rift there. The gun is on a stand in the room inside.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "rift-11",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 11",
+          "where": "Interstitial Reconfiguration Center, first floor (1 of 2).",
+          "trophyIds": [
+            18
+          ],
+          "heading": "Rifts",
+          "headingNote": "Rifts open with the Rift Anomaly Modulator (from the 7th main quest). Interact with each one; walking into an open rift kills you. They are marked on the map once you are close. One reader says a second-floor rift needs the Restricted Wing Access Card from that quest, which you can lose if you leave without using it."
+        },
+        {
+          "id": "rift-12",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 12",
+          "where": "Interstitial Reconfiguration Center, first floor (2 of 2).",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "rift-13",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 13",
+          "where": "Interstitial Reconfiguration Center, second floor (1 of 3).",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "rift-14",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 14",
+          "where": "Interstitial Reconfiguration Center, second floor (2 of 3).",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "rift-15",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 15",
+          "where": "Interstitial Reconfiguration Center, second floor (3 of 3).",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "rift-16",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 16",
+          "where": "Interstitial Reconfiguration Center, third floor.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "rift-17",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 17",
+          "where": "The Glorious Dawn camp west of Central Control.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "rift-18",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 18",
+          "where": "South-west of the Lightning Tower (1 of 2).",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "rift-19",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 19",
+          "where": "South-west of the Lightning Tower (2 of 2).",
+          "trophyIds": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cloister",
+      "short": "CL",
+      "title": "Cloister (the Archive)",
+      "items": [
+        {
+          "id": "cl-archive",
+          "kind": "trophy",
+          "heading": "The Archive",
+          "headingNote": "Missable. Save before the Archive.",
+          "name": "Capture The Archive The Hard Way",
+          "where": "Do not use the lift to call for backup. Clear the Protectorate soldiers and turrets on the bridge yourself, go in and talk to Assessor Torbert Ostergard (talk him into handing over the Calcaduceus, or kill him), then open UENIAC's chamber with the brass vacuum-tube device at the top of the stairs and give yourself operator access.",
+          "missable": true,
+          "missableNote": "Calling backup with the lift loses it for this run.",
+          "trophyIds": [
+            12
+          ]
+        },
+        {
+          "id": "rift-20",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 20",
+          "where": "Near the Order artillery.",
+          "trophyIds": [
+            18
+          ],
+          "heading": "Rifts",
+          "headingNote": "Rifts open with the Rift Anomaly Modulator (from the 7th main quest). Interact with each one; walking into an open rift kills you. They are marked on the map once you are close."
+        },
+        {
+          "id": "rift-21",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 21",
+          "where": "At EARL.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "rift-22",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 22",
+          "where": "The Glorious Dawn camp east of EARL.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "rift-23",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 23",
+          "where": "On the bridge to the Archive.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "rift-24",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 24",
+          "where": "Cloister Underlands: in the warehouse from the quest \"Contraband Contrivance\" (1 of 2).",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "rift-25",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 25",
+          "where": "Cloister Underlands: in the same warehouse (2 of 2).",
+          "trophyIds": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acs-claim",
+      "short": "AC",
+      "title": "ACS Undisputed Claim",
+      "items": [
+        {
+          "id": "acs-popup",
+          "kind": "step",
+          "heading": "Weapons",
+          "headingNote": "Buying breaks Anti-Consumerist, so do this part in the Very Hard run. Buy the Popup Gun before Auntie's Choice turns hostile.",
+          "name": "Popup Gun",
+          "where": "Head Office Tower: the shop marked Auntie's Weapon Shop on the map (Arney's Armory on the shop screen).",
+          "missable": true,
+          "missableNote": "Only sold here, and gone once Auntie's Choice is Kill on Sight.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "acs-adhominem",
+          "kind": "trophy",
+          "name": "Ad Hominem Homicide",
+          "where": "Save first. Fire the Popup Gun drones near enemies so they are taunted (red glow), then kill 10 taunted enemies in one go. Reload afterwards to undo the reputation loss.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "acs-armageddon",
+          "kind": "trophy",
+          "name": "Stop Hitting Yourself",
+          "where": "Save first, then kill 15 enemies using only Armageddon in one go. This is the easiest place. Reload afterwards.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "acs-destroyer",
+          "kind": "trophy",
+          "heading": "Last of all",
+          "headingNote": "Do this only after both faction questlines, or from a save you reload afterwards.",
+          "name": "Destroyer of Worlds",
+          "where": "Rampage here and in Laplace's Garden (Cloister) until both Auntie's Choice and the Order of the Ascendant are at their lowest standing (Kill on Sight).",
+          "trophyIds": [
+            46
+          ]
+        }
+      ]
+    },
+    {
+      "id": "horizon-point",
+      "short": "HP",
+      "title": "Horizon Point Station (Reconstituted) and the Incognito",
+      "items": [
+        {
+          "id": "hp-rookie",
+          "kind": "step",
+          "heading": "Rookie's Reward",
+          "name": "Get Rookie's Reward",
+          "where": "On your ship, the Incognito, after returning from Horizon Point Station: in the room with the workbench and lockers. Instead of Lockpick 11, flip the switch hidden behind the crates next to the workbench to cut power to the lock.",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "hp-maxgun",
+          "kind": "trophy",
+          "name": "Maximum Gun",
+          "where": "The gun levels up as you shoot enemies with it. Use it as your main gun from the moment you have it to reach level 30 before the end.",
+          "missable": true,
+          "missableNote": "No free roam after the story: it must hit level 30 before the finale.",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "rift-26",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 26",
+          "where": "One of 8 rifts in the reconstituted station. The guide does not describe each spot; they show on the map when you are close.",
+          "trophyIds": [
+            18
+          ],
+          "locationConfirmed": false,
+          "heading": "Rifts (8 in the station)",
+          "headingNote": "Rifts open with the Rift Anomaly Modulator (from the 7th main quest). Interact with each one; walking into an open rift kills you. They are marked on the map once you are close."
+        },
+        {
+          "id": "rift-27",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 27",
+          "where": "One of 8 rifts in the reconstituted station. The guide does not describe each spot; they show on the map when you are close.",
+          "trophyIds": [
+            18
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "rift-28",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 28",
+          "where": "One of 8 rifts in the reconstituted station. The guide does not describe each spot; they show on the map when you are close.",
+          "trophyIds": [
+            18
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "rift-29",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 29",
+          "where": "One of 8 rifts in the reconstituted station. The guide does not describe each spot; they show on the map when you are close.",
+          "trophyIds": [
+            18
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "rift-30",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 30",
+          "where": "One of 8 rifts in the reconstituted station. The guide does not describe each spot; they show on the map when you are close.",
+          "trophyIds": [
+            18
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "rift-31",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 31",
+          "where": "One of 8 rifts in the reconstituted station. The guide does not describe each spot; they show on the map when you are close.",
+          "trophyIds": [
+            18
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "rift-32",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 32",
+          "where": "One of 8 rifts in the reconstituted station. The guide does not describe each spot; they show on the map when you are close.",
+          "trophyIds": [
+            18
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "rift-33",
+          "kind": "collectible",
+          "category": "Localized rift",
+          "name": "Rift 33",
+          "where": "One of 8 rifts in the reconstituted station. The guide does not describe each spot; they show on the map when you are close.",
+          "trophyIds": [
+            18
+          ],
+          "locationConfirmed": false
+        }
+      ]
+    },
+    {
+      "id": "finale",
+      "short": "F",
+      "title": "Factions and the finale",
+      "missableNote": "There is no free roam after the story. Keep the \"point of no return\" save and the faction branch save described below.",
+      "items": [
+        {
+          "id": "f-branch-save",
+          "kind": "optional",
+          "heading": "Faction branch",
+          "headingNote": "The two faction trophies exclude each other, so you get both from one run with a save.",
+          "name": "Make the branch save",
+          "where": "After \"Fiends in High Places\", do the shared faction quests, then do the next set but do not hand them in. Make a manual save here."
+        },
+        {
+          "id": "f-oa",
+          "kind": "trophy",
+          "name": "OA: Objectives Accomplished",
+          "where": "Order of the Ascendant: hand in \"Crash Course in Telemetry\", back the Order (Bishop Rush Basar), then finish \"Complications with the Computronic Cerebrum\", \"Methods of Applied Force\" (Calcaduceus to Junior Seer Amaryllis), \"Agenda for Altered States\", \"Advanced Tessellation Theory\" and \"The Final Lesson\". Then reload the branch save.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "f-ac",
+          "kind": "trophy",
+          "name": "AC: All Complete",
+          "where": "Auntie's Choice: hand in \"Mysteries of the Mental Modulators\", back Auntie Cleo, then finish \"Complications with the Computronic Cerebrum\", \"Recall Order for the Trifurcated Brain\" (Calcaduceus to VP Ursula Ormsby), \"The Last Day of William Wray\", \"The Mechanical Matriarch\" and \"Head Games of the Marketing Maven\".",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "f-clothes",
+          "kind": "step",
+          "heading": "The Providence",
+          "name": "Carry normal clothes",
+          "where": "Have a set of plain clothing (not Light, Medium or Heavy armour, for example Townie Clothing) in your bag before you travel to the reconstituted Horizon Point Station.",
+          "trophyIds": [
+            45
+          ]
+        },
+        {
+          "id": "f-well-dressed",
+          "kind": "trophy",
+          "name": "Well Dressed",
+          "where": "In \"Sins of the Past on the Precipice of the Future\", before the Command Deck, take your armour off and put the clothes on. Kill the Consul (talking him into surrender does not count).",
+          "missable": true,
+          "missableNote": "Only in the final mission.",
+          "trophyIds": [
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlc",
+      "short": "DLC",
+      "title": "Side Effects Guaranteed (DLC)",
+      "missableNote": "This DLC came out on 2 December 2026. No trophy guide existed yet when this guide was written, so locations are not confirmed. Ask for an update in a few weeks.",
+      "items": [
+        {
+          "id": "dlc-story",
+          "kind": "trophy",
+          "name": "Side Effects Guaranteed",
+          "where": "Complete the DLC story in Elysium Valley.",
+          "trophyIds": [
+            49
+          ]
+        },
+        {
+          "id": "dlc-eggs",
+          "kind": "trophy",
+          "name": "Bird Watcher",
+          "where": "Find all the Pteroray eggs in Elysium Valley. Location not confirmed.",
+          "locationConfirmed": false,
+          "trophyIds": [
+            50
+          ]
+        },
+        {
+          "id": "dlc-bounties",
+          "kind": "trophy",
+          "name": "Apex Predator",
+          "where": "Claim the Plenitude bounties.",
+          "locationConfirmed": false,
+          "trophyIds": [
+            51
+          ]
+        },
+        {
+          "id": "dlc-graffiti",
+          "kind": "trophy",
+          "name": "Tag You're It",
+          "where": "Tag all the graffiti spots in Plenitude. Location not confirmed.",
+          "locationConfirmed": false,
+          "trophyIds": [
+            52
+          ]
+        },
+        {
+          "id": "dlc-dam",
+          "kind": "trophy",
+          "name": "The Dam",
+          "where": "Decide the fate of the Dam in Elysium Valley.",
+          "locationConfirmed": false,
+          "trophyIds": [
+            53
+          ]
+        },
+        {
+          "id": "dlc-immobilizer",
+          "kind": "trophy",
+          "name": "Mobilized!",
+          "where": "Damage an enemy with the upgraded Immobilizer.",
+          "locationConfirmed": false,
+          "trophyIds": [
+            54
+          ]
+        },
+        {
+          "id": "dlc-mole",
+          "kind": "trophy",
+          "name": "The Mole",
+          "where": "Correctly identify the Sub Rosa mole. One early report says a DLC trophy is missable; this one may be, so save before you accuse anyone.",
+          "locationConfirmed": false,
+          "trophyIds": [
+            55
+          ]
+        },
+        {
+          "id": "dlc-pets",
+          "kind": "trophy",
+          "name": "Gamekeeper",
+          "where": "Get all the pets in Elysium Valley. Location not confirmed.",
+          "locationConfirmed": false,
+          "trophyIds": [
+            56
+          ]
+        },
+        {
+          "id": "dlc-bunkers",
+          "kind": "trophy",
+          "name": "A False Sense of Security",
+          "where": "Reset the security overrides in all four bunkers. Location not confirmed.",
+          "locationConfirmed": false,
+          "trophyIds": [
+            57
+          ]
+        },
+        {
+          "id": "dlc-mech",
+          "kind": "trophy",
+          "name": "The Mech is Mine",
+          "where": "Defeat the Primordial Sprat Scourge with the help of a friendly automech.",
+          "locationConfirmed": false,
+          "trophyIds": [
+            58
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 7,
+      "tip": "Comes with finishing on Very Hard."
+    },
+    {
+      "trophyId": 8,
+      "tip": "New game on Very Hard and never lower it. Lucky and Brawny traits, perks like Penetrating Shots, Hail of Lead and Point Blank Artist. Rookie's Reward is strong early."
+    },
+    {
+      "trophyId": 9,
+      "tip": "Hit one tough enemy with all six damage types (Physical, Plasma, Corrosion, Shock, Frost, N-Ray) before it dies. Damage over time counts. Carry weapons and grenades for every type."
+    },
+    {
+      "trophyId": 10,
+      "tip": "Accept any 3 flaws when the game offers them (they come from how you play). Easily Distracted, Overprepared, Technophobia and Tunnel Vision are mild ones."
+    },
+    {
+      "trophyId": 12,
+      "tip": "On Cloister, take the Archive without calling backup with the lift.",
+      "missable": true
+    },
+    {
+      "trophyId": 14,
+      "tip": "Put 20 points into one skill. There is no respec, so pick one you use."
+    },
+    {
+      "trophyId": 15,
+      "tip": "Niles and VALERIE join by themselves. Recruit Inez (Paradise Island), Tristan (Free Market Station, keep him alive), Aza (Extractorium) and Marisol (side with Initiate Alva).",
+      "missable": true
+    },
+    {
+      "trophyId": 16,
+      "tip": "Finish every companion quest: VALERIE (A Healthy Improvement, Better by Factors), Niles (Pressing Cares, Do More Harm), Inez (Better than Nature, A Most Extraordinary Specimen, and Half-Truths in Advertising or Full Measures), Tristan (Arbitrary Measures, Listening For a Clue, Casting off the Veil), Aza (The Dawn of a Glorious Betrayal, Stabbing at Shadows), Marisol (Beginning at the Endpoint, The Midpoint to an Endpoint, Endpoint's End).",
+      "missable": true
+    },
+    {
+      "trophyId": 17,
+      "tip": "After All for One: get every companion except VALERIE (who never leaves) to die or leave for good. Aza attacks when dismissed and must be killed. Readers disagree whether dismissing counts; deaths certainly do. Save first."
+    },
+    {
+      "trophyId": 18,
+      "tip": "Open all 33 localized rifts with the Rift Anomaly Modulator. Keep the point of no return save to reload if one is missing.",
+      "missable": true
+    },
+    {
+      "trophyId": 19,
+      "tip": "Rookie's Reward on the Incognito (after Horizon Point Station). Level it to 30 by using it.",
+      "missable": true
+    },
+    {
+      "trophyId": 20,
+      "tip": "Order of the Ascendant questline, using the branch save.",
+      "missable": true
+    },
+    {
+      "trophyId": 21,
+      "tip": "Auntie's Choice questline, from the branch save.",
+      "missable": true
+    },
+    {
+      "trophyId": 25,
+      "tip": "Zyranium Automech Suit (Praetor): 5 kills while hovering."
+    },
+    {
+      "trophyId": 26,
+      "tip": "Gary (rift north of Fairfield): 5 kills by his tendrils."
+    },
+    {
+      "trophyId": 27,
+      "tip": "Spectrum Dance Saber (Free Market Station, needs 15 cards): 10 kills in Spectrum Rainbow mode."
+    },
+    {
+      "trophyId": 28,
+      "tip": "Popup Gun (ACS Undisputed Claim, buy before Auntie's Choice is hostile): 10 kills on taunted enemies.",
+      "missable": true
+    },
+    {
+      "trophyId": 29,
+      "tip": "Armageddon (Praetor rift): 15 kills with only Armageddon, easiest at the ACS Undisputed Claim."
+    },
+    {
+      "trophyId": 30,
+      "tip": "Shrink Ray (Crabble Spawning Grounds): shrink and stomp 5 enemies."
+    },
+    {
+      "trophyId": 31,
+      "tip": "Throw a grenade, slow time with the Tactical Time Dilation Device and shoot it in the air. Do it with 3 different grenade types."
+    },
+    {
+      "trophyId": 34,
+      "tip": "Any 100 of the 125 cards. They are in the world (shelves, chests, safes, on people), some need skills or perks, and they cannot be collected after the story. Use the PowerPyx card page and save often.",
+      "missable": true
+    },
+    {
+      "trophyId": 38,
+      "tip": "Take the Psychopath and Serial Killer traits; human kills then sometimes give a heart. Collect 20. You can also save two perk points, take the traits, get the trophy and reload."
+    },
+    {
+      "trophyId": 40,
+      "tip": "Spend zero bits for the whole game. PowerPyx recommends Story difficulty for this run.",
+      "missable": true
+    },
+    {
+      "trophyId": 45,
+      "tip": "Final mission: kill the Consul while wearing plain clothes, not armour. Bring the clothes before the trip to Horizon Point Station.",
+      "missable": true
+    },
+    {
+      "trophyId": 46,
+      "tip": "Drop both Auntie's Choice and the Order of the Ascendant to Kill on Sight. Do it last or from a save."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: The Outer Worlds 2 trophy guide and roadmap",
+      "url": "https://www.powerpyx.com/the-outer-worlds-2-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all localized rift locations",
+      "url": "https://www.powerpyx.com/the-outer-worlds-2-all-localized-rift-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all Pitchball and Tossball card locations",
+      "url": "https://www.powerpyx.com/the-outer-worlds-2-all-pitchball-tossball-card-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "Xbox Wire: Side Effects Guaranteed announcement",
+      "url": "https://news.xbox.com/en-us/2026/11/10/side-effects-guaranteed-the-outer-worlds-2-dlc/",
+      "kind": "other"
+    },
+    {
+      "title": "TrueAchievements: Side Effects Guaranteed achievements",
+      "url": "https://www.trueachievements.com/news/the-outer-worlds-2-side-effects-guaranteed-xbox-achievements-revealed",
+      "kind": "other"
+    }
+  ]
+}
