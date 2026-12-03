@@ -11,7 +11,13 @@
     "missableTrophies": "Cryptographer (20 Remnant puzzles in one run)",
     "onlineTrophies": "APEX needs the multiplayer tutorial. Multiplayer servers were not officially shut down as of late 2026, but players report connection errors",
     "difficultyTrophies": "Unwavering: Insanity campaign (difficulty can be changed in options, but play the whole run on Insanity to be safe)",
-    "notes": "Everything except APEX has a single-player route. Lower the difficulty while farming the combat tricks, then switch back."
+    "notes": "Everything except APEX has a single-player route. Lower the difficulty while farming the combat tricks, then switch back.",
+    "platinumEstimate": {
+      "difficulty": 4,
+      "hoursMin": 50,
+      "hoursMax": 70,
+      "source": "https://www.powerpyx.com/mass-effect-andromeda-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {

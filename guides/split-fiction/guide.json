@@ -11,7 +11,12 @@
     "playthroughs": "One, then Chapter Select",
     "onlineTrophies": "Co-op only (couch or online). A friend on the Friend's Pass earns no trophies, only the owner does",
     "missableTrophies": "None: every one can be redone with Chapter Select",
-    "notes": "Both players must sit on a bench at the same time and stand up together for it to count. There is one autosave and no manual saves."
+    "notes": "Both players must sit on a bench at the same time and stand up together for it to count. There is one autosave and no manual saves.",
+    "platinumEstimate": {
+      "difficulty": 3,
+      "hoursMin": 10,
+      "source": "https://www.powerpyx.com/split-fiction-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {
@@ -251,6 +256,11 @@
     {
       "title": "PowerPyx: all bench locations",
       "url": "https://www.powerpyx.com/split-fiction-all-bench-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: difficulty and time to platinum",
+      "url": "https://www.powerpyx.com/split-fiction-trophy-guide-roadmap/",
       "kind": "guide"
     }
   ]

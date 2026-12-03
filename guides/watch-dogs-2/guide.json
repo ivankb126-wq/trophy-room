@@ -10,7 +10,13 @@
     "playthroughs": "One. Free roam stays open after the story",
     "onlineTrophies": "One of the Gang, Natural Born Killer, Please Marcus, Hold My Hand, Troll'r and the Showd0wn DLC trophy need online play. Whether those modes still find players in 2026 is not confirmed",
     "missableTrophies": "None",
-    "notes": "The DLC trophies (Human Conditions, No Compromise, Showd0wn) have no guide yet: they are listed with the mission names only. The Key Data list gives the skill each one unlocks plus a jump into the PowerPyx video, because the written guide has no spot descriptions."
+    "notes": "The DLC trophies (Human Conditions, No Compromise, Showd0wn) have no guide yet: they are listed with the mission names only. The Key Data list gives the skill each one unlocks plus a jump into the PowerPyx video, because the written guide has no spot descriptions.",
+    "platinumEstimate": {
+      "difficulty": 2,
+      "hoursMin": 20,
+      "hoursMax": 30,
+      "source": "https://www.powerpyx.com/watch-dogs-2-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {

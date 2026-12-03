@@ -1,6 +1,15 @@
+import { useState } from 'preact/hooks';
 import { NPSSO_URL, SECRETS_URL, SYNC_WORKFLOW_URL } from '../config.ts';
+import { formatDay } from '../lib/games.ts';
+import { getSetting, setSetting } from '../lib/store.ts';
 
 export function RenewTokenPage() {
+  const [renewedAt, setRenewedAt] = useState(getSetting('tokenRenewedAt'));
+  const markRenewed = () => {
+    const now = new Date().toISOString();
+    setSetting('tokenRenewedAt', now);
+    setRenewedAt(now);
+  };
   return (
     <main class="page howto">
       <a class="back" href="#/" aria-label="Back">
@@ -29,6 +38,11 @@ export function RenewTokenPage() {
         </li>
       </ol>
       <p class="subtitle">Never paste the token into a chat, an email or a file. It works like a password for your PlayStation account.</p>
+      <p>When you are done, tap this so the app can remind you before the next one runs out:</p>
+      <button type="button" class="button-done wide" onClick={markRenewed}>
+        I renewed the token today
+      </button>
+      <p class="small">{renewedAt ? `Last renewed (or first seen working): ${formatDay(renewedAt)}.` : 'No renewal date saved yet.'}</p>
     </main>
   );
 }

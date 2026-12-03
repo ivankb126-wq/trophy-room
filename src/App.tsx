@@ -3,6 +3,8 @@ import type { TitlesFile } from './shared/psn-types.ts';
 import { TabBar, type MainTab } from './components/ui.tsx';
 import { loadTitles } from './lib/data.ts';
 import { loadGuideIndex } from './lib/guides.ts';
+import { getSetting, setSetting } from './lib/store.ts';
+import { newVersionAvailable } from './lib/update.ts';
 import { GamePage } from './pages/GamePage.tsx';
 import { GamesPage } from './pages/GamesPage.tsx';
 import { RenewTokenPage } from './pages/RenewTokenPage.tsx';
@@ -57,7 +59,71 @@ function useHash(): string {
   useLayoutEffect(() => {
     window.scrollTo(0, scrollMemory.get(screenKey(hash)) ?? 0);
   }, [hash]);
+  useEffect(() => {
+    const keep = hash && !hash.startsWith('#/renew-token') ? hash : '#/';
+    if (getSetting('lastScreen') !== keep) setSetting('lastScreen', keep);
+  }, [hash]);
   return hash;
+}
+
+/** On iPhone, Safari and the Home Screen app keep separate ticks. Say so when the site is opened in Safari. */
+function SafariNote() {
+  const inSafari = (navigator as Navigator & { standalone?: boolean }).standalone === false;
+  const [hidden, setHidden] = useState(() => {
+    try {
+      return sessionStorage.getItem('safariNoteHidden') === '1';
+    } catch {
+      return false;
+    }
+  });
+  if (!inSafari || hidden) return null;
+  return (
+    <div class="safari-note" role="note">
+      <p>
+        <b>You are in Safari.</b> Ticks made here are saved separately from the Trophy Room app on your Home Screen. Open Trophy Room from your Home Screen
+        to keep everything in one place.
+      </p>
+      <button
+        type="button"
+        class="link-button"
+        onClick={() => {
+          try {
+            sessionStorage.setItem('safariNoteHidden', '1');
+          } catch {
+            // Private mode: just hide it for now.
+          }
+          setHidden(true);
+        }}
+      >
+        Hide
+      </button>
+    </div>
+  );
+}
+
+/** "New version ready" banner: checked at start and whenever the app comes back to the front. */
+function UpdateBanner() {
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    const check = () => {
+      if (document.visibilityState === 'visible' && navigator.onLine) newVersionAvailable().then((yes) => yes && setReady(true), () => undefined);
+    };
+    const first = setTimeout(check, 3000);
+    document.addEventListener('visibilitychange', check);
+    return () => {
+      clearTimeout(first);
+      document.removeEventListener('visibilitychange', check);
+    };
+  }, []);
+  if (!ready) return null;
+  return (
+    <div class="update-banner" role="status">
+      <p>A new version of Trophy Room is ready.</p>
+      <button type="button" class="button-done" onClick={() => location.reload()}>
+        Update now
+      </button>
+    </div>
+  );
 }
 
 export function App() {
@@ -93,6 +159,8 @@ export function App() {
 
   return (
     <>
+      <UpdateBanner />
+      {route.name === 'games' ? <SafariNote /> : null}
       {page}
       {route.name === 'renew-token' ? null : <TabBar current={tab} />}
     </>

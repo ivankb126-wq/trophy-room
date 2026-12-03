@@ -11,7 +11,13 @@
     "playthroughs": "One, then Chapter Select",
     "onlineTrophies": "Co-op only (couch or online with a friend, no matchmaking). A friend on the Friend's Pass earns no trophies",
     "missableTrophies": "None: Chapter Select covers everything",
-    "notes": "Several trophies say \"each player must do it\": that means you yourself must do the action, so switch who does it if your partner went first. Chapter Select shows which minigames you are missing, which helps if you are not sure which ones you have."
+    "notes": "Several trophies say \"each player must do it\": that means you yourself must do the action, so switch who does it if your partner went first. Chapter Select shows which minigames you are missing, which helps if you are not sure which ones you have.",
+    "platinumEstimate": {
+      "difficulty": 3,
+      "hoursMin": 11,
+      "hoursMax": 15,
+      "source": "https://www.powerpyx.com/it-takes-two-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {
@@ -458,6 +464,11 @@
     {
       "title": "PowerPyx: all minigame locations",
       "url": "https://www.powerpyx.com/it-takes-two-all-minigame-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: difficulty and time to platinum",
+      "url": "https://www.powerpyx.com/it-takes-two-trophy-guide-roadmap/",
       "kind": "guide"
     }
   ]

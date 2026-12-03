@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import type { GuideItem, GuideSection } from '../shared/guide-types.ts';
 import { Gallery, MissableBanner, ProgressBar, VideoButton, type Photo } from '../components/guide-ui.tsx';
 import { ItemCard } from '../components/ItemCard.tsx';
@@ -15,7 +15,8 @@ import {
   openMissables,
   sectionProgress,
 } from '../lib/guide-progress.ts';
-import { getCurrentSection, isStepTicked, setCurrentSection, setManualTick, setStepTicked } from '../lib/store.ts';
+import { formatEstimate } from '../lib/games.ts';
+import { getCurrentSection, getSetting, isStepTicked, setCurrentSection, setManualTick, setSetting, setStepTicked } from '../lib/store.ts';
 
 // ---- Shared: picture gallery and "last one of the set" prompt --------------
 
@@ -63,7 +64,7 @@ function useItemTicker(ctx: GameContext) {
 
 // ---- Roadmap ---------------------------------------------------------------
 
-const FACTS: { key: keyof GameContext['guide']['overview']; label: string }[] = [
+const FACTS: { key: Exclude<keyof GameContext['guide']['overview'], 'platinumEstimate'>; label: string }[] = [
   { key: 'difficulty', label: 'Difficulty' },
   { key: 'time', label: 'Time' },
   { key: 'playthroughs', label: 'Playthroughs' },
@@ -83,6 +84,18 @@ export function RoadmapTab({ ctx }: { ctx: GameContext }) {
       <div class="overview-card">
         <h2 class="card-title">Overview</h2>
         <dl class="facts">
+          {o.platinumEstimate && formatEstimate(o.platinumEstimate) ? (
+            <div>
+              <dt>Platinum</dt>
+              <dd>
+                {formatEstimate(o.platinumEstimate)} (rough estimate from{' '}
+                <a href={o.platinumEstimate.source} target="_blank" rel="noreferrer">
+                  this guide
+                </a>
+                )
+              </dd>
+            </div>
+          ) : null}
           {FACTS.filter((f) => o[f.key]).map((f) => (
             <div key={f.key}>
               <dt>{f.label}</dt>
@@ -174,14 +187,27 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
     if (itemId) document.getElementById(`item-${itemId}`)?.scrollIntoView({ block: 'center' });
   }, [itemId]);
 
+  // Keep the selected chapter chip in view (long chip rows run off the screen).
+  const picker = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const nav = picker.current;
+    const chip = nav?.querySelector<HTMLElement>('.chapter-chip.selected');
+    if (nav && chip) nav.scrollLeft = chip.offsetLeft - (nav.clientWidth - chip.clientWidth) / 2;
+  }, [selected.id]);
+
+  const hideDone = getSetting('hideDone');
   const progress = sectionProgress(selected, lookup);
   const missables = openMissables(selected, lookup);
   const label = guide.sectionLabel ?? 'Chapters';
+  const one = label.toLowerCase().replace(/s$/, '');
   const href = (s: GuideSection) => `#/game/${slug}/chapters/${s.id}`;
+  const next = guide.sections[index + 1];
+  const nextMissables = next ? openMissables(next, lookup) : [];
+  const shown = (item: GuideItem) => !hideDone || expanded === item.id || !isDone(itemStatus(item, lookup));
 
   return (
     <section aria-label={label}>
-      <nav class="chapter-picker" aria-label={`Pick a ${label.toLowerCase().replace(/s$/, '')}`}>
+      <nav ref={picker} class="chapter-picker" aria-label={`Pick a ${one}`}>
         {guide.sections.map((s, i) => {
           const finished = isFinished(sectionProgress(s, lookup));
           const cls = s === selected ? ' selected' : finished ? ' finished' : '';
@@ -205,22 +231,39 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
         <MissableBanner text={selected.missableNote} />
       ) : null}
 
-      {current === selected.id ? (
-        <p class="on-chapter hand">You are on this {label.toLowerCase().replace(/s$/, '')}.</p>
-      ) : (
-        <button type="button" class="button-outline small-button" onClick={() => setCurrentSection(slug, selected.id)}>
-          I'm on this {label.toLowerCase().replace(/s$/, '')}
-        </button>
-      )}
+      {missables.length ? (
+        <p class="warn-text small-warn">
+          {missables.length === 1 ? '1 missable is' : `${missables.length} missables are`} still open in this {one}.
+        </p>
+      ) : null}
 
-      {selected.items.length ? (
-        itemBlocks(selected).map((block, b) => (
+      <div class="chapter-tools">
+        {current === selected.id ? (
+          <p class="on-chapter hand">You are on this {one}.</p>
+        ) : (
+          <button type="button" class="button-outline small-button" onClick={() => setCurrentSection(slug, selected.id)}>
+            I'm on this {one}
+          </button>
+        )}
+        <label class="hide-done">
+          <input type="checkbox" checked={hideDone} onChange={(e) => setSetting('hideDone', e.currentTarget.checked)} />
+          Hide done
+        </label>
+      </div>
+
+      {selected.items.length && hideDone && !selected.items.some(shown) ? (
+        <p class="empty">Everything in this {one} is done.</p>
+      ) : selected.items.length ? (
+        itemBlocks(selected)
+          .map((block) => ({ ...block, all: block.items, items: block.items.filter(shown) }))
+          .filter((block) => block.items.length)
+          .map((block, b) => (
           <div key={block.items[0]!.id} class={block.heading ? 'item-block' : undefined}>
             {block.heading ? (
               <div class="block-head">
                 <h3 class="block-title">{block.heading}</h3>
                 <span class="hand small">
-                  {block.items.filter((i) => isDone(itemStatus(i, lookup))).length}/{block.items.length}
+                  {block.all.filter((i) => isDone(itemStatus(i, lookup))).length}/{block.all.length}
                 </span>
               </div>
             ) : b > 0 ? (
@@ -235,11 +278,20 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
                   item={item}
                   expanded={expanded === item.id}
                   onToggleExpand={() => setExpanded(expanded === item.id ? null : item.id)}
-                  onTick={(next) => {
-                    ticker.tick(item, next);
-                    if (next && expanded === item.id) {
-                      const nextOpen = selected.items.find((i) => i.id !== item.id && !isDone(itemStatus(i, lookup)));
+                  onTick={(ticked) => {
+                    ticker.tick(item, ticked);
+                    if (!ticked) return;
+                    // Ticking something here means this is the chapter he is on.
+                    if (current !== selected.id) setCurrentSection(slug, selected.id);
+                    if (expanded === item.id) {
+                      // Open the next unfinished item below, else the first one left above.
+                      const at = selected.items.indexOf(item);
+                      const open = (i: GuideItem) => i.id !== item.id && !isDone(itemStatus(i, lookup));
+                      const nextOpen = selected.items.slice(at + 1).find(open) ?? selected.items.slice(0, at).find(open);
                       setExpanded(nextOpen?.id ?? null);
+                      if (nextOpen) {
+                        setTimeout(() => document.getElementById(`item-${nextOpen.id}`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }), 60);
+                      }
                     }
                   }}
                   onOpenPhotos={gallery.show}
@@ -252,6 +304,22 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
         <p class="empty">Nothing to collect here.</p>
       )}
 
+      {next && (missables.length || nextMissables.length) ? (
+        <div class="before-next">
+          {missables.length ? (
+            <p class="warn-text">
+              Before you move on: {missables.length === 1 ? '1 missable is' : `${missables.length} missables are`} still open here (
+              {missables.map((m) => m.name).join(', ')}).
+            </p>
+          ) : null}
+          {nextMissables.length ? (
+            <p class="small">
+              {next.title} has {nextMissables.length === 1 ? '1 missable' : `${nextMissables.length} missables`}.
+            </p>
+          ) : null}
+        </div>
+      ) : null}
+
       <div class="chapter-nav">
         {index > 0 ? (
           <a class="button-outline" href={href(guide.sections[index - 1]!)}>
@@ -260,9 +328,23 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
         ) : (
           <span />
         )}
-        {index < guide.sections.length - 1 ? (
-          <a class="button-outline" href={href(guide.sections[index + 1]!)}>
-            Next: {guide.sections[index + 1]!.title} ›
+        {next ? (
+          <a
+            class="button-outline"
+            href={href(next)}
+            onClick={(e) => {
+              if (missables.length) {
+                const names = missables.map((m) => `- ${m.name}`).join('\n');
+                if (!confirm(`${missables.length === 1 ? 'This missable is' : 'These missables are'} still open in ${selected.title}:\n\n${names}\n\nGo to the next ${one} anyway?`)) {
+                  e.preventDefault();
+                  return;
+                }
+              }
+              // Moving on means he is on the next chapter now.
+              if (current === selected.id) setCurrentSection(slug, next.id);
+            }}
+          >
+            Next: {next.title} ›
           </a>
         ) : null}
       </div>

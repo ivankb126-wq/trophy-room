@@ -1,7 +1,7 @@
 ﻿import { useState } from 'preact/hooks';
 import type { Grade, TitlesFile, TrackedGame } from '../shared/psn-types.ts';
 import { Chip, Cover, Ring, SlidersIcon, SyncBanner } from '../components/ui.tsx';
-import { formatDay, formatSyncTime, hasData, hasPlatinum, sortGames, total, type GamesSort } from '../lib/games.ts';
+import { formatDay, formatEstimate, formatSyncTime, hasData, hasPlatinum, sortGames, total, type GamesSort } from '../lib/games.ts';
 import { guideFor } from '../lib/guides.ts';
 import { getSetting, manualTicksFor, setSetting, useStore } from '../lib/store.ts';
 import { pendingManualIds } from '../lib/trophies.ts';
@@ -16,8 +16,18 @@ const GRADES: { key: Grade; label: string }[] = [
 const SORTS: { id: GamesSort; label: string }[] = [
   { id: 'closest', label: 'Closest to platinum' },
   { id: 'played', label: 'Last played' },
+  { id: 'quickest', label: 'Quickest platinum' },
   { id: 'az', label: 'A to Z' },
 ];
+
+/** Missable trophies from the guide that are not earned or ticked yet. */
+function missablesLeft(game: TrackedGame): number {
+  const ids = guideFor(game.slug)?.missableTrophyIds ?? [];
+  if (!ids.length) return 0;
+  const earned = new Set(game.earnedIds ?? []);
+  const manual = game.npCommunicationId ? manualTicksFor(game.npCommunicationId) : new Map();
+  return ids.filter((id) => !earned.has(id) && !manual.has(id)).length;
+}
 
 function GameCard({ game, synced }: { game: TrackedGame; synced: boolean }) {
   const guide = guideFor(game.slug);
@@ -41,6 +51,8 @@ function GameCard({ game, synced }: { game: TrackedGame; synced: boolean }) {
     : 0;
   const earned = new Set(game.earnedIds ?? []);
   const onlineLeft = (guide?.onlineTrophyIds ?? []).filter((id) => !earned.has(id)).length;
+  const missLeft = missablesLeft(game);
+  const estimate = hasPlatinum(game) ? '' : formatEstimate(guide?.platinumEstimate);
   const played = game.lastPlayedAt ? `played ${formatDay(game.lastPlayedAt)}` : null;
 
   return (
@@ -61,6 +73,13 @@ function GameCard({ game, synced }: { game: TrackedGame; synced: boolean }) {
               </span>
             ))}
           </p>
+          {estimate || missLeft ? (
+            <p class="tag">
+              {estimate ? <span>{estimate}</span> : null}
+              {estimate && missLeft ? ' · ' : null}
+              {missLeft ? <span class="warn-text">{missLeft === 1 ? '1 missable left' : `${missLeft} missables left`}</span> : null}
+            </p>
+          ) : null}
           <p class="tag">
             {hasPlatinum(game) ? <span class="done">platinum earned · </span> : null}
             {guide ? <span class="done">guide ready</span> : <span>no guide yet</span>}
@@ -83,9 +102,9 @@ export function GamesPage({ data }: { data: TitlesFile }) {
   const pinnedSlugs = getSetting('pinnedGames');
   const pinnedGames = pinnedSlugs.map((s) => data.games.find((g) => g.slug === s)).filter((g): g is TrackedGame => Boolean(g));
 
-  let games = sortGames(data.games, sort).filter((g) => !pinnedSlugs.includes(g.slug));
+  let games = sortGames(data.games, sort, (g) => guideFor(g.slug)?.platinumEstimate).filter((g) => !pinnedSlugs.includes(g.slug));
   if (onlyGuides) games = games.filter((g) => guideFor(g.slug));
-  if (onlyMissables) games = games.filter((g) => (guideFor(g.slug)?.missableItemCount ?? 0) > 0);
+  if (onlyMissables) games = games.filter((g) => missablesLeft(g) > 0);
 
   const withData = data.games.filter(hasData);
   const over90 = withData.filter((g) => !hasPlatinum(g) && (g.progress ?? 0) >= 90).length;
@@ -130,7 +149,7 @@ export function GamesPage({ data }: { data: TitlesFile }) {
           Has guide
         </Chip>
         <Chip active={onlyMissables} onClick={() => setOnlyMissables(!onlyMissables)}>
-          Has missables
+          Missables left
         </Chip>
       </div>
 
@@ -157,7 +176,7 @@ export function GamesPage({ data }: { data: TitlesFile }) {
       {games.length === 0 ? (
         <p class="empty">
           {onlyMissables
-            ? 'No game with a guide lists missables yet.'
+            ? 'No game has missable trophies left. Nice!'
             : pinnedGames.length
               ? 'Every game here is pinned above.'
               : 'No game matches these filters.'}

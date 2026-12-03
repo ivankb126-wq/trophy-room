@@ -13,9 +13,14 @@ import '@fontsource/inter/latin-ext-700.css';
 import './styles.css';
 import { App } from './App.tsx';
 import { requestPersistence } from './lib/db.ts';
-import { initStore } from './lib/store.ts';
+import { getSetting, initStore } from './lib/store.ts';
+import { registerOffline } from './lib/update.ts';
 
 void initStore().then(() => {
+  // A fresh start opens the screen he was on last time.
+  const last = getSetting('lastScreen');
+  if ((!location.hash || location.hash === '#/') && last && last.startsWith('#/')) history.replaceState(null, '', last);
   render(<App />, document.getElementById('app')!);
   void requestPersistence();
+  registerOffline();
 });

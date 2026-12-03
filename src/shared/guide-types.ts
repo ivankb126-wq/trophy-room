@@ -85,6 +85,14 @@ export interface GuideSource {
   kind?: 'guide' | 'video' | 'other';
 }
 
+/** Rough difficulty (out of 10) and hours to the platinum, from a trophy guide. */
+export interface PlatinumEstimate {
+  difficulty?: number;
+  hoursMin?: number;
+  hoursMax?: number;
+  source: string;
+}
+
 export interface GuideOverview {
   difficulty?: string;
   time?: string;
@@ -94,6 +102,7 @@ export interface GuideOverview {
   glitchyTrophies?: string;
   difficultyTrophies?: string;
   notes?: string;
+  platinumEstimate?: PlatinumEstimate;
 }
 
 export interface Guide {
@@ -129,6 +138,7 @@ export interface GuideIndexEntry {
   onlineTrophyIds: number[];
   /** The whole game needs a second player. */
   coopOnly: boolean;
+  platinumEstimate?: PlatinumEstimate;
   itemCount: number;
 }
 

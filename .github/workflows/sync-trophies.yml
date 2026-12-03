@@ -16,6 +16,8 @@ permissions:
   pages: write
   id-token: write
   issues: write
+  # GitHub switches off timed runs after 60 days without changes to the repository. Re-enabling keeps them on.
+  actions: write
 
 concurrency:
   group: pages
@@ -96,6 +98,13 @@ jobs:
           for n in $(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search 'in:title "PSN token expired"' --json number --jq '.[].number'); do
             gh issue close "$n" --repo "$GITHUB_REPOSITORY" --comment "Trophy sync works again. Closing."
           done
+
+      - name: Keep the timed sync switched on
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable sync-trophies.yml --repo "$GITHUB_REPOSITORY"
 
       - name: Report the sync result
         if: steps.sync.outputs.result != 'ok'

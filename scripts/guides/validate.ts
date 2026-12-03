@@ -104,6 +104,7 @@ export function indexEntry(slug: string, guide: Guide): GuideIndexEntry {
     missableTrophyIds: [...missableTrophyIds].sort((a, b) => a - b),
     onlineTrophyIds: [...(guide.onlineTrophyIds ?? [])].sort((a, b) => a - b),
     coopOnly: guide.coopOnly ?? false,
+    ...(guide.overview.platinumEstimate ? { platinumEstimate: guide.overview.platinumEstimate } : {}),
     itemCount: items.length,
   };
 }

@@ -9,7 +9,13 @@
     "playthroughs": "1 on Hard, plus Chapter Replay for anything missed",
     "missableTrophies": "1: Salvatore's Apprentice (Chapter 3)",
     "difficultyTrophies": "True Soldato: finish the story on Hard without lowering it",
-    "notes": "Converted from your old tracker. Pictures are Push Square's in-game screenshots of each spot. Collectibles save the moment you pick them up. This guide covers the story chapters; Free Roam collectibles and the DLC trophies are not in it yet."
+    "notes": "Converted from your old tracker. Pictures are Push Square's in-game screenshots of each spot. Collectibles save the moment you pick them up. This guide covers the story chapters; Free Roam collectibles and the DLC trophies are not in it yet.",
+    "platinumEstimate": {
+      "difficulty": 4,
+      "hoursMin": 15,
+      "hoursMax": 20,
+      "source": "https://www.powerpyx.com/mafia-the-old-country-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {
@@ -2631,6 +2637,11 @@
       "title": "Your Old Country Trophy Tracker (Claude artifact)",
       "url": "https://claude.ai/artifact/Jg1Pqzw4wtNmUjA1hanPNd",
       "kind": "other"
+    },
+    {
+      "title": "PowerPyx: difficulty and time to platinum",
+      "url": "https://www.powerpyx.com/mafia-the-old-country-trophy-guide-roadmap/",
+      "kind": "guide"
     }
   ]
 }

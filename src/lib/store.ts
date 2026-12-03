@@ -116,6 +116,15 @@ export function setCurrentSection(slug: string, sectionId: string | undefined): 
   save(`chapter:${slug}`, sectionId);
 }
 
+/** The tab last open for a game, so the game opens where he was. */
+export function getLastTab(slug: string): string | undefined {
+  return records.get(`tab:${slug}`) as string | undefined;
+}
+
+export function setLastTab(slug: string, tab: string): void {
+  if (records.get(`tab:${slug}`) !== tab) save(`tab:${slug}`, tab);
+}
+
 // ---- Ivan's own screenshots ------------------------------------------------
 
 export interface Screenshot {
@@ -160,15 +169,21 @@ export function removeScreenshot(key: string): void {
 export interface Settings {
   /** Show hidden trophy names without tapping. */
   showSpoilers: boolean;
-  gamesSort: 'closest' | 'played' | 'az';
+  gamesSort: 'closest' | 'played' | 'az' | 'quickest';
   lastBackupAt: string | null;
   /** When the ticks from the old Mafia tracker were brought over. */
   oldTrackerImportedAt: string | null;
   /** Games Ivan is playing right now, shown first (slugs, in the order he pinned them). */
   pinnedGames: string[];
+  /** The screen open when the app was last used, so a fresh start returns there. */
+  lastScreen: string | null;
+  /** Hide finished items in the chapter lists. */
+  hideDone: boolean;
+  /** When the PSN token was last renewed (or first seen working), for the "renew soon" reminder. */
+  tokenRenewedAt: string | null;
 }
 
-const DEFAULTS: Settings = { showSpoilers: false, gamesSort: 'closest', lastBackupAt: null, oldTrackerImportedAt: null, pinnedGames: [] };
+const DEFAULTS: Settings = { showSpoilers: false, gamesSort: 'closest', lastBackupAt: null, oldTrackerImportedAt: null, pinnedGames: [], lastScreen: null, hideDone: false, tokenRenewedAt: null };
 
 export function getSetting<K extends keyof Settings>(name: K): Settings[K] {
   const v = records.get(`setting:${name}`);
@@ -196,6 +211,14 @@ export function allRecords(): StoredRecord[] {
 
 export function allFiles(): StoredFile[] {
   return [...files].map(([key, blob]) => ({ key, blob }));
+}
+
+/** Adds records and files from a backup without removing anything already saved. */
+export async function addAll(nextRecords: StoredRecord[], nextFiles: StoredFile[]): Promise<void> {
+  await Promise.all([...nextRecords.map((r) => putRecord(r.key, r.value)), ...nextFiles.map((f) => putFile(f.key, f.blob))]);
+  for (const r of nextRecords) records.set(r.key, r.value);
+  for (const f of nextFiles) files.set(f.key, f.blob);
+  notify();
 }
 
 export async function replaceAll(nextRecords: StoredRecord[], nextFiles: StoredFile[]): Promise<void> {

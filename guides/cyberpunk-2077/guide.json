@@ -12,7 +12,13 @@
     "onlineTrophies": "None",
     "glitchyTrophies": "Some gigs and hustles occasionally fail to appear (fixes are in the notes per district)",
     "difficultyTrophies": "None: lower the difficulty for the combat trophies if you like",
-    "notes": "You need the gigs and NCPD hustles in 5 districts, all fast travel points, and 6 combat trophies. Neighbouring districts sometimes share jobs, so clear the whole map before assuming a bug."
+    "notes": "You need the gigs and NCPD hustles in 5 districts, all fast travel points, and 6 combat trophies. Neighbouring districts sometimes share jobs, so clear the whole map before assuming a bug.",
+    "platinumEstimate": {
+      "difficulty": 3,
+      "hoursMin": 70,
+      "hoursMax": 100,
+      "source": "https://www.powerpyx.com/cyberpunk-2077-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {

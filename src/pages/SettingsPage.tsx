@@ -2,9 +2,10 @@
 import type { TitlesFile } from '../shared/psn-types.ts';
 import { BackIcon, TickBox } from '../components/ui.tsx';
 import { REPO_URL, SYNC_WORKFLOW_URL } from '../config.ts';
-import { backupFileName, backupFilesToBlobs, describeBackup, makeBackup, parseBackup } from '../lib/backup.ts';
+import { backupFileName, backupFilesToBlobs, describeBackup, makeBackup, parseBackup, recordsToAdd } from '../lib/backup.ts';
 import { formatDay, formatSyncTime } from '../lib/games.ts';
 import {
+  addAll,
   allFiles,
   allRecords,
   getCurrentSection,
@@ -45,6 +46,7 @@ export function SettingsPage({ data }: { data: TitlesFile | null }) {
   useStore();
   const [message, setMessage] = useState<{ kind: 'ok' | 'error'; text: string } | null>(null);
   const fileInput = useRef<HTMLInputElement>(null);
+  const importMode = useRef<'add' | 'replace'>('add');
   const showSpoilers = getSetting('showSpoilers');
   const lastBackupAt = getSetting('lastBackupAt');
   const status = data?.status;
@@ -66,10 +68,25 @@ export function SettingsPage({ data }: { data: TitlesFile | null }) {
       const backup = parseBackup(await file.text());
       const what = describeBackup(backup.records, backup.files.length);
       const when = backup.exportedAt ? ` from ${formatDay(backup.exportedAt)}` : '';
-      const ok = confirm(`Restore the backup${when}?\n\nIt has ${what}.\n\nThis replaces everything saved on this phone now.`);
+      if (importMode.current === 'replace') {
+        const ok = confirm(`Replace everything with the backup${when}?\n\nIt has ${what}.\n\nEverything saved on this phone now is removed first.`);
+        if (!ok) return;
+        await replaceAll(backup.records, backupFilesToBlobs(backup.files));
+        setMessage({ kind: 'ok', text: `Backup restored: ${what}.` });
+        return;
+      }
+      const haveFiles = new Set(allFiles().map((f) => f.key));
+      const addRecords = recordsToAdd(allRecords(), backup.records);
+      const addFiles = backup.files.filter((f) => !haveFiles.has(f.key));
+      if (!addRecords.length && !addFiles.length) {
+        setMessage({ kind: 'ok', text: `Nothing new: everything in the backup${when} is already on this phone.` });
+        return;
+      }
+      const adding = describeBackup(addRecords, addFiles.length);
+      const ok = confirm(`Add the backup${when} to this phone?\n\nIt adds ${adding}.\n\nNothing already on this phone is removed.`);
       if (!ok) return;
-      await replaceAll(backup.records, backupFilesToBlobs(backup.files));
-      setMessage({ kind: 'ok', text: `Backup restored: ${what}.` });
+      await addAll(addRecords, backupFilesToBlobs(addFiles));
+      setMessage({ kind: 'ok', text: `Backup added: ${adding}.` });
     } catch (err) {
       setMessage({ kind: 'error', text: (err as Error).message });
     }
@@ -133,7 +150,14 @@ export function SettingsPage({ data }: { data: TitlesFile | null }) {
           <button type="button" class="button-outline" onClick={exportBackup}>
             Export backup
           </button>
-          <button type="button" class="button-outline" onClick={() => fileInput.current?.click()}>
+          <button
+            type="button"
+            class="button-outline"
+            onClick={() => {
+              importMode.current = 'add';
+              fileInput.current?.click();
+            }}
+          >
             Import backup
           </button>
           <input
@@ -149,6 +173,20 @@ export function SettingsPage({ data }: { data: TitlesFile | null }) {
             }}
           />
         </div>
+        <p class="small">
+          Import adds the ticks from a backup to the ticks already here. To wipe this phone and use only the backup,{' '}
+          <button
+            type="button"
+            class="link-button"
+            onClick={() => {
+              importMode.current = 'replace';
+              fileInput.current?.click();
+            }}
+          >
+            replace everything with a backup
+          </button>
+          .
+        </p>
         {message ? (
           <p class={message.kind === 'ok' ? 'done' : 'warn-text'} role="status">
             {message.text}

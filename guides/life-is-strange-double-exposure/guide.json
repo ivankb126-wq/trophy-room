@@ -11,7 +11,12 @@
     "onlineTrophies": "None",
     "missableTrophies": "Most are tied to a scene, but Chapter Select brings them back. Use \"Explore Scene\", not \"Restart Scene\", which overwrites later progress",
     "glitchyTrophies": "Frame Fatale: several players report it not popping",
-    "notes": "Polaroids are found (they count for each chapter's photo trophy); snapshots are taken with the camera (they count for Frame Fatale). In Chapter 5 some snapshots depend on whether you romanced Vinh. Cat items need the free Exclusive Cat Content DLC and are not needed for the platinum."
+    "notes": "Polaroids are found (they count for each chapter's photo trophy); snapshots are taken with the camera (they count for Frame Fatale). In Chapter 5 some snapshots depend on whether you romanced Vinh. Cat items need the free Exclusive Cat Content DLC and are not needed for the platinum.",
+    "platinumEstimate": {
+      "difficulty": 2,
+      "hoursMin": 15,
+      "source": "https://www.powerpyx.com/life-is-strange-double-exposure-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {

@@ -13,7 +13,13 @@
     "onlineTrophies": "None",
     "glitchyTrophies": "None listed; readers say Archivist can be fussy about notes",
     "difficultyTrophies": "None: play on the easiest difficulty if you like",
-    "notes": "Areas follow the story order. Exact spots are given for all 50 Ancient Relics, the 8 radio frequencies and the Vatican inscriptions. Stelae, most Lost Artifacts, Adventure books and journal notes are not listed spot by spot here: the regional books sold in game mark them, and the PowerPyx region pages list them."
+    "notes": "Areas follow the story order. Exact spots are given for all 50 Ancient Relics, the 8 radio frequencies and the Vatican inscriptions. Stelae, most Lost Artifacts, Adventure books and journal notes are not listed spot by spot here: the regional books sold in game mark them, and the PowerPyx region pages list them.",
+    "platinumEstimate": {
+      "difficulty": 3,
+      "hoursMin": 40,
+      "hoursMax": 50,
+      "source": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {

@@ -11,7 +11,13 @@
     "onlineTrophies": "Prankster needs online co-op (no split screen)",
     "missableTrophies": "Only Just Like Old Times (Murder Circus DLC). Heist and Song of Ice and Dust missions cannot be replayed, but their trophies come from simply finishing them",
     "glitchyTrophies": "Chaos Tamer can rarely bug. Co-op can freeze Challenge progress",
-    "notes": "The whole map is open after the first mission. Ventures cost a lot early on, so do the story and districts together and spend money as it comes."
+    "notes": "The whole map is open after the first mission. Ventures cost a lot early on, so do the story and districts together and spend money as it comes.",
+    "platinumEstimate": {
+      "difficulty": 3,
+      "hoursMin": 40,
+      "hoursMax": 60,
+      "source": "https://www.powerpyx.com/saints-row-2022-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {

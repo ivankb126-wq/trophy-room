@@ -10,7 +10,12 @@
     "playthroughs": "A run on the Resurrection path that also clears every Haunting Case",
     "missableTrophies": "Death is a journey depends on your case choices through the whole game",
     "difficultyTrophies": "None",
-    "notes": "You need two trophies: Cases Closed (all 23 Haunting Cases) and Death is a journey (bring Antea back). Sources are thinner for this game than usual: the case list and the blame ratio come from one guide (Steamah) and are backed up by the endings guides from GamesRadar and GameSpot."
+    "notes": "You need two trophies: Cases Closed (all 23 Haunting Cases) and Death is a journey (bring Antea back). Sources are thinner for this game than usual: the case list and the blame ratio come from one guide (Steamah) and are backed up by the endings guides from GamesRadar and GameSpot.",
+    "platinumEstimate": {
+      "hoursMin": 20,
+      "hoursMax": 30,
+      "source": "https://gameleap.com/articles/banishers-ghosts-of-new-eden-trophy-list-all-achievements-trophies"
+    }
   },
   "roadmap": [
     {
@@ -373,6 +378,11 @@
     {
       "title": "GamesRadar: all endings",
       "url": "https://www.gamesradar.com/banishers-ghosts-of-new-eden-endings",
+      "kind": "guide"
+    },
+    {
+      "title": "GameLeap: difficulty and time to platinum",
+      "url": "https://gameleap.com/articles/banishers-ghosts-of-new-eden-trophy-list-all-achievements-trophies",
       "kind": "guide"
     }
   ]

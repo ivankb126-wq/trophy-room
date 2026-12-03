@@ -11,7 +11,13 @@
     "onlineTrophies": "None",
     "missableTrophies": "The Koskela Brothers, The Trail of the Writer and All Smiles in the main game, plus most Lake House trophies. There is no chapter select",
     "glitchyTrophies": "All Accounted For was fixed in patch 1.000.005. Shape of a Man is reported to need Quality mode",
-    "notes": "Chapter order: Return 1, Return 2, then Initiation 1 to 3, then you can switch at Break Room puddles. Saga's point of no return is the end of Return 6, Alan's is the end of Initiation 8. Some later collectible descriptions came from a summary of the PowerPyx guide, Rustic Charm needs 18 different charms (checked against several guides in December 2026; duplicate Coffee Mug charms do not count). Koskela commercial 1 can be picked up until the end of Return 3. If an entry does not match what you see, check the PowerPyx collectible page."
+    "notes": "Chapter order: Return 1, Return 2, then Initiation 1 to 3, then you can switch at Break Room puddles. Saga's point of no return is the end of Return 6, Alan's is the end of Initiation 8. Some later collectible descriptions came from a summary of the PowerPyx guide, Rustic Charm needs 18 different charms (checked against several guides in December 2026; duplicate Coffee Mug charms do not count). Koskela commercial 1 can be picked up until the end of Return 3. If an entry does not match what you see, check the PowerPyx collectible page.",
+    "platinumEstimate": {
+      "difficulty": 2,
+      "hoursMin": 15,
+      "hoursMax": 25,
+      "source": "https://www.powerpyx.com/alan-wake-2-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {

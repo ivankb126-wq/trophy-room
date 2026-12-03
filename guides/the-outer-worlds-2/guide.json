@@ -13,7 +13,13 @@
     "onlineTrophies": "None",
     "glitchyTrophies": "None after patch 1.1.0.0 (PowerPyx); some readers report quest problems",
     "difficultyTrophies": "Hard and Very Hard: one Very Hard finish gives both. Never lower the difficulty",
-    "notes": "Built around the 36 trophies you still need. The 125 Pitchball/Tossball cards are not listed one by one: use the PowerPyx card page (in Sources). Areas are grouped by planet, not strictly in story order."
+    "notes": "Built around the 36 trophies you still need. The 125 Pitchball/Tossball cards are not listed one by one: use the PowerPyx card page (in Sources). Areas are grouped by planet, not strictly in story order.",
+    "platinumEstimate": {
+      "difficulty": 4,
+      "hoursMin": 75,
+      "hoursMax": 125,
+      "source": "https://www.powerpyx.com/the-outer-worlds-2-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {

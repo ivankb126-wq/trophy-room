@@ -70,6 +70,34 @@
         },
         "notes": {
           "type": "string"
+        },
+        "platinumEstimate": {
+          "description": "Rough difficulty and hours to the platinum, from a trophy guide. Shown on the game card.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "source"
+          ],
+          "properties": {
+            "difficulty": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 10,
+              "multipleOf": 0.5
+            },
+            "hoursMin": {
+              "type": "number",
+              "minimum": 1
+            },
+            "hoursMax": {
+              "type": "number",
+              "minimum": 1
+            },
+            "source": {
+              "type": "string",
+              "pattern": "^https://"
+            }
+          }
         }
       }
     },

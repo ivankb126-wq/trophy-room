@@ -12,7 +12,13 @@
     "missableTrophies": "None: every chest can be opened later through Chapter Select",
     "onlineTrophies": "None",
     "glitchyTrophies": "A few players say a chest opened in New Game+ only counted after opening it again on the original save, so use your main save",
-    "notes": "You only need Explorer (all 10 secret chests) for the platinum. The game shows how many chests you have opened, not which ones, so tick the ones you are sure about and revisit the rest."
+    "notes": "You only need Explorer (all 10 secret chests) for the platinum. The game shows how many chests you have opened, not which ones, so tick the ones you are sure about and revisit the rest.",
+    "platinumEstimate": {
+      "difficulty": 3,
+      "hoursMin": 20,
+      "hoursMax": 25,
+      "source": "https://www.powerpyx.com/a-plague-tale-requiem-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {
@@ -309,6 +315,11 @@
     {
       "title": "PowerPyx: all knife locations",
       "url": "https://www.powerpyx.com/a-plague-tale-requiem-all-knife-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: difficulty and time to platinum",
+      "url": "https://www.powerpyx.com/a-plague-tale-requiem-trophy-guide-roadmap/",
       "kind": "guide"
     }
   ]

@@ -10,7 +10,12 @@
     "playthroughs": "At least 2 for the opposite endings, plus the Curator's Cut (unlocked after one finish)",
     "onlineTrophies": "None (co-op can help with Jamie's photo and some items)",
     "missableTrophies": "All the endings and choice trophies. Collectibles can be picked up on a replay",
-    "notes": "Secrets, pictures and obols you find carry over to new runs, so you only need each one once. Sections are sorted by chapter name A to Z, not story order. Two secrets and Jamie's photo need the Curator's Cut. Where Mark's crew photos are, and the full list for Handy, are not fully confirmed."
+    "notes": "Secrets, pictures and obols you find carry over to new runs, so you only need each one once. Sections are sorted by chapter name A to Z, not story order. Two secrets and Jamie's photo need the Curator's Cut. Where Mark's crew photos are, and the full list for Handy, are not fully confirmed.",
+    "platinumEstimate": {
+      "hoursMin": 15,
+      "hoursMax": 20,
+      "source": "https://www.thegamer.com/dark-pictures-anthology-devil-in-me-how-long-to-beat/"
+    }
   },
   "roadmap": [
     {
@@ -1104,6 +1109,11 @@
     {
       "title": "GIGA: all trophies (German)",
       "url": "https://www.giga.de/tipp/the-devil-in-me-alle-trophaeen-und-loesungen-fuer-100/",
+      "kind": "guide"
+    },
+    {
+      "title": "TheGamer: difficulty and time to platinum",
+      "url": "https://www.thegamer.com/dark-pictures-anthology-devil-in-me-how-long-to-beat/",
       "kind": "guide"
     }
   ],

@@ -3,7 +3,7 @@ import { BackIcon, Cover, PinIcon } from '../components/ui.tsx';
 import { useGameContext } from '../lib/game-context.ts';
 import { hasData, total } from '../lib/games.ts';
 import { guideFor } from '../lib/guides.ts';
-import { isPinned, manualTicksFor, setPinned, useStore } from '../lib/store.ts';
+import { getLastTab, isPinned, manualTicksFor, setLastTab, setPinned, useStore } from '../lib/store.ts';
 import { pendingManualIds } from '../lib/trophies.ts';
 import { ChaptersTab, CollectiblesTab, RoadmapTab } from './GuideTabs.tsx';
 import { TrophiesTab } from './TrophiesTab.tsx';
@@ -50,11 +50,20 @@ export function GamePage({ data, slug, tab, sub = [] }: { data: TitlesFile; slug
   }
 
   const guide = guideFor(slug);
-  const current: GameTab = TAB_IDS.includes(tab as GameTab) ? (tab as GameTab) : guide ? 'roadmap' : 'trophies';
+  const remembered = getLastTab(slug) as GameTab | undefined;
+  const current: GameTab = TAB_IDS.includes(tab as GameTab)
+    ? (tab as GameTab)
+    : remembered && TAB_IDS.includes(remembered) && (guide || remembered === 'trophies')
+      ? remembered
+      : guide
+        ? 'roadmap'
+        : 'trophies';
   const pending = game.npCommunicationId
     ? pendingManualIds(manualTicksFor(game.npCommunicationId).keys(), game.earnedIds).length
     : 0;
   const pinned = isPinned(slug);
+  // Saved after this render, so opening the game next time starts on this tab.
+  queueMicrotask(() => setLastTab(slug, current));
   const labels: Record<GameTab, string> = {
     roadmap: 'Roadmap',
     chapters: guide?.sectionLabel ?? 'Chapters',

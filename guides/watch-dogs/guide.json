@@ -10,7 +10,13 @@
     "playthroughs": "None: everything offline works in free roam",
     "onlineTrophies": "6 of yours need online play (hacking, tailing, races, being tailed, Bad Blood co-op). Online services have been unreliable or down in 2026, so the platinum may no longer be possible",
     "missableTrophies": "None",
-    "notes": "Do the offline trophies first. For the online ones, try now and then; if Ubisoft has shut the servers for good, they cannot be earned any more."
+    "notes": "Do the offline trophies first. For the online ones, try now and then; if Ubisoft has shut the servers for good, they cannot be earned any more.",
+    "platinumEstimate": {
+      "difficulty": 4,
+      "hoursMin": 40,
+      "hoursMax": 60,
+      "source": "https://ps4trophiesgaming.com/?p=1372"
+    }
   },
   "roadmap": [
     {

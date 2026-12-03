@@ -95,3 +95,22 @@ export function describeBackup(records: StoredRecord[], fileCount: number): stri
   if (fileCount) parts.push(plural(fileCount, 'screenshot', 'screenshots'));
   return parts.join(', ');
 }
+
+/**
+ * What a backup adds to the phone without removing anything: every record the phone does not have yet.
+ * Ticks already on the phone stay as they are. Pinned games from both are kept.
+ */
+export function recordsToAdd(current: StoredRecord[], incoming: StoredRecord[]): StoredRecord[] {
+  const have = new Map(current.map((r) => [r.key, r.value]));
+  const out: StoredRecord[] = [];
+  for (const r of incoming) {
+    if (!have.has(r.key)) {
+      out.push(r);
+    } else if (r.key === 'setting:pinnedGames' && Array.isArray(r.value) && Array.isArray(have.get(r.key))) {
+      const mine = have.get(r.key) as string[];
+      const extra = (r.value as string[]).filter((s) => !mine.includes(s));
+      if (extra.length) out.push({ key: r.key, value: [...mine, ...extra] });
+    }
+  }
+  return out;
+}

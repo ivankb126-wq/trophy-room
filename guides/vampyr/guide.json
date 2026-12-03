@@ -10,7 +10,12 @@
     "playthroughs": "Your current run (pacifist, with a backup save at Chapter 6) plus about an hour of a new game for Just take a bite",
     "missableTrophies": "Most of yours: they depend on embracing people, which ruins Not even once. Use backup saves",
     "difficultyTrophies": "Not even once needs Normal or Hard (not Story mode)",
-    "notes": "Vampyr has one save, so make backups yourself: PS4 Settings > Application Saved Data Management > upload to online storage or copy to USB. Many weapons and documents need you to embrace a citizen, so the plan is: stay pacifist, back up at the start of Chapter 6, do all the killing for weapons, documents and hostile districts, then restore the backup and finish pacifist."
+    "notes": "Vampyr has one save, so make backups yourself: PS4 Settings > Application Saved Data Management > upload to online storage or copy to USB. Many weapons and documents need you to embrace a citizen, so the plan is: stay pacifist, back up at the start of Chapter 6, do all the killing for weapons, documents and hostile districts, then restore the backup and finish pacifist.",
+    "platinumEstimate": {
+      "difficulty": 5,
+      "hoursMin": 25,
+      "source": "https://www.powerpyx.com/vampyr-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {

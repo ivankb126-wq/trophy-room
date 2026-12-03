@@ -11,7 +11,12 @@
     "onlineTrophies": "Breach needs a connection. Whether its servers still work in 2026 is not confirmed",
     "missableTrophies": "Many: there is no mission select. Each missable item says when it is lost",
     "difficultyTrophies": "I Never Asked For This (hardest, permadeath)",
-    "notes": "The DLC trophies (System Rift, A Criminal Past and the Breach DLC) have no guide that I could reach: they are listed with their trophy text only, marked \"Location not confirmed\". Helle's side story (01011000) now has steps from Gamer Guides."
+    "notes": "The DLC trophies (System Rift, A Criminal Past and the Breach DLC) have no guide that I could reach: they are listed with their trophy text only, marked \"Location not confirmed\". Helle's side story (01011000) now has steps from Gamer Guides.",
+    "platinumEstimate": {
+      "difficulty": 4.5,
+      "hoursMin": 50,
+      "source": "https://www.powerpyx.com/deus-ex-mankind-divided-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {

@@ -1,6 +1,6 @@
 import 'fake-indexeddb/auto';
 import { describe, expect, it } from 'vitest';
-import { backupFilesToBlobs, describeBackup, makeBackup, parseBackup } from '../src/lib/backup.ts';
+import { backupFilesToBlobs, describeBackup, makeBackup, parseBackup, recordsToAdd } from '../src/lib/backup.ts';
 import { getAllFiles, getAllRecords, putFile, putRecord, replaceEverything } from '../src/lib/db.ts';
 
 const sortByKey = <T extends { key: string }>(r: T[]) => [...r].sort((a, b) => a.key.localeCompare(b.key));
@@ -44,5 +44,28 @@ describe('backup round trip', () => {
     expect(() => parseBackup('{"app":"pantry-planner","records":[]}')).toThrow('not a Trophy Room backup');
     expect(() => parseBackup('{"app":"trophy-room","version":99,"records":[]}')).toThrow('newer version');
     expect(() => parseBackup('{"app":"trophy-room","version":2,"records":[{"value":1}]}')).toThrow('damaged');
+  });
+});
+
+describe('adding a backup without removing anything', () => {
+  const phone = [
+    { key: 'item:mafia:a', value: { tickedAt: '2026-12-04T10:00:00.000Z' } },
+    { key: 'setting:pinnedGames', value: ['mafia'] },
+    { key: 'chapter:mafia', value: 'c5' },
+  ];
+  const backup = [
+    { key: 'item:mafia:a', value: { tickedAt: '2026-12-01T10:00:00.000Z' } },
+    { key: 'item:mafia:b', value: { tickedAt: '2026-12-01T10:00:00.000Z' } },
+    { key: 'setting:pinnedGames', value: ['alan-wake-2', 'mafia'] },
+    { key: 'chapter:mafia', value: 'c3' },
+  ];
+  it('adds only what the phone does not have, and keeps the phone version of the rest', () => {
+    expect(recordsToAdd(phone, backup)).toEqual([
+      { key: 'item:mafia:b', value: { tickedAt: '2026-12-01T10:00:00.000Z' } },
+      { key: 'setting:pinnedGames', value: ['mafia', 'alan-wake-2'] },
+    ]);
+  });
+  it('adds nothing when the backup is already on the phone', () => {
+    expect(recordsToAdd(backup, backup)).toEqual([]);
   });
 });

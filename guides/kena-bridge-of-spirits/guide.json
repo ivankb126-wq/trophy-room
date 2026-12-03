@@ -11,7 +11,13 @@
     "playthroughs": "You have finished once, which unlocks Master. One fresh run on Master is left",
     "missableTrophies": "The combat trophies need story enemies that do not come back, but the Master run gives you another chance at all of them",
     "difficultyTrophies": "Master Spirit Guide: a fresh game on Master (no New Game+, upgrades do not carry over)",
-    "notes": "On Master you die in two or three hits and lose Courage when hurt. Do the five combat trophies and the upgrades during the Master run."
+    "notes": "On Master you die in two or three hits and lose Courage when hurt. Do the five combat trophies and the upgrades during the Master run.",
+    "platinumEstimate": {
+      "difficulty": 7,
+      "hoursMin": 20,
+      "hoursMax": 25,
+      "source": "https://www.powerpyx.com/kena-bridge-of-spirits-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {

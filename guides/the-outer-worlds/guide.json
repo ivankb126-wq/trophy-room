@@ -11,7 +11,13 @@
     "missableTrophies": "The story outcomes: Monarch Abides, Mightier than the Sword, Ludwig was Right, The Cartographer, Sunburn",
     "onlineTrophies": "None",
     "difficultyTrophies": "Hard and Supernova: start on Supernova and keep it; Hard comes with it",
-    "notes": "Tartarus is the point of no return and there is no free roam afterwards. On Supernova you can only save on your ship, you must eat, drink and sleep, and companions die for good."
+    "notes": "Tartarus is the point of no return and there is no free roam afterwards. On Supernova you can only save on your ship, you must eat, drink and sleep, and companions die for good.",
+    "platinumEstimate": {
+      "difficulty": 5,
+      "hoursMin": 30,
+      "hoursMax": 50,
+      "source": "https://www.powerpyx.com/the-outer-worlds-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {

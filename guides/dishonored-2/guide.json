@@ -13,7 +13,12 @@
     "onlineTrophies": "None",
     "glitchyTrophies": "None known",
     "difficultyTrophies": "None: any difficulty works",
-    "notes": "This guide is built around the 15 trophies you still need. Each painting and souvenir has a video button that jumps to that mission in the PowerPyx video."
+    "notes": "This guide is built around the 15 trophies you still need. Each painting and souvenir has a video button that jumps to that mission in the PowerPyx video.",
+    "platinumEstimate": {
+      "difficulty": 4,
+      "hoursMin": 20,
+      "source": "https://www.powerpyx.com/dishonored-2-trophy-guide-roadmap/"
+    }
   },
   "playlist": {
     "url": "https://www.youtube.com/watch?v=q18TKMA1Zm8",

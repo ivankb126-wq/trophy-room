@@ -10,7 +10,12 @@
     "playthroughs": "One, then replay chapters for any photos you missed",
     "onlineTrophies": "None",
     "missableTrophies": "The optional photos are tied to their scene, but you can replay a chapter from the main menu (Collectible Mode) to pick up ones you missed",
-    "notes": "Each episode has 10 optional photos and a bronze for each, plus one for the full set. Several need a rewind or a dialogue choice first; the steps say when. Story choices do not affect any trophy."
+    "notes": "Each episode has 10 optional photos and a bronze for each, plus one for the full set. Several need a rewind or a dialogue choice first; the steps say when. Story choices do not affect any trophy.",
+    "platinumEstimate": {
+      "difficulty": 1,
+      "hoursMin": 12,
+      "source": "https://platget.com/guides/life-is-strange-remastered-trophy-guide/"
+    }
   },
   "roadmap": [
     {
@@ -1106,6 +1111,11 @@
     {
       "title": "Gamepressure: Episode 5 photos",
       "url": "https://www.gamepressure.com/lifeisstrange/photos/z77df6",
+      "kind": "guide"
+    },
+    {
+      "title": "PlatGet: difficulty and time to platinum",
+      "url": "https://platget.com/guides/life-is-strange-remastered-trophy-guide/",
       "kind": "guide"
     }
   ],

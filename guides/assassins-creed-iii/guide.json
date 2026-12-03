@@ -9,7 +9,13 @@
     "time": "Long: Completionist is a full 100% of the progress grid",
     "playthroughs": "None: free roam and mission replay after the story",
     "missableTrophies": "None (PowerPyx)",
-    "notes": "The Tyranny of King Washington DLC is started from the main menu and has its own 100% per episode. Readers report occasional progress-tracker glitches; keep a save backup."
+    "notes": "The Tyranny of King Washington DLC is started from the main menu and has its own 100% per episode. Readers report occasional progress-tracker glitches; keep a save backup.",
+    "platinumEstimate": {
+      "difficulty": 5,
+      "hoursMin": 50,
+      "hoursMax": 60,
+      "source": "https://www.powerpyx.com/assassins-creed-3-remastered-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {
@@ -373,6 +379,11 @@
     {
       "title": "PowerPyx: Assassin's Creed 3 Remastered trophy guide",
       "url": "https://www.powerpyx.com/assassins-creed-3-remastered-trophy-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: difficulty and time to platinum",
+      "url": "https://www.powerpyx.com/assassins-creed-3-remastered-trophy-guide-roadmap/",
       "kind": "guide"
     }
   ]

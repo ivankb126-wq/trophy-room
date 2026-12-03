@@ -10,7 +10,13 @@
     "playthroughs": "Two runs with opposite choices (or one run plus a backup save)",
     "missableTrophies": "The underboss and racket boss outcomes. Back up your save (PS Plus cloud or USB) before big choices",
     "difficultyTrophies": "None",
-    "notes": "Money and takedown counters carry over between playthroughs. The DLC trophies are not needed for the platinum, but they are on your list. For the DLC I could not read a full trophy guide (TrueAchievements and CheatCC block automated reading), so those entries give the trophy text plus the tips I could confirm."
+    "notes": "Money and takedown counters carry over between playthroughs. The DLC trophies are not needed for the platinum, but they are on your list. For the DLC I could not read a full trophy guide (TrueAchievements and CheatCC block automated reading), so those entries give the trophy text plus the tips I could confirm.",
+    "platinumEstimate": {
+      "difficulty": 3,
+      "hoursMin": 40,
+      "hoursMax": 60,
+      "source": "https://www.powerpyx.com/mafia-3-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {

@@ -2,7 +2,8 @@ import type { ComponentChildren } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
 import type { SyncStatus, TrackedGame } from '../shared/psn-types.ts';
 import { SYNC_WORKFLOW_URL } from '../config.ts';
-import { formatSyncTime, hasPlatinum, initials } from '../lib/games.ts';
+import { formatSyncTime, hasPlatinum, initials, isStale, tokenDaysOld, TOKEN_REMIND_DAYS } from '../lib/games.ts';
+import { getSetting, setSetting } from '../lib/store.ts';
 
 // ---- Icons (simple line icons, currentColor) -------------------------------
 
@@ -133,7 +134,41 @@ export function TickBox(props: { checked: boolean; label: string; onChange?: (ne
 // ---- Sync banner -----------------------------------------------------------
 
 export function SyncBanner({ status, syncedAt }: { status: SyncStatus; syncedAt: string | null }) {
-  if (status.ok) return null;
+  if (status.ok) {
+    // Start the token clock the first time a good sync is seen (the token was set up shortly before).
+    const renewedAt = getSetting('tokenRenewedAt');
+    if (!renewedAt && syncedAt) queueMicrotask(() => setSetting('tokenRenewedAt', new Date().toISOString()));
+    if (isStale(syncedAt)) {
+      return (
+        <div class="banner" role="alert">
+          <WarningIcon />
+          <div>
+            <p class="banner-title">Trophy data is getting old</p>
+            <p>
+              Showing trophies from {formatSyncTime(syncedAt!)}. The sync normally runs twice a day, so it may have stopped. Open the{' '}
+              <a href={SYNC_WORKFLOW_URL}>sync page</a> and tap <b>Run workflow</b>. If it fails there, <a href="#/renew-token">renew your PSN token</a>.
+            </p>
+          </div>
+        </div>
+      );
+    }
+    const days = tokenDaysOld(renewedAt);
+    if (days !== null && days >= TOKEN_REMIND_DAYS) {
+      return (
+        <div class="banner" role="note">
+          <WarningIcon />
+          <div>
+            <p class="banner-title">Your PSN token runs out soon</p>
+            <p>
+              It is about {days} days old and Sony stops it after about 2 months. <a href="#/renew-token">Renew it now</a> (2 minutes) so the sync does not
+              stop.
+            </p>
+          </div>
+        </div>
+      );
+    }
+    return null;
+  }
   const since = syncedAt ? `Showing trophies from ${formatSyncTime(syncedAt)}.` : 'No trophies synced yet.';
   if (status.error === 'missing-token' || status.error === 'token-expired') {
     const title = status.error === 'missing-token' ? 'Trophy sync is not set up yet' : 'Trophy sync stopped';

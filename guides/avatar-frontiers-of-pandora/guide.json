@@ -10,7 +10,13 @@
     "playthroughs": "One. Free roam continues after the story",
     "onlineTrophies": "None",
     "missableTrophies": "None. Resistance HQ closes after Main Quest 20, but its logs and notes have replacements elsewhere",
-    "notes": "One autosave, no manual saves. The platinum needs only the base game. The Sky Breaker and Secrets of the Spires DLC have no guide I could reach: their quest trophies are listed with the trophy text and marked \"Location not confirmed\"."
+    "notes": "One autosave, no manual saves. The platinum needs only the base game. The Sky Breaker and Secrets of the Spires DLC have no guide I could reach: their quest trophies are listed with the trophy text and marked \"Location not confirmed\".",
+    "platinumEstimate": {
+      "difficulty": 3,
+      "hoursMin": 40,
+      "hoursMax": 60,
+      "source": "https://www.powerpyx.com/avatar-frontiers-of-pandora-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {

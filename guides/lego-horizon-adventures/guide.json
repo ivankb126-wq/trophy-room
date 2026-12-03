@@ -10,7 +10,12 @@
     "playthroughs": "One, then Expedition mode",
     "onlineTrophies": "None",
     "missableTrophies": "None: story levels can be replayed in Expedition mode after the story",
-    "notes": "Story difficulty and assist options (even invulnerability) do not affect trophies. After the story the Apex Hunting Grounds cannot be replayed, but Expedition mode covers everything you need."
+    "notes": "Story difficulty and assist options (even invulnerability) do not affect trophies. After the story the Apex Hunting Grounds cannot be replayed, but Expedition mode covers everything you need.",
+    "platinumEstimate": {
+      "difficulty": 2,
+      "hoursMin": 15,
+      "source": "https://www.powerpyx.com/lego-horizon-adventures-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {
@@ -240,6 +245,11 @@
     {
       "title": "GameLeap: trophy guide",
       "url": "https://www.gameleap.com/articles/lego-horizon-adventures-trophy-achievement-guide",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: difficulty and time to platinum",
+      "url": "https://www.powerpyx.com/lego-horizon-adventures-trophy-guide-roadmap/",
       "kind": "guide"
     }
   ],

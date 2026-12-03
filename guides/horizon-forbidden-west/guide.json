@@ -13,7 +13,12 @@
     "onlineTrophies": "None",
     "glitchyTrophies": "None officially; readers mention occasional trouble with Defeated Asera and the Burning Shores North aerial capture",
     "difficultyTrophies": "Completed Ultra Hard only. Everything else works on Story difficulty",
-    "notes": "Built around the 61 trophies you still need. Sections follow activities, not the map. Burning Shores items have PowerPyx screenshots."
+    "notes": "Built around the 61 trophies you still need. Sections follow activities, not the map. Burning Shores items have PowerPyx screenshots.",
+    "platinumEstimate": {
+      "difficulty": 3,
+      "hoursMin": 30,
+      "source": "https://www.powerpyx.com/horizon-forbidden-west-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {

@@ -10,7 +10,13 @@
     "playthroughs": "None: free roam after the story",
     "missableTrophies": "None (PowerPyx)",
     "onlineTrophies": "None",
-    "notes": "Nix treasures have PowerPyx screenshots. Reputation tip: do the clan trophies (lowest reputation) after anything that needs good standing, such as ramming in Punching up."
+    "notes": "Nix treasures have PowerPyx screenshots. Reputation tip: do the clan trophies (lowest reputation) after anything that needs good standing, such as ramming in Punching up.",
+    "platinumEstimate": {
+      "difficulty": 3,
+      "hoursMin": 30,
+      "hoursMax": 40,
+      "source": "https://www.powerpyx.com/star-wars-outlaws-trophy-guide-roadmap/"
+    }
   },
   "roadmap": [
     {
