@@ -1,0 +1,139 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Kena: Bridge of Spirits",
+  "npCommunicationId": "NPWR21924_00",
+  "platform": "PS5",
+  "sectionLabel": "Chapters",
+  "overview": {
+    "difficulty": "7 of 10 (PowerPyx), because of Master difficulty",
+    "time": "One more full run on Master",
+    "playthroughs": "You have finished once, which unlocks Master. One fresh run on Master is left",
+    "missableTrophies": "The combat trophies need story enemies that do not come back, but the Master run gives you another chance at all of them",
+    "difficultyTrophies": "Master Spirit Guide: a fresh game on Master (no New Game+, upgrades do not carry over)",
+    "notes": "On Master you die in two or three hits and lose Courage when hurt. Do the five combat trophies and the upgrades during the Master run."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "The Master run",
+      "steps": [
+        {
+          "id": "s1-new",
+          "text": "Start a new game on Master. Upgrades and collectibles start from zero; collect along the way, they make you stronger again."
+        },
+        {
+          "id": "s1-spend",
+          "text": "Spend upgrade points as soon as you can afford something (a reset glitch has cost some players points). Buy all 18 upgrades for Skillful Spirit Guide."
+        },
+        {
+          "id": "s1-tricks",
+          "text": "Do the five combat tricks when their enemies show up (see Chapters). Save manually before the Mage fights."
+        },
+        {
+          "id": "s1-bosses",
+          "text": "Take the bosses slowly: readers name Toshi, the Hunter and the Mask Maker as the hardest on Master."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "combat",
+      "short": "C",
+      "title": "Combat tricks (in story order)",
+      "items": [
+        {
+          "id": "c-quick-draw",
+          "kind": "trophy",
+          "name": "Quick Draw",
+          "where": "Hit 3 critical spots within 3 seconds. Use the small red explosive enemies (from the Fields onward): their glowing red sack is a critical spot. Best spot: the red-water platform ride in the Village Heart caves (Adira's Regret), where they come in threes. Tap the bow instead of charging.",
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "c-return",
+          "kind": "trophy",
+          "name": "Return to Sender",
+          "where": "Mages are story enemies: the first is a mini-boss after you restore the Ancient Shrines in the Forgotten Forest, two more on the way through the Village Heart caves. Save first, wear it down with the bow, then parry its red homing orb just before it hits so it flies back and finishes it. Do not raise the shield early.",
+          "missable": true,
+          "missableNote": "Mages only appear in the story; reload your save if it fails.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "c-triple-threat",
+          "kind": "trophy",
+          "name": "Triple Threat",
+          "where": "Weaken three enemies with the bow until each needs one more hit, group them, then parry one attack: the parry's small burst finishes all three.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "c-sharpshooter",
+          "kind": "trophy",
+          "name": "Sharpshooter",
+          "where": "After you get Bombs (Storehouse area, about halfway): throw a bomb at a weakened enemy and shoot it with the bow while it is still in the air. Jump and aim mid-air to slow time.",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "c-triple-tap",
+          "kind": "trophy",
+          "name": "Triple Tap",
+          "where": "After you get Dash (late, back in the Village after the Village Heart): the first group on the Mask Maker path has three small enemies and one ranged one. Weaken the small ones, lure them next to the ranged enemy and dash through all of them. The dash hits only about one metre around.",
+          "trophyIds": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "id": "progress",
+      "short": "U",
+      "title": "Upgrades and Master",
+      "items": [
+        {
+          "id": "u-upgrades",
+          "kind": "trophy",
+          "name": "Skillful Spirit Guide",
+          "where": "Buy all 18 upgrades (14 for Kena, 4 for the Rot). Points come from the story and collectibles; spend them right away.",
+          "trophyIds": [
+            35
+          ]
+        },
+        {
+          "id": "u-master",
+          "kind": "trophy",
+          "name": "Master Spirit Guide",
+          "where": "Finish the whole game on Master.",
+          "trophyIds": [
+            41
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 41,
+      "tip": "Fresh game on Master (unlocked by your first finish). No New Game+; upgrades do not carry over."
+    },
+    {
+      "trophyId": 28,
+      "tip": "Parry a Mage's red orb back at it to finish it. First Mage: after restoring the Forgotten Forest shrines.",
+      "missable": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Kena trophy guide and roadmap",
+      "url": "https://www.powerpyx.com/kena-bridge-of-spirits-trophy-guide-roadmap/",
+      "kind": "guide"
+    }
+  ]
+}

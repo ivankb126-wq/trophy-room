@@ -1,0 +1,379 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Banishers: Ghosts of New Eden",
+  "npCommunicationId": "NPWR32510_00",
+  "platform": "PS5",
+  "sectionLabel": "Areas",
+  "overview": {
+    "time": "One playthrough for both trophies",
+    "playthroughs": "A run on the Resurrection path that also clears every Haunting Case",
+    "missableTrophies": "Death is a journey depends on your case choices through the whole game",
+    "difficultyTrophies": "None",
+    "notes": "You need two trophies: Cases Closed (all 23 Haunting Cases) and Death is a journey (bring Antea back). Sources are thinner for this game than usual: the case list and the blame ratio come from one guide (Steamah) and are backed up by the endings guides from GamesRadar and GameSpot."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "One run on the Resurrection path",
+      "steps": [
+        {
+          "id": "s1-check",
+          "text": "First check your saves: if you have one from before the final quest on a Resurrection oath with lots of blamed people, try the ending from there. No source says whether that works, so it is worth a look before starting over."
+        },
+        {
+          "id": "s1-oath",
+          "text": "New game: take the Resurrection oath (bring Antea back). One source says you can change the oath late in the game, but play it from the start to be safe."
+        },
+        {
+          "id": "s1-blame",
+          "text": "In each Haunting Case, blame the living person (Blame Ritual) rather than ascending or banishing the ghost. One guide found you need at least about twice as many blames as ghost decisions: 17 blames to 6 ghosts worked, 10 to 6 did not."
+        },
+        {
+          "id": "s1-all",
+          "text": "Solve all 23 Haunting Cases in this run: it covers Cases Closed, and every extra blame helps the ending. Check the Haunting Cases menu for unsolved ones."
+        },
+        {
+          "id": "s1-harrows",
+          "text": "Finish the Harrows main quest before heading to Mount Pleasant (Steamah)."
+        },
+        {
+          "id": "s1-end",
+          "text": "Keep your Resurrection promise at the end: Death is a journey pops when Antea comes back."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "new-eden",
+      "short": "NE",
+      "title": "New Eden Town",
+      "items": [
+        {
+          "id": "case-the-old-friends",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Old Friends",
+          "where": "Story case in New Eden Town. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dark-woods",
+      "short": "DW",
+      "title": "The Dark Woods",
+      "items": [
+        {
+          "id": "case-the-cook",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Cook",
+          "where": "Story case in The Dark Woods. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-heaytons",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Heaytons",
+          "where": "Story case in The Dark Woods. For the resurrection ending, blame the living person here (Blame Ritual). Finishing it unlocks the Iron Shortage activity.",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-newsmith-sisters",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Newsmith Sisters",
+          "where": "Story case in The Dark Woods. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-trappers",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Trappers",
+          "where": "Story case in The Dark Woods. For the resurrection ending, blame the living person here (Blame Ritual). Unlocks Jacob's Lean-to as a shelter.",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-cousins",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Cousins",
+          "where": "Optional case in The Dark Woods. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-midwife",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Midwife",
+          "where": "Optional case in The Dark Woods. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-traveling-merchants",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Traveling Merchants",
+          "where": "Optional case in The Dark Woods. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-twins",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Twins",
+          "where": "Optional case in The Dark Woods. For the resurrection ending, blame the living person here (Blame Ritual). Opens the Old Watchtower area.",
+          "trophyIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harrows",
+      "short": "H",
+      "title": "The Harrows",
+      "items": [
+        {
+          "id": "case-the-cobbler",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Cobbler",
+          "where": "Story case in The Harrows. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-haskells",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Haskells",
+          "where": "Story case in The Harrows. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-brewers",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Brewers",
+          "where": "Optional case in The Harrows. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-o-hara-sisters",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The O'Hara Sisters",
+          "where": "Optional case in The Harrows. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-old-widow",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Old Widow",
+          "where": "Optional case in The Harrows. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-pariahs",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Pariahs",
+          "where": "Optional case in The Harrows. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-schoolteacher",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Schoolteacher",
+          "where": "Optional case in The Harrows. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mount-pleasant",
+      "short": "MP",
+      "title": "Mount Pleasant",
+      "items": [
+        {
+          "id": "case-the-leaders",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Leaders",
+          "where": "Story case in Mount Pleasant. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-heir",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Heir",
+          "where": "Optional case in Mount Pleasant. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-hunters",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Hunters",
+          "where": "Optional case in Mount Pleasant. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-nurse-and-her-patience",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Nurse and Her Patience",
+          "where": "Optional case in Mount Pleasant. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-rumballs",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Rumballs",
+          "where": "Optional case in Mount Pleasant. For the resurrection ending, blame the living person here (Blame Ritual). Investigating it opens Bligh Manor.",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-shopkeepers",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Shopkeepers",
+          "where": "Optional case in Mount Pleasant. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "case-the-veteran",
+          "kind": "collectible",
+          "category": "Haunting Case",
+          "name": "Haunting Case: The Veteran",
+          "where": "Optional case in Mount Pleasant. For the resurrection ending, blame the living person here (Blame Ritual).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "mp-hellbound",
+          "kind": "optional",
+          "name": "Check: A Hellbound Heart",
+          "where": "One guide also mentions a case called A Hellbound Heart that is not in its list of 23. If the Haunting Cases menu shows it, solve it too.",
+          "locationConfirmed": false
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "short": "E",
+      "title": "The ending",
+      "items": [
+        {
+          "id": "end-cases",
+          "kind": "trophy",
+          "name": "Cases Closed",
+          "where": "Pops when every Haunting Case in the menu is solved. You do not need the follow-up activity after each case, only the decision.",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "end-antea",
+          "kind": "trophy",
+          "name": "Death is a journey",
+          "where": "Finish on the Resurrection path with enough blamed people (about twice as many blames as ghost decisions) and bring Antea back.",
+          "missable": true,
+          "missableNote": "Too few blames give a bad ending without the trophy.",
+          "trophyIds": [
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 1,
+      "tip": "Solve all 23 Haunting Cases: 1 in New Eden Town, 8 in the Dark Woods, 7 in the Harrows, 7 in Mount Pleasant."
+    },
+    {
+      "trophyId": 2,
+      "tip": "The Resurrection ending: blame the living in nearly every case (about 2 blames per ghost decision) and keep your promise at the end.",
+      "missable": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steamah: Banishers 100% achievement guide",
+      "url": "https://steamah.com/banishers-ghosts-of-new-eden-100-achievement-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "The Nerd Stash: Banishers trophy guide",
+      "url": "https://thenerdstash.com/banishers-ghosts-of-new-eden-trophy-guide-all-achievements",
+      "kind": "guide"
+    },
+    {
+      "title": "GamesRadar: Ascend or Resurrection oath",
+      "url": "https://gamesradar.com/banishers-ghosts-of-new-eden-oath-ascend-resurrection",
+      "kind": "guide"
+    },
+    {
+      "title": "GameSpot: Ascend or Resurrection choice guide",
+      "url": "https://gamespot.com/articles/banishers-ghosts-of-new-eden-ascend-or-resurrection-choice-guide/1100-6520996/",
+      "kind": "guide"
+    },
+    {
+      "title": "GamesRadar: all endings",
+      "url": "https://www.gamesradar.com/banishers-ghosts-of-new-eden-endings",
+      "kind": "guide"
+    }
+  ]
+}

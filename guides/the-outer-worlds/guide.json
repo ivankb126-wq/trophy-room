@@ -1,0 +1,348 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "The Outer Worlds (Spacer's Choice Edition)",
+  "npCommunicationId": "NPWR29727_00",
+  "platform": "PS5",
+  "sectionLabel": "Areas",
+  "overview": {
+    "time": "One more full playthrough",
+    "playthroughs": "One Supernova run (gives Hard too) with manual saves for the story choices",
+    "missableTrophies": "The story outcomes: Monarch Abides, Mightier than the Sword, Ludwig was Right, The Cartographer, Sunburn",
+    "onlineTrophies": "None",
+    "difficultyTrophies": "Hard and Supernova: start on Supernova and keep it; Hard comes with it",
+    "notes": "Tartarus is the point of no return and there is no free roam afterwards. On Supernova you can only save on your ship, you must eat, drink and sleep, and companions die for good."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "The Supernova run",
+      "steps": [
+        {
+          "id": "s1-start",
+          "text": "New game on Supernova. Keep Intelligence low at creation if you want the easy way to Sunburn."
+        },
+        {
+          "id": "s1-misc",
+          "text": "Work the counters as you go: sneak kills, groin shots in time dilation, plasma ash, tossball kills, inhaler uses."
+        },
+        {
+          "id": "s1-story",
+          "text": "Follow the Areas tab for the story choices, saving on the ship before each one."
+        },
+        {
+          "id": "s1-end",
+          "text": "Before the Hope, save. Do Sunburn last from that save (it is a game over), then reload and finish the game for Supernova and Hard."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "groundbreaker",
+      "short": "GB",
+      "title": "The Groundbreaker",
+      "items": [
+        {
+          "id": "gb-hammer",
+          "kind": "step",
+          "name": "Prismatic Hammer",
+          "where": "Past the security office, go left through the room with red containers, right into the room with beds, climb the boxes and squeeze through the gap in the wall; keycard door on the right. Needed for Jack of All Trades and Mad Scientist.",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "gb-jack",
+          "kind": "trophy",
+          "name": "Jack of All Trades",
+          "where": "With Stealth 20 and Melee 40: sneak behind an enemy, start time dilation and hit its head with the Prismatic Hammer for the kill.",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "gb-disguise",
+          "kind": "trophy",
+          "name": "Impossible Mission",
+          "where": "Wear a disguise and pass 3 speech checks on it (the third needs 60). Easy spot: the security office here. Save, walk around until you are stopped, pass the check, repeat twice.",
+          "trophyIds": [
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edgewater",
+      "short": "EV",
+      "title": "Emerald Vale (Edgewater)",
+      "missableNote": "The two Edgewater outcomes exclude each other: save before the choice, do one, reload for the other.",
+      "items": [
+        {
+          "id": "ev-spacers",
+          "kind": "trophy",
+          "name": "Not the Best Choice",
+          "where": "Wear Spacer's Choice head and body clothing and carry 4 Spacer's Choice weapons at once. The Workers Outfit and Mining Helmet are sold at the Emerald Vale General Store (not the Hibernation Suit).",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "ev-mightier",
+          "kind": "trophy",
+          "name": "Mightier than the Sword",
+          "where": "Divert power to Edgewater and bring the deserters back without Reed stepping down. Later, turn in Phineas and side with Sophia and the Board; after the Monarch broadcasts Sophia praises the town before sending you to the Hope.",
+          "missable": true,
+          "missableNote": "Excludes Ludwig was Right: use a save.",
+          "trophyIds": [
+            44
+          ]
+        },
+        {
+          "id": "ev-ludwig",
+          "kind": "trophy",
+          "name": "Ludwig was Right",
+          "where": "From the save at Sophia's choice: kill Reed in Edgewater, get Adelaide to return, then activate the Termination Protocol when Sophia asks, and clean up the robots (the Foundation quest).",
+          "missable": true,
+          "missableNote": "Excludes Mightier than the Sword.",
+          "trophyIds": [
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "byzantium",
+      "short": "BZ",
+      "title": "Byzantium",
+      "items": [
+        {
+          "id": "bz-cartographer",
+          "kind": "trophy",
+          "name": "The Cartographer",
+          "where": "In The Demolished Woman, after turning Phineas in through Udom Bedford, Sophia Akande sends you after cartographer Rachel Lockwood. Break into her office, find she is hiding in the maintenance tunnels under Byzantium, deal with her and report back.",
+          "missable": true,
+          "missableNote": "Only on the route where you turn Phineas in.",
+          "trophyIds": [
+            47
+          ]
+        },
+        {
+          "id": "bz-chimaera",
+          "kind": "step",
+          "name": "Chimaera outfit",
+          "where": "Jolicoeur's Haberdashery (Prosperity Plaza): do the shopkeeper's side quest (model Iconoclast, Marauder and Spacer outfits, bring Raptidon Flank Hide, Mantiqueen Chitin and Primal Leather, fetch her order). Afterwards take the office key from her body and the Chimaera from the table.",
+          "trophyIds": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monarch",
+      "short": "M",
+      "title": "Monarch",
+      "missableNote": "Save before the battle of Stellar Bay: you already have Peace in Our Time, so this time pick a side.",
+      "items": [
+        {
+          "id": "m-hat",
+          "kind": "step",
+          "name": "A Nice Hat",
+          "where": "Stellar Bay, South Ruins: on a skeleton at the back of the ruined church. Do not sell it.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "m-dressed",
+          "kind": "trophy",
+          "name": "Well Dressed",
+          "where": "Wear A Nice Hat and the Chimaera together.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "m-monarch",
+          "kind": "trophy",
+          "name": "Monarch Abides",
+          "where": "After stopping the broadcasts, a UDL ship crashes: get the targeting module and give it to Sanjar or to Graham and Zora. Side with them and kill the rival leader just outside their area.",
+          "missable": true,
+          "missableNote": "Excludes Peace in Our Time (which you already have).",
+          "trophyIds": [
+            42
+          ]
+        },
+        {
+          "id": "m-destroyer",
+          "kind": "trophy",
+          "name": "Destroyer of Worlds",
+          "where": "From a save: kill members of three factions (for example MSI, Iconoclasts, Sublight) until all three are at 75% or more negative reputation. Monarch is a good place.",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "m-ndray",
+          "kind": "optional",
+          "name": "Rizzo's Lab: N-ray launcher and Mind Control Ray",
+          "where": "The unique N-ray launcher (for Elemental Maelstrom) and the Mind Control Ray (Rizzo Secret Lab, via the elevator platforms)."
+        },
+        {
+          "id": "m-gloop",
+          "kind": "optional",
+          "name": "Gloop Gun",
+          "where": "UDL lab on Monarch: keycard from upstairs, then answer the terminal questions."
+        }
+      ]
+    },
+    {
+      "id": "anywhere",
+      "short": "A",
+      "title": "Anywhere",
+      "items": [
+        {
+          "id": "a-mad",
+          "kind": "trophy",
+          "name": "Mad Scientist",
+          "where": "Kill an enemy hit by 4 science weapons: cycle weapons in time dilation and give two to companions. Science weapons: Prismatic Hammer (Groundbreaker), Shrink Ray (Phineas's lab, by the viewing device), Mandibular Rearranger (Scylla, east building), Gloop Gun and Mind Control Ray (Monarch).",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "a-elemental",
+          "kind": "trophy",
+          "name": "Elemental Maelstrom",
+          "where": "Hit one tough enemy with physical, plasma, shock, corrosive and N-ray damage, then kill it.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "a-breakfast",
+          "kind": "trophy",
+          "name": "Well Balanced Breakfast",
+          "where": "Carry one meat, carbohydrate, sugary drink, caffeine and alcohol item and use them one after another; check Character > Details for all five.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "a-flawed",
+          "kind": "trophy",
+          "name": "Flawed Hero",
+          "where": "Accept 3 flaws when the game offers them (after repeated fall, plasma or raptid damage and similar).",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "a-groin",
+          "kind": "trophy",
+          "name": "Poor Sportsmanship",
+          "where": "30 groin hits on humans during time dilation. No counter, so keep doing it.",
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "a-sneak",
+          "kind": "trophy",
+          "name": "Never Seen",
+          "where": "50 sneak attack kills (Stealth 20). Readers farm the pigs in the Slaughterhouse Clive quest at Fallbrook on Story from a save.",
+          "trophyIds": [
+            10
+          ]
+        },
+        {
+          "id": "a-ash",
+          "kind": "trophy",
+          "name": "We All Fall Down",
+          "where": "100 enemies turned to ash with plasma damage (it only happens on some plasma kills).",
+          "trophyIds": [
+            13
+          ]
+        },
+        {
+          "id": "a-tossball",
+          "kind": "trophy",
+          "name": "Tossball All Star",
+          "where": "50 kills with a Tossball Stick or Tossball Blocker.",
+          "trophyIds": [
+            14
+          ]
+        },
+        {
+          "id": "a-inhaler",
+          "kind": "trophy",
+          "name": "Health Insurance",
+          "where": "Use the inhaler 300 times. The count is kept even if you reload: save, empty the inhaler, save, reload the first save, repeat.",
+          "trophyIds": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "short": "E",
+      "title": "The Hope and the end",
+      "items": [
+        {
+          "id": "e-sunburn",
+          "kind": "trophy",
+          "name": "Sunburn",
+          "where": "At the Hope, choose to skip it yourself and then the [DUMB] option: the ship flies into the sun. Needs below-average Intelligence, or stack Adrena-Time withdrawal by using several in a row. It is a game over, so do it from a save last.",
+          "missable": true,
+          "missableNote": "Do it from a save before the Hope.",
+          "trophyIds": [
+            48
+          ]
+        },
+        {
+          "id": "e-supernova",
+          "kind": "trophy",
+          "name": "Supernova",
+          "where": "Finish the game on Supernova (Tartarus is the point of no return).",
+          "trophyIds": [
+            3
+          ]
+        },
+        {
+          "id": "e-hard",
+          "kind": "trophy",
+          "name": "Hard",
+          "where": "Comes with Supernova.",
+          "trophyIds": [
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 44,
+      "tip": "Edgewater saved for good; excludes Ludwig was Right. Save at Sophia's choice.",
+      "missable": true
+    },
+    {
+      "trophyId": 42,
+      "tip": "Pick a side at the battle of Stellar Bay this time.",
+      "missable": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: The Outer Worlds trophy guide",
+      "url": "https://www.powerpyx.com/the-outer-worlds-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "Fextralife: trophy and achievement guide",
+      "url": "https://theouterworlds.wiki.fextralife.com/Trophy+&+Achievement+Guide",
+      "kind": "guide"
+    }
+  ]
+}

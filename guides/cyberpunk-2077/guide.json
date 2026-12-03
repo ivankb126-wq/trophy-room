@@ -1,0 +1,775 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Cyberpunk 2077",
+  "npCommunicationId": "NPWR24695_00",
+  "platform": "PS5",
+  "sectionLabel": "Areas",
+  "overview": {
+    "time": "Several evenings of clean-up in free roam",
+    "playthroughs": "None: everything can be done on your current save",
+    "missableTrophies": "None of your remaining ones",
+    "onlineTrophies": "None",
+    "glitchyTrophies": "Some gigs and hustles occasionally fail to appear (fixes are in the notes per district)",
+    "difficultyTrophies": "None: lower the difficulty for the combat trophies if you like",
+    "notes": "You need the gigs and NCPD hustles in 5 districts, all fast travel points, and 6 combat trophies. Neighbouring districts sometimes share jobs, so clear the whole map before assuming a bug."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Clean-up",
+      "steps": [
+        {
+          "id": "s1-districts",
+          "text": "District by district: finish every gig, Cyberpsycho Sighting and blue NCPD icon. Filter the map to see what is left."
+        },
+        {
+          "id": "s1-dataterms",
+          "text": "Drive around for fast travel points: they only appear when you get within about 20 metres. The Badlands are where most people are missing some."
+        },
+        {
+          "id": "s1-combat",
+          "text": "Do the combat trophies along the way: melee kills, slowed-time kills, two-in-one sniper shot, grenade shot with a revolver, Detonate Grenade, Berserk landing."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "watson",
+      "short": "W",
+      "title": "Watson (It's Elementary)",
+      "items": [
+        {
+          "id": "w-backs-against-the-wall",
+          "kind": "step",
+          "name": "Gig: Backs Against the Wall",
+          "trophyIds": [
+            17
+          ],
+          "heading": "Gigs (22)",
+          "headingNote": "Gigs show up once your Street Cred is high enough and some only at day or at night. If one is missing, skip time (sleep at an apartment) and check the map. Failed gigs still count if the journal says Completed. Readers say Small Man, Big Evil and Fixer, Merc, Soldier, Spy appeared only after the other gigs and about 48 hours of skipped time; calling Regina also helped. If Flight of the Cheetah stays open, drive around to find Hwangbo."
+        },
+        {
+          "id": "w-bloodsport",
+          "kind": "step",
+          "name": "Gig: Bloodsport",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-catch-a-tyger-s-toe",
+          "kind": "step",
+          "name": "Gig: Catch A Tyger's Toe",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-dirty-biz",
+          "kind": "step",
+          "name": "Gig: Dirty Biz",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-fixer-merc-soldier-spy",
+          "kind": "step",
+          "name": "Gig: Fixer, Merc, Soldier, Spy",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-flight-of-the-cheetah",
+          "kind": "step",
+          "name": "Gig: Flight of the Cheetah",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-freedom-of-the-press",
+          "kind": "step",
+          "name": "Gig: Freedom of the Press",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-hippocratic-oath",
+          "kind": "step",
+          "name": "Gig: Hippocratic Oath",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-last-login",
+          "kind": "step",
+          "name": "Gig: Last Login",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-lousy-kleppers",
+          "kind": "step",
+          "name": "Gig: Lousy Kleppers",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-many-ways-to-skin-a-cat",
+          "kind": "step",
+          "name": "Gig: Many Ways to Skin a Cat",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-monster-hunt",
+          "kind": "step",
+          "name": "Gig: Monster Hunt",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-occupational-hazard",
+          "kind": "step",
+          "name": "Gig: Occupational Hazard",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-playing-for-keeps",
+          "kind": "step",
+          "name": "Gig: Playing for Keeps",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-rite-of-passage",
+          "kind": "step",
+          "name": "Gig: Rite of Passage",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-scrolls-before-swine",
+          "kind": "step",
+          "name": "Gig: Scrolls Before Swine",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-shark-in-the-water",
+          "kind": "step",
+          "name": "Gig: Shark in the Water",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-small-man-big-evil",
+          "kind": "step",
+          "name": "Gig: Small Man, Big Evil",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-the-heisenberg-principle",
+          "kind": "step",
+          "name": "Gig: The Heisenberg Principle",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-troublesome-neighbors",
+          "kind": "step",
+          "name": "Gig: Troublesome Neighbors",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-welcome-to-america-comrade",
+          "kind": "step",
+          "name": "Gig: Welcome to America, Comrade",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-woman-of-la-mancha",
+          "kind": "step",
+          "name": "Gig: Woman of La Mancha",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-psycho",
+          "kind": "step",
+          "heading": "Cyberpsychos and NCPD",
+          "name": "6 Cyberpsycho Sightings",
+          "where": "Watson has six; they count with the gigs.",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "w-ncpd",
+          "kind": "step",
+          "name": "All NCPD Scanner Hustles here",
+          "where": "Blue icons on the map: Assaults in Progress, Organized Crime, Reported Crimes.",
+          "trophyIds": [
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heywood",
+      "short": "HW",
+      "title": "Heywood (Mean Streets)",
+      "items": [
+        {
+          "id": "hw-eye-for-an-eye",
+          "kind": "step",
+          "name": "Gig: Eye for an Eye",
+          "trophyIds": [
+            22
+          ],
+          "heading": "Gigs",
+          "headingNote": "Gigs show up once your Street Cred is high enough and some only at day or at night. If one is missing, skip time (sleep at an apartment) and check the map. Failed gigs still count if the journal says Completed. Readers say Bring Me the Head of Gustavo Orta is listed under City Center but counts for Heywood. Life's Work fails if the stolen car is destroyed."
+        },
+        {
+          "id": "hw-fifth-column",
+          "kind": "step",
+          "name": "Gig: Fifth Column",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "hw-going-up-or-down",
+          "kind": "step",
+          "name": "Gig: Going Up or Down?",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "hw-hot-merchandise",
+          "kind": "step",
+          "name": "Gig: Hot Merchandise",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "hw-jeopardy",
+          "kind": "step",
+          "name": "Gig: Jeopardy",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "hw-life-s-work",
+          "kind": "step",
+          "name": "Gig: Life's Work",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "hw-old-friends",
+          "kind": "step",
+          "name": "Gig: Old Friends",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "hw-on-a-tight-leash",
+          "kind": "step",
+          "name": "Gig: On a Tight Leash",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "hw-psychofan",
+          "kind": "step",
+          "name": "Gig: Psychofan",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "hw-sr-ladrillo-s-private-collection",
+          "kind": "step",
+          "name": "Gig: Sr. Ladrillo's Private Collection",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "hw-the-lord-giveth-and-the-lord-taketh-away",
+          "kind": "step",
+          "name": "Gig: The Lord Giveth and the Lord Taketh Away",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "hw-bring-me-the-head-of-gustavo-orta",
+          "kind": "step",
+          "name": "Gig: Bring Me the Head of Gustavo Orta",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "hw-psycho-letter-of-the-law",
+          "kind": "step",
+          "name": "Cyberpsycho Sighting: Letter of the Law",
+          "trophyIds": [
+            22
+          ],
+          "heading": "Cyberpsychos and NCPD"
+        },
+        {
+          "id": "hw-psycho-seaside-cafe",
+          "kind": "step",
+          "name": "Cyberpsycho Sighting: Seaside Cafe",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "hw-ncpd",
+          "kind": "step",
+          "name": "All NCPD Scanner Hustles here",
+          "where": "Blue icons on the map: Assaults in Progress, Organized Crime, Reported Crimes.",
+          "trophyIds": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "city-center",
+      "short": "CC",
+      "title": "City Center (City Lights)",
+      "items": [
+        {
+          "id": "cc-a-lack-of-empathy",
+          "kind": "step",
+          "name": "Gig: A Lack of Empathy",
+          "trophyIds": [
+            24
+          ],
+          "heading": "Gigs (5)",
+          "headingNote": "Gigs show up once your Street Cred is high enough and some only at day or at night. If one is missing, skip time (sleep at an apartment) and check the map. Failed gigs still count if the journal says Completed."
+        },
+        {
+          "id": "cc-an-inconvenient-killer",
+          "kind": "step",
+          "name": "Gig: An Inconvenient Killer",
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "cc-guinea-pigs",
+          "kind": "step",
+          "name": "Gig: Guinea Pigs",
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "cc-serial-suicide",
+          "kind": "step",
+          "name": "Gig: Serial Suicide",
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "cc-the-frolics-of-councilwoman-cole",
+          "kind": "step",
+          "name": "Gig: The Frolics of Councilwoman Cole",
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "cc-psycho-on-deaf-ears",
+          "kind": "step",
+          "name": "Cyberpsycho Sighting: On Deaf Ears",
+          "trophyIds": [
+            24
+          ],
+          "heading": "Cyberpsychos and NCPD"
+        },
+        {
+          "id": "cc-psycho-phantom-of-night-city",
+          "kind": "step",
+          "name": "Cyberpsycho Sighting: Phantom of Night City",
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "cc-ncpd",
+          "kind": "step",
+          "name": "All NCPD Scanner Hustles here",
+          "where": "Blue icons on the map: Assaults in Progress, Organized Crime, Reported Crimes.",
+          "trophyIds": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacifica",
+      "short": "P",
+      "title": "Pacifica (Greetings from Pacifica!)",
+      "items": [
+        {
+          "id": "p-two-wrongs-make-us-right",
+          "kind": "step",
+          "name": "Gig: Two Wrongs Make Us Right",
+          "trophyIds": [
+            19
+          ],
+          "heading": "Gigs",
+          "headingNote": "Gigs show up once your Street Cred is high enough and some only at day or at night. If one is missing, skip time (sleep at an apartment) and check the map. Failed gigs still count if the journal says Completed. A reader says For My Son (listed under Santo Domingo) shows a Pacifica icon."
+        },
+        {
+          "id": "p-psycho-lex-talionis",
+          "kind": "step",
+          "name": "Cyberpsycho Sighting: Lex Talionis",
+          "trophyIds": [
+            19
+          ],
+          "heading": "Cyberpsychos and NCPD"
+        },
+        {
+          "id": "p-psycho-smoke-on-the-water",
+          "kind": "step",
+          "name": "Cyberpsycho Sighting: Smoke on the Water",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "p-ncpd",
+          "kind": "step",
+          "name": "All NCPD Scanner Hustles here",
+          "where": "Blue icons on the map: Assaults in Progress, Organized Crime, Reported Crimes. One hustle north-east of the stadium sometimes does not spawn: finish the others, sleep at V's apartment, skip 16 to 48 hours and check again.",
+          "trophyIds": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "badlands",
+      "short": "B",
+      "title": "Badlands (The Wasteland)",
+      "items": [
+        {
+          "id": "b-big-pete-s-got-big-problems",
+          "kind": "step",
+          "name": "Gig: Big Pete's Got Big Problems",
+          "trophyIds": [
+            20
+          ],
+          "heading": "Gigs (9)",
+          "headingNote": "Gigs show up once your Street Cred is high enough and some only at day or at night. If one is missing, skip time (sleep at an apartment) and check the map. Failed gigs still count if the journal says Completed. Readers report Trevor's Last Ride (Las Palapas Motel) and MIA sometimes glitching, and missed hustles under the bridge."
+        },
+        {
+          "id": "b-dancing-on-a-minefield",
+          "kind": "step",
+          "name": "Gig: Dancing on a Minefield",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "b-flying-drugs",
+          "kind": "step",
+          "name": "Gig: Flying Drugs",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "b-goodbye-night-city",
+          "kind": "step",
+          "name": "Gig: Goodbye, Night City",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "b-mia",
+          "kind": "step",
+          "name": "Gig: MIA",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "b-no-fixers",
+          "kind": "step",
+          "name": "Gig: No Fixers",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "b-radar-love",
+          "kind": "step",
+          "name": "Gig: Radar Love",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "b-sparring-partner",
+          "kind": "step",
+          "name": "Gig: Sparring Partner",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "b-trevor-s-last-ride",
+          "kind": "step",
+          "name": "Gig: Trevor's Last Ride",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "b-psycho-house-on-a-hill",
+          "kind": "step",
+          "name": "Cyberpsycho Sighting: House on a Hill",
+          "trophyIds": [
+            20
+          ],
+          "heading": "Cyberpsychos and NCPD"
+        },
+        {
+          "id": "b-psycho-second-chances",
+          "kind": "step",
+          "name": "Cyberpsycho Sighting: Second Chances",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "b-psycho-the-wasteland",
+          "kind": "step",
+          "name": "Cyberpsycho Sighting: The Wasteland",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "b-ncpd",
+          "kind": "step",
+          "name": "All NCPD Scanner Hustles here",
+          "where": "Blue icons on the map: Assaults in Progress, Organized Crime, Reported Crimes.",
+          "trophyIds": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fast-travel",
+      "short": "FT",
+      "title": "Fast travel points (Frequent Flyer)",
+      "items": [
+        {
+          "id": "ft-watson",
+          "kind": "step",
+          "heading": "By district",
+          "headingNote": "Purple pins (metro stations are purple M icons) only appear within about 20 metres. Filter the map by Fast Travel to compare. Metro stations count. The mobile Nomad camp counts once, wherever it is.",
+          "name": "Watson: 39 points",
+          "trophyIds": [
+            43
+          ]
+        },
+        {
+          "id": "ft-westbrook",
+          "kind": "step",
+          "name": "Westbrook: 26 points",
+          "trophyIds": [
+            43
+          ]
+        },
+        {
+          "id": "ft-heywood",
+          "kind": "step",
+          "name": "Heywood: 27 points",
+          "trophyIds": [
+            43
+          ]
+        },
+        {
+          "id": "ft-center",
+          "kind": "step",
+          "name": "City Center: 14 points",
+          "trophyIds": [
+            43
+          ]
+        },
+        {
+          "id": "ft-santo",
+          "kind": "step",
+          "name": "Santo Domingo: 21 points",
+          "trophyIds": [
+            43
+          ]
+        },
+        {
+          "id": "ft-pacifica",
+          "kind": "step",
+          "name": "Pacifica: 7 points",
+          "trophyIds": [
+            43
+          ]
+        },
+        {
+          "id": "ft-badlands",
+          "kind": "step",
+          "name": "Badlands: 25 points (12 east, 13 south)",
+          "where": "Where most people are missing some.",
+          "trophyIds": [
+            43
+          ]
+        },
+        {
+          "id": "ft-trophy",
+          "kind": "trophy",
+          "name": "Frequent Flyer",
+          "where": "About 160 points in total (PowerPyx's list predates some updates; Dogtown points are not covered there).",
+          "trophyIds": [
+            43
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combat",
+      "short": "C",
+      "title": "Combat trophies",
+      "items": [
+        {
+          "id": "c-melee",
+          "kind": "trophy",
+          "name": "True Warrior",
+          "where": "Kill or knock out 100 enemies with melee weapons. Police count; it adds up while you clear NCPD hustles.",
+          "trophyIds": [
+            40
+          ]
+        },
+        {
+          "id": "c-quick",
+          "kind": "trophy",
+          "name": "The Quick and the Dead",
+          "where": "Kill or knock out 50 enemies while time is slowed: a Sandevistan (Dynalar at the Watson Northside ripperdoc) or the Kerenzikov at Buck's clinic.",
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "c-two-heads",
+          "kind": "trophy",
+          "name": "Two Heads, One Bullet",
+          "where": "Line up two enemies (police on a street corner work) and kill or down both with one sniper rifle shot. A strong rifle or lower difficulty helps.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "c-gunslinger",
+          "kind": "trophy",
+          "name": "Gunslinger",
+          "where": "Shoot an enemy grenade out of the air with a revolver. Police throw grenades often; slowing time helps.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "c-daemon",
+          "kind": "trophy",
+          "name": "Daemon In The Shell",
+          "where": "Use the Detonate Grenade quickhack on an enemy carrying frag grenades (not flash) standing near two others: all three must go down. You need the quickhack (rare netrunner drop or crafted with high Intelligence) and enough RAM.",
+          "trophyIds": [
+            35
+          ]
+        },
+        {
+          "id": "c-landing",
+          "kind": "trophy",
+          "name": "Rough Landing",
+          "where": "With Berserk active, jump from a height and do a Superhero Landing onto enemies so it kills or downs them. Weaken them first if needed. PowerPyx suggests Biodyne Berserk MK.1 from a Westbrook ripperdoc.",
+          "trophyIds": [
+            31
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 43,
+      "tip": "All fast travel points; they show only when you are close. Badlands are the usual gap."
+    },
+    {
+      "trophyId": 17,
+      "tip": "22 gigs, 6 Cyberpsycho Sightings and all NCPD hustles in Watson."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Cyberpunk 2077 trophy guide",
+      "url": "https://www.powerpyx.com/cyberpunk-2077-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all gigs by district",
+      "url": "https://www.powerpyx.com/cyberpunk-2077-all-gigs-list-walkthroughs/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all NCPD Scanner Hustles",
+      "url": "https://www.powerpyx.com/cyberpunk-2077-all-ncpd-scanner-hustles-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all fast travel dataterms",
+      "url": "https://www.powerpyx.com/cyberpunk-2077-all-fast-travel-dataterms-locations/",
+      "kind": "guide"
+    }
+  ]
+}
