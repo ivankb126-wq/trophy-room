@@ -37,6 +37,19 @@ function assertNoApiError(label: string, body: unknown): void {
 }
 
 /**
+ * Accepts the token as pasted: the bare 64 characters, or the whole
+ * {"npsso":"..."} text from Sony's page, with any spaces or line breaks.
+ */
+export function cleanNpsso(raw: string): string {
+  const trimmed = raw.trim();
+  if (/^[A-Za-z0-9]{64}$/.test(trimmed)) return trimmed;
+  const fromJson = /"npsso"\s*:\s*"([A-Za-z0-9]{64})"/.exec(trimmed);
+  if (fromJson) return fromJson[1]!;
+  const runs = trimmed.match(/(?<![A-Za-z0-9])[A-Za-z0-9]{64}(?![A-Za-z0-9])/g);
+  return runs?.length === 1 ? runs[0]! : trimmed;
+}
+
+/**
  * Describes what is wrong with a token, without ever printing it:
  * its shape (length, stray quote marks) and what Sony answered.
  */
@@ -73,7 +86,8 @@ async function askSonyWhy(npsso: string): Promise<string> {
 }
 
 /** Signs in with the NPSSO token and returns a client for Ivan's account. */
-export async function createPsnClient(npsso: string): Promise<PsnClient> {
+export async function createPsnClient(rawNpsso: string): Promise<PsnClient> {
+  const npsso = cleanNpsso(rawNpsso);
   const shapeProblem = describeTokenShape(npsso);
   if (shapeProblem) throw new AuthError(shapeProblem);
 

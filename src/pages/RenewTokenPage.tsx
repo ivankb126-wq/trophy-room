@@ -13,13 +13,13 @@ export function RenewTokenPage() {
       </p>
       <ol>
         <li>
-          In Safari, go to <a href="https://www.playstation.com">playstation.com</a> and sign in. If you are already signed in, sign out and
-          in again.
+          In any browser, go to <a href="https://www.playstation.com">playstation.com</a> and sign in. Do not sign out afterwards, because
+          that cancels the token.
         </li>
         <li>
-          In the same Safari, open <a href={NPSSO_URL}>this Sony page</a>. It shows a short text like <code>{'{"npsso":"abc...xyz"}'}</code>.
+          In the same browser, open <a href={NPSSO_URL}>this Sony page</a>. It shows a short text like <code>{'{"npsso":"abc...xyz"}'}</code>.
         </li>
-        <li>Copy only the 64 letters and numbers between the last pair of quote marks.</li>
+        <li>Copy all the text on that page. The sync picks out the token by itself.</li>
         <li>
           Open the <a href={SECRETS_URL}>repository secrets page</a> on GitHub. Tap the pencil next to <b>PSN_NPSSO</b> (or{' '}
           <b>New repository secret</b> the first time, with the name <b>PSN_NPSSO</b>), paste the value and save.
