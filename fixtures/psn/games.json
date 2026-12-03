@@ -1,0 +1,15 @@
+{
+  "$comment": "Test config for the made-up fixture data: name matching, a pinned id, an ambiguous name and missing games.",
+  "psnId": "Bistry_",
+  "games": [
+    { "slug": "a-plague-tale-requiem", "name": "A Plague Tale: Requiem" },
+    { "slug": "kena-bridge-of-spirits", "name": "Kena: Bridge of Spirits" },
+    { "slug": "cyberpunk-2077", "name": "Cyberpunk 2077", "platform": "PS5" },
+    { "slug": "watch-dogs", "name": "Watch Dogs", "aliases": ["Watch_Dogs"] },
+    { "slug": "alan-wake-2", "name": "Alan Wake II", "aliases": ["Alan Wake 2"] },
+    { "slug": "mafia-the-old-country", "name": "Mafia: The Old Country", "npCommunicationId": "NPWR90008_00" },
+    { "slug": "life-is-strange", "name": "Life is Strange" },
+    { "slug": "life-is-strange-double-exposure", "name": "Life is Strange: Double Exposure" },
+    { "slug": "grand-theft-auto-vi", "name": "Grand Theft Auto VI" }
+  ]
+}

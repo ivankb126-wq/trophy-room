@@ -4,7 +4,16 @@ import { createFixtureClient } from '../scripts/sync/fixture-client.ts';
 import type { GamesConfig } from '../scripts/sync/match.ts';
 import { runSync } from '../scripts/sync/sync.ts';
 
-const config = JSON.parse(readFileSync('config/games.json', 'utf8')) as GamesConfig;
+const config = JSON.parse(readFileSync('fixtures/psn/games.json', 'utf8')) as GamesConfig;
+
+describe('config/games.json', () => {
+  const real = JSON.parse(readFileSync('config/games.json', 'utf8')) as GamesConfig;
+  it('has unique slugs and ids, all pinned', () => {
+    expect(new Set(real.games.map((g) => g.slug)).size).toBe(real.games.length);
+    expect(new Set(real.games.map((g) => g.npCommunicationId)).size).toBe(real.games.length);
+    expect(real.games.every((g) => /^NPWR\d{5}_00$/.test(g.npCommunicationId ?? ''))).toBe(true);
+  });
+});
 
 describe('runSync on fixture data', async () => {
   const result = await runSync(createFixtureClient('fixtures/psn'), config, new Date('2026-12-03T17:04:00Z'));
@@ -44,5 +53,6 @@ describe('runSync on fixture data', async () => {
   it('marks games that are not on the account', () => {
     expect(bySlug.get('grand-theft-auto-vi')!.match).toBe('not-found');
     expect(bySlug.get('kena-bridge-of-spirits')!.match).toBe('ambiguous');
+    expect(bySlug.get('mafia-the-old-country')!.match).toBe('pinned');
   });
 });

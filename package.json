@@ -1,4 +1,4 @@
-{
+﻿{
   "name": "trophy-room",
   "private": true,
   "version": "0.1.0",
@@ -15,7 +15,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.scripts.json --noEmit",
     "test": "vitest run",
     "sync": "node scripts/sync/index.ts --out public/data/psn",
-    "sync:fixture": "node scripts/sync/index.ts --fixture fixtures/psn --out public/data/psn",
+    "sync:fixture": "node scripts/sync/index.ts --fixture fixtures/psn --config fixtures/psn/games.json --out public/data/psn",
     "check": "npm run lint && npm run typecheck && npm run test && npm run sync:fixture"
   },
   "dependencies": {
