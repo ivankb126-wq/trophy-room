@@ -1,11 +1,23 @@
-// In-memory copy of the on-device records, kept in step with IndexedDB.
+// In-memory copy of the on-device data, kept in step with IndexedDB.
 // Reads are instant; writes update memory first, then save in the background.
 
 import { useEffect, useState } from 'preact/hooks';
 import type { Grade } from '../shared/psn-types.ts';
-import { deleteRecord, getAllRecords, putRecord, replaceAllRecords, type StoredRecord } from './db.ts';
+import {
+  deleteFile,
+  deleteRecord,
+  getAllFiles,
+  getAllRecords,
+  putFile,
+  putRecord,
+  replaceEverything,
+  type StoredFile,
+  type StoredRecord,
+} from './db.ts';
 
 const records = new Map<string, unknown>();
+const files = new Map<string, Blob>();
+const objectUrls = new Map<string, string>();
 const listeners = new Set<() => void>();
 
 /** False if the browser refused storage (for example a private window). */
@@ -20,20 +32,22 @@ function notify(): void {
 export async function initStore(): Promise<void> {
   try {
     for (const r of await getAllRecords()) records.set(r.key, r.value);
+    for (const f of await getAllFiles()) files.set(f.key, f.blob);
   } catch {
     storageWorks = false;
   }
+}
+
+function failed(err: Error): void {
+  lastSaveError = err?.message ?? 'Saving failed';
+  notify();
 }
 
 function save(key: string, value: unknown | undefined): void {
   if (value === undefined) records.delete(key);
   else records.set(key, value);
   notify();
-  const op = value === undefined ? deleteRecord(key) : putRecord(key, value);
-  op.catch((err: Error) => {
-    lastSaveError = err?.message ?? 'Saving failed';
-    notify();
-  });
+  (value === undefined ? deleteRecord(key) : putRecord(key, value)).catch(failed);
 }
 
 /** Re-renders the component whenever saved data changes. */
@@ -75,6 +89,72 @@ export function manualTicksFor(gameId: string): Map<number, ManualTick> {
   return out;
 }
 
+// ---- Guide ticks (by stable id, so they survive guide updates) -------------
+
+export function isItemTicked(slug: string, itemId: string): boolean {
+  return records.has(`item:${slug}:${itemId}`);
+}
+
+export function setItemTicked(slug: string, itemId: string, on: boolean): void {
+  save(`item:${slug}:${itemId}`, on ? { tickedAt: new Date().toISOString() } : undefined);
+}
+
+export function isStepTicked(slug: string, stepId: string): boolean {
+  return records.has(`step:${slug}:${stepId}`);
+}
+
+export function setStepTicked(slug: string, stepId: string, on: boolean): void {
+  save(`step:${slug}:${stepId}`, on ? { tickedAt: new Date().toISOString() } : undefined);
+}
+
+/** The chapter Ivan says he is on ("I'm on chapter 5"), if set. */
+export function getCurrentSection(slug: string): string | undefined {
+  return records.get(`chapter:${slug}`) as string | undefined;
+}
+
+export function setCurrentSection(slug: string, sectionId: string | undefined): void {
+  save(`chapter:${slug}`, sectionId);
+}
+
+// ---- Ivan's own screenshots ------------------------------------------------
+
+export interface Screenshot {
+  key: string;
+  url: string;
+  addedAt: number;
+}
+
+export function screenshotsFor(slug: string, itemId: string): Screenshot[] {
+  const prefix = `shot:${slug}:${itemId}:`;
+  const out: Screenshot[] = [];
+  for (const [key, blob] of files) {
+    if (!key.startsWith(prefix)) continue;
+    let url = objectUrls.get(key);
+    if (!url) {
+      url = URL.createObjectURL(blob);
+      objectUrls.set(key, url);
+    }
+    out.push({ key, url, addedAt: Number(key.slice(prefix.length)) || 0 });
+  }
+  return out.sort((a, b) => a.addedAt - b.addedAt);
+}
+
+export async function addScreenshot(slug: string, itemId: string, blob: Blob): Promise<void> {
+  const key = `shot:${slug}:${itemId}:${Date.now()}`;
+  await putFile(key, blob);
+  files.set(key, blob);
+  notify();
+}
+
+export function removeScreenshot(key: string): void {
+  files.delete(key);
+  const url = objectUrls.get(key);
+  if (url) URL.revokeObjectURL(url);
+  objectUrls.delete(key);
+  notify();
+  deleteFile(key).catch(failed);
+}
+
 // ---- Settings --------------------------------------------------------------
 
 export interface Settings {
@@ -101,9 +181,17 @@ export function allRecords(): StoredRecord[] {
   return [...records].map(([key, value]) => ({ key, value }));
 }
 
-export async function replaceAll(next: StoredRecord[]): Promise<void> {
-  await replaceAllRecords(next);
+export function allFiles(): StoredFile[] {
+  return [...files].map(([key, blob]) => ({ key, blob }));
+}
+
+export async function replaceAll(nextRecords: StoredRecord[], nextFiles: StoredFile[]): Promise<void> {
+  await replaceEverything(nextRecords, nextFiles);
   records.clear();
-  for (const r of next) records.set(r.key, r.value);
+  for (const r of nextRecords) records.set(r.key, r.value);
+  for (const url of objectUrls.values()) URL.revokeObjectURL(url);
+  objectUrls.clear();
+  files.clear();
+  for (const f of nextFiles) files.set(f.key, f.blob);
   notify();
 }

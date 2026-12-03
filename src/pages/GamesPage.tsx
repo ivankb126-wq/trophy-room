@@ -1,4 +1,4 @@
-import { useState } from 'preact/hooks';
+﻿import { useState } from 'preact/hooks';
 import type { Grade, TitlesFile, TrackedGame } from '../shared/psn-types.ts';
 import { Chip, Cover, Ring, SlidersIcon, SyncBanner } from '../components/ui.tsx';
 import { formatDay, formatSyncTime, hasData, hasPlatinum, sortGames, total, type GamesSort } from '../lib/games.ts';
@@ -60,9 +60,9 @@ function GameCard({ game, synced }: { game: TrackedGame; synced: boolean }) {
             ))}
           </p>
           <p class="tag">
-            {hasPlatinum(game) ? <span class="done">platinum earned · </span> : null}
+            {hasPlatinum(game) ? <span class="done">platinum earned Â· </span> : null}
             {guide ? <span class="done">guide ready</span> : <span>no guide yet</span>}
-            {played ? ` · ${played}` : null}
+            {played ? ` Â· ${played}` : null}
           </p>
         </div>
         <Ring game={game} />
@@ -79,7 +79,7 @@ export function GamesPage({ data }: { data: TitlesFile }) {
 
   let games = sortGames(data.games, sort);
   if (onlyGuides) games = games.filter((g) => guideFor(g.slug));
-  if (onlyMissables) games = games.filter((g) => (guideFor(g.slug)?.missableCount ?? 0) > 0);
+  if (onlyMissables) games = games.filter((g) => (guideFor(g.slug)?.missableItemCount ?? 0) > 0);
 
   const withData = data.games.filter(hasData);
   const over90 = withData.filter((g) => !hasPlatinum(g) && (g.progress ?? 0) >= 90).length;
@@ -91,8 +91,8 @@ export function GamesPage({ data }: { data: TitlesFile }) {
         <div>
           <h1 class="app-title">Trophy Room</h1>
           <p class="subtitle">
-            {data.profile.onlineId} · {data.syncedAt ? `synced ${formatSyncTime(data.syncedAt)}` : 'not synced yet'}
-            {data.fixture ? ' · test data' : ''}
+            {data.profile.onlineId} Â· {data.syncedAt ? `synced ${formatSyncTime(data.syncedAt)}` : 'not synced yet'}
+            {data.fixture ? ' Â· test data' : ''}
           </p>
         </div>
         <a class="icon-button" href="#/settings" aria-label="Settings">

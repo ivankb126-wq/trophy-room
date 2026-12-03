@@ -1,0 +1,127 @@
+// Checks every guide and writes them for the app:
+//   data/guides/index.json      one summary line per guide (loaded at start-up)
+//   data/guides/<slug>.json     the full guide (loaded when the game is opened)
+//
+//   node scripts/guides/build.ts [--dir guides] [--out public/data/guides]
+//        [--data public/data/psn] [--config config/games.json] [--strict] [--check-images]
+//
+// --strict: every guide's synced trophy list must be present (used after the real sync in CI).
+// --check-images: test every picture URL (report only, never fails).
+
+import { existsSync } from 'node:fs';
+import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import { parseArgs } from 'node:util';
+import type { Guide, GuideIndexFile } from '../../src/shared/guide-types.ts';
+import type { GameTrophiesFile } from '../../src/shared/psn-types.ts';
+import type { GamesConfig } from '../sync/match.ts';
+import { indexEntry, validateGuide } from './validate.ts';
+
+const { values: args } = parseArgs({
+  options: {
+    dir: { type: 'string', default: 'guides' },
+    out: { type: 'string', default: 'public/data/guides' },
+    data: { type: 'string', default: 'public/data/psn' },
+    config: { type: 'string', default: 'config/games.json' },
+    strict: { type: 'boolean', default: false },
+    'check-images': { type: 'boolean', default: false },
+  },
+});
+
+async function checkImage(url: string): Promise<string | null> {
+  try {
+    const res = await fetch(url, {
+      method: 'HEAD',
+      redirect: 'follow',
+      referrerPolicy: 'no-referrer',
+      signal: AbortSignal.timeout(15_000),
+    });
+    if (!res.ok) return `HTTP ${res.status}`;
+    const type = res.headers.get('content-type') ?? '';
+    if (type && !type.startsWith('image/')) return `not an image (${type})`;
+    return null;
+  } catch (err) {
+    return (err as Error).message;
+  }
+}
+
+async function main(): Promise<void> {
+  const config = JSON.parse(await readFile(args.config!, 'utf8')) as GamesConfig;
+  const pinned = new Map(config.games.map((g) => [g.slug, g.npCommunicationId ?? '']));
+
+  const folders = existsSync(args.dir!)
+    ? (await readdir(args.dir!, { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name)
+    : [];
+
+  const index: GuideIndexFile = { schemaVersion: 1, guides: [] };
+  const guides: { slug: string; guide: Guide }[] = [];
+  let failed = false;
+
+  for (const slug of folders.sort()) {
+    const path = join(args.dir!, slug, 'guide.json');
+    if (!existsSync(path)) continue;
+    let data: unknown;
+    try {
+      data = JSON.parse(await readFile(path, 'utf8'));
+    } catch (err) {
+      console.error(`::error file=${path}::Not valid JSON: ${(err as Error).message}`);
+      failed = true;
+      continue;
+    }
+
+    const npId = (data as Partial<Guide>).npCommunicationId ?? '';
+    const dataFile = join(args.data!, `${npId}.json`);
+    let trophyIds: Set<number> | undefined;
+    if (existsSync(dataFile)) {
+      const trophies = JSON.parse(await readFile(dataFile, 'utf8')) as GameTrophiesFile;
+      trophyIds = new Set(trophies.trophies.map((t) => t.id));
+    } else if (args.strict) {
+      console.error(`::error file=${path}::No synced trophy list for ${npId}, so trophy ids cannot be checked.`);
+      failed = true;
+    } else {
+      console.log(`  ${slug}: no synced trophy list here, trophy ids not checked.`);
+    }
+
+    const report = validateGuide(data, { slug, pinnedId: pinned.has(slug) ? pinned.get(slug) : undefined, trophyIds });
+    for (const w of report.warnings) console.log(`::warning file=${path}::${w}`);
+    for (const e of report.errors) console.error(`::error file=${path}::${e}`);
+    if (report.errors.length) {
+      failed = true;
+      continue;
+    }
+    const guide = data as Guide;
+    guides.push({ slug, guide });
+    index.guides.push(indexEntry(slug, guide));
+  }
+
+  if (failed) {
+    console.error('Guide check failed. Fix the errors above.');
+    process.exit(1);
+  }
+
+  await rm(args.out!, { recursive: true, force: true });
+  await mkdir(args.out!, { recursive: true });
+  await writeFile(join(args.out!, 'index.json'), JSON.stringify(index));
+  for (const g of guides) await writeFile(join(args.out!, `${g.slug}.json`), JSON.stringify(g.guide));
+  console.log(`Guides: ${guides.length} checked and written to ${args.out}.`);
+
+  if (args['check-images']) {
+    const urls = guides.flatMap((g) =>
+      g.guide.sections.flatMap((s) => s.items.flatMap((i) => (i.images ?? []).map((img) => ({ slug: g.slug, item: i.id, url: img.url })))),
+    );
+    let broken = 0;
+    for (const u of urls) {
+      const problem = await checkImage(u.url);
+      if (problem) {
+        broken++;
+        console.log(`::warning::Picture does not load (${problem}): ${u.slug} / ${u.item} / ${u.url}. The app shows "Open on site" instead.`);
+      }
+    }
+    console.log(`Pictures: ${urls.length - broken} of ${urls.length} load without a referrer.`);
+  }
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

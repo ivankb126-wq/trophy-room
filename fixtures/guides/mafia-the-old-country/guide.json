@@ -1,0 +1,129 @@
+{
+  "$schema": "../../../guides/guide.schema.json",
+  "schemaVersion": 1,
+  "title": "DEMO guide (made-up content for tests)",
+  "npCommunicationId": "NPWR90008_00",
+  "platform": "PS5",
+  "sectionLabel": "Chapters",
+  "overview": {
+    "difficulty": "3 of 10 (demo)",
+    "time": "20 to 25 hours (demo)",
+    "playthroughs": "1, plus chapter select",
+    "onlineTrophies": "None",
+    "missableTrophies": "2, both can be cleaned up with chapter select",
+    "glitchyTrophies": "None known",
+    "difficultyTrophies": "None",
+    "notes": "This is a made-up guide used by the tests and the local preview. It is never deployed."
+  },
+  "playlist": { "url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ", "credit": "Demo channel" },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Stage 1: story, pick up missables",
+      "steps": [
+        { "id": "s1-play-story", "text": "Play the story on any difficulty." },
+        { "id": "s1-missables", "text": "Follow the Chapters tab and grab the missables as you go." }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Stage 2: cleanup",
+      "steps": [
+        { "id": "s2-chapter-select", "text": "Use chapter select for anything you missed." },
+        { "id": "s2-free-roam", "text": "Finish the leftover collectibles in free roam." }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "prologue",
+      "title": "Prologue: Demo dock",
+      "short": "P",
+      "items": [
+        { "id": "p-story", "kind": "trophy", "name": "Demo story trophy", "where": "Unlocks when the prologue ends.", "trophyIds": [17] },
+        {
+          "id": "p-card-1",
+          "kind": "collectible",
+          "category": "Demo card",
+          "name": "Demo card: Harbour",
+          "where": "On the crate stack to the left of the gate, before you talk to anyone.",
+          "images": [
+            { "url": "https://picsum.photos/seed/tr-crate/640/400", "caption": "crates", "credit": "Picsum demo", "sourcePage": "https://picsum.photos/" },
+            { "url": "https://picsum.photos/seed/tr-gate/640/400", "caption": "the gate", "credit": "Picsum demo", "sourcePage": "https://picsum.photos/" }
+          ],
+          "video": { "url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ", "startSeconds": 252, "credit": "Demo channel" },
+          "trophyIds": [30]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "Chapter 1: Demo market",
+      "short": "1",
+      "missableNote": "Pick up the demo letter before you leave the market. The area locks after the cutscene.",
+      "items": [
+        {
+          "id": "c1-letter",
+          "kind": "collectible",
+          "category": "Demo letter",
+          "name": "Demo letter: Fishmonger",
+          "where": "Behind the fish stall, on the barrel under the awning.",
+          "missable": true,
+          "missableNote": "Gone after the market cutscene.",
+          "images": [
+            { "url": "https://picsum.photos/seed/tr-stall/640/400", "caption": "stall", "credit": "Picsum demo", "sourcePage": "https://picsum.photos/" },
+            { "url": "https://picsum.photos/seed/tr-barrel/640/400", "caption": "barrel", "credit": "Picsum demo", "sourcePage": "https://picsum.photos/" },
+            { "url": "https://example.invalid/broken.jpg", "caption": "close up", "credit": "Broken demo site", "sourcePage": "https://example.invalid/page" }
+          ],
+          "trophyIds": [31]
+        },
+        {
+          "id": "c1-card-2",
+          "kind": "collectible",
+          "category": "Demo card",
+          "name": "Demo card: Fountain",
+          "where": "On the rim of the fountain, facing the church.",
+          "images": [
+            { "url": "https://picsum.photos/seed/tr-fountain/640/400", "caption": "fountain", "credit": "Picsum demo", "sourcePage": "https://picsum.photos/" }
+          ],
+          "trophyIds": [30]
+        },
+        { "id": "c1-optional", "kind": "optional", "name": "Demo side chat", "where": "Talk to the baker after the chase. Not needed for any trophy." }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "Chapter 2: Demo hills",
+      "short": "2",
+      "items": [
+        {
+          "id": "c2-card-3",
+          "kind": "collectible",
+          "category": "Demo card",
+          "name": "Demo card: Chapel",
+          "where": "Location not confirmed yet.",
+          "locationConfirmed": false,
+          "trophyIds": [30]
+        },
+        {
+          "id": "c2-poem",
+          "kind": "trophy",
+          "name": "Demo safe trophy",
+          "where": "Open the safe before you read the poem next to the door.",
+          "missable": true,
+          "missableNote": "Reading the poem first locks the safe.",
+          "trophyIds": [32]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    { "trophyId": 30, "tip": "Collect all three demo cards. They are spread over the prologue and chapters 1 and 2.", "itemIds": ["p-card-1", "c1-card-2", "c2-card-3"] },
+    { "trophyId": 31, "tip": "Pick up the demo letter in chapter 1.", "missable": true, "itemIds": ["c1-letter"] },
+    { "trophyId": 32, "tip": "Open the safe in chapter 2 before reading the poem.", "missable": true, "itemIds": ["c2-poem"] }
+  ],
+  "sources": [
+    { "title": "Made-up demo source", "url": "https://example.invalid/demo-guide", "kind": "guide" },
+    { "title": "Demo video", "url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ", "kind": "video" }
+  ]
+}

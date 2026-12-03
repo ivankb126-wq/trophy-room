@@ -1,27 +1,54 @@
-import type { StoredRecord } from './db.ts';
+import type { StoredFile, StoredRecord } from './db.ts';
 
 export const BACKUP_APP = 'trophy-room';
-export const BACKUP_VERSION = 1;
+/** 1: records only. 2: records plus Ivan's screenshots. */
+export const BACKUP_VERSION = 2;
+
+export interface BackupFileEntry {
+  key: string;
+  type: string;
+  /** File content, base64 encoded. */
+  data: string;
+}
 
 export interface BackupFile {
   app: typeof BACKUP_APP;
   version: number;
   exportedAt: string;
   records: StoredRecord[];
+  files: BackupFileEntry[];
 }
 
-export function makeBackup(records: StoredRecord[], now: Date = new Date()): BackupFile {
+function toBase64(bytes: Uint8Array): string {
+  let binary = '';
+  const chunk = 0x8000;
+  for (let i = 0; i < bytes.length; i += chunk) binary += String.fromCharCode(...bytes.subarray(i, i + chunk));
+  return btoa(binary);
+}
+
+function fromBase64(data: string): Uint8Array<ArrayBuffer> {
+  const binary = atob(data);
+  const bytes = new Uint8Array(binary.length);
+  for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+  return bytes;
+}
+
+export async function makeBackup(records: StoredRecord[], files: StoredFile[] = [], now: Date = new Date()): Promise<BackupFile> {
+  const entries: BackupFileEntry[] = [];
+  for (const f of files) {
+    entries.push({ key: f.key, type: f.blob.type || 'application/octet-stream', data: toBase64(new Uint8Array(await f.blob.arrayBuffer())) });
+  }
   return {
     app: BACKUP_APP,
     version: BACKUP_VERSION,
     exportedAt: now.toISOString(),
     records: [...records].sort((a, b) => a.key.localeCompare(b.key)),
+    files: entries.sort((a, b) => a.key.localeCompare(b.key)),
   };
 }
 
 export function backupFileName(now: Date = new Date()): string {
-  const d = now.toISOString().slice(0, 10);
-  return `trophy-room-backup-${d}.json`;
+  return `trophy-room-backup-${now.toISOString().slice(0, 10)}.json`;
 }
 
 /** Reads a backup file. Throws an Error with a plain-language message if it is not one. */
@@ -39,23 +66,32 @@ export function parseBackup(text: string): BackupFile {
   if (typeof b.version !== 'number' || b.version > BACKUP_VERSION) {
     throw new Error('This backup was made by a newer version of Trophy Room. Update the app first.');
   }
-  for (const r of b.records) {
-    if (!r || typeof r.key !== 'string') throw new Error('This backup file is damaged.');
+  const files = Array.isArray(b.files) ? b.files : [];
+  for (const r of b.records) if (!r || typeof r.key !== 'string') throw new Error('This backup file is damaged.');
+  for (const f of files) {
+    if (!f || typeof f.key !== 'string' || typeof f.data !== 'string') throw new Error('This backup file is damaged.');
   }
   return {
     app: BACKUP_APP,
     version: b.version,
     exportedAt: typeof b.exportedAt === 'string' ? b.exportedAt : '',
     records: b.records,
+    files,
   };
 }
 
-/** A short summary for the import confirmation ("12 trophy ticks, 2 settings"). */
-export function describeRecords(records: StoredRecord[]): string {
-  const ticks = records.filter((r) => r.key.startsWith('trophy:')).length;
-  const settings = records.filter((r) => r.key.startsWith('setting:')).length;
-  const other = records.length - ticks - settings;
-  const parts = [`${ticks} trophy ${ticks === 1 ? 'tick' : 'ticks'}`, `${settings} ${settings === 1 ? 'setting' : 'settings'}`];
-  if (other) parts.push(`${other} other saved ${other === 1 ? 'item' : 'items'}`);
+export function backupFilesToBlobs(files: BackupFileEntry[]): StoredFile[] {
+  return files.map((f) => ({ key: f.key, blob: new Blob([fromBase64(f.data)], { type: f.type }) }));
+}
+
+const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+
+/** A short summary for the import confirmation ("12 trophy ticks, 30 guide ticks, 2 screenshots"). */
+export function describeBackup(records: StoredRecord[], fileCount: number): string {
+  const count = (prefix: string) => records.filter((r) => r.key.startsWith(prefix)).length;
+  const trophies = count('trophy:');
+  const guide = count('item:') + count('step:');
+  const parts = [plural(trophies, 'trophy tick', 'trophy ticks'), plural(guide, 'guide tick', 'guide ticks')];
+  if (fileCount) parts.push(plural(fileCount, 'screenshot', 'screenshots'));
   return parts.join(', ');
 }

@@ -1,9 +1,12 @@
 ﻿import { useEffect, useState } from 'preact/hooks';
+import type { Guide } from '../shared/guide-types.ts';
 import type { GameTrophiesFile, TrackedGame, TrophyInfo } from '../shared/psn-types.ts';
 import { Chip, Sheet, TickBox } from '../components/ui.tsx';
 import { loadGameTrophies } from '../lib/data.ts';
 import { formatDay } from '../lib/games.ts';
-import { guideFor } from '../lib/guides.ts';
+import { itemsForTrophy, itemStatus, isDone } from '../lib/guide-progress.ts';
+import { makeLookup } from '../lib/game-context.ts';
+import { guideFor, loadGuide, useLoaded } from '../lib/guides.ts';
 import { getManualTick, getSetting, manualTicksFor, setManualTick, useStore } from '../lib/store.ts';
 import { filterTrophies, formatRarity, trophyState, type TrophyFilter } from '../lib/trophies.ts';
 
@@ -40,12 +43,17 @@ function TrophyMeta({ t, manual }: { t: TrophyInfo; manual: boolean }) {
   );
 }
 
-export function TrophiesTab({ game }: { game: TrackedGame }) {
+export function TrophiesTab({ game, openTrophyId }: { game: TrackedGame; openTrophyId?: number }) {
   useStore();
   const gameId = game.npCommunicationId;
   const [load, setLoad] = useState<Load>({ state: 'loading' });
   const [filter, setFilterState] = useState<TrophyFilter>(filterMemory.get(game.slug) ?? 'missing');
-  const [openId, setOpenId] = useState<number | null>(null);
+  const [openId, setOpenId] = useState<number | null>(openTrophyId ?? null);
+  const guideLoad = useLoaded(guideFor(game.slug) ? game.slug : undefined, loadGuide);
+  const guide = guideLoad.state === 'ready' ? guideLoad.value : null;
+  useEffect(() => {
+    if (openTrophyId !== undefined) setOpenId(openTrophyId);
+  }, [openTrophyId]);
   const [, setRevealTick] = useState(0);
 
   useEffect(() => {
@@ -176,13 +184,23 @@ export function TrophiesTab({ game }: { game: TrackedGame }) {
       )}
 
       <Sheet open={Boolean(open)} onClose={() => setOpenId(null)} label="Trophy details">
-        {open ? <TrophyDetail t={open} gameId={gameId} slug={game.slug} hidden={isHidden(open)} onReveal={() => reveal(open)} /> : null}
+        {open ? (
+          <TrophyDetail t={open} gameId={gameId} slug={game.slug} guide={guide} trophies={file.trophies} hidden={isHidden(open)} onReveal={() => reveal(open)} />
+        ) : null}
       </Sheet>
     </section>
   );
 }
 
-function TrophyDetail(props: { t: TrophyInfo; gameId: string; slug: string; hidden: boolean; onReveal: () => void }) {
+function TrophyDetail(props: {
+  t: TrophyInfo;
+  gameId: string;
+  slug: string;
+  guide: Guide | null;
+  trophies: TrophyInfo[];
+  hidden: boolean;
+  onReveal: () => void;
+}) {
   const { t, gameId } = props;
   const tick = getManualTick(gameId, t.id);
   const state = trophyState(t, Boolean(tick));
@@ -234,10 +252,50 @@ function TrophyDetail(props: { t: TrophyInfo; gameId: string; slug: string; hidd
         </>
       )}
 
+      <TipBox {...props} />
+    </div>
+  );
+}
+
+function TipBox(props: { t: TrophyInfo; gameId: string; slug: string; guide: Guide | null; trophies: TrophyInfo[]; hidden: boolean }) {
+  const { guide, t } = props;
+  if (!guide) {
+    return (
       <div class="tip-box">
         <p class="tip-title">How to get it</p>
-        <p>{guideFor(props.slug) ? 'The guide has no tip for this trophy yet.' : 'No tip yet. Tips come with the guide for this game.'}</p>
+        <p>{guideFor(props.slug) ? 'Loading the guide...' : 'No tip yet. Tips come with the guide for this game.'}</p>
       </div>
+    );
+  }
+  const tip = guide.trophyTips?.find((x) => x.trophyId === t.id);
+  const linked = itemsForTrophy(guide, t.id);
+  const lookup = makeLookup(props.slug, props.gameId, new Map(props.trophies.map((x) => [x.id, x])));
+  const doneCount = linked.filter((l) => isDone(itemStatus(l.item, lookup))).length;
+  return (
+    <div class="tip-box">
+      <p class="tip-title">How to get it{tip?.missable ? <span class="warn-text"> · missable</span> : null}</p>
+      {props.hidden ? <p>Reveal the trophy to see the tip.</p> : <p>{tip?.tip ?? 'The guide has no tip for this trophy yet.'}</p>}
+      {linked.length && !props.hidden ? (
+        <>
+          <p class="tip-linked hand">
+            In the guide: {doneCount} of {linked.length} done
+          </p>
+          <ul class="tip-items">
+            {linked.map(({ item, section }) => {
+              const done = isDone(itemStatus(item, lookup));
+              return (
+                <li key={item.id} class={done ? 'ticked' : ''}>
+                  <a href={`#/game/${props.slug}/chapters/${section.id}/${item.id}`}>
+                    {done ? '✓ ' : ''}
+                    {item.name}
+                  </a>
+                  <span class="small"> · {section.title}</span>
+                </li>
+              );
+            })}
+          </ul>
+        </>
+      ) : null}
     </div>
   );
 }

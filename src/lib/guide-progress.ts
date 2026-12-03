@@ -1,0 +1,145 @@
+// Pure guide logic: which items count as done, chapter progress, collectible sets.
+// Ticks are looked up by id, so they survive guide updates (reordering, new items).
+
+import type { Guide, GuideItem, GuideSection } from '../shared/guide-types.ts';
+import type { TrophyState } from './trophies.ts';
+
+export interface Lookup {
+  /** Ivan ticked this item by hand. */
+  itemTicked(id: string): boolean;
+  /** State of a PSN trophy (synced, manual or missing). */
+  trophy(trophyId: number): TrophyState;
+}
+
+export type ItemStatus =
+  /** A trophy step whose trophies Sony has confirmed. */
+  | 'synced'
+  /** Ticked by hand. */
+  | 'ticked'
+  /** A trophy step whose trophies are ticked by hand but not synced yet. */
+  | 'manual-trophy'
+  | 'open';
+
+export function itemStatus(item: GuideItem, lookup: Lookup): ItemStatus {
+  const trophies = item.kind === 'trophy' ? (item.trophyIds ?? []) : [];
+  if (trophies.length && trophies.every((t) => lookup.trophy(t) === 'synced')) return 'synced';
+  if (lookup.itemTicked(item.id)) return 'ticked';
+  if (trophies.length && trophies.every((t) => lookup.trophy(t) !== 'missing')) return 'manual-trophy';
+  return 'open';
+}
+
+export const isDone = (s: ItemStatus) => s !== 'open';
+
+export interface Progress {
+  done: number;
+  total: number;
+}
+
+export function sectionProgress(section: GuideSection, lookup: Lookup): Progress {
+  const done = section.items.filter((i) => isDone(itemStatus(i, lookup))).length;
+  return { done, total: section.items.length };
+}
+
+export function guideProgress(guide: Guide, lookup: Lookup): Progress {
+  return guide.sections.reduce(
+    (acc, s) => {
+      const p = sectionProgress(s, lookup);
+      return { done: acc.done + p.done, total: acc.total + p.total };
+    },
+    { done: 0, total: 0 },
+  );
+}
+
+export const isFinished = (p: Progress) => p.total > 0 && p.done === p.total;
+
+/** The first chapter with something left to do (or the last one when all are done). */
+export function firstUnfinishedSection(guide: Guide, lookup: Lookup): GuideSection {
+  return guide.sections.find((s) => !isFinished(sectionProgress(s, lookup))) ?? guide.sections[guide.sections.length - 1]!;
+}
+
+export interface Located {
+  item: GuideItem;
+  section: GuideSection;
+}
+
+export function allItems(guide: Guide): Located[] {
+  return guide.sections.flatMap((section) => section.items.map((item) => ({ item, section })));
+}
+
+export function findItem(guide: Guide, id: string): Located | undefined {
+  return allItems(guide).find((l) => l.item.id === id);
+}
+
+export interface CollectibleGroup {
+  category: string;
+  entries: Located[];
+}
+
+/** Collectibles grouped by type ("Newspapers"), types in the order you first meet them. */
+export function collectibleGroups(guide: Guide): CollectibleGroup[] {
+  const groups = new Map<string, Located[]>();
+  for (const l of allItems(guide)) {
+    if (l.item.kind !== 'collectible') continue;
+    const cat = l.item.category ?? 'Other';
+    groups.set(cat, [...(groups.get(cat) ?? []), l]);
+  }
+  return [...groups].map(([category, entries]) => ({ category, entries }));
+}
+
+/** Items in a chapter that are missable and still open. */
+export function openMissables(section: GuideSection, lookup: Lookup): GuideItem[] {
+  return section.items.filter((i) => i.missable && !isDone(itemStatus(i, lookup)));
+}
+
+/** Items linked to a trophy: from the trophy tip, or items listing the trophy id. */
+export function itemsForTrophy(guide: Guide, trophyId: number): Located[] {
+  const tip = guide.trophyTips?.find((t) => t.trophyId === trophyId);
+  const ids = new Set(tip?.itemIds ?? []);
+  return allItems(guide).filter((l) => ids.has(l.item.id) || (l.item.trophyIds ?? []).includes(trophyId));
+}
+
+/**
+ * After ticking `itemId`, the trophies whose every linked collectible is now done
+ * but which are not earned yet ("That was the last one. Tick the trophy?").
+ */
+export function trophiesCompletedBy(guide: Guide, itemId: string, lookup: Lookup): number[] {
+  const located = findItem(guide, itemId);
+  if (!located) return [];
+  return (located.item.trophyIds ?? []).filter((t) => {
+    if (lookup.trophy(t) !== 'missing') return false;
+    const linked = itemsForTrophy(guide, t).filter((l) => l.item.kind === 'collectible');
+    return linked.length > 1 && linked.every((l) => isDone(itemStatus(l.item, lookup)));
+  });
+}
+
+/** "4:12" or "1:02:03". */
+export function formatTimestamp(seconds: number): string {
+  const h = Math.floor(seconds / 3600);
+  const m = Math.floor((seconds % 3600) / 60);
+  const s = Math.floor(seconds % 60);
+  const ss = String(s).padStart(2, '0');
+  return h ? `${h}:${String(m).padStart(2, '0')}:${ss}` : `${m}:${ss}`;
+}
+
+/** YouTube link that starts at the given second (opens the YouTube app on the iPhone). */
+export function videoLink(url: string, startSeconds?: number): string {
+  let id: string | null = null;
+  try {
+    const u = new URL(url);
+    if (u.hostname === 'youtu.be') id = u.pathname.slice(1);
+    else if (u.hostname.endsWith('youtube.com')) id = u.searchParams.get('v') ?? u.pathname.match(/\/(?:embed|shorts|live)\/([^/?]+)/)?.[1] ?? null;
+  } catch {
+    return url;
+  }
+  if (!id) return url;
+  return `https://youtu.be/${id}${startSeconds ? `?t=${startSeconds}` : ''}`;
+}
+
+/** "PowerPyx" from https://www.powerpyx.com/..., for "Open on powerpyx.com". */
+export function siteName(url: string): string {
+  try {
+    return new URL(url).hostname.replace(/^www\./, '');
+  } catch {
+    return 'the site';
+  }
+}

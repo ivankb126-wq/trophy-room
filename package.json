@@ -9,6 +9,7 @@
   },
   "scripts": {
     "dev": "vite",
+    "dev:demo": "npm run sync:fixture && npm run guides:fixture && vite",
     "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint .",
@@ -16,7 +17,9 @@
     "test": "vitest run",
     "sync": "node scripts/sync/index.ts --out public/data/psn",
     "sync:fixture": "node scripts/sync/index.ts --fixture fixtures/psn --config fixtures/psn/games.json --out public/data/psn",
-    "check": "npm run lint && npm run typecheck && npm run test && npm run sync:fixture"
+    "guides": "node scripts/guides/build.ts",
+    "guides:fixture": "node scripts/guides/build.ts --dir fixtures/guides --config fixtures/psn/games.json",
+    "check": "npm run lint && npm run typecheck && npm run test && npm run sync:fixture && npm run guides:fixture && npm run guides"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.0",
@@ -27,6 +30,7 @@
     "@eslint/js": "^10.0.1",
     "@preact/preset-vite": "^2.10.6",
     "@types/node": "^26.6.11",
+    "ajv": "^8.20.0",
     "eslint": "^10.16.0",
     "fake-indexeddb": "^6.2.8",
     "globals": "^17.15.0",

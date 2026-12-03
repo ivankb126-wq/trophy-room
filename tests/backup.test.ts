@@ -1,33 +1,48 @@
 import 'fake-indexeddb/auto';
 import { describe, expect, it } from 'vitest';
-import { describeRecords, makeBackup, parseBackup } from '../src/lib/backup.ts';
-import { getAllRecords, putRecord, replaceAllRecords } from '../src/lib/db.ts';
+import { backupFilesToBlobs, describeBackup, makeBackup, parseBackup } from '../src/lib/backup.ts';
+import { getAllFiles, getAllRecords, putFile, putRecord, replaceEverything } from '../src/lib/db.ts';
+
+const sortByKey = <T extends { key: string }>(r: T[]) => [...r].sort((a, b) => a.key.localeCompare(b.key));
 
 describe('backup round trip', () => {
-  it('export then import restores exactly the same records', async () => {
+  it('export then import restores exactly the same ticks, settings and screenshots', async () => {
     await putRecord('trophy:NPWR38792_00:12', { tickedAt: '2026-12-03T20:00:00.000Z', grade: 'gold' });
-    await putRecord('trophy:NPWR38792_00:40', { tickedAt: '2026-12-03T21:00:00.000Z', grade: 'bronze' });
+    await putRecord('item:mafia-the-old-country:c1-letter', { tickedAt: '2026-12-03T20:05:00.000Z' });
+    await putRecord('step:mafia-the-old-country:s1-play-story', { tickedAt: '2026-12-03T20:06:00.000Z' });
+    await putRecord('chapter:mafia-the-old-country', 'chapter-1');
     await putRecord('setting:showSpoilers', true);
-    const before = await getAllRecords();
+    const photoBytes = new Uint8Array([0xff, 0xd8, 0xff, 0xe0, 1, 2, 3, 250, 251, 252]);
+    await putFile('shot:mafia-the-old-country:c1-letter:1764792000000', new Blob([photoBytes], { type: 'image/jpeg' }));
 
-    const text = JSON.stringify(makeBackup(before, new Date('2026-12-03T22:00:00Z')));
+    const records = await getAllRecords();
+    const files = await getAllFiles();
+    const text = JSON.stringify(await makeBackup(records, files, new Date('2026-12-03T22:00:00Z')));
 
     // The phone loses its data, then the backup is imported.
-    await replaceAllRecords([]);
+    await replaceEverything([], []);
     expect(await getAllRecords()).toEqual([]);
     const parsed = parseBackup(text);
-    await replaceAllRecords(parsed.records);
+    await replaceEverything(parsed.records, backupFilesToBlobs(parsed.files));
 
-    const sortByKey = (r: { key: string }[]) => [...r].sort((a, b) => a.key.localeCompare(b.key));
-    expect(sortByKey(await getAllRecords())).toEqual(sortByKey(before));
-    expect(parsed.exportedAt).toBe('2026-12-03T22:00:00.000Z');
-    expect(describeRecords(parsed.records)).toBe('2 trophy ticks, 1 setting');
+    expect(sortByKey(await getAllRecords())).toEqual(sortByKey(records));
+    const restored = await getAllFiles();
+    expect(restored.map((f) => f.key)).toEqual(['shot:mafia-the-old-country:c1-letter:1764792000000']);
+    expect(new Uint8Array(await restored[0]!.blob.arrayBuffer())).toEqual(photoBytes);
+    expect(restored[0]!.blob.type).toBe('image/jpeg');
+    expect(describeBackup(parsed.records, parsed.files.length)).toBe('1 trophy tick, 2 guide ticks, 1 screenshot');
+  });
+
+  it('still reads version 1 backups (no screenshots)', () => {
+    const v1 = parseBackup('{"app":"trophy-room","version":1,"exportedAt":"2026-12-01T00:00:00Z","records":[{"key":"setting:showSpoilers","value":true}]}');
+    expect(v1.files).toEqual([]);
+    expect(v1.records).toHaveLength(1);
   });
 
   it('rejects files that are not backups, in plain language', () => {
     expect(() => parseBackup('hello')).toThrow('not a Trophy Room backup');
     expect(() => parseBackup('{"app":"pantry-planner","records":[]}')).toThrow('not a Trophy Room backup');
     expect(() => parseBackup('{"app":"trophy-room","version":99,"records":[]}')).toThrow('newer version');
-    expect(() => parseBackup('{"app":"trophy-room","version":1,"records":[{"value":1}]}')).toThrow('damaged');
+    expect(() => parseBackup('{"app":"trophy-room","version":2,"records":[{"value":1}]}')).toThrow('damaged');
   });
 });

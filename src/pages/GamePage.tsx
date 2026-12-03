@@ -1,19 +1,15 @@
-import type { TitlesFile } from '../shared/psn-types.ts';
+import type { TitlesFile, TrackedGame } from '../shared/psn-types.ts';
 import { BackIcon, Cover } from '../components/ui.tsx';
+import { useGameContext } from '../lib/game-context.ts';
 import { hasData, total } from '../lib/games.ts';
 import { guideFor } from '../lib/guides.ts';
 import { manualTicksFor, useStore } from '../lib/store.ts';
 import { pendingManualIds } from '../lib/trophies.ts';
+import { ChaptersTab, CollectiblesTab, RoadmapTab } from './GuideTabs.tsx';
 import { TrophiesTab } from './TrophiesTab.tsx';
 
 export type GameTab = 'roadmap' | 'chapters' | 'trophies' | 'collectibles';
-
-const TABS: { id: GameTab; label: string }[] = [
-  { id: 'roadmap', label: 'Roadmap' },
-  { id: 'chapters', label: 'Chapters' },
-  { id: 'trophies', label: 'Trophies' },
-  { id: 'collectibles', label: 'Collect.' },
-];
+const TAB_IDS: GameTab[] = ['roadmap', 'chapters', 'trophies', 'collectibles'];
 
 function NoGuideYet({ name, slug }: { name: string; slug: string }) {
   return (
@@ -30,7 +26,16 @@ function NoGuideYet({ name, slug }: { name: string; slug: string }) {
   );
 }
 
-export function GamePage({ data, slug, tab }: { data: TitlesFile; slug: string; tab?: string }) {
+function GuideTab({ game, tab, sub }: { game: TrackedGame; tab: GameTab; sub: string[] }) {
+  const ctx = useGameContext(game);
+  if (ctx.state === 'loading') return <p class="empty">Loading the guide...</p>;
+  if (ctx.state === 'error') return <p class="empty">Could not load the guide ({ctx.message}). Check your connection and try again.</p>;
+  if (tab === 'roadmap') return <RoadmapTab ctx={ctx.value} />;
+  if (tab === 'collectibles') return <CollectiblesTab ctx={ctx.value} />;
+  return <ChaptersTab ctx={ctx.value} sectionId={sub[0]} itemId={sub[1]} />;
+}
+
+export function GamePage({ data, slug, tab, sub = [] }: { data: TitlesFile; slug: string; tab?: string; sub?: string[] }) {
   useStore();
   const game = data.games.find((g) => g.slug === slug);
   if (!game) {
@@ -45,10 +50,16 @@ export function GamePage({ data, slug, tab }: { data: TitlesFile; slug: string; 
   }
 
   const guide = guideFor(slug);
-  const current: GameTab = TABS.some((t) => t.id === tab) ? (tab as GameTab) : guide ? 'roadmap' : 'trophies';
+  const current: GameTab = TAB_IDS.includes(tab as GameTab) ? (tab as GameTab) : guide ? 'roadmap' : 'trophies';
   const pending = game.npCommunicationId
     ? pendingManualIds(manualTicksFor(game.npCommunicationId).keys(), game.earnedIds).length
     : 0;
+  const labels: Record<GameTab, string> = {
+    roadmap: 'Roadmap',
+    chapters: guide?.sectionLabel ?? 'Chapters',
+    trophies: 'Trophies',
+    collectibles: 'Collect.',
+  };
 
   return (
     <main class="page has-tabbar">
@@ -67,21 +78,18 @@ export function GamePage({ data, slug, tab }: { data: TitlesFile; slug: string; 
       </header>
 
       <nav class="segmented" aria-label="Game sections">
-        {TABS.map((t) => (
-          <a
-            key={t.id}
-            href={`#/game/${slug}/${t.id}`}
-            class={`segment${current === t.id ? ' active' : ''}`}
-            aria-current={current === t.id ? 'page' : undefined}
-          >
-            {t.label}
+        {TAB_IDS.map((id) => (
+          <a key={id} href={`#/game/${slug}/${id}`} class={`segment${current === id ? ' active' : ''}`} aria-current={current === id ? 'page' : undefined}>
+            {labels[id]}
           </a>
         ))}
       </nav>
 
       {current === 'trophies' ? (
-        <TrophiesTab game={game} />
-      ) : guide ? null : (
+        <TrophiesTab game={game} openTrophyId={sub[0] ? Number(sub[0]) : undefined} />
+      ) : guide ? (
+        <GuideTab game={game} tab={current} sub={sub} />
+      ) : (
         <NoGuideYet name={game.name} slug={slug} />
       )}
     </main>

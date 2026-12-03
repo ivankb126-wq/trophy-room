@@ -2,9 +2,9 @@
 import type { TitlesFile } from '../shared/psn-types.ts';
 import { BackIcon, TickBox } from '../components/ui.tsx';
 import { REPO_URL, SYNC_WORKFLOW_URL } from '../config.ts';
-import { backupFileName, describeRecords, makeBackup, parseBackup } from '../lib/backup.ts';
+import { backupFileName, backupFilesToBlobs, describeBackup, makeBackup, parseBackup } from '../lib/backup.ts';
 import { formatDay, formatSyncTime } from '../lib/games.ts';
-import { allRecords, getSetting, lastSaveError, replaceAll, setSetting, storageWorks, useStore } from '../lib/store.ts';
+import { allFiles, allRecords, getSetting, lastSaveError, replaceAll, setSetting, storageWorks, useStore } from '../lib/store.ts';
 
 const ERROR_TEXT = {
   'missing-token': 'The PSN token is not set up yet.',
@@ -44,21 +44,24 @@ export function SettingsPage({ data }: { data: TitlesFile | null }) {
 
   const exportBackup = async () => {
     const now = new Date();
-    const backup = makeBackup(allRecords(), now);
-    const result = await shareOrDownload(backupFileName(now), JSON.stringify(backup, null, 1));
+    const backup = await makeBackup(allRecords(), allFiles(), now);
+    const result = await shareOrDownload(backupFileName(now), JSON.stringify(backup));
     if (result === 'cancelled') return;
     setSetting('lastBackupAt', now.toISOString());
-    setMessage({ kind: 'ok', text: `Backup made: ${describeRecords(backup.records)}. Keep the file somewhere safe, for example in iCloud Drive.` });
+    setMessage({
+      kind: 'ok',
+      text: `Backup made: ${describeBackup(backup.records, backup.files.length)}. Keep the file somewhere safe, for example in iCloud Drive.`,
+    });
   };
 
   const importBackup = async (file: File) => {
     try {
       const backup = parseBackup(await file.text());
-      const what = describeRecords(backup.records);
+      const what = describeBackup(backup.records, backup.files.length);
       const when = backup.exportedAt ? ` from ${formatDay(backup.exportedAt)}` : '';
       const ok = confirm(`Restore the backup${when}?\n\nIt has ${what}.\n\nThis replaces everything saved on this phone now.`);
       if (!ok) return;
-      await replaceAll(backup.records);
+      await replaceAll(backup.records, backupFilesToBlobs(backup.files));
       setMessage({ kind: 'ok', text: `Backup restored: ${what}.` });
     } catch (err) {
       setMessage({ kind: 'error', text: (err as Error).message });
@@ -113,7 +116,7 @@ export function SettingsPage({ data }: { data: TitlesFile | null }) {
       <section class="settings-card">
         <h2>Backup</h2>
         <p>
-          Your ticks are saved only on this phone. iPhone can sometimes clear saved website data, so make a backup now and then and keep
+          Your ticks and your own screenshots are saved only on this phone. iPhone can sometimes clear saved website data, so make a backup now and then and keep
           the file in iCloud Drive.
         </p>
         {!storageWorks ? <p class="warn-text">This browser does not allow saving. Ticks will be lost when you close the app.</p> : null}

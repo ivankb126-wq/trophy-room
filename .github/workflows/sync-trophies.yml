@@ -50,6 +50,10 @@ jobs:
           PSN_NPSSO: ${{ secrets.PSN_NPSSO }}
         run: node scripts/sync/index.ts --out public/data/psn --fallback-url "${{ steps.pages.outputs.base_url }}/"
 
+      # Guides must match the synced trophy lists. Broken picture links are only reported.
+      - name: Check guides and pictures
+        run: node scripts/guides/build.ts --strict --check-images
+
       - name: Build the app
         env:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}/

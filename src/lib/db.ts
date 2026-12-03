@@ -1,19 +1,27 @@
-// On-device storage (IndexedDB). Everything Ivan saves by hand lives here:
-// manual trophy ticks, settings, and later guide ticks, notes and screenshots.
+// On-device storage (IndexedDB). Everything Ivan saves by hand lives here.
 //
-// One "records" store holds plain JSON values under string keys:
-//   trophy:<npCommunicationId>:<trophyId>   a manual trophy tick
+// "records": plain JSON values under string keys:
+//   trophy:<npCommunicationId>:<trophyId>   manual trophy tick
+//   item:<slug>:<itemId>                    guide item tick (collectible, step, optional)
+//   step:<slug>:<stepId>                    roadmap step tick
+//   chapter:<slug>                          "I'm on this chapter"
 //   setting:<name>                          a setting
-// Keeping it to one generic store makes the backup a simple list of records.
+// "files": Ivan's own screenshots (Blobs) under shot:<slug>:<itemId>:<time>.
+// Both go into the backup file.
 
 const DB_NAME = 'trophy-room';
-const DB_VERSION = 1;
+const DB_VERSION = 2;
 const RECORDS = 'records';
+const FILES = 'files';
 
-export type RecordValue = unknown;
 export interface StoredRecord {
   key: string;
-  value: RecordValue;
+  value: unknown;
+}
+
+export interface StoredFile {
+  key: string;
+  blob: Blob;
 }
 
 let dbPromise: Promise<IDBDatabase> | null = null;
@@ -25,6 +33,7 @@ function openDb(): Promise<IDBDatabase> {
       req.onupgradeneeded = () => {
         const db = req.result;
         if (!db.objectStoreNames.contains(RECORDS)) db.createObjectStore(RECORDS);
+        if (!db.objectStoreNames.contains(FILES)) db.createObjectStore(FILES);
       };
       req.onsuccess = () => resolve(req.result);
       req.onerror = () => reject(req.error);
@@ -45,37 +54,50 @@ function done(tx: IDBTransaction): Promise<void> {
   });
 }
 
-export async function getAllRecords(): Promise<StoredRecord[]> {
+async function getAll<T>(storeName: string): Promise<{ key: string; value: T }[]> {
   const db = await openDb();
-  const tx = db.transaction(RECORDS, 'readonly');
-  const store = tx.objectStore(RECORDS);
+  const tx = db.transaction(storeName, 'readonly');
+  const store = tx.objectStore(storeName);
   const keysReq = store.getAllKeys();
   const valuesReq = store.getAll();
   await done(tx);
-  return (keysReq.result as string[]).map((key, i) => ({ key, value: valuesReq.result[i] }));
+  return (keysReq.result as string[]).map((key, i) => ({ key, value: valuesReq.result[i] as T }));
 }
 
-export async function putRecord(key: string, value: RecordValue): Promise<void> {
+async function put(storeName: string, key: string, value: unknown): Promise<void> {
   const db = await openDb();
-  const tx = db.transaction(RECORDS, 'readwrite');
-  tx.objectStore(RECORDS).put(value, key);
+  const tx = db.transaction(storeName, 'readwrite');
+  tx.objectStore(storeName).put(value, key);
   await done(tx);
 }
 
-export async function deleteRecord(key: string): Promise<void> {
+async function del(storeName: string, key: string): Promise<void> {
   const db = await openDb();
-  const tx = db.transaction(RECORDS, 'readwrite');
-  tx.objectStore(RECORDS).delete(key);
+  const tx = db.transaction(storeName, 'readwrite');
+  tx.objectStore(storeName).delete(key);
   await done(tx);
 }
 
-/** Replaces everything with the given records (used by Import backup). */
-export async function replaceAllRecords(records: StoredRecord[]): Promise<void> {
+export const getAllRecords = (): Promise<StoredRecord[]> => getAll<unknown>(RECORDS);
+export const putRecord = (key: string, value: unknown) => put(RECORDS, key, value);
+export const deleteRecord = (key: string) => del(RECORDS, key);
+
+export async function getAllFiles(): Promise<StoredFile[]> {
+  return (await getAll<Blob>(FILES)).map(({ key, value }) => ({ key, blob: value }));
+}
+export const putFile = (key: string, blob: Blob) => put(FILES, key, blob);
+export const deleteFile = (key: string) => del(FILES, key);
+
+/** Replaces everything with the given records and files (used by Import backup). */
+export async function replaceEverything(records: StoredRecord[], files: StoredFile[]): Promise<void> {
   const db = await openDb();
-  const tx = db.transaction(RECORDS, 'readwrite');
-  const store = tx.objectStore(RECORDS);
-  store.clear();
-  for (const r of records) store.put(r.value, r.key);
+  const tx = db.transaction([RECORDS, FILES], 'readwrite');
+  const r = tx.objectStore(RECORDS);
+  const f = tx.objectStore(FILES);
+  r.clear();
+  f.clear();
+  for (const rec of records) r.put(rec.value, rec.key);
+  for (const file of files) f.put(file.blob, file.key);
   await done(tx);
 }
 
