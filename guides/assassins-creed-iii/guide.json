@@ -1,0 +1,379 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Assassin's Creed III Remastered",
+  "npCommunicationId": "NPWR15386_00",
+  "platform": "PS4",
+  "sectionLabel": "Areas",
+  "overview": {
+    "time": "Long: Completionist is a full 100% of the progress grid",
+    "playthroughs": "None: free roam and mission replay after the story",
+    "missableTrophies": "None (PowerPyx)",
+    "notes": "The Tyranny of King Washington DLC is started from the main menu and has its own 100% per episode. Readers report occasional progress-tracker glitches; keep a save backup."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Quick ones",
+      "steps": [
+        {
+          "id": "s1-combat",
+          "text": "Musket double assassination, 5 rope-dart hangings, a convoy looted without kills, 10 Jagers at full notoriety."
+        },
+        {
+          "id": "s1-homestead",
+          "text": "Homestead: win Fanorona, Morris and Bowls; send convoys to Boston, New York and the Frontier; finish the Encyclopedia scans."
+        },
+        {
+          "id": "s1-pelts",
+          "text": "Sell an undamaged pelt at all 9 general stores."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Completionist",
+      "steps": [
+        {
+          "id": "s2-grid",
+          "text": "Work through the DNA Progress Tracker grid until every entry is complete (17,070 sync). Replay missions for missed optional objectives."
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "title": "The Tyranny of King Washington",
+      "steps": [
+        {
+          "id": "s3-tokw",
+          "text": "All three episodes at 100% sync (Infamy, Betrayal, Redemption) plus the boss and power trophies."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "combat",
+      "short": "C",
+      "title": "Combat and convoys",
+      "items": [
+        {
+          "id": "c-spit",
+          "kind": "trophy",
+          "name": "Spit Roast",
+          "where": "With a loaded musket, do a melee double assassination on two guards standing side by side (shooting does not count).",
+          "trophyIds": [
+            35
+          ]
+        },
+        {
+          "id": "c-predator",
+          "kind": "trophy",
+          "name": "Predator",
+          "where": "Buy Rope Darts at a general store. From a tree branch or beam, throw one down onto an enemy to hang him; 5 times. Sequence 6 Memory 2 replayed from checkpoints works.",
+          "trophyIds": [
+            37
+          ]
+        },
+        {
+          "id": "c-thieves",
+          "kind": "trophy",
+          "name": "Prince of Thieves",
+          "where": "Loot a Frontier convoy using only fists or smoke bombs. Do not throw guards into objects or kick bodies (those count as kills). One often spawns in front of the south-western Templar fort.",
+          "trophyIds": [
+            38
+          ]
+        },
+        {
+          "id": "c-jager",
+          "kind": "trophy",
+          "name": "Jager Bomb",
+          "where": "At full notoriety, kill 10 Jagers before it drops. Replay the end of Sequence 5 Memory 2 from the tracker: a cutscene gives full notoriety with many Jagers around.",
+          "trophyIds": [
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homestead",
+      "short": "H",
+      "title": "Homestead and trade",
+      "items": [
+        {
+          "id": "h-encyclopedia",
+          "kind": "trophy",
+          "name": "An Extraordinary Man",
+          "where": "From Sequence 6, Achilles gives the scan quest: hold L1 on each Homestead worker for a few seconds while they do each listed activity (blacksmith, doctor, farmers, huntress, innkeepers, lumberers, miner, tailor, woodworker). The logbook shows gaps; if someone is missing, leave the Homestead and come back. Back up your save first.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "h-games",
+          "kind": "trophy",
+          "name": "Original Gamer",
+          "where": "At the main Homestead (not in a mission, not the harbour Bowls), win Fanorona, Morris and Bowls. Bowls opens after the Lumberers' level 3 mission.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "h-monopoly",
+          "kind": "trophy",
+          "name": "Monopoly Man",
+          "where": "After reaching New York (Sequence 8) and opening a store in each area, use the Accounting Book to send a convoy (an apple is enough) to Boston, New York and the Frontier. It pops on confirming.",
+          "trophyIds": [
+            31
+          ]
+        },
+        {
+          "id": "pelt-child-s-still-house-of-dry-goods",
+          "kind": "collectible",
+          "category": "Pelt store",
+          "name": "Pelt: Child's Still House of Dry Goods",
+          "where": "Boston general store. Sell one undamaged pelt (from a hidden blade, snare, arrow or poison dart kill).",
+          "trophyIds": [
+            42
+          ],
+          "heading": "Undamaged pelts (Coureur des Bois)"
+        },
+        {
+          "id": "pelt-elizabeth-murray-s-fineries",
+          "kind": "collectible",
+          "category": "Pelt store",
+          "name": "Pelt: Elizabeth Murray's Fineries",
+          "where": "Boston general store. Sell one undamaged pelt (from a hidden blade, snare, arrow or poison dart kill).",
+          "trophyIds": [
+            42
+          ]
+        },
+        {
+          "id": "pelt-hancock-s-store-no-5",
+          "kind": "collectible",
+          "category": "Pelt store",
+          "name": "Pelt: Hancock's Store No. 5",
+          "where": "Boston general store. Sell one undamaged pelt (from a hidden blade, snare, arrow or poison dart kill).",
+          "trophyIds": [
+            42
+          ]
+        },
+        {
+          "id": "pelt-murdoch-s-barter",
+          "kind": "collectible",
+          "category": "Pelt store",
+          "name": "Pelt: Murdoch's Barter",
+          "where": "Frontier general store. Sell one undamaged pelt (from a hidden blade, snare, arrow or poison dart kill).",
+          "trophyIds": [
+            42
+          ]
+        },
+        {
+          "id": "pelt-the-milliner-s-wares",
+          "kind": "collectible",
+          "category": "Pelt store",
+          "name": "Pelt: The Milliner's Wares",
+          "where": "Frontier general store. Sell one undamaged pelt (from a hidden blade, snare, arrow or poison dart kill).",
+          "trophyIds": [
+            42
+          ]
+        },
+        {
+          "id": "pelt-the-walking-haberdashery",
+          "kind": "collectible",
+          "category": "Pelt store",
+          "name": "Pelt: The Walking Haberdashery",
+          "where": "Frontier general store. Sell one undamaged pelt (from a hidden blade, snare, arrow or poison dart kill).",
+          "trophyIds": [
+            42
+          ]
+        },
+        {
+          "id": "pelt-de-lancey-s-imports-goods",
+          "kind": "collectible",
+          "category": "Pelt store",
+          "name": "Pelt: De Lancey's Imports & Goods",
+          "where": "New York general store. Sell one undamaged pelt (from a hidden blade, snare, arrow or poison dart kill).",
+          "trophyIds": [
+            42
+          ]
+        },
+        {
+          "id": "pelt-rhinelander-s-sugars",
+          "kind": "collectible",
+          "category": "Pelt store",
+          "name": "Pelt: Rhinelander's Sugars",
+          "where": "New York general store. Sell one undamaged pelt (from a hidden blade, snare, arrow or poison dart kill).",
+          "trophyIds": [
+            42
+          ]
+        },
+        {
+          "id": "pelt-van-brugh-s-spices",
+          "kind": "collectible",
+          "category": "Pelt store",
+          "name": "Pelt: Van Brugh's Spices",
+          "where": "New York general store. Sell one undamaged pelt (from a hidden blade, snare, arrow or poison dart kill).",
+          "trophyIds": [
+            42
+          ]
+        }
+      ]
+    },
+    {
+      "id": "completion",
+      "short": "CP",
+      "title": "Clubs and Completionist",
+      "items": [
+        {
+          "id": "cp-club",
+          "kind": "trophy",
+          "name": "In Good Standing",
+          "where": "Finish all challenges and side missions of one club (Boston Brawlers, Frontiersmen, Hunting Society or Thieves). Frontiersmen glitch: if you talk to Washington before tier 2, reload Sequence 9 Memory 1 and talk to him twice.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "cp-list",
+          "kind": "optional",
+          "name": "What the grid needs",
+          "where": "All main and epilogue missions, Homestead missions, naval missions and privateer contracts, courier and liberation missions, Peg Leg trinkets and missions, 7 forts, assassination contracts, delivery requests, club challenges, 36 Almanac pages, 50 feathers, chests, the 9 Almanac inventions, all Aquila upgrades, 6 recruits at max rank, all store weapons, and all 21 underground fast travel points."
+        },
+        {
+          "id": "cp-done",
+          "kind": "trophy",
+          "name": "Completionist",
+          "where": "Every entry in the DNA Progress Tracker grid at 100% (17,070 sync). Readers report delivery requests and Boston chests (which appear from Sequence 9) as the usual gaps.",
+          "trophyIds": [
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "id": "infamy",
+      "short": "I",
+      "title": "King Washington 1: Infamy (Frontier)",
+      "items": [
+        {
+          "id": "i-gift",
+          "kind": "trophy",
+          "name": "Uniquely Familiar",
+          "where": "Mission 2 (Warn the Village): your mother gives you the hidden blades; it pops when the defence starts.",
+          "trophyIds": [
+            45
+          ]
+        },
+        {
+          "id": "i-wolf",
+          "kind": "trophy",
+          "name": "A Wolf in Sheep's Clothing",
+          "where": "25 hidden blade kills while the Wolf Cloak is on (from Mission 3). A tomahawk kill or being spotted resets the group. Attack Convoy missions work well.",
+          "trophyIds": [
+            46
+          ]
+        },
+        {
+          "id": "i-arnold",
+          "kind": "trophy",
+          "name": "West Point Payback",
+          "where": "Mission 6 (Justice Served): after freeing the bear, cloak into the fort and assassinate Benedict Arnold.",
+          "trophyIds": [
+            48
+          ]
+        },
+        {
+          "id": "i-sync",
+          "kind": "trophy",
+          "name": "Frontiersman",
+          "where": "100% sync: all 6 missions at 100%, 5 Attack Convoy, 5 Help the Hungry, 5 Wolf Rescue and 3 memory artefacts.",
+          "trophyIds": [
+            47
+          ]
+        }
+      ]
+    },
+    {
+      "id": "betrayal",
+      "short": "B",
+      "title": "King Washington 2: Betrayal (Boston)",
+      "items": [
+        {
+          "id": "b-flyer",
+          "kind": "trophy",
+          "name": "Frequent Flyer",
+          "where": "Travel 1 km with Eagle Flight (from Mission 2); fly across Boston rooftops.",
+          "trophyIds": [
+            49
+          ]
+        },
+        {
+          "id": "b-putnam",
+          "kind": "trophy",
+          "name": "Blindsided",
+          "where": "Mission 9 (Escape to New York): kill Putnam on the Aquila; Eagle Assassinate is easiest.",
+          "trophyIds": [
+            51
+          ]
+        },
+        {
+          "id": "b-sync",
+          "kind": "trophy",
+          "name": "The New Tea Party",
+          "where": "100% sync: 9 missions at 100%, 4 Attack Convoy, 5 Help the Hungry, 4 Rescue Civilian, 2 Wolf Rescue and 3 artefacts (a musket on a rooftop, a hat under an awning in the far north, a crate among guards mid-west).",
+          "trophyIds": [
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "id": "redemption",
+      "short": "R",
+      "title": "King Washington 3: Redemption (New York)",
+      "items": [
+        {
+          "id": "r-bear",
+          "kind": "trophy",
+          "name": "Aftershock",
+          "where": "125 kills with Bear Might. Fastest: in Mission 2, kill Washington's charging guards, reload the checkpoint, repeat.",
+          "trophyIds": [
+            52
+          ]
+        },
+        {
+          "id": "r-washington",
+          "kind": "trophy",
+          "name": "First in the Hearts",
+          "where": "Mission 8: dodge his golden spheres while cloaked, Eagle Assassinate when the barrier drops, then use Bear Might on three corners of the stained glass floor.",
+          "trophyIds": [
+            54
+          ]
+        },
+        {
+          "id": "r-sync",
+          "kind": "trophy",
+          "name": "If I Can Make It There",
+          "where": "100% sync: 8 missions at 100%, 3 Attack Convoy, 3 Defend Civilian (do not use Bear Might there), 6 Help the Hungry, 3 Rescue Civilian, 3 artefacts (Mission 6 camp, a church steeple in the north-east, a gallows north-west of the pyramid).",
+          "trophyIds": [
+            53
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 33,
+      "tip": "100% of the DNA Progress Tracker grid. The Encyclopedia is not needed for it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Assassin's Creed 3 Remastered trophy guide",
+      "url": "https://www.powerpyx.com/assassins-creed-3-remastered-trophy-guide/",
+      "kind": "guide"
+    }
+  ]
+}

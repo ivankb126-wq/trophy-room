@@ -1,0 +1,538 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Watch Dogs",
+  "npCommunicationId": "NPWR05212_00",
+  "platform": "PS4",
+  "sectionLabel": "Areas",
+  "overview": {
+    "time": "A few evenings for the offline trophies plus Bad Blood",
+    "playthroughs": "None: everything offline works in free roam",
+    "onlineTrophies": "6 of yours need online play (hacking, tailing, races, being tailed, Bad Blood co-op). Online services have been unreliable or down in 2026, so the platinum may no longer be possible",
+    "missableTrophies": "None",
+    "notes": "Do the offline trophies first. For the online ones, try now and then; if Ubisoft has shut the servers for good, they cannot be earned any more."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Offline",
+      "steps": [
+        {
+          "id": "s1-police",
+          "text": "Police: escape 15 scans and one at wanted level 5; shoot tyres on 15 different cars."
+        },
+        {
+          "id": "s1-games",
+          "text": "City games: play 5 different ones and beat all three Drinking Game opponents up to level 10."
+        },
+        {
+          "id": "s1-songs",
+          "text": "All 23 songs (SongSneak, story and phone hacks)."
+        },
+        {
+          "id": "s1-bb",
+          "text": "Bad Blood: the story, the contracts, driving missions, investigations and the RC car."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Online (if it still works)",
+      "steps": [
+        {
+          "id": "s2-online",
+          "text": "Online Hacking (10), Online Tailing (10 and one undetected), 10 Online Races, being tailed 5 times, 10 Bad Blood co-op missions."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "police",
+      "short": "P",
+      "title": "Police and cars",
+      "items": [
+        {
+          "id": "p-scans",
+          "kind": "trophy",
+          "name": "White Rabbit Object",
+          "where": "Escape 15 police scans: leave the yellow circles on the minimap. Jam Coms (craftable) turn them white for a moment.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "p-level5",
+          "kind": "trophy",
+          "name": "Scanproof",
+          "where": "Build your wanted level to 5 before a scan starts (for example by attacking people in a crowded spot outside Navy Pier), then escape by fast car or boat, using Jam Coms on the scanners.",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "p-tyres",
+          "kind": "trophy",
+          "name": "Hardware Fail",
+          "where": "Shoot a tyre on 15 different vehicles; parked cars count.",
+          "trophyIds": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "city-games",
+      "short": "G",
+      "title": "City games",
+      "items": [
+        {
+          "id": "g-power",
+          "kind": "trophy",
+          "name": "Power Cycle",
+          "where": "Play 5 different city games: Drinking Game, Chess, Shell Game, Poker and Slot Machine (the slot machine is in the bar inside the baseball stadium). Winning is not needed.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "g-drinking",
+          "kind": "trophy",
+          "name": "Social Lubricant",
+          "where": "Beat all three Drinking Game opponents up to level 10. Bars with the drinking icon on the map host them (for example the Pawnee bar).",
+          "trophyIds": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "id": "songs",
+      "short": "S",
+      "title": "SongSneak (Disk Space Full)",
+      "items": [
+        {
+          "id": "song-alarm-clocks",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Alarm Clocks",
+          "where": "Brandon Docks restaurant, or the Parker Square bar (slot machine icon).",
+          "trophyIds": [
+            30
+          ],
+          "heading": "All 23 songs",
+          "headingNote": "Use SongSneak near the place while the song plays. Three come from story missions and three only from hacking pedestrians' phones."
+        },
+        {
+          "id": "song-bright-idea",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Bright Idea",
+          "where": "The Loop: the lounge with the poker icon.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-cluj-napoca",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Cluj Napoca",
+          "where": "Coffee shops in Brandon Docks, The Loop, Mad Mile or Parker Square.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-dance",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Dance",
+          "where": "Brandon Docks restaurant, or the Parker Square gun shop and pawn shop.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-funeral-singers",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Funeral Singers",
+          "where": "Coffee shops (Brandon Docks, The Loop, Mad Mile, Parker Square) or the Pawnee pharmacy.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-going-down-high",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Going Down High",
+          "where": "Mad Mile: the bar with the slot machine icon, or the restaurant.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-high-class-slim-came-floatin-in",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: High Class Slim Came Floatin' In",
+          "where": "The Loop: the lounge with the poker icon.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-lost-boys",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Lost Boys",
+          "where": "Parker Square coffee shop (chess icon).",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-my-my-my",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: My My My",
+          "where": "Brandon Docks restaurant, or Parker Square bar and basement (poker icon).",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-never-again",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Never Again",
+          "where": "Brandon Docks bar, Pawnee bar, or the gun shops in The Loop, Mad Mile and Pawnee.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-out-to-lunch",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Out To Lunch",
+          "where": "The Wards: around the gun shop and pawn shop.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-simplify",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Simplify",
+          "where": "Brandon Docks bar, The Loop coffee shops, or the gun shops in The Loop, Mad Mile and Pawnee.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-talk",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Talk",
+          "where": "The Loop coffee shops, Brandon Docks restaurants, or the Pawnee pharmacy.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-the-bottom",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: The Bottom",
+          "where": "Gun shops in The Loop and Mad Mile.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-wake-up-sunshine",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Wake Up Sunshine",
+          "where": "Brandon Docks restaurants or the Parker Square pawn shop.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-where-the-sidewalk-ends",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Where The Sidewalk Ends",
+          "where": "The Wards: around the gun shop and pawn shop.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-you-burnt-me",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: You Burnt Me",
+          "where": "Brandon Docks bar, Parker Square basement or pawn shop, Pawnee gun shop, or The Wards coffee shop.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-c-r-e-a-m",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: C.R.E.A.M.",
+          "where": "Story: unlocks when you complete Act 2, Mission 11.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-jesus-built-my-hot-rod",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Jesus Built My Hot Rod",
+          "where": "Story: unlocks when you complete Act 3, Mission 7.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-conduction",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Conduction",
+          "where": "Story: unlocks when you complete Act 4, Mission 4.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-blvck-and-white",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Blvck And White",
+          "where": "Only by hacking pedestrians' phones (random); one guide photo places it at the north end of Mad Mile.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-dark-steering",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Dark Steering",
+          "where": "Only by hacking pedestrians' phones (random).",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-ms-crumby",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Ms. Crumby",
+          "where": "Only by hacking pedestrians' phones (random).",
+          "trophyIds": [
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bad-blood",
+      "short": "BB",
+      "title": "Bad Blood (DLC)",
+      "items": [
+        {
+          "id": "bb-act1",
+          "kind": "trophy",
+          "name": "T-Bone: Friends in Need",
+          "where": "Finish Act 1.",
+          "trophyIds": [
+            40
+          ]
+        },
+        {
+          "id": "bb-act2",
+          "kind": "trophy",
+          "name": "T-Bone: No Easy Fix",
+          "where": "Finish Act 2.",
+          "trophyIds": [
+            41
+          ]
+        },
+        {
+          "id": "bb-act3",
+          "kind": "trophy",
+          "name": "T-Bone: Pest Control",
+          "where": "Finish Act 3.",
+          "trophyIds": [
+            42
+          ]
+        },
+        {
+          "id": "bb-csc",
+          "kind": "trophy",
+          "name": "T-Bone: Mob Ruled",
+          "where": "20 Chicago South Club contracts (after the story mission Fading Signal). Solo is fine.",
+          "trophyIds": [
+            43
+          ]
+        },
+        {
+          "id": "bb-militia",
+          "kind": "trophy",
+          "name": "T-Bone: Second Amendement",
+          "where": "20 Militia contracts (after Fading Signal). Solo is fine.",
+          "trophyIds": [
+            44
+          ]
+        },
+        {
+          "id": "bb-fixer",
+          "kind": "trophy",
+          "name": "T-Bone: Unfixable",
+          "where": "20 Fixer contracts (after Fading Signal). Solo is fine.",
+          "trophyIds": [
+            45
+          ]
+        },
+        {
+          "id": "bb-driving",
+          "kind": "trophy",
+          "name": "T-Bone: Full Circuit",
+          "where": "29 driving missions (single-player).",
+          "trophyIds": [
+            46
+          ]
+        },
+        {
+          "id": "bb-investigations",
+          "kind": "trophy",
+          "name": "T-Bone: Looking For Trouble",
+          "where": "All side investigations: the first opens after the mission Bait, the second after Illusions.",
+          "trophyIds": [
+            48
+          ]
+        },
+        {
+          "id": "bb-rc",
+          "kind": "trophy",
+          "name": "T-Bone: Negative Eugenics",
+          "where": "Blow up the RC car next to 4 or more enemies. You need the car (mission Needs of the Few) and the detonator (15 Militia contracts); the final mission has a good group.",
+          "trophyIds": [
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "id": "online",
+      "short": "O",
+      "title": "Online (may no longer work)",
+      "missableNote": "Needs Ubisoft's online services. They have been unreliable in 2026 (outages since February, and one Ubisoft support reply calls them decommissioned). Try when online play connects; it may no longer be possible.",
+      "items": [
+        {
+          "id": "o-hacking",
+          "kind": "trophy",
+          "name": "Hackification",
+          "where": "Win 10 Online Hacking invasions against other players.",
+          "trophyIds": [
+            32
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "o-tailing",
+          "kind": "trophy",
+          "name": "Piggyback",
+          "where": "Complete 10 Online Tailing invasions.",
+          "trophyIds": [
+            33
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "o-stealth",
+          "kind": "trophy",
+          "name": "Stealth Cookie",
+          "where": "Complete one Online Tailing without being spotted.",
+          "trophyIds": [
+            36
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "o-races",
+          "kind": "trophy",
+          "name": "Superhighway",
+          "where": "Finish 10 Public Online Races (finishing is enough).",
+          "trophyIds": [
+            34
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "o-traced",
+          "kind": "trophy",
+          "name": "Traced",
+          "where": "Get tailed by other players 5 times: keep online invasions switched on while you play.",
+          "trophyIds": [
+            38
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "o-coop",
+          "kind": "trophy",
+          "name": "T-Bone: Tag Team",
+          "where": "10 Bad Blood co-op missions with another player.",
+          "trophyIds": [
+            47
+          ],
+          "locationConfirmed": false
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 30,
+      "tip": "All 23 songs: 17 by SongSneak at fixed places, 3 from story missions, 3 from hacking phones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PS4 Trophies Gaming: Watch Dogs trophy guide",
+      "url": "https://ps4trophiesgaming.com/?p=1372",
+      "kind": "guide"
+    },
+    {
+      "title": "PS4 Trophies Gaming: SongSneak song locations",
+      "url": "https://www.ps4trophiesgaming.com/watch-dogs-2/disk-space-full/",
+      "kind": "guide"
+    },
+    {
+      "title": "PlayStation LifeStyle: Bad Blood trophy guide",
+      "url": "https://www.playstationlifestyle.net/2014/10/01/watch-dogs-bad-blood-trophy-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Watch Dogs guide",
+      "url": "https://www.powerpyx.com/guides/watch_dogs.html",
+      "kind": "guide"
+    },
+    {
+      "title": "PSNProfiles forum: servers still working?",
+      "url": "https://forum.psnprofiles.com/topic/186602-servers-still-working/",
+      "kind": "other"
+    }
+  ]
+}

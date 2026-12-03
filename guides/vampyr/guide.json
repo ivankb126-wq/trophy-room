@@ -1,0 +1,641 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Vampyr",
+  "npCommunicationId": "NPWR09862_00",
+  "platform": "PS4",
+  "sectionLabel": "Areas",
+  "overview": {
+    "time": "The rest of the story plus a mop-up, and a short new game for Clay",
+    "playthroughs": "Your current run (pacifist, with a backup save at Chapter 6) plus about an hour of a new game for Just take a bite",
+    "missableTrophies": "Most of yours: they depend on embracing people, which ruins Not even once. Use backup saves",
+    "difficultyTrophies": "Not even once needs Normal or Hard (not Story mode)",
+    "notes": "Vampyr has one save, so make backups yourself: PS4 Settings > Application Saved Data Management > upload to online storage or copy to USB. Many weapons and documents need you to embrace a citizen, so the plan is: stay pacifist, back up at the start of Chapter 6, do all the killing for weapons, documents and hostile districts, then restore the backup and finish pacifist."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Your current run",
+      "steps": [
+        {
+          "id": "s1-pacifist",
+          "text": "Keep playing without embracing or killing any named citizen (hunters and monsters are fine). Pick up every weapon and document that does not need a kill."
+        },
+        {
+          "id": "s1-swansea",
+          "text": "Chapter 5: take care of Swansea (turning him keeps Not even once intact)."
+        },
+        {
+          "id": "s1-backup",
+          "text": "At the start of Chapter 6, back up your save (cloud or USB). The Harriet fight is the point of no return."
+        },
+        {
+          "id": "s1-mopup",
+          "text": "Mop-up from the backup: embrace or kill for the remaining weapons and documents, do Bloody roots, and turn all 4 districts hostile."
+        },
+        {
+          "id": "s1-restore",
+          "text": "Restore the Chapter 6 backup and finish pacifist: Not even once, A taste for blood and Unnatural Disaster."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Just take a bite",
+      "steps": [
+        {
+          "id": "s2-clay",
+          "text": "New game: in Chapter 1, at Pembroke Hospital after the boat ride with Dr. Swansea, embrace Clay at the docks during your first meeting. You can stop after that."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "story",
+      "short": "S",
+      "title": "Story and choices",
+      "items": [
+        {
+          "id": "s-clay",
+          "kind": "trophy",
+          "name": "Just take a bite",
+          "where": "Embrace Clay during your first meeting with him (Chapter 1, Pembroke Hospital docks). Needs a new game, or a backup from that moment.",
+          "trophyIds": [
+            3
+          ],
+          "missable": true,
+          "missableNote": "Only at the first meeting in Chapter 1."
+        },
+        {
+          "id": "s-swansea",
+          "kind": "trophy",
+          "name": "The Dying Swansea",
+          "where": "End of Chapter 5, theatre basement: decide Swansea's fate. Turning him into a vampire (costs XP) keeps Not even once.",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "s-roots",
+          "kind": "trophy",
+          "name": "Bloody roots",
+          "where": "West End, under the Temple Church: complete Usher Talltree's side mission without reading his notebook to get document 30, then use the document's symbols to solve the 6 pressure plates. The order differs per game.",
+          "trophyIds": [
+            10
+          ],
+          "missable": true,
+          "missableNote": "Reading Usher's notebook loses document 30."
+        },
+        {
+          "id": "s-disaster",
+          "kind": "trophy",
+          "name": "Unnatural Disaster",
+          "where": "Chapter 6, the sewers: final boss (Harriet).",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "s-end",
+          "kind": "trophy",
+          "name": "A taste for blood",
+          "where": "Finish the story.",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "s-pacifist",
+          "kind": "trophy",
+          "name": "Not even once",
+          "where": "Finish without embracing or killing any named, non-hostile citizen, on Normal or Hard. Spare Clay, Dorothy, Sean and McCullum; turn Aloysius and Dr. Swansea; do not drink the dying man in the Mary fight. Restore your Chapter 6 backup for this.",
+          "trophyIds": [
+            22
+          ],
+          "missable": true,
+          "missableNote": "One embrace or citizen kill ruins it for this save."
+        }
+      ]
+    },
+    {
+      "id": "districts",
+      "short": "D",
+      "title": "Hostile districts (mop-up)",
+      "missableNote": "These ruin Not even once: only from your Chapter 6 backup.",
+      "items": [
+        {
+          "id": "d-one",
+          "kind": "trophy",
+          "name": "Anarchy in the UK",
+          "where": "Turn one district hostile (health below 50%): sleep until citizens are very sick, mesmerize and kill 2 to 4 people there, then sleep in a nearby hideout so it updates.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "d-all",
+          "kind": "trophy",
+          "name": "London's burning",
+          "where": "Turn all four districts hostile: the Docks, Pembroke Hospital, Whitechapel and the West End.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "d-lore",
+          "kind": "trophy",
+          "name": "Lore keeper",
+          "where": "All 30 documents. Several need a citizen's key or quest: document 15 (Venus Crossley's house) needs Mesmerize, 28 needs the 4 Braille texts from Mason Swanborough, 30 needs Usher's notebook unread, 20 needs the Foundry Key from Southwark, 23 needs Mortimer Goswick's key. Readers say 11 (Ashbury mansion) must be taken in Chapter 4.",
+          "trophyIds": [
+            11
+          ],
+          "missable": true,
+          "missableNote": "Documents tied to a citizen are lost if that citizen dies or the district turns hostile."
+        }
+      ]
+    },
+    {
+      "id": "melee",
+      "short": "M",
+      "title": "Melee weapons (20)",
+      "items": [
+        {
+          "id": "m-used-machete",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Used Machete",
+          "where": "Prologue: you run past it at the start.",
+          "trophyIds": [
+            7
+          ],
+          "heading": "Melee weapons",
+          "headingNote": "\"Mop-up\" means do it from the Chapter 6 backup."
+        },
+        {
+          "id": "m-used-bludgeon",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Used Bludgeon",
+          "where": "Chapter 1: for beating William Bishop.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-used-hacksaw",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Used Hacksaw",
+          "where": "Chapter 1: Pembroke Hospital, second floor.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-used-hatchet",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Used Hatchet",
+          "where": "Chapter 2: Whitechapel north-west, second floor of a warehouse with a sewer monster.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-remarkable-saber",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Remarkable Saber",
+          "where": "Chapter 4: for beating Doris Fletcher.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-true-dragonbane",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "True Dragonbane",
+          "where": "West End: behind the wall in the Paulus puzzle under the Temple Church (see Bloody roots).",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-used-scythe-2h",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Used Scythe (2H)",
+          "where": "Chapter 1: the tunnel past the bridge from the high-floor hideout.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-common-barbed-cudgel-2h",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Common Barbed Cudgel (2H)",
+          "where": "Chapter 2: start of the sewer section.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-common-mace-2h",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Common Mace (2H)",
+          "where": "Chapter 3: the sewer hideout where you meet Bridget.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-common-axe-2h",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Common Axe (2H)",
+          "where": "Chapter 5: end of the sewers after the Leon Augustin fight, just before the exit.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-clay-s-hatchet",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Clay's Hatchet",
+          "where": "Mop-up: embrace Clay at the hospital.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-newton-s-saber",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Newton's Saber",
+          "where": "Mop-up: embrace Newton at the hospital.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-rakesh-s-surgical-saw",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Rakesh's Surgical Saw",
+          "where": "Mop-up: embrace Rakesh at the hospital and loot his chest.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-seymour-s-bludgeon",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Seymour's Bludgeon",
+          "where": "Mop-up: embrace Seymour in the Docks.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-archer-s-hatchet",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Archer's Hatchet",
+          "where": "Mop-up: from Archer in the Docks.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-louise-s-machete",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Louise's Machete",
+          "where": "Mop-up: embrace Louise in the West End.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-samuel-connor-s-mace-2h",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Samuel Connor's Mace (2H)",
+          "where": "Mop-up: kill Dr. Corcoran Tippets, take the tiny key and open the chest in the morgue basement.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-joe-s-barbed-cudgel-2h",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Joe's Barbed Cudgel (2H)",
+          "where": "Mop-up: embrace Joe Peterson in Whitechapel, then open the chest on the second floor of Harry Peterson's house.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-booth-s-axe-2h",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Booth's Axe (2H)",
+          "where": "Mop-up: embrace Booth in the Docks.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "m-rodney-s-scythe-2h",
+          "kind": "collectible",
+          "category": "Melee weapon",
+          "name": "Rodney's Scythe (2H)",
+          "where": "Mop-up: embrace Rodney in the sewers where you met Harriet.",
+          "trophyIds": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ranged",
+      "short": "R",
+      "title": "Ranged weapons (11)",
+      "items": [
+        {
+          "id": "r-used-revolver",
+          "kind": "collectible",
+          "category": "Ranged weapon",
+          "name": "Used Revolver",
+          "where": "Prologue: in your shelter, upper floor.",
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "r-used-lupara",
+          "kind": "collectible",
+          "category": "Ranged weapon",
+          "name": "Used Lupara",
+          "where": "Chapter 1: chest on the second floor of the second warehouse in the Docks.",
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "r-common-pistol-parabellum",
+          "kind": "collectible",
+          "category": "Ranged weapon",
+          "name": "Common Pistol Parabellum",
+          "where": "Chapter 3: for the Jimmy \"The Spark\" fight in the Docks.",
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "r-remarkable-pump-action-shotgun",
+          "kind": "collectible",
+          "category": "Ranged weapon",
+          "name": "Remarkable Pump Action Shotgun",
+          "where": "Chapter 4: the eastern West End house you visit while investigating the epidemic.",
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "r-good-double-barrelled",
+          "kind": "collectible",
+          "category": "Ranged weapon",
+          "name": "Good Double-barrelled",
+          "where": "Chapter 5: second floor of the north West End shopping arcade (the chocolate shop, reached by teleport).",
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "r-milton-s-shotgun",
+          "kind": "collectible",
+          "category": "Ranged weapon",
+          "name": "Milton's Shotgun",
+          "where": "Mop-up: embrace Milton at the hospital (or buy it from him).",
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "r-joe-s-semi-automatic-pistol",
+          "kind": "collectible",
+          "category": "Ranged weapon",
+          "name": "Joe's Semi-automatic Pistol",
+          "where": "Mop-up: embrace Harry Peterson in Whitechapel.",
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "r-albert-s-revolver",
+          "kind": "collectible",
+          "category": "Ranged weapon",
+          "name": "Albert's Revolver",
+          "where": "Mop-up: embrace Albert Palmer in Whitechapel.",
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "r-edwina-s-double-barrelled",
+          "kind": "collectible",
+          "category": "Ranged weapon",
+          "name": "Edwina's Double-barrelled",
+          "where": "Mop-up: embrace Edwina in the Docks.",
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "r-tom-s-revolver",
+          "kind": "collectible",
+          "category": "Ranged weapon",
+          "name": "Tom's Revolver",
+          "where": "Mop-up: embrace Tom in the Docks.",
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "r-clarence-s-parabellum",
+          "kind": "collectible",
+          "category": "Ranged weapon",
+          "name": "Clarence's Parabellum",
+          "where": "Mop-up: embrace Clarence in the West End.",
+          "trophyIds": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "offhand",
+      "short": "O",
+      "title": "Off-hand weapons (13)",
+      "items": [
+        {
+          "id": "o-used-stake",
+          "kind": "collectible",
+          "category": "Off-hand weapon",
+          "name": "Used Stake",
+          "where": "Chapter 1: a corpse downstairs in a building on the story path.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "o-used-liston-knife",
+          "kind": "collectible",
+          "category": "Off-hand weapon",
+          "name": "Used Liston Knife",
+          "where": "Chapter 2: the morgue basement (the story takes you there).",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "o-used-truncheon",
+          "kind": "collectible",
+          "category": "Off-hand weapon",
+          "name": "Used Truncheon",
+          "where": "Chapter 2: dropped by the boss Vincent Sheen (some readers say it did not drop).",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "o-good-dagger",
+          "kind": "collectible",
+          "category": "Off-hand weapon",
+          "name": "Good Dagger",
+          "where": "Chapter 4: second floor of the Ascalon Club.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "o-used-priwen-stake",
+          "kind": "collectible",
+          "category": "Off-hand weapon",
+          "name": "Used Priwen Stake",
+          "where": "Mop-up: the room in the second Priwen outpost of Thelma's hospital quest.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "o-gwyneth-s-surgical-knife",
+          "kind": "collectible",
+          "category": "Off-hand weapon",
+          "name": "Gwyneth's Surgical Knife",
+          "where": "Mop-up: embrace Gwyneth at the hospital.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "o-thoreau-s-surgical-knife",
+          "kind": "collectible",
+          "category": "Off-hand weapon",
+          "name": "Thoreau's Surgical Knife",
+          "where": "Mop-up: embrace Dr. Thoreau Strickland and loot the office next to yours.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "o-cristina-s-dagger",
+          "kind": "collectible",
+          "category": "Off-hand weapon",
+          "name": "Cristina's Dagger",
+          "where": "Mop-up: embrace Christina in Whitechapel.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "o-sabrina-s-dagger",
+          "kind": "collectible",
+          "category": "Off-hand weapon",
+          "name": "Sabrina's Dagger",
+          "where": "Mop-up: embrace Sabrina in the Docks.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "o-ichabod-s-stake",
+          "kind": "collectible",
+          "category": "Off-hand weapon",
+          "name": "Ichabod's Stake",
+          "where": "Mop-up: embrace Ichabod in the western Docks.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "o-giselle-s-dagger",
+          "kind": "collectible",
+          "category": "Off-hand weapon",
+          "name": "Giselle's Dagger",
+          "where": "Mop-up: kill Giselle in the western Docks (riot gear, attacks on sight).",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "o-charles-s-truncheon",
+          "kind": "collectible",
+          "category": "Off-hand weapon",
+          "name": "Charles's Truncheon",
+          "where": "Mop-up: embrace Charles in the West End.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "o-charlotte-s-stake",
+          "kind": "collectible",
+          "category": "Off-hand weapon",
+          "name": "Charlotte's Stake",
+          "where": "After Charlotte's questline: teleport from Venus's balcony to the house opposite and follow the blood trail.",
+          "trophyIds": [
+            9
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 22,
+      "tip": "No named citizen embraced or killed, on Normal or Hard. Finish from the restored Chapter 6 backup.",
+      "missable": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Vampyr trophy guide and roadmap",
+      "url": "https://www.powerpyx.com/vampyr-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all weapons and collectibles",
+      "url": "https://www.powerpyx.com/vampyr-all-weapons-collectibles-locations-guide/",
+      "kind": "guide"
+    }
+  ]
+}

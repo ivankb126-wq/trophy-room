@@ -1,0 +1,406 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Mafia III: Definitive Edition",
+  "npCommunicationId": "NPWR09988_00",
+  "platform": "PS4",
+  "sectionLabel": "Areas",
+  "overview": {
+    "time": "40 to 60 hours for everything (PowerPyx)",
+    "playthroughs": "Two runs with opposite choices (or one run plus a backup save)",
+    "missableTrophies": "The underboss and racket boss outcomes. Back up your save (PS Plus cloud or USB) before big choices",
+    "difficultyTrophies": "None",
+    "notes": "Money and takedown counters carry over between playthroughs. The DLC trophies are not needed for the platinum, but they are on your list. For the DLC I could not read a full trophy guide (TrueAchievements and CheatCC block automated reading), so those entries give the trophy text plus the tips I could confirm."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Run 1: flip and keep everyone",
+      "steps": [
+        {
+          "id": "r1-flip",
+          "text": "Flip all 16 racket bosses you can (The New Boss). Wiretap the district first; in the fight, beat him with melee and choose to flip."
+        },
+        {
+          "id": "r1-family",
+          "text": "Keep all three underbosses and finish their personal side missions so all reach Loyal (Family)."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Run 2 (or from a backup): kill and favour one",
+      "steps": [
+        {
+          "id": "r2-kill",
+          "text": "Execute every racket boss (No Loose Ends) and kill 15 informants (Can't Trust a Rat)."
+        },
+        {
+          "id": "r2-one",
+          "text": "Give every district to one underboss (Big Earner) and keep only that one alive until \"Yet Here We Are\" (Just You and Me). Do not do side missions for the two you will drop."
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "title": "Any time",
+      "steps": [
+        {
+          "id": "r3-counters",
+          "text": "Takedowns (300 total, 100 stealth, 50 brutal, a chain of 3 brutal), 10 vehicle takedowns, a 2-minute police escape, $500,000 earned and spent."
+        },
+        {
+          "id": "r3-dlc",
+          "text": "The three DLCs: Faster, Baby!, Stones Unturned, Sign of the Times."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "rackets",
+      "short": "R",
+      "title": "Rackets and underbosses",
+      "missableNote": "These outcomes exclude each other. Make a backup save before deciding.",
+      "items": [
+        {
+          "id": "r-new-boss",
+          "kind": "trophy",
+          "name": "The New Boss",
+          "where": "Flip 16 racket bosses: wiretap their district through the junction boxes, then beat the boss with melee and press the flip prompt. The first boss dies in the story and cannot be flipped.",
+          "trophyIds": [
+            29
+          ],
+          "missable": true,
+          "missableNote": "Excludes No Loose Ends in the same run."
+        },
+        {
+          "id": "r-family",
+          "kind": "trophy",
+          "name": "Family",
+          "where": "All three underbosses (Cassandra, Burke, Vito) at Loyal: finish each one's personal side missions and keep all three alive.",
+          "trophyIds": [
+            26
+          ],
+          "missable": true,
+          "missableNote": "Excludes Just You and Me in the same run."
+        },
+        {
+          "id": "r-no-loose",
+          "kind": "trophy",
+          "name": "No Loose Ends",
+          "where": "Kill every racket boss: shoot him down and choose execute instead of flip.",
+          "trophyIds": [
+            31
+          ],
+          "missable": true,
+          "missableNote": "Excludes The New Boss."
+        },
+        {
+          "id": "r-rats",
+          "kind": "trophy",
+          "name": "Can't Trust a Rat",
+          "where": "Kill 15 racket informants (the lure-out objectives in each racket) instead of flipping them.",
+          "trophyIds": [
+            32
+          ],
+          "missable": true,
+          "missableNote": "Flipping informants instead counts toward a different trophy."
+        },
+        {
+          "id": "r-big-earner",
+          "kind": "trophy",
+          "name": "Big Earner",
+          "where": "Receive $10,000 kickback from one underboss: give that underboss every district and its rackets.",
+          "trophyIds": [
+            28
+          ],
+          "missable": true,
+          "missableNote": "Same setup as Just You and Me: one underboss gets everything."
+        },
+        {
+          "id": "r-just-you",
+          "kind": "trophy",
+          "name": "Just You and Me",
+          "where": "Give all free districts to one underboss and keep only that one alive until \"Yet Here We Are\". Kill the other two when the game offers it near the end, and skip their side missions.",
+          "trophyIds": [
+            24
+          ],
+          "missable": true,
+          "missableNote": "Excludes Family in the same run: use a backup save."
+        }
+      ]
+    },
+    {
+      "id": "money-combat",
+      "short": "C",
+      "title": "Money and combat",
+      "items": [
+        {
+          "id": "c-rich",
+          "kind": "trophy",
+          "name": "Baby, You're a Rich Man",
+          "where": "Earn $500,000 in total (lifetime stat, carries over between runs).",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "c-spend",
+          "kind": "trophy",
+          "name": "Hole in Your Pocket",
+          "where": "Spend $500,000 in total (lifetime stat). Spend your cash before starting another run.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "c-combat",
+          "kind": "trophy",
+          "name": "Combat Specialist",
+          "where": "300 takedowns of any kind. Police in hostile mode are an easy supply.",
+          "trophyIds": [
+            38
+          ]
+        },
+        {
+          "id": "c-stealth",
+          "kind": "trophy",
+          "name": "Shh, shh",
+          "where": "100 stealth takedowns: sneak up from behind and take them down. Whistle from a corner to lure enemies.",
+          "trophyIds": [
+            39
+          ]
+        },
+        {
+          "id": "c-brutal",
+          "kind": "trophy",
+          "name": "Closed Casket",
+          "where": "50 brutal takedowns: land a melee combo, then hold the takedown button and release on the prompt.",
+          "trophyIds": [
+            40
+          ]
+        },
+        {
+          "id": "c-chain",
+          "kind": "trophy",
+          "name": "Sending A Message",
+          "where": "Three brutal takedowns in a row with no other kills in between. Let police spot you and do it on easy with Adrenaline Shots.",
+          "trophyIds": [
+            47
+          ]
+        },
+        {
+          "id": "c-wrecker",
+          "kind": "trophy",
+          "name": "Wrecker",
+          "where": "10 vehicle takedowns on police cars: in a chase, aim a pistol at a tyre and fire when the marker turns green so the car flips.",
+          "trophyIds": [
+            37
+          ]
+        },
+        {
+          "id": "c-insurance",
+          "kind": "trophy",
+          "name": "Insurance Risk",
+          "where": "Get the police after you, stay chased for 2 minutes, then escape the blue police zone.",
+          "trophyIds": [
+            49
+          ]
+        },
+        {
+          "id": "c-flambe",
+          "kind": "trophy",
+          "name": "Flambé",
+          "where": "10 enemies killed by their own Molotovs: in the early mission \"The Home Fires Burn\" in the Bayou, shoot a Molotov thrower with a weak pistol as he shouts. Let yourself die to restart the loop (not the checkpoint restart).",
+          "trophyIds": [
+            51
+          ],
+          "missable": true,
+          "missableNote": "Easiest in that early mission; replay it if needed."
+        }
+      ]
+    },
+    {
+      "id": "faster-baby",
+      "short": "FB",
+      "title": "DLC: Faster, Baby!",
+      "items": [
+        {
+          "id": "fb-billboards",
+          "kind": "trophy",
+          "name": "Campaign Strategy",
+          "where": "Destroy 10 of Sheriff Slim's re-election billboards. Location not confirmed in this guide: they are part of the DLC's open world.",
+          "trophyIds": [
+            63
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "fb-mines",
+          "kind": "trophy",
+          "name": "Danger Close",
+          "where": "30 kills with proximity mines. TrueAchievements notes that the Sign of the Times story has a good place for this too.",
+          "trophyIds": [
+            64
+          ]
+        },
+        {
+          "id": "fb-traps",
+          "kind": "trophy",
+          "name": "Trap Game Strong",
+          "where": "Trigger 10 vehicle traps on pursuers.",
+          "trophyIds": [
+            65
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stones-unturned",
+      "short": "SU",
+      "title": "DLC: Stones Unturned",
+      "items": [
+        {
+          "id": "su-habit",
+          "kind": "trophy",
+          "name": "Creature of Habit",
+          "where": "DLC story: investigate the scene.",
+          "trophyIds": [
+            66
+          ]
+        },
+        {
+          "id": "su-devotchka",
+          "kind": "trophy",
+          "name": "Devotchka",
+          "where": "DLC story: survive the trip to Boicherot's.",
+          "trophyIds": [
+            67
+          ]
+        },
+        {
+          "id": "su-big-money",
+          "kind": "trophy",
+          "name": "Big Money",
+          "where": "DLC story: get the tip on a loose nuke.",
+          "trophyIds": [
+            68
+          ]
+        },
+        {
+          "id": "su-aid",
+          "kind": "trophy",
+          "name": "Aid and Comfort",
+          "where": "DLC story: help Donovan end Connor Aldridge.",
+          "trophyIds": [
+            69
+          ]
+        },
+        {
+          "id": "su-nuke",
+          "kind": "trophy",
+          "name": "There Are No Dominos",
+          "where": "DLC story: secure the nuke.",
+          "trophyIds": [
+            70
+          ]
+        },
+        {
+          "id": "su-darts",
+          "kind": "trophy",
+          "name": "Operation: Deep Sleep",
+          "where": "Knock out 30 people with the Dart Gun.",
+          "trophyIds": [
+            71
+          ]
+        },
+        {
+          "id": "su-trunk",
+          "kind": "trophy",
+          "name": "Did I Forget Something?",
+          "where": "Put an unconscious person in the trunk of a car.",
+          "trophyIds": [
+            72
+          ]
+        },
+        {
+          "id": "su-party",
+          "kind": "trophy",
+          "name": "Big Fat Party Animal",
+          "where": "50 kills with the Hartmann 7.62mm while wearing the Party Animal outfit.",
+          "trophyIds": [
+            73
+          ]
+        },
+        {
+          "id": "su-bounties",
+          "kind": "trophy",
+          "name": "Skip Trace",
+          "where": "Complete all Bounty Hunting assignments.",
+          "trophyIds": [
+            74
+          ]
+        },
+        {
+          "id": "su-spotter",
+          "kind": "trophy",
+          "name": "Spotter",
+          "where": "30 kills using Sniper Support.",
+          "trophyIds": [
+            75
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sign-of-times",
+      "short": "ST",
+      "title": "DLC: Sign of the Times",
+      "items": [
+        {
+          "id": "st-slowmo",
+          "kind": "trophy",
+          "name": "Pop, Pop",
+          "where": "Kill 4 or more enemies within one use of Slow-Mo shooting, 10 times.",
+          "trophyIds": [
+            83
+          ]
+        },
+        {
+          "id": "st-knives",
+          "kind": "trophy",
+          "name": "Blade of Death",
+          "where": "20 kills with throwing knives.",
+          "trophyIds": [
+            84
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 24,
+      "tip": "One underboss gets everything and is the only one alive at \"Yet Here We Are\". Opposite of Family: use a backup save or a second run.",
+      "missable": true
+    },
+    {
+      "trophyId": 26,
+      "tip": "All three underbosses Loyal and alive.",
+      "missable": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Mafia 3 trophy guide and roadmap",
+      "url": "https://www.powerpyx.com/mafia-3-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "TrueAchievements: Mafia III DLC walkthrough (not readable automatically)",
+      "url": "https://www.trueachievements.com/game/Mafia-III-Definitive-Edition/walkthrough/6",
+      "kind": "guide"
+    }
+  ]
+}

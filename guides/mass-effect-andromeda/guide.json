@@ -1,0 +1,264 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Mass Effect: Andromeda",
+  "npCommunicationId": "NPWR09187_00",
+  "platform": "PS4",
+  "sectionLabel": "Areas",
+  "overview": {
+    "time": "One more run, plus some farming",
+    "playthroughs": "One New Game+ run on Insanity covers Unwavering, Cryptographer and the romances",
+    "missableTrophies": "Cryptographer (20 Remnant puzzles in one run)",
+    "onlineTrophies": "APEX needs the multiplayer tutorial. Multiplayer servers were not officially shut down as of late 2026, but players report connection errors",
+    "difficultyTrophies": "Unwavering: Insanity campaign (difficulty can be changed in options, but play the whole run on Insanity to be safe)",
+    "notes": "Everything except APEX has a single-player route. Lower the difficulty while farming the combat tricks, then switch back."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "One run on Insanity",
+      "steps": [
+        {
+          "id": "s1-insanity",
+          "text": "Start New Game+ on Insanity and finish it (Unwavering)."
+        },
+        {
+          "id": "s1-puzzles",
+          "text": "Solve 20 Remnant glyph puzzles in this run (Cryptographer)."
+        },
+        {
+          "id": "s1-romance",
+          "text": "Romance Peebee (non-exclusive fling), Avela and Keri in this run (Matchmaker)."
+        },
+        {
+          "id": "s1-tricks",
+          "text": "Do the combat tricks along the way (Areas tab), switching to a combo of profiles when needed."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Quick extras",
+      "steps": [
+        {
+          "id": "s2-apex",
+          "text": "Try the multiplayer tutorial for APEX while the servers still answer."
+        },
+        {
+          "id": "s2-teams",
+          "text": "Buy five more strike teams (six in total) for Teamwork."
+        },
+        {
+          "id": "s2-rank6",
+          "text": "Max one profile to Rank 6 (High Performance), and equip three different profiles (Jack of All Trades)."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "combat",
+      "short": "C",
+      "title": "Combat tricks (single-player)",
+      "items": [
+        {
+          "id": "c-hover",
+          "kind": "trophy",
+          "name": "Death from Above",
+          "where": "100 kills while hovering (jump, then aim). An assault rifle and a lower difficulty make it quick.",
+          "trophyIds": [
+            3
+          ]
+        },
+        {
+          "id": "c-icebreaker",
+          "kind": "trophy",
+          "name": "Icebreaker",
+          "where": "Freeze an enemy with Cryo Beam, then finish it with a jump melee. Use Normal or higher so it survives the freeze.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "c-fastball",
+          "kind": "trophy",
+          "name": "Fastball",
+          "where": "Pull an enemy, then Throw it into another enemy, 25 times. Keep the target close. Readers suggest the caves on Havarl with kett dogs.",
+          "trophyIds": [
+            10
+          ]
+        },
+        {
+          "id": "c-landing",
+          "kind": "trophy",
+          "name": "Rough Landing",
+          "where": "Place a Trip Mine, then Pull and Throw an enemy into it.",
+          "trophyIds": [
+            11
+          ]
+        },
+        {
+          "id": "c-trapshooter",
+          "kind": "trophy",
+          "name": "Trapshooter",
+          "where": "Lift enemies with Singularity, then hit floating ones with Concussive Shot, Lance or Incinerate, 25 times.",
+          "trophyIds": [
+            13
+          ]
+        },
+        {
+          "id": "c-sucker",
+          "kind": "trophy",
+          "name": "Sucker Punch",
+          "where": "Pull an enemy and melee it while it floats, 25 times. Peebee pulls enemies often too.",
+          "trophyIds": [
+            14
+          ]
+        },
+        {
+          "id": "c-flame",
+          "kind": "trophy",
+          "name": "Pyrotechnics Expert",
+          "where": "Set three enemies on fire with one continuous Flamethrower burst; stand under a dropship as enemies jump out.",
+          "trophyIds": [
+            15
+          ]
+        },
+        {
+          "id": "c-vanguard",
+          "kind": "trophy",
+          "name": "Vanguard Surprise",
+          "where": "With Charge and Tactical Cloak equipped, cloak and immediately Charge an enemy.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "c-medic",
+          "kind": "trophy",
+          "name": "Medic!",
+          "where": "25 revives on squadmates. Easiest on Insanity, where they go down more often.",
+          "trophyIds": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exploration",
+      "short": "E",
+      "title": "Exploration and the Nomad",
+      "items": [
+        {
+          "id": "e-jump",
+          "kind": "trophy",
+          "name": "Long-Distance Jump",
+          "where": "On Eos, run off a high ledge, jump and dash mid-air while holding jump: 30 metres in one jump.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "e-hang",
+          "kind": "trophy",
+          "name": "Hang Time",
+          "where": "On the low-gravity moon H-047C (Remav system), drive the Nomad off a ledge and alternate boost and jump to stay in the air for 35 seconds. Nomad boost and thrust upgrades help.",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "e-crypto",
+          "kind": "trophy",
+          "name": "Cryptographer",
+          "where": "20 Remnant glyph puzzles in one run. Scan the glyphs, then fill lines missing one glyph first. Decryption keys solve one instantly. Vault puzzles cannot be redone.",
+          "trophyIds": [
+            55
+          ],
+          "missable": true,
+          "missableNote": "Counts per playthrough only."
+        }
+      ]
+    },
+    {
+      "id": "squad",
+      "short": "S",
+      "title": "Romances, profiles, strike teams",
+      "items": [
+        {
+          "id": "s-matchmaker",
+          "kind": "trophy",
+          "name": "Matchmaker",
+          "where": "Complete three romances (they count across playthroughs). One-run combo from PowerPyx: Peebee (choose the non-exclusive fling), Avela and Keri.",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "s-jack",
+          "kind": "trophy",
+          "name": "Jack Of All Trades",
+          "where": "Equip three different profiles in the pause menu (each needs points in its skill lines, for example Soldier: 6 Combat, Adept: 6 Biotics, Explorer: 2 of each).",
+          "trophyIds": [
+            50
+          ]
+        },
+        {
+          "id": "s-rank6",
+          "kind": "trophy",
+          "name": "High Performance",
+          "where": "Get one profile to Rank 6 (232 skill points). Respec at the Tempest med bay and repeat if needed.",
+          "trophyIds": [
+            45
+          ]
+        },
+        {
+          "id": "s-teams",
+          "kind": "trophy",
+          "name": "Teamwork",
+          "where": "Create six strike teams (buy five more with strike mission earnings). No multiplayer needed.",
+          "trophyIds": [
+            48
+          ]
+        },
+        {
+          "id": "s-insanity",
+          "kind": "trophy",
+          "name": "Unwavering",
+          "where": "Finish the campaign on Insanity (or 5 Gold multiplayer extractions).",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "s-apex",
+          "kind": "trophy",
+          "name": "APEX",
+          "where": "Main menu > Multiplayer > Tutorials > Play Tutorial Mission, clear 3 waves. Needs EA servers; players report connection errors in 2026, so try it soon.",
+          "trophyIds": [
+            22
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 55,
+      "tip": "20 Remnant puzzles in one run.",
+      "missable": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Mass Effect Andromeda trophy guide",
+      "url": "https://www.powerpyx.com/mass-effect-andromeda-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "EA forums: Andromeda connection reports",
+      "url": "https://forums.ea.com/discussions/mass-effect-franchise-discussion-en/mass-effect-andromeda-connectivity-issues/12133759",
+      "kind": "other"
+    }
+  ]
+}

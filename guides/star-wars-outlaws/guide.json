@@ -1,0 +1,760 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Star Wars Outlaws",
+  "npCommunicationId": "NPWR30405_00",
+  "platform": "PS5",
+  "sectionLabel": "Areas",
+  "overview": {
+    "time": "A couple of evenings, plus the two DLC stories (about 5 hours for A Pirate's Fortune)",
+    "playthroughs": "None: free roam after the story",
+    "missableTrophies": "None (PowerPyx)",
+    "onlineTrophies": "None",
+    "notes": "Nix treasures have PowerPyx screenshots. Reputation tip: do the clan trophies (lowest reputation) after anything that needs good standing, such as ramming in Punching up."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Clean-up",
+      "steps": [
+        {
+          "id": "s1-nix",
+          "text": "All 15 Nix treasures (Areas tab, with pictures)."
+        },
+        {
+          "id": "s1-space",
+          "text": "Space: the four syndicate capital ships without hull damage, and a loop manoeuvre kill."
+        },
+        {
+          "id": "s1-misc",
+          "text": "Wanted level 5 bribe, 40 contracts, a cantina pickpocket on each planet, an arcade high score, Nix blinds and Fast-Talk kills, a 30-second drift."
+        },
+        {
+          "id": "s1-rep",
+          "text": "Last: drop one clan to its lowest reputation."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "DLC",
+      "steps": [
+        {
+          "id": "s2-dlc",
+          "text": "Play Wild Card and A Pirate's Fortune; two Pirate's Fortune trophies are side activities in Hauler's Keep."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "toshara",
+      "short": "TO",
+      "title": "Toshara",
+      "items": [
+        {
+          "id": "nix-1",
+          "kind": "collectible",
+          "category": "Nix treasure",
+          "name": "Nix treasure: Lucky Cubes",
+          "where": "Just outside Mirogana Valley: through an archway, down stairs and a ladder, swing across and round a corner.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-1-lucky-cubes-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-1-lucky-cubes-5.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-1-lucky-cubes-10.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            }
+          ],
+          "trophyIds": [
+            5
+          ],
+          "heading": "Nix treasures (6)",
+          "headingNote": "Nix points at treasures; treasures stay collectible after the story."
+        },
+        {
+          "id": "nix-2",
+          "kind": "collectible",
+          "category": "Nix treasure",
+          "name": "Nix treasure: Twinkly Metal",
+          "where": "South of Mirogana Valley: down a slide, swing over, climb, swing twice, then turn right.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-2-twinkly-metal-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-2-twinkly-metal-5.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-2-twinkly-metal-10.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            }
+          ],
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "nix-3",
+          "kind": "collectible",
+          "category": "Nix treasure",
+          "name": "Nix treasure: Gun Piece",
+          "where": "Middle of the map in the Grazing Fields: follow the path into the mountain, right around the corner, climb the walls and head up the hill.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-3-gun-piecel-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-3-gun-piecel-4.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-3-gun-piecel-8.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            }
+          ],
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "nix-4",
+          "kind": "collectible",
+          "category": "Nix treasure",
+          "name": "Nix treasure: Droid Eye",
+          "where": "South-east, Southern Falls: climb, jump and swing along the path, climb the walls and keep left at the top.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-4-droid-eye-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-4-droid-eye-6.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-4-droid-eye-12.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            }
+          ],
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "nix-5",
+          "kind": "collectible",
+          "category": "Nix treasure",
+          "name": "Nix treasure: Secret Amulet",
+          "where": "South, The Lost Steppe: climb the canyon walls, swing across, climb past the air vent wall and follow the path to the end.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-5-secret-amulet-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-5-secret-amulet-6.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-5-secret-amulet-12.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            }
+          ],
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "nix-6",
+          "kind": "collectible",
+          "category": "Nix treasure",
+          "name": "Nix treasure: Shiny Lump",
+          "where": "Middle of the map, The Mirage: keep right, pass the spot where Nix sits on a stone, turn left past it, then right at the end.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-6-shiny-lump-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-6-shiny-lump-5.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-6-shiny-lump-10.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            }
+          ],
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "to-pick",
+          "kind": "trophy",
+          "name": "Easy pickings (Toshara)",
+          "where": "Pickpocket a customer in a cantina on each planet with Nix: hold L1 to scan, find the blue Steal prompt, press Triangle, then L1. If nobody is there, fast travel away and back.",
+          "trophyIds": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tatooine",
+      "short": "TA",
+      "title": "Tatooine",
+      "items": [
+        {
+          "id": "nix-7",
+          "kind": "collectible",
+          "category": "Nix treasure",
+          "name": "Nix treasure: Tiny Ship",
+          "where": "Mos Eisley, middle of town: through a house, down small stairs, through a wall opening and over backyards and ledges; Nix leads you into a house.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-7-tiny-ship-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-7-tiny-ship-7.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-7-tiny-ship-14.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            }
+          ],
+          "trophyIds": [
+            5
+          ],
+          "heading": "Nix treasures (4)"
+        },
+        {
+          "id": "nix-8",
+          "kind": "collectible",
+          "category": "Nix treasure",
+          "name": "Nix treasure: Horns",
+          "where": "Great Chott Salt Flat: follow Nix into a cave, through a big room and a wall opening, then climb up.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-8-horns-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-8-horns-4.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-8-horns-8.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            }
+          ],
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "nix-9",
+          "kind": "collectible",
+          "category": "Nix treasure",
+          "name": "Nix treasure: Hammer Rock",
+          "where": "North-west, North Jundland Wastes: climb a wall, swing and jump across the rocks, take the opening on the right and climb the hill.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-9-hammer-rock-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-9-hammer-rock-6.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-9-hammer-rock-12.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            }
+          ],
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "nix-10",
+          "kind": "collectible",
+          "category": "Nix treasure",
+          "name": "Nix treasure: Bang Button",
+          "where": "West side, on a mountain top: climb walls and rocks, several swings, then crawl under a ship.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-10-bang-button-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-10-bang-button-6.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-10-bang-button-11.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            }
+          ],
+          "trophyIds": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kijimi",
+      "short": "KI",
+      "title": "Kijimi",
+      "items": [
+        {
+          "id": "nix-11",
+          "kind": "collectible",
+          "category": "Nix treasure",
+          "name": "Nix treasure: Picture Card",
+          "where": "South side of Kijimi City: up the stairs, crawl under walls, climb containers and balconies onto the roofs and follow Nix through an archway.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-11-picture-card-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-11-picture-card-6.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-11-picture-card-11.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            }
+          ],
+          "trophyIds": [
+            5
+          ],
+          "heading": "Nix treasure (1)"
+        }
+      ]
+    },
+    {
+      "id": "akiva",
+      "short": "AK",
+      "title": "Akiva",
+      "items": [
+        {
+          "id": "nix-12",
+          "kind": "collectible",
+          "category": "Nix treasure",
+          "name": "Nix treasure: Smelly Bone",
+          "where": "East, on a hilltop: squeeze through a small cave wall, follow the path to a dead end and use the rope to climb to the top.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-12-smelly-bone-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-12-smelly-bone-5.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-12-smelly-bone-9.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            }
+          ],
+          "trophyIds": [
+            5
+          ],
+          "heading": "Nix treasures (4)"
+        },
+        {
+          "id": "nix-13",
+          "kind": "collectible",
+          "category": "Nix treasure",
+          "name": "Nix treasure: Old Money",
+          "where": "East, near Myrra Valley: swings, ledges and two small walls, squeeze through a wall, climb beside a yellow flower field and slide under a wall.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-13-old-money-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-13-old-money-5.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-13-old-money-10.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            }
+          ],
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "nix-14",
+          "kind": "collectible",
+          "category": "Nix treasure",
+          "name": "Nix treasure: Fruit Wrapper",
+          "where": "South, on top of a ruin: go in, up its stairs, rope up a wall, climb the rocks and one more wall.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-14-fruit-wrapper-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-14-fruit-wrapper-5.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-14-fruit-wrapper-10.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            }
+          ],
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "nix-15",
+          "kind": "collectible",
+          "category": "Nix treasure",
+          "name": "Nix treasure: Talk Box",
+          "where": "West side. Needs the speeder Hydrorepulser (main mission Viper). Climb walls past a sculpture, two swings, then follow the path.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-15-talk-box-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-15-talk-box-6.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-15-talk-box-11.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            }
+          ],
+          "trophyIds": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ground",
+      "short": "G",
+      "title": "On the ground",
+      "items": [
+        {
+          "id": "g-bribe",
+          "kind": "trophy",
+          "name": "It wasn't me",
+          "where": "Get to wanted level 5 (five of six sections; six brings Death Troopers and no bribe), go to Mirogana, Kijimi, Mos Eisley or Myrra, find an Imperial officer and pay the 220-credit bribe.",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "g-contracts",
+          "kind": "trophy",
+          "name": "Honest work",
+          "where": "Complete 40 contracts. The terminal on the Trailblazer is the easiest source.",
+          "trophyIds": [
+            12
+          ]
+        },
+        {
+          "id": "g-arcade",
+          "kind": "trophy",
+          "name": "There is no try",
+          "where": "Get a high score in an arcade game. Raven 6 is recommended: beat 27,800 (use the L1+R1 bomb after building a combo).",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "g-blind",
+          "kind": "trophy",
+          "name": "How rude!",
+          "where": "Blind 30 enemies with Nix attacks (hold L1, aim, X) and let the animation finish.",
+          "trophyIds": [
+            25
+          ]
+        },
+        {
+          "id": "g-fasttalk",
+          "kind": "trophy",
+          "name": "I'll bet you have",
+          "where": "Unlock Fast-Talk from the Bram expert (three distracted takedowns with Nix and five melee wins), then use it (R3) on 20 enemies who spot you.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "g-drift",
+          "kind": "trophy",
+          "name": "Galaxy drift",
+          "where": "On the speeder in an open area, hold L2 and R2 while turning in a circle for 30 seconds.",
+          "trophyIds": [
+            34
+          ]
+        },
+        {
+          "id": "g-rep",
+          "kind": "trophy",
+          "name": "Think I had a choice?",
+          "where": "Drop one clan to the lowest reputation (Terrible) by attacking and stealing in its areas. Do it last.",
+          "trophyIds": [
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "short": "SP",
+      "title": "In space",
+      "items": [
+        {
+          "id": "sp-capital",
+          "kind": "trophy",
+          "name": "Punching up",
+          "where": "Destroy each syndicate capital ship without hull damage: two in Tatooine orbit, one in Kijimi orbit (in the fog), one in Toshara orbit. Upgrade the Trailblazer first. Ramming needs Good standing with that syndicate.",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "sp-loop",
+          "kind": "trophy",
+          "name": "Sometimes I amaze even myself",
+          "where": "Unlock the Manoeuvre (Mercenary tree, Rooster Trace: 6 TIE Interceptors, 12 ships, a Space Smuggler contract), then damage a ship, loop behind it (L1+R1) and shoot it down.",
+          "trophyIds": [
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wild-card",
+      "short": "WC",
+      "title": "DLC: Wild Card",
+      "items": [
+        {
+          "id": "wc-1",
+          "kind": "trophy",
+          "name": "All in",
+          "where": "DLC quest 1, \"Wild Card\": find the Morenia.",
+          "trophyIds": [
+            50
+          ]
+        },
+        {
+          "id": "wc-2",
+          "kind": "trophy",
+          "name": "All out",
+          "where": "DLC quest 2, \"The Game\": escape the Morenia.",
+          "trophyIds": [
+            51
+          ]
+        },
+        {
+          "id": "wc-3",
+          "kind": "trophy",
+          "name": "Take your own advice",
+          "where": "DLC quest 3, \"Double Down\": save Aksali Noll.",
+          "trophyIds": [
+            52
+          ]
+        },
+        {
+          "id": "wc-4",
+          "kind": "trophy",
+          "name": "A moon in your hand",
+          "where": "DLC quest 4, \"All In\": retrieve the map to Okala V.",
+          "trophyIds": [
+            53
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pirates-fortune",
+      "short": "PF",
+      "title": "DLC: A Pirate's Fortune",
+      "items": [
+        {
+          "id": "pf-2",
+          "kind": "trophy",
+          "name": "Stranger Tides",
+          "where": "DLC quest 2, \"Brave the Unknown\": escape the Khepi tomb.",
+          "trophyIds": [
+            54
+          ]
+        },
+        {
+          "id": "pf-4",
+          "kind": "trophy",
+          "name": "Pirate's Honor",
+          "where": "DLC quest 4, \"No Prey, No Pay\": steal a Rokana Raider ship.",
+          "trophyIds": [
+            56
+          ]
+        },
+        {
+          "id": "pf-5",
+          "kind": "trophy",
+          "name": "Price of Loyalty",
+          "where": "DLC quest 5, \"Lost Treasures\": get the Khepi scepter hilt.",
+          "trophyIds": [
+            55
+          ]
+        },
+        {
+          "id": "pf-6",
+          "kind": "trophy",
+          "name": "Together",
+          "where": "DLC quest 6, \"Dead Man's Tale\".",
+          "trophyIds": [
+            57
+          ]
+        },
+        {
+          "id": "pf-refractor",
+          "kind": "trophy",
+          "name": "First Voyage",
+          "where": "Take a contract from broker Gend Chuka in Hauler's Keep (Khepi system) and complete it while flying the Refractor.",
+          "trophyIds": [
+            58
+          ]
+        },
+        {
+          "id": "pf-poem",
+          "kind": "trophy",
+          "name": "Wordsmith",
+          "where": "Talk to the Sullustan in Hauler's Keep, across from Gend Chuka, and pick any dialogue option.",
+          "trophyIds": [
+            59
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 5,
+      "tip": "15 Nix treasures: 6 Toshara, 4 Tatooine, 1 Kijimi, 4 Akiva. The last one needs the Hydrorepulser."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Star Wars Outlaws trophy guide (includes both DLCs)",
+      "url": "https://www.powerpyx.com/star-wars-outlaws-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all Nix treasure locations",
+      "url": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/",
+      "kind": "guide"
+    }
+  ]
+}
