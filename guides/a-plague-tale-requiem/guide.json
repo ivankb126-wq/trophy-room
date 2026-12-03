@@ -1,0 +1,315 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "A Plague Tale: Requiem",
+  "npCommunicationId": "NPWR22997_00",
+  "platform": "PS5",
+  "sectionLabel": "Chapters",
+  "overview": {
+    "difficulty": "Easy: only Explorer is left",
+    "time": "About 1 to 2 hours with Chapter Select",
+    "playthroughs": "None: use Chapter Select on your finished save",
+    "missableTrophies": "None: every chest can be opened later through Chapter Select",
+    "onlineTrophies": "None",
+    "glitchyTrophies": "A few players say a chest opened in New Game+ only counted after opening it again on the original save, so use your main save",
+    "notes": "You only need Explorer (all 10 secret chests) for the platinum. The game shows how many chests you have opened, not which ones, so tick the ones you are sure about and revisit the rest."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Get the platinum",
+      "steps": [
+        {
+          "id": "s1-which",
+          "text": "Tick the chests you remember opening. If unsure, revisit them: an opened chest just shows as empty."
+        },
+        {
+          "id": "s1-knife",
+          "text": "Every chest needs one knife, and the knife breaks when used. Always carry a spare, and avoid melee kills that use up the knife (restart the checkpoint if one does)."
+        },
+        {
+          "id": "s1-select",
+          "text": "Use Chapter Select to load each sub-chapter listed in the Chapters tab and open the chest. Lower the difficulty if you like: easier settings give more knives."
+        },
+        {
+          "id": "s1-platinum",
+          "text": "The tenth chest pops Explorer, and the platinum right after it."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "chapter-3",
+      "short": "3",
+      "title": "Chapter 3: A Burden of Blood",
+      "items": [
+        {
+          "id": "chest-1",
+          "kind": "collectible",
+          "category": "Secret chest",
+          "name": "Secret chest 1",
+          "where": "Sub-chapter \"The Warehouse\" (escape the fort). Once you get your sling and knife back in the warehouse at the end, the chest stands in plain sight in the top-right corner, across from where you picked them up (next to the hanging ballista). Knife: the one you get back right there.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/a-plague-tale-requiem-collectible-location-9.jpg",
+              "caption": "the chest",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/a-plague-tale-requiem-all-secret-chest-locations/"
+            }
+          ],
+          "trophyIds": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "short": "4",
+      "title": "Chapter 4: Protector's Duty",
+      "items": [
+        {
+          "id": "chest-2",
+          "kind": "collectible",
+          "category": "Secret chest",
+          "name": "Secret chest 2",
+          "where": "Sub-chapter \"Risky Itinerary\" (reach the Order's boat). After the first fight, in the area with rats, push the cart with the burning brazier to the far left (a U-turn from the water) where there is a ladder. Climb it: the chest is on the balcony at the top. Knife: from the fight just before.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/a-plague-tale-requiem-collectible-location-14-1.jpg",
+              "caption": "the chest",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/a-plague-tale-requiem-all-secret-chest-locations/"
+            }
+          ],
+          "trophyIds": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-5",
+      "short": "5",
+      "title": "Chapter 5: In Our Wake",
+      "items": [
+        {
+          "id": "chest-3",
+          "kind": "collectible",
+          "category": "Secret chest",
+          "name": "Secret chest 3",
+          "where": "Sub-chapter \"Reaction ferry\" (reach the boat). After crossing the river on the moving platform, shoot the counterweight so the chain blocking the river drops (this also breaks the side fence). Go behind the house you shot and climb the ladder up to the attic. Knife: from the Souvenir spot just before.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/a-plague-tale-requiem-collectible-location-23-1.jpg",
+              "caption": "the chest 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/a-plague-tale-requiem-all-secret-chest-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/a-plague-tale-requiem-collectible-location-23-2.jpg",
+              "caption": "the chest 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/a-plague-tale-requiem-all-secret-chest-locations/"
+            }
+          ],
+          "trophyIds": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-6",
+      "short": "6",
+      "title": "Chapter 6: Leaving All Behind",
+      "items": [
+        {
+          "id": "chest-4",
+          "kind": "collectible",
+          "category": "Secret chest",
+          "name": "Secret chest 4",
+          "where": "Sub-chapter \"Call of the rats\" (find a way out of the building). After the fight in the dry, sandy area, go into the building (a storage room with shelves). Straight away, crouch under the shelves in the right corner, through the hidden gap behind a hanging tarp. Do not go through the next door (the room with burned bodies) first. Knife: from the fight just before.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/a-plague-tale-requiem-collectible-location-33-1.jpg",
+              "caption": "the chest",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/a-plague-tale-requiem-all-secret-chest-locations/"
+            }
+          ],
+          "trophyIds": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-7",
+      "short": "7",
+      "title": "Chapter 7: Felons",
+      "items": [
+        {
+          "id": "chest-5",
+          "kind": "collectible",
+          "category": "Secret chest",
+          "name": "Secret chest 5",
+          "where": "Sub-chapter \"More Rats\" (find the smugglers' hideout). In the cave with the wrecked boats, once the rats are dealt with, go right instead of along the torch-lit path (leave the coffin there alone) and crouch through the wreckage into the boat that holds the chest. Knife: next to the Herbarium at the start of the chapter.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/a-plague-tale-requiem-collectible-location-40-1.jpg",
+              "caption": "the chest",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/a-plague-tale-requiem-all-secret-chest-locations/"
+            }
+          ],
+          "trophyIds": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-9",
+      "short": "9",
+      "title": "Chapter 9: Tales and Revelations",
+      "items": [
+        {
+          "id": "chest-6",
+          "kind": "collectible",
+          "category": "Secret chest",
+          "name": "Secret chest 6",
+          "where": "Sub-chapter \"Exploration\" (follow the bird statues). Head towards the mountain with two big peaks. Before the path goes up, a ruined brick tower stands on the left. Shoot the lock (or chain) on its door through the window, go in and climb the ladder to the chest. Knife: lies right behind the tower door. Keep a spare one: chest 7 is close.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/a-plague-tale-requiem-collectible-location-51.jpg",
+              "caption": "the chest",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/a-plague-tale-requiem-all-secret-chest-locations/"
+            }
+          ],
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "chest-7",
+          "kind": "collectible",
+          "category": "Secret chest",
+          "name": "Secret chest 7",
+          "where": "Sub-chapter \"On the mountain\" (find a way around the checkpoint). Where goats block the road, take the path to the left of them and climb the ledge at its end. Halfway along the next path, climb up on the left: the chest is up there. Knife: bring one from chest 6; there is no new one in between.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/a-plague-tale-requiem-collectible-location-54-1.jpg",
+              "caption": "the chest",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/a-plague-tale-requiem-all-secret-chest-locations/"
+            }
+          ],
+          "trophyIds": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-10",
+      "short": "10",
+      "title": "Chapter 10: Bloodline",
+      "items": [
+        {
+          "id": "chest-8",
+          "kind": "collectible",
+          "category": "Secret chest",
+          "name": "Secret chest 8",
+          "where": "Sub-chapter \"In the courtyard\" (use Sophia's prism). After lighting the second brazier with Sophia's crystal, go to the tower in the right-hand corner of the area: have Sophia shine her crystal from that brazier and walk into the tower. The chest is upstairs. The Loadout describes the same chest as a doorway with a balcony past the first fire, reached by lighting a stick with Sophia's light. To leave, go down and have Sophia light the fire again. Knife: carry one from earlier in the chapter.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/a-plague-tale-requiem-collectible-location-60.jpg",
+              "caption": "the chest",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/a-plague-tale-requiem-all-secret-chest-locations/"
+            }
+          ],
+          "trophyIds": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-11",
+      "short": "11",
+      "title": "Chapter 11: The Cradle of Centuries",
+      "items": [
+        {
+          "id": "chest-9",
+          "kind": "collectible",
+          "category": "Secret chest",
+          "name": "Secret chest 9",
+          "where": "Sub-chapter \"Rat tank\" (explore the rest of the underground). After the story puzzle opens the gate with four metal bars, get through the room with rats, climb two ledges and break the chains with the sling to squeeze through. Turn left through a second set of chains: the chest is behind them. Knife: carry one from earlier in the chapter.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/a-plague-tale-requiem-collectible-location-67.jpg",
+              "caption": "the chest",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/a-plague-tale-requiem-all-secret-chest-locations/"
+            }
+          ],
+          "trophyIds": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-13",
+      "short": "13",
+      "title": "Chapter 13: Nothing Left",
+      "items": [
+        {
+          "id": "chest-10",
+          "kind": "collectible",
+          "category": "Secret chest",
+          "name": "Secret chest 10",
+          "where": "Sub-chapter \"Ruined village\" (reach the port). After the second area with enemies, push the cart you need for the story back towards where you came from (against the wall with the white mark) instead of straight ahead. Climb up and take the door upstairs on the right. Knife: carry one from earlier in the chapter.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/a-plague-tale-requiem-collectible-location-76.jpg",
+              "caption": "the chest",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/a-plague-tale-requiem-all-secret-chest-locations/"
+            }
+          ],
+          "trophyIds": [
+            20
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 20,
+      "tip": "Open all 10 secret chests: chapters 3, 4, 5, 6, 7, 9 (two), 10, 11 and 13. Each needs one knife. Chapter Select works, and nothing is missable."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: all secret chest locations",
+      "url": "https://www.powerpyx.com/a-plague-tale-requiem-all-secret-chest-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "The Loadout: secret chest locations",
+      "url": "https://www.theloadout.com/a-plague-tale-requiem/secret-chest-locations",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all knife locations",
+      "url": "https://www.powerpyx.com/a-plague-tale-requiem-all-knife-locations/",
+      "kind": "guide"
+    }
+  ]
+}
