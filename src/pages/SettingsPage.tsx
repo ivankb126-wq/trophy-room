@@ -4,7 +4,14 @@ import { BackIcon, TickBox } from '../components/ui.tsx';
 import { REPO_URL, SYNC_WORKFLOW_URL } from '../config.ts';
 import { backupFileName, backupFilesToBlobs, describeBackup, makeBackup, parseBackup } from '../lib/backup.ts';
 import { formatDay, formatSyncTime } from '../lib/games.ts';
-import { allFiles, allRecords, getSetting, lastSaveError, replaceAll, setSetting, storageWorks, useStore } from '../lib/store.ts';
+import {
+  allFiles,
+  allRecords,
+  getCurrentSection,
+  getSetting,
+  isItemTicked,
+  setCurrentSection,
+  setItemTicked, lastSaveError, replaceAll, setSetting, storageWorks, useStore } from '../lib/store.ts';
 
 const ERROR_TEXT = {
   'missing-token': 'The PSN token is not set up yet.',
@@ -149,6 +156,8 @@ export function SettingsPage({ data }: { data: TitlesFile | null }) {
         ) : null}
       </section>
 
+      <OldTrackerCard />
+
       <section class="settings-card">
         <h2>Data sources and credits</h2>
         <p>
@@ -167,5 +176,58 @@ export function SettingsPage({ data }: { data: TitlesFile | null }) {
         </p>
       </section>
     </main>
+  );
+}
+
+interface OldTrackerFile {
+  slug: string;
+  itemIds: string[];
+  currentSection?: string;
+}
+
+/** One tap to bring the ticks from the old Mafia: The Old Country tracker into the guide. */
+function OldTrackerCard() {
+  const importedAt = getSetting('oldTrackerImportedAt');
+  const [message, setMessage] = useState<string | null>(null);
+
+  const bringOver = async () => {
+    try {
+      const res = await fetch(`${import.meta.env.BASE_URL}import/old-mafia-tracker.json`, { cache: 'no-cache' });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const file = (await res.json()) as OldTrackerFile;
+      let added = 0;
+      for (const id of file.itemIds) {
+        if (!isItemTicked(file.slug, id)) {
+          setItemTicked(file.slug, id, true);
+          added++;
+        }
+      }
+      if (file.currentSection && !getCurrentSection(file.slug)) setCurrentSection(file.slug, file.currentSection);
+      setSetting('oldTrackerImportedAt', new Date().toISOString());
+      setMessage(`Done: ${added} ticks added to the Mafia: The Old Country guide.`);
+    } catch (err) {
+      setMessage(`Could not bring them over (${(err as Error).message}). Check your connection and try again.`);
+    }
+  };
+
+  return (
+    <section class="settings-card">
+      <h2>Old Mafia tracker</h2>
+      <p>
+        Your old Mafia: The Old Country tracker had 48 guide items ticked (Prologue to Chapter 6). Tap below to tick them here too. It only adds
+        ticks, nothing is removed.
+      </p>
+      {importedAt ? <p class="small done">Brought over {formatDay(importedAt)}.</p> : null}
+      <p>
+        <button type="button" class="button-outline" onClick={bringOver}>
+          {importedAt ? 'Bring them over again' : 'Bring over my old tracker ticks'}
+        </button>
+      </p>
+      {message ? (
+        <p class="done" role="status">
+          {message}
+        </p>
+      ) : null}
+    </section>
   );
 }

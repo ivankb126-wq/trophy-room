@@ -21,11 +21,27 @@ export type ItemStatus =
   | 'open';
 
 export function itemStatus(item: GuideItem, lookup: Lookup): ItemStatus {
-  const trophies = item.kind === 'trophy' ? (item.trophyIds ?? []) : [];
+  const trophies = item.kind === 'trophy' || item.kind === 'step' ? (item.trophyIds ?? []) : [];
   if (trophies.length && trophies.every((t) => lookup.trophy(t) === 'synced')) return 'synced';
   if (lookup.itemTicked(item.id)) return 'ticked';
-  if (trophies.length && trophies.every((t) => lookup.trophy(t) !== 'missing')) return 'manual-trophy';
+  if (item.kind === 'trophy' && trophies.length && trophies.every((t) => lookup.trophy(t) !== 'missing')) return 'manual-trophy';
   return 'open';
+}
+
+export interface ItemBlock {
+  heading?: string;
+  note?: string;
+  items: GuideItem[];
+}
+
+/** Splits a chapter's items into blocks at each `heading`. */
+export function itemBlocks(section: GuideSection): ItemBlock[] {
+  const blocks: ItemBlock[] = [];
+  for (const item of section.items) {
+    if (item.heading || !blocks.length) blocks.push({ heading: item.heading, note: item.headingNote, items: [] });
+    blocks[blocks.length - 1]!.items.push(item);
+  }
+  return blocks;
 }
 
 export const isDone = (s: ItemStatus) => s !== 'open';
@@ -138,7 +154,7 @@ export function videoLink(url: string, startSeconds?: number): string {
 /** "PowerPyx" from https://www.powerpyx.com/..., for "Open on powerpyx.com". */
 export function siteName(url: string): string {
   try {
-    return new URL(url).hostname.replace(/^www\./, '');
+    return new URL(url).hostname.replace(/^(www|images|img|cdn|static)\./, '');
   } catch {
     return 'the site';
   }

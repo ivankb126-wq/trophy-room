@@ -8,6 +8,7 @@ import { TickBox, WarningIcon } from './ui.tsx';
 export function itemTag(item: GuideItem): { text: string; cls: string } {
   if (item.kind === 'trophy') return { text: 'trophy', cls: 'tag-trophy' };
   if (item.kind === 'optional') return { text: 'optional', cls: 'tag-optional' };
+  if (item.kind === 'step') return { text: 'step', cls: 'tag-optional' };
   return { text: (item.category ?? 'collectible').toLowerCase(), cls: 'tag-collectible' };
 }
 

@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Old Country Trophy Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a player's working tracker, calm and quick to tick on a phone
+   IDEA: the family ledger, ruled lines, every debt crossed off
+   PICTURE: the checklist itself, with a big progress line up top
+   COLOUR and TYPE: espresso ground, bone ink, Sicilian gold accent, oxblood for trophies; Cinzel titles, Source Sans 3 body
+   LAYOUT: one column, max 760px, sticky tabs and chapter chips, stacked sections */
+:root{color-scheme:light dark;
+--bg:light-dark(#faf8f5,#15110e);--card:light-dark(#ffffff,#1e1915);--ink:light-dark(#1d1712,#efe6d8);
+--mute:light-dark(#6b5f54,#a89a8a);--line:light-dark(#e6ded3,#2e2620);--gold:light-dark(#a8820f,#e2bd4a);
+--red:light-dark(#8e1b1b,#e06a5f);--green:light-dark(#2f6b3a,#7fc38b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(4vw,14px)}
+header{padding:28px 0 18px;border-bottom:1px solid var(--line)}
+h1{font:700 clamp(28px,6vw,40px)/1.05 Cinzel,Georgia,serif;margin:0;text-wrap:balance}
+.sub{color:var(--mute);margin:6px 0 18px}
+.meter{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}
+.big{font:700 clamp(34px,8vw,48px)/1 Cinzel,Georgia,serif;color:var(--gold)}
+.bar{height:10px;border-radius:6px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+.status{font-size:13px;color:var(--mute);margin-top:10px}
+.top{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+nav{display:flex;gap:8px}
+nav button{flex:1;min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;font:600 16px "Source Sans 3",sans-serif;cursor:pointer}
+nav button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-top:10px;scrollbar-width:none}
+.chips button{flex:none;min-width:44px;min-height:40px;padding:0 10px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;font:600 15px "Source Sans 3",sans-serif;cursor:pointer}
+.chips button.on{border-color:var(--gold);background:var(--gold);color:var(--bg)}
+.chips button.done:not(.on){border-color:var(--gold);color:var(--gold)}
+button:focus-visible,input:focus-visible+.box,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+h2{font:700 22px/1.2 Cinzel,Georgia,serif;margin:22px 0 4px}
+.chap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.chap span{color:var(--mute);font-size:14px}
+.warn{background:var(--card);border-left:4px solid var(--red);padding:10px 14px;border-radius:6px;margin:10px 0;font-size:15px}
+section{margin:18px 0 6px}
+h3{font-size:17px;margin:0 0 6px;display:flex;justify-content:space-between;gap:10px}
+h3 small{color:var(--mute);font-weight:400}
+.list{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.item{border-top:1px solid var(--line);padding:10px 14px}
+.item:first-child{border-top:0}
+label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;min-height:44px}
+label input{position:absolute;opacity:0;pointer-events:none}
+.box{flex:none;width:26px;height:26px;border:2px solid var(--mute);border-radius:7px;margin-top:1px;display:grid;place-items:center}
+.box::after{content:"";width:12px;height:7px;border:3px solid var(--bg);border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px);opacity:0}
+input:checked+.box{background:var(--gold);border-color:var(--gold)}
+input:checked+.box::after{opacity:1}
+.txt b{font-weight:600}
+input:checked~.txt b{text-decoration:line-through;color:var(--mute)}
+.txt small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:20px;margin-left:6px;vertical-align:2px;white-space:nowrap}
+.t-trophy{background:color-mix(in srgb,var(--red) 16%,transparent);color:var(--red)}
+.t-col{background:color-mix(in srgb,var(--green) 16%,transparent);color:var(--green)}
+.t-opt{background:var(--line);color:var(--mute)}
+.photos{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0 38px}
+.photos a{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:18px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-weight:600;font-size:14px}
+.note{color:var(--mute);font-size:14px;margin:18px 0 40px}
+.note a{color:var(--gold)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Mafia: The Old Country</h1>
+  <p class="sub">PS5 Platinum tracker. Tick things off as you play.</p>
+  <div class="meter"><span class="big" id="tCount">0</span><span>of 50 trophies</span></div>
+  <div class="bar"><i id="tBar"></i></div>
+  <div class="status" id="status">Loading your progress…</div>
+</header>
+<div class="top">
+  <nav role="tablist">
+    <button role="tab" id="tab-ch" aria-selected="true">Chapters</button>
+    <button role="tab" id="tab-pl" aria-selected="false">Platinum</button>
+  </nav>
+  <div class="chips" id="chips"></div>
+</div>
+<main id="view-ch">
+  <div class="chap"><h2 id="cTitle"></h2><span id="cCount"></span></div>
+  <div class="bar"><i id="cBar"></i></div>
+  <div id="chList"></div>
+  <p class="note" id="cNote"></p>
+</main>
+<main id="view-pl" hidden>
+  <div id="plList"></div>
+  <p class="note">Only Salvatore's Apprentice is missable. Chapter trophies are easiest during the story, but Chapter Replay works too. Weapon, headshot, explosive and stealth kill trophies farm well in Chapter 11 by restarting checkpoints.</p>
+</main>
+</div>
+<script>
+{
+const PS='https://images.pushsquare.com/';
+const G=slug=>(...p)=>p.map(x=>PS+x[0]+(x[1]?'/mafia-the-old-country-'+slug+'-'+x[1]+'.large.jpg':'/large.jpg'));
+const TR='trophy',CO='col',OP='opt';
+const SAVE='Collectibles save the moment you pick them up. If a guard spots you while grabbing one, reload the checkpoint and it stays collected.';
+const c5=G('chapter-5-vendetta-donore-walkthrough'),c6=G('chapter-6-la-difesa-siciliana-walkthrough'),c7=G('chapter-7-spirito-sportivo-walkthrough'),
+c8=G('chapter-8-disgrazia-walkthrough'),c9=G('chapter-9-industria-walkthrough'),c10=G('chapter-10-la-festa-walkthrough'),c11=G('chapter-11-mattanza-walkthrough'),
+c12=G('chapter-12-la-forza-del-destino-walkthrough'),c13=G('chapter-13-capiregime-walkthrough'),c14=G('chapter-14-la-merica-walkthrough');
+const R=(...u)=>u.map(x=>PS+x),c3=G('chapter-3-pizzu-walkthrough'),c4=G('chapter-4-il-barone-walkthrough');
+const page=s=>'https://www.pushsquare.com/guides/mafia-the-old-country-'+s+'-walkthrough';
+const chapters=[
+{n:0,name:'Tremori',page:page('prologue-tremori'),sections:[
+ {h:'Collectibles',items:[
+  ['c0_card','Saints\' Card: Santa Barbara',CO,'After you come out of the mine and walk down the slope with Gaetano looking for dinner, pray at the altar. Only in the Prologue.',[]]]},
+ {h:'Trophies',items:[['c0_end','The Carusu',TR,'Pops when you escape the mine.',[],'p_c0']]}]},
+{n:1,name:'Famiglia',page:page('chapter-1-famiglia'),sections:[
+ {h:'Collectibles',items:[
+  ['c1_opera','Newspaper: Opera Season',CO,'After Cesare wakes you and you change and treat your wounds: go left from Cesare, up the stairs above your room. On the table where a man drinks coffee.',R('6faa08899aace/large.jpg','10905288fcfd2/mafia-the-old-country-chapter-1-famiglia-walkthrough-3.large.jpg','a033ca3859d46/opera-season-1.large.jpg','fa846d3cb6f84/opera-season-2.large.jpg')],
+  ['c1_agata','Charm: Sant\'Agata',CO,'After the stables, when you go back to your room before the meal, Father Ciccone leaves it on the table. Equip it in the rosary for Protected.',R('bbd7933a57caf/mafia-the-old-country-chapter-1-famiglia-walkthrough-4.large.jpg','6a0c7ba5287af/mafia-the-old-country-chapter-1-famiglia-walkthrough-5.large.jpg')]]},
+ {h:'Trophies',items:[['c1_end','Guest of Honor',TR,'Pops when you finish the chapter.',[],'p_c1']]}]},
+{n:2,name:'Palio',page:page('chapter-2-palio'),sections:[
+ {h:'Collectibles',items:[
+  ['c2_floods','Newspaper: Floods in Europe',CO,'When you reach San Celeste and get off your horse: on a table left of Torrisi\'s race tent. Only in this chapter.',R('2d3f8cf54ce31/mafia-the-old-country-chapter-2-palio-walkthrough-7.large.jpg','f642b1a3982f1/mafia-the-old-country-chapter-2-palio-walkthrough-8.large.jpg')],
+  ['c2_store','Charms from Pasquale\'s Store',OP,'San Francesco d\'Assisi 800, Munito 500, Potente 500, Preparato 750, Esplosivo 600, Fortezza 1,200 Dinari. Buy whenever you like.',[]]]},
+ {h:'Trophies',items:[['c2_end','Forza San Celeste',TR,'Pops when you win the Palio.',[],'p_c2']]}]},
+{n:3,name:'Pizzu',page:page('chapter-3-pizzu'),sections:[
+ {h:'Trophies',items:[
+  ['c3_garden','Garden Rendezvous',TR,'Right at the start, while the objective says meet Luca at the stables: follow the white marker instead. Down the stairs on the left, through the open gate, along the path to the garden gates. Open them for the scene with Isabella. You also get the Astuzia charm.',[],'p_garden'],
+  ['c3_safe','Salvatore\'s Apprentice',TR,'Citrus farm safe: open it with 10-20-30 WITHOUT reading the Farmer\'s Romantic Poem note left of the doorway. Missable.',R('26c1af09630f5/mafia-the-old-country-chapter-3-pizzu-walkthrough-8.large.jpg','4e860fc01577c/mafia-the-old-country-chapter-3-pizzu-walkthrough-9.large.jpg'),'p_safe'],
+  ['c3_end','The Family Business',TR,'Pops when you finish the chapter.',[],'p_c3']]},
+ {h:'Collectibles in order',warn:'In the whiskey warehouse you fail the mission if a guard catches you. '+SAVE,items:[
+  ['c3_card','Saints\' Card: San Bernardo',CO,'After the first stop with Luca and Cesare, hop the fence into the churchyard on the left. Altar in front of the church.',c3(['beb607d13af65',2],['45832a662bc39',3],['c6414bc03c028',4])],
+  ['c3_chinese','Newspaper: Chinese Relations',CO,'Before stopping at the citrus farm, left side of the main entryway. On a table behind a cart full of lemon boxes.',c3(['a304d2a1d9a45',5],['832f6e345e2aa',6],['4951c157416bb',7])],
+  ['c3_under','Newspaper: Sicily Under Water',CO,'When you get off at the quarry and the commotion starts at the foreman\'s office: on a pile of bricks opposite the office.',c3(['4f5505ba86c06',10],['59df78110034a',11],['f0b5ef2ab0d53',12])],
+  ['c3_invent','Newspaper: Amazing Inventions',CO,'When Luca sends you to meet Leo and Cesare at the Porto Almaro bar: opposite the bar, hop the wall down to the pier. On boxes next to a coil of rope.',c3(['e250e42e57da6',13],['0f850ed3f2f49',14],['e03f27a565a99',15])],
+  ['c3_coin1','Trinacria coin',OP,'Forced stealth, the area where you search crates: take the left-most path from the entrance. On a table. Clear the guards first.',c3(['2ad2b3ac0447b',16],['d7d2d2bb4a614',17])],
+  ['c3_fox','Mystery Fox',CO,'Whiskey warehouse, after the coin: far left corner, on a wooden box behind crates and barrels. Only in this chapter.',c3(['b8034d6b95bad',29],['ccee1da50cc08',30])],
+  ['c3_outlaw','Newspaper: Outlaw Captured',CO,'Riding out of Porto Almaro with Luca and Cesare: building on the right before you leave town. Courtyard behind an abandoned trailer, on a stone bench.',c3(['0fefeae5efada',18],['9f2775515de3c',19],['d4d8a9cfdb116',20])],
+  ['c3_explorer','Newspaper: Italian Explorer',CO,'When you get off at Fichera\'s: take the stairs immediately on the left. Small bench beside the doorway.',c3(['4d52b4fd0d445',21],['63dc293eef68b',22],['849845c605107',23])],
+  ['c3_ingegnoso','Charm: Ingegnoso',OP,'After the short bandit shootout, follow Cesare inside. Before he shows you the rifle: on the support beam in the middle of the room.',c3(['5217e51fb60b9',24],['107fb78a6706a',25],['770455a8c7a57',26])],
+  ['c3_coin2','Trinacria coin',OP,'Knife open the back door of that room, step into the backyard, turn round, look above the door frame. Shoot it down.',c3(['8fa667e6776eb',27],['4c0e85becc952',28])]]}]},
+{n:4,name:'Il Barone',page:'https://www.pushsquare.com/guides/mafia-the-old-country-chapter-4-il-barone',sections:[
+ {h:'Collectibles in order',items:[
+  ['c4_crank','Crank the broken-down car',OP,'Story step early on. This is likely where Good as New (fix a vehicle with the crank) pops. If not, any broken car later works.',[]],
+  ['c4_card','Saints\' Card: San Vito',CO,'At a shrine out in the open, left of where you crank the car at the start of the chapter.',[]],
+  ['c4_photo','Photograph: The Temple Complex',CO,'Story photo with Isabella at the overlook, you can\'t miss it. Only in this chapter.',c4(['89ffe781357e5'],['cc6aea1616c8b',3])],
+  ['c4_fantasma','Charm: Fantasma',OP,'Immediately on your right when you take control at Messina\'s camp.',c4(['218c3f30f40c9',4],['aaccf464b0bd6',5],['65135bbb366d6',6])],
+  ['c4_russo','Newspaper: Russo-Japanese War',CO,'Deeper in Messina\'s camp you enter a large cave. In the middle, behind a natural pillar, on some boxes. Only in this chapter.',c4(['9fa445db2b3c7',7],['e3f0dce731897',8],['e20ac6c89d5c9',9])],
+  ['c4_fox','Mystery Fox',CO,'Coming out of the large cave, go right to a campfire. Right of the fire, on a platform overlooking the view. Only in this chapter.',c4(['499706296e197',10],['abfb60dfba8a2',11])]]},
+ {h:'Trophies',items:[['c4_end','A Trip to the Coast',TR,'Pops when you finish the chapter.',[],'p_c4']]}]},
+{n:5,name:"Vendetta D'Onore",page:page('chapter-5-vendetta-donore'),sections:[
+ {h:'1. Villa Torrisi',items:[
+  ['c5_wave','Newspaper: Wave of Anarchy',CO,'Upstairs, walk past the Don\'s office door. On the bureau beside the balcony.',c5(['3c5ee8d25f999',2],['b248a358e92c2',3],['6bc6cd1e7e25c',4])],
+  ['c5_crate','Carry Isabella\'s crate to the table',OP,'Unlocks extra dialogue only. Then pick a car.',[]]]},
+ {h:'2. The lookout',items:[
+  ['c5_races','Newspaper: Races in Palermo',CO,'Building north of Porto Almaro where you park. Stone table next to a crate of fruit.',c5(['73b9a98932ab3',5],['b39f5675cf8f1',6],['2fa043a4dc8ea',7])]]},
+ {h:'3. Fantasma: sneak into the villa',warn:'If anyone spots you, reload the checkpoint right away.',items:[
+  ['c5_f1','Left side gate',null,'Cut the lock, choke the guard, hide him in the big blue stash.',[]],
+  ['c5_f2','Upper garden',null,'Climb from the stash, move left. Distract the two talking guards with a coin or bottle.',[]],
+  ['c5_f3','Ramp, ladder, into the building',null,'Slip left while they look away, climb the ladder, open the door.',[]],
+  ['c5_coin1','Trinacria coin',OP,'Workshop table on your left as you pass through the shed.',c5(['36f9888529529',16],['8a105928d27ba',17])],
+  ['c5_parades','Newspaper: Sicilian Parades',CO,'Through the door next to the stash. Bench against the wall, under the light.',c5(['f5f9ba0671d67',13],['a837d51297743',14],['69b6a267a8014',15])],
+  ['c5_f4','Past the stair guards',null,'Ignore the two at the car. Throw a bottle right of the pair by the stairs, sneak up.',[]],
+  ['c5_f5','Entrance guard',null,'Wait for him to turn, then knock him out.',[]],
+  ['c5_charm','Charm: Caricato',OP,'Room on the left inside the entrance, small wooden table.',c5(['e681e69501c45',8],['98e2197883757',9],['5b5403e5ad958',10])],
+  ['c5_coin2','Trinacria coin',OP,'Same room, green table beside the clock.',c5(['7b03d96ede311',18],['492d3689081a4',19])],
+  ['c5_fantasma','Fantasma',TR,'Pops when you interact with the white door.',[],'p_fantasma']]},
+ {h:'4. The fight',items:[
+  ['c5_fox','Mystery Fox',CO,'After the balcony fight, back in the study: room with the fireplace and big table, far end beside a large plant.',c5(['2b98168e4238c',20],['e60c123167a8f',21])],
+  ['c5_tie','Take Ludovici',null,'Beat him with your fists, tie him up, put him in the car.',[]]]},
+ {h:'5. The cliff',items:[
+  ['c5_moh','Man of Honor',TR,'Don\'t shoot. Wait until Tino kills you and the trophy pops.',[],'p_moh'],
+  ['c5_shoot','Reload and shoot Ludovici',null,'You must kill him to continue.',[]]]},
+ {h:'6. New apartment',items:[
+  ['c5_coin3','Trinacria coin',OP,'Kitchen counter.',c5(['9c529b5090935',11],['7acaf85652d24',12])],
+  ['c5_end','This Thing of Ours',TR,'Talk to Cesare, then use the bedside table to finish the chapter.',[],'p_c5']]}]},
+{n:6,name:'La Difesa Siciliana',page:page('chapter-6-la-difesa-siciliana'),sections:[
+ {h:'Collectibles in order',items:[
+  ['c6_labor','Newspaper: Labor Protests',CO,'Once you take control after the counterfeit plan, go into the room on the left. On the table. Only in this chapter.',c6(['adaa24ac69b8b',2],['b6a417045eefd',3],['6ae3e9c444ea8',4])],
+  ['c6_games','Newspaper: Traditional Games',CO,'Before getting in Cesare\'s car, go left of the car and follow the staircase round. On a stone bench.',c6(['a48ecc648054d',5],['11fe6bcc16498',6],['64cb19bc2b8c5',7])],
+  ['c6_messina','Newspaper: Disaster in Messina',CO,'Driving into San Celeste, the building north of Enzo\'s apartment. On the set dinner table in the courtyard.',c6(['ee45c73eae97e',8],['b23704bb54ba8',9],['c35336cce188e',10])],
+  ['c6_wheel','Newspaper: Wheel of Death',CO,'On the way to the market square, turn left into the courtyard behind the church. Stone bench behind a wall with a big tree.',c6(['792b05ec187c4',11],['cc3a1196b0828',12],['e730461686099',13])],
+  ['c6_tunnel','Newspaper: Tunnel Completed',CO,'The informant leads you into a government building. On the desk in the first room. Only in this chapter.',c6(['fd15f91a33420',14],['b3dae1bcf9e00',15],['6bef1d2cd142a',16])],
+  ['c6_abile','Charm: Abile',OP,'After the forced stealth part, left of Giuseppe\'s cell, on a barrel.',c6(['5faeeca1512b8',17],['bb50001f8744c',18])],
+  ['c6_coin','Trinacria coin',OP,'Wooden table inside Giuseppe\'s cell.',c6(['07c7a5bdf4542',19],['9aca3ede82a86',20])],
+  ['c6_fox','Mystery Fox',CO,'Sneaking into the town hall for the presses: upstairs, go right past the Guardie to the room in the north-east corner. In the corner next to a wooden chest. Only in this chapter.',c6(['6a067608834d8',25],['e8033d3b8518b',26])],
+  ['c6_acuto','Charm: Acuto',OP,'Room with the safe, on the table left of the doorway.',c6(['731fc70929b5c',21],['c20b0c7bad061',22])],
+  ['c6_safe','Safe: code 02-19-62',OP,'The code is in the note Monthly Reminders.',c6(['6c52792a483a7',23],['11bc896b8c6a8',24])]]},
+ {h:'Trophies',items:[['c6_end','Lira for Lira',TR,'Pops when you finish the chapter.',[],'p_c6']]}]},
+{n:7,name:'Spirito Sportivo',page:page('chapter-7-spirito-sportivo'),sections:[
+ {h:'Trophies',warn:'Crash during a race? Restart the checkpoint, not the whole race.',items:[
+  ['c7_train','Full Steam Ahead',TR,'Test race against the train: hold accelerate the whole way and never slow down.',[],'p_train'],
+  ['c7_fast','Fastest Man in Sicily',TR,'Win the main race in under 8:00. Shortcuts make it easy, no perfect driving needed.',[],'p_fast'],
+  ['c7_end','Everything\'s Golden',TR,'Pops when you finish the chapter.',[],'p_c7']]},
+ {h:'Collectibles in order',items:[
+  ['c7_astuto','Charm: Astuto',OP,'Right at the start, after the goods from Empire Bay. On the table to your left.',c7(['41798fe0d2fb2',2],['6b9440f74185f',3],['3b862de24d09e',4])],
+  ['c7_strike','Newspaper: Workers Strike',CO,'After dropping the car with Pasquale, before talking to Leo. On a table right of the entrance.',c7(['d5d1396a10a93',5],['ddfa0c28a1a82',6],['a9be32665c76d',7])],
+  ['c7_fox','Mystery Fox',CO,'Start of the stealth part: through the iron gates on the right, up the stairs to the woman in the blue dress. Behind the tree to her left. Only in this chapter.',c7(['320dd5908a441',15],['08fef283c3bf9',16])],
+  ['c7_coin','Trinacria coin',OP,'Finding a vantage point for the photo, after the rooftops. On the bureau left of the doorway.',c7(['3edd15b72d9e6',8],['dadb394f63a13',9])],
+  ['c7_medicale','Charm: Medicale',OP,'Same room as the coin, opposite side. On a box on the floor.',c7(['d9294c4a337fd',10],['06139a05b6e4c',11],['7c3891c09aa39',12])],
+  ['c7_photo1','Photograph: Marquis Siragusa',CO,'Part of the story, you take it automatically.',c7(['ecb4a8f82a154',13],['09526e62a0ad8',14])],
+  ['c7_photo2','Photograph: The Winning Team',CO,'Unlocks automatically in the story.',[]]]}]},
+{n:8,name:'Disgrazia',page:page('chapter-8-disgrazia'),sections:[
+ {h:'Collectibles',items:[
+  ['c8_coin','Trinacria coin',OP,'Sneaking toward the Tannery, drop into the canal. On a box.',c8(['2b29f68fc49f4'],['5b0f13abac313',3])],
+  ['c8_heat','Newspaper: Heatwave',CO,'Where you stop tailing L\'Ombra by car, the run-down building left of the area you enter on foot. On the window sill.',c8(['4c7da8cc1e941',4],['015f8d19f3a15',5],['49587f0819653',6])]]},
+ {h:'Trophies',items:[['c8_end','The Rat',TR,'Pops when you finish the chapter.',[],'p_c8']]}]},
+{n:9,name:'Industria',page:page('chapter-9-industria'),sections:[
+ {h:'The Old Ways: reach the foreman unseen',warn:'If anyone spots you, reload the checkpoint. '+SAVE,items:[
+  ['c9_w1','Small gate right of the main gate',null,'Take down the guard there and pry the gate open with your knife.',[]],
+  ['c9_w2','Two guards on the right',null,'Take them both down, then enter the factory from the right.',[]],
+  ['c9_w3','Inside the factory',null,'Wait for the two guards to finish talking. When one walks off, take down the one who stays.',[]],
+  ['c9_w4','Left exit halfway through',null,'Ignore the two guards at the far end. Outside, take down the two guards, go up the middle path, take down the patrol.',[]],
+  ['c9_w5','Last room',null,'Wait for the talk to end and the third guard to look away. Take all three down one by one.',[]],
+  ['c9_oldways','The Old Ways',TR,'Climb the stairs at the end and open the foreman\'s office door.',[],'p_oldways']]},
+ {h:'Collectibles',items:[
+  ['c9_fox1','Mystery Fox 1',CO,'Finding a way into Lorenzetti\'s office: behind the entrance, under the balcony, in a storage alcove. Only in this chapter.',c9(['c014e3da22221'],['f1b9f318e4705',3])],
+  ['c9_card','Saints\' Card: San Francesco D\'Assisi',CO,'From that alcove go south-west through a gate and up the hill to a small church. On the altar.',c9(['6325949fadbc7',4],['abc9d92c35cb0',5],['9178197f2f3e4',6])],
+  ['c9_tower','Newspaper: Running the Tower',CO,'Just north past the office. Next to a wooden table by a fence.',c9(['96339f371219f',7],['6b6d2ca4320fb',8],['0720abca048c2',9])],
+  ['c9_persev','Charm: Perseveranza',OP,'Climb to the balcony into the office. On the table.',c9(['fe2cf1aa1d2c3',10],['250e998f1eae0',11],['01bb866b627bb',12])],
+  ['c9_tbilisi','Newspaper: Chaos in Tbilisi',CO,'In the factory: through the main building from the east, out the midway exit on the west side. On a pile of crates. Only in this chapter.',c9(['2762ff1b73568',18],['5c4c5fedae6e8',19],['d0eb4973d4595',20])],
+  ['c9_fox2','Mystery Fox 2',CO,'Outside on the west side of the factory building. Inside a crate under the shade covers. Only in this chapter.',c9(['2a6d2b5b23abd',13],['1130670857707',14])],
+  ['c9_brutale','Charm: Brutale',OP,'Top of the stairs outside the foreman\'s office. On the wooden bench by the door.',c9(['28c44013ddc8e',15],['0ac6d434b4784',16],['9876cb5484690',17])],
+  ['c9_end','Total Shutdown',TR,'Pops when you finish the chapter.',[],'p_c9']]}]},
+{n:10,name:'La Festa',page:page('chapter-10-la-festa'),sections:[
+ {h:'Collectibles',items:[
+  ['c10_marathon','Newspaper: Marathon Scandal',CO,'Escorting Isabella, you enter a marketplace. Right when she asks to talk, it\'s on the market stall. Only in this chapter.',c10(['7d5f40d37c7c3',2],['80d69a35b2f27',3],['358ce8881b0cd',4])]]},
+ {h:'Trophies',items:[['c10_end','No More Running',TR,'Pops when you finish the chapter.',[],'p_c10']]}]},
+{n:11,name:'Mattanza',page:page('chapter-11-mattanza'),sections:[
+ {h:'Trophies',items:[
+  ['c11_trail','Trail of Destruction',TR,'Defend the truck: shoot each chasing car\'s engine until it burns. A burning car counts. There are more than 10. If it doesn\'t pop, replay the chapter and wreck a few extra.',[],'p_trail'],
+  ['c11_end','Neutral Ground',TR,'Pops when you finish the chapter.',[],'p_c11']]},
+ {h:'Collectibles',items:[
+  ['c11_fox','Mystery Fox',CO,'Once the tuna factory shootout starts, clear the enemies and go up to the walkway. On top of a box. Only in this chapter.',c11(['6358e5a957f7d'],['4078c93880350',3])],
+  ['c11_coin','Trinacria coin',OP,'After the Don lays Luca down and you look for an exit: go through the blue doorway and look back up above the door frame.',c11(['c3d11c5e3b9bc',4])],
+  ['c11_crowds','Newspaper: Crowds at Car Race',CO,'After meeting Leo in the courtyard as the Don carries Luca out: turn right back into an outbuilding. Wooden table opposite the entry. Only in this chapter.',c11(['5e5fc07ce6e47',5],['25c0dc406b250',6],['b4ab355130a21',7])]]},
+ {h:'Good place to farm',items:[
+  ['c11_farm','Weapon and kill trophies',OP,'Enemies here drop every weapon type. Restart checkpoints to farm the six Rare Weapons Expert trophies, headshots, explosive kills and stealth takedowns.',[]]]}]},
+{n:12,name:'La Forza Del Destino',page:page('chapter-12-la-forza-del-destino'),sections:[
+ {h:'Collectibles in order',warn:SAVE,items:[
+  ['c12_card','Saints\' Card: Santa Rosalia',CO,'Arriving in Palermo, follow the priest. Altar directly on your left in the stone wall: pray at it. Only in this chapter.',c12(['5528fa523e131'],['0df1ccb6261ee',2])],
+  ['c12_paziente','Charm: Paziente',OP,'After the cellar fight and parting from Father Clemente: on the right before the stairs up to the opera house, on a wooden crate.',c12(['234b8c1685a02',3],['4a5bbb6d69e5e',4])],
+  ['c12_fox1','Mystery Fox 1',CO,'Backstage, two Guardie talk about the Baron\'s guest. Slip behind them up the small stairs, left behind the curtain, over the big crates. Inside the open basket. Only in this chapter.',c12(['d1a5a08e71a57',5])],
+  ['c12_camel','Newspaper: Camel Riders',CO,'Up the two ladders to the catwalk over the stage, go right at the far end, opposite the marker. On a wooden box in the dark. Only in this chapter.',c12(['f694f877584d2',6],['45e85f4839d73',7])],
+  ['c12_fox2','Mystery Fox 2',CO,'Top of the stairs where Guardia and Security talk. Once they move, go down: immediately left, in the corner behind the wall next to a chest of drawers. Be quick. Only in this chapter.',c12(['5a98ab54d06bb',8])],
+  ['c12_fox3','Mystery Fox 3',CO,'Chasing Don Spadaro once the fire starts: in the dressing room, go left past the mirror table, around the corner behind wooden blinds. Only in this chapter.',c12(['671e280b28ff3',9])]]},
+ {h:'Trophies',items:[['c12_end','Most Dutiful Soldier',TR,'Pops when you finish the chapter.',[],'p_c12']]}]},
+{n:13,name:'Capiregime',page:page('chapter-13-capiregime'),sections:[
+ {h:'Silent Hunter: kill Mazzone unseen',warn:'If anyone spots you, reload the checkpoint.',items:[
+  ['c13_crack','Newspaper: Mafia Crackdown',CO,'At the camp meeting Valerio, go right from the objective. On top of a barrel.',c13(['cc1e8f49f19a5',2],['c042c4590f7c8',3],['4b5698d20989e',4])],
+  ['c13_s1','First guard and the stream',null,'Take the first guard from behind. Go right down to the stream, climb the wall when the guard on top walks left, sneak off right.',[]],
+  ['c13_s2','Two talking guards',null,'Grab a bottle on the right, throw it to their far left, sneak up the stairs behind them.',[]],
+  ['c13_s3','Last guard',null,'Sneak behind the single enemy to reach Mazzone.',[]],
+  ['c13_silent','Silent Hunter',TR,'When Mazzone turns his back, Circle for a knife stealth kill.',[],'p_silent'],
+  ['c13_destrezza','Charm: Destrezza',OP,'Right after killing Mazzone: back of the room, on a barrel.',c13(['ea2028763bf1c',5],['a3b951219b4c7',6],['d78a2ba4b7c43',7])]]},
+ {h:'Not So Fast: stop Caccini',items:[
+  ['c13_car','Destroy Caccini\'s car',null,'Ride to Help Cesare. When it changes to Kill Caccini, ignore the enemies and go left to the two parked cars. Destroy the left one, parked farther back.',[]],
+  ['c13_fast','Not So Fast',TR,'Without his car he gets stuck in front of the wreck. Kill him there.',[],'p_caccini'],
+  ['c13_police','Newspaper: Police Shootout',CO,'Heading toward the church: courtyard on the left of the path, on the table.',c13(['070dee2e11278',8],['a1e6087fc0b41',9],['3f3a28dcec0db',10])],
+  ['c13_end','Everything You Deserve',TR,'Pops when you finish the chapter.',[],'p_c13']]}]},
+{n:14,name:'La Merica',page:page('chapter-14-la-merica'),sections:[
+ {h:'Collectibles',items:[
+  ['c14_photo','Photograph: Chiesa di Maria',CO,'At the start, before knocking on the door, go north of the nearby church and line up the camera.',c14(['d487474281c5d'],['0fbdf3099f138',2])],
+  ['c14_court','Newspaper: Courtroom Drama',CO,'After the Cesare fight, in the sulfur mine a watchtower gets hit by volcano debris and burns. Clear the area, sniper at the back too. Right of the burnt watchtower. Only in this chapter.',c14(['e9e28b676f1fc',4],['91c3f8df60fe4',5],['b4a526ba09460',6])]]},
+ {h:'Worthy Opponent: knife fight with the Don',warn:'Getting hit is fine as long as you reload: the fight has checkpoints at about a third and two thirds of his health.',items:[
+  ['c14_t1','Stab and break his guard',null,'Triangle to stab. When he blocks, press R1 two or three times in a row to break it.',[]],
+  ['c14_t2','Dodge, don\'t block',null,'When he isn\'t blocking, dodge backwards instead of trying to time blocks.',[]],
+  ['c14_worthy','Worthy Opponent',TR,'Win without taking a hit.',[],'p_worthy'],
+  ['c14_end','Only One Way Out',TR,'Finish the chapter. If you played all on Hard, The Old Country and True Soldato pop too.',[],'p_c14']]}]}
+];
+const pl=[
+ {h:'Story',items:[['p_story','The Old Country','Finish the story on any difficulty'],['p_hard','True Soldato','Finish the story on Hard without lowering it']]},
+ {h:'Chapter-specific',items:[
+  ['p_garden','Garden Rendezvous','Ch 3: meet Isabella in secret'],['p_safe','Salvatore\'s Apprentice','Ch 3: open the safe without reading its note'],
+  ['p_fantasma','Fantasma','Ch 5: get into Ludovici\'s villa unseen'],['p_moh','Man of Honor','Ch 5: refuse Tino\'s order'],
+  ['p_fast','Fastest Man in Sicily','Ch 7: finish the race under 8 minutes'],['p_train','Full Steam Ahead','Ch 7: beat the train in the test race'],
+  ['p_oldways','The Old Ways','Ch 9: reach the foreman\'s office without alerting anyone'],['p_trail','Trail of Destruction','Ch 11: wreck 10 cars escaping the Tonnara'],
+  ['p_silent','Silent Hunter','Ch 13: kill Mazzone without alerting his men'],['p_caccini','Not So Fast','Ch 13: kill Caccini before the Salt Flats'],
+  ['p_worthy','Worthy Opponent','Ch 14: beat Don Torrisi in the knife fight without taking damage']]},
+ {h:'Collectibles',items:[
+  ['p_collector','The Collector','23 photos, 20 Saints\' Cards, 50 newspapers, 50 foxes'],['p_foxall','Mystery Fox Domination','All 50 Mystery Foxes'],
+  ['p_fox1','Vulpi Misteriusa','Find a Mystery Fox'],['p_coin','Bona Furtuna','Find a Trinacria coin'],
+  ['p_paper','Read All About It','Find a newspaper'],['p_charm','Protected','Equip a charm']]},
+ {h:'Combat',items:[
+  ['p_blade','Live by the Blade','Each knife class special action 5 times'],['p_bomb','Bombas Away!','10 explosive kills'],
+  ['p_stealth','Secret Assassin','20 stealth knife takedowns'],['p_head','Cold-Blooded','30 headshots'],
+  ['p_w1','Rare Weapons Expert: Praecisione','20 kills'],['p_w2','Rare Weapons Expert: Lupara','20 kills'],['p_w3','Rare Weapons Expert: Pump-Action','20 kills'],
+  ['p_w4','Rare Weapons Expert: Vendetti','20 kills'],['p_w5','Rare Weapons Expert: Modello','20 kills'],['p_w6','Rare Weapons Expert: Repeater','20 kills']]},
+ {h:'Driving and riding',items:[
+  ['p_car','Driving in Style','Customize a car'],['p_horse','Riding in Style','Customize a horse'],['p_crank','Good as New','Fix a vehicle with the crank'],
+  ['p_buy','The Finer Things','Buy all 7 cars'],['p_jump','Daredevil','Jump a car over 40 m'],['p_speed','Getaway Driver','120 km/h for 15 seconds']]},
+ {h:'Chapter completion',items:[
+  ['p_c0','The Carusu','Prologue'],['p_c1','Guest of Honor','Ch 1'],['p_c2','Forza San Celeste','Ch 2'],['p_c3','The Family Business','Ch 3'],
+  ['p_c4','A Trip to the Coast','Ch 4'],['p_c5','This Thing of Ours','Ch 5'],['p_c6','Lira for Lira','Ch 6'],['p_c7','Everything\'s Golden','Ch 7'],
+  ['p_c8','The Rat','Ch 8'],['p_c9','Total Shutdown','Ch 9'],['p_c10','No More Running','Ch 10'],['p_c11','Neutral Ground','Ch 11'],
+  ['p_c12','Most Dutiful Soldier','Ch 12'],['p_c13','Everything You Deserve','Ch 13'],['p_c14','Only One Way Out','Ch 14']]}
+];
+const defaults=['p_safe','p_paper','p_charm','p_c0','p_c1','p_c2','p_c3','p_c4'];
+const link={};chapters.forEach(c=>c.sections.forEach(s=>s.items.forEach(i=>{if(i[5]){link[i[0]]=i[5];link[i[5]]=i[0]}})));
+let state={};defaults.forEach(k=>state[k]=true);
+const LS='moc-tracker-v1';let cur=5;
+try{const s=JSON.parse(localStorage.getItem(LS)||'null');if(s&&s.checked)state=s.checked;if(s&&s.cur)cur=s.cur}catch(e){}
+if(!chapters.some(c=>c.n===cur))cur=5;
+function syncLinks(){for(const a in link){if(state[a]&&!state[link[a]])state[link[a]]=true}}
+syncLinks();
+const tags={trophy:['t-trophy','Trophy'],col:['t-col','Collectible'],opt:['t-opt','Optional']};
+const row=(k,t,tag,d,ph)=>`<div class="item"><label><input type="checkbox" data-k="${k}"${state[k]?' checked':''}><span class="box"></span><span class="txt"><b>${t}</b>${tag?`<span class="tag ${tags[tag][0]}">${tags[tag][1]}</span>`:''}<small>${d}</small></span></label>${ph&&ph.length?`<div class="photos">${ph.map((u,i)=>`<a href="${u}" target="_blank" rel="noopener">${ph.length>1?'Photo '+(i+1):'Photo'}</a>`).join('')}</div>`:''}</div>`;
+const $=id=>document.getElementById(id);
+const chItems=c=>c.sections.flatMap(s=>s.items);
+function renderChips(){
+  $('chips').innerHTML=chapters.map(c=>{const it=chItems(c),d=it.every(i=>state[i[0]]);return `<button data-ch="${c.n}" class="${c.n===cur?'on':''}${d?' done':''}" aria-label="${c.n?'Chapter '+c.n:'Prologue'}">${c.n||'P'}</button>`}).join('');
+}
+function render(){
+  const c=chapters.find(x=>x.n===cur);
+  $('cTitle').textContent=(c.n?'Chapter '+c.n:'Prologue')+': '+c.name;
+  $('chList').innerHTML=c.sections.map(s=>`<section><h3>${s.h}<small>${s.items.filter(i=>state[i[0]]).length}/${s.items.length}</small></h3>${s.warn?`<div class="warn">${s.warn}</div>`:''}<div class="list">${s.items.map(i=>row(...i)).join('')}</div></section>`).join('');
+  $('cNote').innerHTML=`Photo buttons open the in-game screenshots of each spot from <a href="${c.page}">Push Square's ${c.n?'Chapter '+c.n:'Prologue'} guide</a>. Nothing is permanently missable: Chapter Replay and Free Roam can pick up anything you skip.`;
+  $('plList').innerHTML=pl.map(g=>`<section><h3>${g.h}<small>${g.items.filter(i=>state[i[0]]).length}/${g.items.length}</small></h3><div class="list">${g.items.map(i=>row(i[0],i[1],null,i[2],[])).join('')}</div></section>`).join('');
+  renderChips();counts();
+}
+function counts(){
+  const all=pl.flatMap(g=>g.items),done=all.filter(i=>state[i[0]]).length;
+  $('tCount').textContent=done;$('tBar').style.width=(done/all.length*100)+'%';
+  const it=chItems(chapters.find(x=>x.n===cur)),cd=it.filter(i=>state[i[0]]).length;
+  $('cCount').textContent=cd+' of '+it.length+' done';$('cBar').style.width=(cd/it.length*100)+'%';
+}
+const status=t=>$('status').textContent=t;
+let ref=null,saving=false,dirty=false,timer=null;
+async function flush(){
+  if(!ref)return;if(saving){dirty=true;return}
+  saving=true;dirty=false;
+  try{await ref.set({checked:{...state},updated:Date.now()});status('Saved to your account.')}
+  catch(e){status('Saved on this device only.')}
+  saving=false;if(dirty)flush();
+}
+function keepLocal(){try{localStorage.setItem(LS,JSON.stringify({checked:state,cur}))}catch(e){}}
+function save(){keepLocal();if(!ref)status('Saved on this device only.');clearTimeout(timer);timer=setTimeout(flush,700)}
+document.addEventListener('change',e=>{
+  const k=e.target.dataset&&e.target.dataset.k;if(!k)return;
+  state[k]=e.target.checked;if(link[k])state[link[k]]=e.target.checked;
+  for(const s of document.querySelectorAll('section')){const ins=s.querySelectorAll('input');const h=s.querySelector('h3 small');if(h)h.textContent=[...ins].filter(x=>state[x.dataset.k]).length+'/'+ins.length}
+  if(link[k])for(const x of document.querySelectorAll(`input[data-k="${link[k]}"]`))x.checked=e.target.checked;
+  renderChips();counts();save();
+});
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=+b.dataset.ch;keepLocal();render();show('ch');window.scrollTo({top:$('view-ch').offsetTop-130})});
+const tabs={ch:$('tab-ch'),pl:$('tab-pl')};
+function show(v){for(const k in tabs){tabs[k].setAttribute('aria-selected',k===v);$('view-'+k).hidden=k!==v}$('chips').hidden=v!=='ch'}
+tabs.ch.onclick=()=>show('ch');tabs.pl.onclick=()=>show('pl');
+render();status('Saved on this device only.');
+(async()=>{
+  try{
+    if(!window.claude||!claude.use)return;
+    const [db,user]=await Promise.all([claude.use('db'),claude.use('user')]);
+    const id=user&&await user.id();
+    if(!db||!id)return;
+    const r=db.doc('data/users/'+id+'/progress');
+    const t=setTimeout(()=>status('Could not reach your account yet. Ticks are kept on this device.'),10000);
+    const snap=await r.get();clearTimeout(t);ref=r;
+    const d=snap.exists&&snap.data();
+    if(d&&d.checked&&typeof d.checked==='object'){state={};for(const k in d.checked)if(d.checked[k]===true)state[k]=true;syncLinks();render();status('Synced with your account.')}
+    else{status('Synced with your account.');flush()}
+  }catch(e){status('Saved on this device only.')}
+})();
+}
+</script>
+</body>
+</html>

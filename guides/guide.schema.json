@@ -5,48 +5,113 @@
   "description": "One game's guide. Ticks are saved by id, so ids must never be renamed.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schemaVersion", "title", "npCommunicationId", "platform", "overview", "roadmap", "sections", "sources"],
+  "required": [
+    "schemaVersion",
+    "title",
+    "npCommunicationId",
+    "platform",
+    "overview",
+    "roadmap",
+    "sections",
+    "sources"
+  ],
   "properties": {
-    "$schema": { "type": "string" },
-    "schemaVersion": { "const": 1 },
-    "title": { "type": "string", "minLength": 1 },
-    "npCommunicationId": { "type": "string", "pattern": "^NPWR\\d{5}_00$" },
-    "platform": { "type": "string", "minLength": 2 },
-    "sectionLabel": { "enum": ["Chapters", "Missions", "Areas", "Episodes", "Acts"] },
+    "$schema": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "npCommunicationId": {
+      "type": "string",
+      "pattern": "^NPWR\\d{5}_00$"
+    },
+    "platform": {
+      "type": "string",
+      "minLength": 2
+    },
+    "sectionLabel": {
+      "enum": [
+        "Chapters",
+        "Missions",
+        "Areas",
+        "Episodes",
+        "Acts"
+      ]
+    },
     "overview": {
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "difficulty": { "type": "string" },
-        "time": { "type": "string" },
-        "playthroughs": { "type": "string" },
-        "onlineTrophies": { "type": "string" },
-        "missableTrophies": { "type": "string" },
-        "glitchyTrophies": { "type": "string" },
-        "difficultyTrophies": { "type": "string" },
-        "notes": { "type": "string" }
+        "difficulty": {
+          "type": "string"
+        },
+        "time": {
+          "type": "string"
+        },
+        "playthroughs": {
+          "type": "string"
+        },
+        "onlineTrophies": {
+          "type": "string"
+        },
+        "missableTrophies": {
+          "type": "string"
+        },
+        "glitchyTrophies": {
+          "type": "string"
+        },
+        "difficultyTrophies": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
       }
     },
-    "playlist": { "$ref": "#/definitions/video" },
+    "playlist": {
+      "$ref": "#/definitions/video"
+    },
     "roadmap": {
       "type": "array",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "title", "steps"],
+        "required": [
+          "id",
+          "title",
+          "steps"
+        ],
         "properties": {
-          "id": { "$ref": "#/definitions/id" },
-          "title": { "type": "string", "minLength": 1 },
+          "id": {
+            "$ref": "#/definitions/id"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
           "steps": {
             "type": "array",
             "minItems": 1,
             "items": {
               "type": "object",
               "additionalProperties": false,
-              "required": ["id", "text"],
+              "required": [
+                "id",
+                "text"
+              ],
               "properties": {
-                "id": { "$ref": "#/definitions/id" },
-                "text": { "type": "string", "minLength": 1 }
+                "id": {
+                  "$ref": "#/definitions/id"
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                }
               }
             }
           }
@@ -59,13 +124,34 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "title", "items"],
+        "required": [
+          "id",
+          "title",
+          "items"
+        ],
         "properties": {
-          "id": { "$ref": "#/definitions/id" },
-          "title": { "type": "string", "minLength": 1 },
-          "short": { "type": "string", "minLength": 1, "maxLength": 3 },
-          "missableNote": { "type": "string", "minLength": 1 },
-          "items": { "type": "array", "items": { "$ref": "#/definitions/item" } }
+          "id": {
+            "$ref": "#/definitions/id"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "short": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 3
+          },
+          "missableNote": {
+            "type": "string",
+            "minLength": 1
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/definitions/item"
+            }
+          }
         }
       }
     },
@@ -74,12 +160,28 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["trophyId", "tip"],
+        "required": [
+          "trophyId",
+          "tip"
+        ],
         "properties": {
-          "trophyId": { "type": "integer", "minimum": 0 },
-          "tip": { "type": "string", "minLength": 1 },
-          "missable": { "type": "boolean" },
-          "itemIds": { "type": "array", "items": { "$ref": "#/definitions/id" } }
+          "trophyId": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "tip": {
+            "type": "string",
+            "minLength": 1
+          },
+          "missable": {
+            "type": "boolean"
+          },
+          "itemIds": {
+            "type": "array",
+            "items": {
+              "$ref": "#/definitions/id"
+            }
+          }
         }
       }
     },
@@ -88,11 +190,25 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["title", "url"],
+        "required": [
+          "title",
+          "url"
+        ],
         "properties": {
-          "title": { "type": "string", "minLength": 1 },
-          "url": { "$ref": "#/definitions/url" },
-          "kind": { "enum": ["guide", "video", "other"] }
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "$ref": "#/definitions/url"
+          },
+          "kind": {
+            "enum": [
+              "guide",
+              "video",
+              "other"
+            ]
+          }
         }
       }
     }
@@ -103,47 +219,137 @@
       "pattern": "^[a-z0-9][a-z0-9-]*$",
       "description": "Lower case letters, numbers and dashes. Never rename: ticks are saved by id."
     },
-    "url": { "type": "string", "pattern": "^https://" },
+    "url": {
+      "type": "string",
+      "pattern": "^https://"
+    },
     "video": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["url", "credit"],
+      "required": [
+        "url",
+        "credit"
+      ],
       "properties": {
-        "url": { "$ref": "#/definitions/url" },
-        "startSeconds": { "type": "integer", "minimum": 0 },
-        "credit": { "type": "string", "minLength": 1 }
+        "url": {
+          "$ref": "#/definitions/url"
+        },
+        "startSeconds": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "credit": {
+          "type": "string",
+          "minLength": 1
+        }
       }
     },
     "image": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["url", "caption", "credit", "sourcePage"],
+      "required": [
+        "url",
+        "caption",
+        "credit",
+        "sourcePage"
+      ],
       "properties": {
-        "url": { "$ref": "#/definitions/url" },
-        "caption": { "type": "string", "minLength": 1, "maxLength": 24 },
-        "credit": { "type": "string", "minLength": 1 },
-        "sourcePage": { "$ref": "#/definitions/url" }
+        "url": {
+          "$ref": "#/definitions/url"
+        },
+        "caption": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 24
+        },
+        "credit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourcePage": {
+          "$ref": "#/definitions/url"
+        }
       }
     },
     "item": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "kind", "name"],
+      "required": [
+        "id",
+        "kind",
+        "name"
+      ],
       "properties": {
-        "id": { "$ref": "#/definitions/id" },
-        "kind": { "enum": ["trophy", "collectible", "optional"] },
-        "name": { "type": "string", "minLength": 1 },
-        "category": { "type": "string", "minLength": 1 },
-        "where": { "type": "string", "minLength": 1 },
-        "locationConfirmed": { "type": "boolean" },
-        "images": { "type": "array", "items": { "$ref": "#/definitions/image" } },
-        "video": { "$ref": "#/definitions/video" },
-        "missable": { "type": "boolean" },
-        "missableNote": { "type": "string", "minLength": 1 },
-        "trophyIds": { "type": "array", "items": { "type": "integer", "minimum": 0 } }
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "kind": {
+          "enum": [
+            "trophy",
+            "step",
+            "collectible",
+            "optional"
+          ]
+        },
+        "heading": {
+          "type": "string",
+          "minLength": 1
+        },
+        "headingNote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1
+        },
+        "where": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locationConfirmed": {
+          "type": "boolean"
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/image"
+          }
+        },
+        "video": {
+          "$ref": "#/definitions/video"
+        },
+        "missable": {
+          "type": "boolean"
+        },
+        "missableNote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "trophyIds": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
       },
-      "if": { "properties": { "kind": { "const": "collectible" } } },
-      "then": { "required": ["category"] }
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "collectible"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "category"
+        ]
+      }
     }
   }
 }

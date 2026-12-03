@@ -1693,3 +1693,47 @@ button.button-outline {
   font-size: 14px;
   color: var(--muted);
 }
+
+/* Blocks inside a chapter ("3. Fantasma: sneak into the villa") */
+.item-block {
+  margin-top: 22px;
+}
+
+.block-gap {
+  height: 14px;
+}
+
+.block-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.block-title {
+  margin: 0;
+  font-family: var(--font-hand);
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.block-note {
+  margin: 0 0 10px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border-left: 4px solid var(--accent);
+  background: var(--surface);
+  color: var(--explain);
+  font-size: 15px;
+}
+
+a.polaroid-link {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+a.polaroid-link .polaroid-photo {
+  background: var(--surface);
+}

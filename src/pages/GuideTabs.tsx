@@ -10,6 +10,7 @@ import {
   guideProgress,
   isDone,
   isFinished,
+  itemBlocks,
   itemStatus,
   openMissables,
   sectionProgress,
@@ -164,9 +165,11 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
   // One item open at a time: the one from the link, else the first open item.
   const firstOpen = selected.items.find((i) => !isDone(itemStatus(i, lookup)));
   const [expanded, setExpanded] = useState<string | null>(itemId ?? firstOpen?.id ?? null);
+  // Re-pick when the trophy data arrives, so an already earned trophy is not the one opened.
+  const trophiesReady = ctx.trophies !== null;
   useEffect(() => {
     setExpanded(itemId ?? selected.items.find((i) => !isDone(itemStatus(i, lookup)))?.id ?? null);
-  }, [selected.id, itemId]);
+  }, [selected.id, itemId, trophiesReady]);
   useEffect(() => {
     if (itemId) document.getElementById(`item-${itemId}`)?.scrollIntoView({ block: 'center' });
   }, [itemId]);
@@ -211,25 +214,40 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
       )}
 
       {selected.items.length ? (
-        <ul class="item-list">
-          {selected.items.map((item) => (
-            <ItemCard
-              key={item.id}
-              ctx={ctx}
-              item={item}
-              expanded={expanded === item.id}
-              onToggleExpand={() => setExpanded(expanded === item.id ? null : item.id)}
-              onTick={(next) => {
-                ticker.tick(item, next);
-                if (next && expanded === item.id) {
-                  const nextOpen = selected.items.find((i) => i.id !== item.id && !isDone(itemStatus(i, lookup)));
-                  setExpanded(nextOpen?.id ?? null);
-                }
-              }}
-              onOpenPhotos={gallery.show}
-            />
-          ))}
-        </ul>
+        itemBlocks(selected).map((block, b) => (
+          <div key={block.items[0]!.id} class={block.heading ? 'item-block' : undefined}>
+            {block.heading ? (
+              <div class="block-head">
+                <h3 class="block-title">{block.heading}</h3>
+                <span class="hand small">
+                  {block.items.filter((i) => isDone(itemStatus(i, lookup))).length}/{block.items.length}
+                </span>
+              </div>
+            ) : b > 0 ? (
+              <div class="block-gap" />
+            ) : null}
+            {block.note ? <p class="block-note">{block.note}</p> : null}
+            <ul class="item-list">
+              {block.items.map((item) => (
+                <ItemCard
+                  key={item.id}
+                  ctx={ctx}
+                  item={item}
+                  expanded={expanded === item.id}
+                  onToggleExpand={() => setExpanded(expanded === item.id ? null : item.id)}
+                  onTick={(next) => {
+                    ticker.tick(item, next);
+                    if (next && expanded === item.id) {
+                      const nextOpen = selected.items.find((i) => i.id !== item.id && !isDone(itemStatus(i, lookup)));
+                      setExpanded(nextOpen?.id ?? null);
+                    }
+                  }}
+                  onOpenPhotos={gallery.show}
+                />
+              ))}
+            </ul>
+          </div>
+        ))
       ) : (
         <p class="empty">Nothing to collect here.</p>
       )}

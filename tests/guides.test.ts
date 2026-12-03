@@ -7,6 +7,7 @@ import {
   firstUnfinishedSection,
   formatTimestamp,
   guideProgress,
+  itemBlocks,
   itemStatus,
   itemsForTrophy,
   sectionProgress,
@@ -102,6 +103,29 @@ describe('guide progress', () => {
     expect(before).toEqual({ done: 3, total: 7 });
     expect(after).toEqual({ done: 3, total: 8 });
     expect(itemStatus(updated.sections[1]!.items.find((i) => i.id === 'c1-card-2')!, l)).toBe('ticked');
+  });
+
+  it('a walkthrough step is done when its trophy syncs, but never counts as the trophy itself', () => {
+    const step = { id: 's', kind: 'step' as const, name: 'Left gate', trophyIds: [19] };
+    expect(itemStatus(step, lookup([], { 19: 'synced' }))).toBe('synced');
+    expect(itemStatus(step, lookup([], { 19: 'manual' }))).toBe('open');
+    expect(itemStatus(step, lookup(['s']))).toBe('ticked');
+  });
+
+  it('splits a chapter into blocks at each heading', () => {
+    const blocks = itemBlocks({
+      id: 'c',
+      title: 'C',
+      items: [
+        { id: 'a', kind: 'optional', name: 'A' },
+        { id: 'b', kind: 'step', name: 'B', heading: 'Sneak in', headingNote: 'Reload if seen.' },
+        { id: 'c', kind: 'trophy', name: 'C' },
+      ],
+    });
+    expect(blocks.map((b) => [b.heading, b.note, b.items.map((i) => i.id)])).toEqual([
+      [undefined, undefined, ['a']],
+      ['Sneak in', 'Reload if seen.', ['b', 'c']],
+    ]);
   });
 
   it('groups collectibles by type in the order you meet them', () => {

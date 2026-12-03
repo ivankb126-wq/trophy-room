@@ -52,30 +52,66 @@ const TAPES = ['#7FD6F2', '#A89CF8', '#F48CC8'];
 // Remembers pictures that failed, so the gallery shows the link straight away.
 const failedSrc = new Set<string>();
 
+/**
+ * Some sites (Push Square) block their pictures inside other sites. Opening the picture
+ * itself in Safari still works, like the Photo buttons in the old tracker.
+ */
 function OpenOnSite({ photo }: { photo: Photo }) {
   return photo.sourcePage ? (
-    <a class="open-on-site" href={photo.sourcePage} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()}>
-      Open on {siteName(photo.sourcePage)}
+    <a class="open-on-site" href={photo.src} target="_blank" rel="noreferrer">
+      Open this picture on {siteName(photo.src)}
     </a>
   ) : (
     <span class="open-on-site">Picture not available</span>
   );
 }
 
-function PolaroidImage({ photo }: { photo: Photo }) {
+function Polaroid({ photo, index, onOpen }: { photo: Photo; index: number; onOpen: () => void }) {
   const [failed, setFailed] = useState(failedSrc.has(photo.src));
-  if (failed) return <OpenOnSite photo={photo} />;
+  const style = { '--tilt': `${TILTS[index % TILTS.length]}deg`, '--tape': TAPES[index % TAPES.length] };
+  if (failed) {
+    return (
+      <a
+        class="polaroid polaroid-link"
+        style={style}
+        href={photo.src}
+        target="_blank"
+        rel="noreferrer"
+        onClick={(e) => e.stopPropagation()}
+        aria-label={`Open picture on ${siteName(photo.src)}: ${photo.caption}`}
+      >
+        <span class="polaroid-photo">
+          <span class="open-on-site">Open on {siteName(photo.src)}</span>
+        </span>
+        <span class="polaroid-caption">{photo.caption}</span>
+      </a>
+    );
+  }
   return (
-    <img
-      src={photo.src}
-      alt={photo.caption}
-      loading="lazy"
-      referrerpolicy="no-referrer"
-      onError={() => {
-        failedSrc.add(photo.src);
-        setFailed(true);
+    <button
+      type="button"
+      class="polaroid"
+      style={style}
+      onClick={(e) => {
+        e.stopPropagation();
+        onOpen();
       }}
-    />
+      aria-label={`Open picture: ${photo.caption}`}
+    >
+      <span class="polaroid-photo">
+        <img
+          src={photo.src}
+          alt={photo.caption}
+          loading="lazy"
+          referrerpolicy="no-referrer"
+          onError={() => {
+            failedSrc.add(photo.src);
+            setFailed(true);
+          }}
+        />
+      </span>
+      <span class="polaroid-caption">{photo.caption}</span>
+    </button>
   );
 }
 
@@ -84,22 +120,7 @@ export function Polaroids({ photos, onOpen }: { photos: Photo[]; onOpen: (index:
   return (
     <div class="polaroids">
       {photos.map((p, i) => (
-        <button
-          type="button"
-          key={p.src}
-          class="polaroid"
-          style={{ '--tilt': `${TILTS[i % TILTS.length]}deg`, '--tape': TAPES[i % TAPES.length] }}
-          onClick={(e) => {
-            e.stopPropagation();
-            onOpen(i);
-          }}
-          aria-label={`Open picture: ${p.caption}`}
-        >
-          <span class="polaroid-photo">
-            <PolaroidImage photo={p} />
-          </span>
-          <span class="polaroid-caption">{p.caption}</span>
-        </button>
+        <Polaroid key={p.src} photo={p} index={i} onOpen={() => onOpen(i)} />
       ))}
     </div>
   );

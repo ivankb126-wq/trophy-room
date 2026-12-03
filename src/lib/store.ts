@@ -162,9 +162,11 @@ export interface Settings {
   showSpoilers: boolean;
   gamesSort: 'closest' | 'played' | 'az';
   lastBackupAt: string | null;
+  /** When the ticks from the old Mafia tracker were brought over. */
+  oldTrackerImportedAt: string | null;
 }
 
-const DEFAULTS: Settings = { showSpoilers: false, gamesSort: 'closest', lastBackupAt: null };
+const DEFAULTS: Settings = { showSpoilers: false, gamesSort: 'closest', lastBackupAt: null, oldTrackerImportedAt: null };
 
 export function getSetting<K extends keyof Settings>(name: K): Settings[K] {
   const v = records.get(`setting:${name}`);

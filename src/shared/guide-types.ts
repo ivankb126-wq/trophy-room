@@ -20,11 +20,20 @@ export interface GuideVideo {
   credit: string;
 }
 
-export type ItemKind = 'trophy' | 'collectible' | 'optional';
+/**
+ * trophy: earning a trophy (ticking it also ticks the trophy by hand).
+ * step: a walkthrough step toward a trophy (done when the trophy syncs, but ticking it does not tick the trophy).
+ * collectible, optional: as named.
+ */
+export type ItemKind = 'trophy' | 'step' | 'collectible' | 'optional';
 
 export interface GuideItem {
   id: string;
   kind: ItemKind;
+  /** Starts a new block inside the chapter, for example "3. Fantasma: sneak into the villa". */
+  heading?: string;
+  /** Tip shown under the heading, for example "If anyone spots you, reload the checkpoint." */
+  headingNote?: string;
   name: string;
   /** Collectible type, for example "Newspaper" or "Saints' Card". */
   category?: string;

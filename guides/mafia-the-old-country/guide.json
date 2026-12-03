@@ -1,0 +1,2636 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Mafia: The Old Country",
+  "npCommunicationId": "NPWR38792_00",
+  "platform": "PS5",
+  "sectionLabel": "Chapters",
+  "overview": {
+    "playthroughs": "1 on Hard, plus Chapter Replay for anything missed",
+    "missableTrophies": "1: Salvatore's Apprentice (Chapter 3)",
+    "difficultyTrophies": "True Soldato: finish the story on Hard without lowering it",
+    "notes": "Converted from your old tracker. Pictures are Push Square's in-game screenshots of each spot. Collectibles save the moment you pick them up. This guide covers the story chapters; Free Roam collectibles and the DLC trophies are not in it yet."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Stage 1: the story on Hard",
+      "steps": [
+        {
+          "id": "s1-hard",
+          "text": "Play the story on Hard and never lower the difficulty. The Old Country and True Soldato pop together at the end."
+        },
+        {
+          "id": "s1-chapters",
+          "text": "Follow the Chapters tab: the chapter trophies are easiest during the story."
+        },
+        {
+          "id": "s1-safe",
+          "text": "Chapter 3: open the citrus farm safe before reading the poem (Salvatore's Apprentice, the only missable)."
+        },
+        {
+          "id": "s1-collectibles",
+          "text": "Pick up the collectibles listed in each chapter as you go."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Stage 2: Chapter Replay cleanup",
+      "steps": [
+        {
+          "id": "s2-replay",
+          "text": "Replay any chapter for a trophy or collectible you missed."
+        },
+        {
+          "id": "s2-farm",
+          "text": "Farm the kill trophies in Chapter 11 by restarting checkpoints: the six Rare Weapons Expert trophies, Cold-Blooded, Bombas Away! and Secret Assassin."
+        },
+        {
+          "id": "s2-blade",
+          "text": "Live by the Blade: every knife special action 5 times with each knife class."
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "title": "Stage 3: Free Roam",
+      "steps": [
+        {
+          "id": "s3-collector",
+          "text": "Find the remaining newspapers, Mystery Foxes, Saints' Cards and photographs (The Collector, Mystery Fox Domination)."
+        },
+        {
+          "id": "s3-cars",
+          "text": "Buy all 7 cars from Pasquale, and customise a car and a horse."
+        },
+        {
+          "id": "s3-driving",
+          "text": "Jump a car over 40 m, and drive at 120 km/h for 15 seconds."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "prologue",
+      "title": "Prologue: Tremori",
+      "short": "P",
+      "items": [
+        {
+          "id": "c0-card",
+          "kind": "collectible",
+          "heading": "Collectibles",
+          "name": "Saints' Card: Santa Barbara",
+          "category": "Saints' Card",
+          "where": "After you come out of the mine and walk down the slope with Gaetano looking for dinner, pray at the altar. Only in the Prologue."
+        },
+        {
+          "id": "c0-end",
+          "kind": "trophy",
+          "heading": "Trophies",
+          "name": "The Carusu",
+          "where": "Pops when you escape the mine.",
+          "trophyIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "Chapter 1: Famiglia",
+      "short": "1",
+      "items": [
+        {
+          "id": "c1-opera",
+          "kind": "collectible",
+          "heading": "Collectibles",
+          "name": "Newspaper: Opera Season",
+          "category": "Newspaper",
+          "where": "After Cesare wakes you and you change and treat your wounds: go left from Cesare, up the stairs above your room. On the table where a man drinks coffee.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/6faa08899aace/large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-1-famiglia-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/10905288fcfd2/mafia-the-old-country-chapter-1-famiglia-walkthrough-3.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-1-famiglia-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/a033ca3859d46/opera-season-1.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-1-famiglia-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/fa846d3cb6f84/opera-season-2.large.jpg",
+              "caption": "photo 4",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-1-famiglia-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c1-agata",
+          "kind": "collectible",
+          "name": "Charm: Sant'Agata",
+          "category": "Charm",
+          "where": "After the stables, when you go back to your room before the meal, Father Ciccone leaves it on the table. Equip it in the rosary for Protected.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/bbd7933a57caf/mafia-the-old-country-chapter-1-famiglia-walkthrough-4.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-1-famiglia-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/6a0c7ba5287af/mafia-the-old-country-chapter-1-famiglia-walkthrough-5.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-1-famiglia-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c1-end",
+          "kind": "trophy",
+          "heading": "Trophies",
+          "name": "Guest of Honor",
+          "where": "Pops when you finish the chapter.",
+          "trophyIds": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "Chapter 2: Palio",
+      "short": "2",
+      "items": [
+        {
+          "id": "c2-floods",
+          "kind": "collectible",
+          "heading": "Collectibles",
+          "name": "Newspaper: Floods in Europe",
+          "category": "Newspaper",
+          "where": "When you reach San Celeste and get off your horse: on a table left of Torrisi's race tent. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/2d3f8cf54ce31/mafia-the-old-country-chapter-2-palio-walkthrough-7.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-2-palio-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/f642b1a3982f1/mafia-the-old-country-chapter-2-palio-walkthrough-8.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-2-palio-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c2-store",
+          "kind": "optional",
+          "name": "Charms from Pasquale's Store",
+          "where": "San Francesco d'Assisi 800, Munito 500, Potente 500, Preparato 750, Esplosivo 600, Fortezza 1,200 Dinari. Buy whenever you like."
+        },
+        {
+          "id": "c2-end",
+          "kind": "trophy",
+          "heading": "Trophies",
+          "name": "Forza San Celeste",
+          "where": "Pops when you win the Palio.",
+          "trophyIds": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "Chapter 3: Pizzu",
+      "short": "3",
+      "items": [
+        {
+          "id": "c3-garden",
+          "kind": "trophy",
+          "heading": "Trophies",
+          "name": "Garden Rendezvous",
+          "where": "Right at the start, while the objective says meet Luca at the stables: follow the white marker instead. Down the stairs on the left, through the open gate, along the path to the garden gates. Open them for the scene with Isabella. You also get the Astuzia charm.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "c3-safe",
+          "kind": "trophy",
+          "name": "Salvatore's Apprentice",
+          "where": "Citrus farm safe: open it with 10-20-30 WITHOUT reading the Farmer's Romantic Poem note left of the doorway. Missable.",
+          "missable": true,
+          "missableNote": "Reading the Farmer's Romantic Poem first locks you out. If that happens, use Chapter Replay.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/26c1af09630f5/mafia-the-old-country-chapter-3-pizzu-walkthrough-8.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/4e860fc01577c/mafia-the-old-country-chapter-3-pizzu-walkthrough-9.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            }
+          ],
+          "trophyIds": [
+            44
+          ]
+        },
+        {
+          "id": "c3-end",
+          "kind": "trophy",
+          "name": "The Family Business",
+          "where": "Pops when you finish the chapter.",
+          "trophyIds": [
+            4
+          ]
+        },
+        {
+          "id": "c3-card",
+          "kind": "collectible",
+          "heading": "Collectibles in order",
+          "headingNote": "In the whiskey warehouse you fail the mission if a guard catches you. Collectibles save the moment you pick them up. If a guard spots you while grabbing one, reload the checkpoint and it stays collected.",
+          "name": "Saints' Card: San Bernardo",
+          "category": "Saints' Card",
+          "where": "After the first stop with Luca and Cesare, hop the fence into the churchyard on the left. Altar in front of the church.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/beb607d13af65/mafia-the-old-country-chapter-3-pizzu-walkthrough-2.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/45832a662bc39/mafia-the-old-country-chapter-3-pizzu-walkthrough-3.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/c6414bc03c028/mafia-the-old-country-chapter-3-pizzu-walkthrough-4.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c3-chinese",
+          "kind": "collectible",
+          "name": "Newspaper: Chinese Relations",
+          "category": "Newspaper",
+          "where": "Before stopping at the citrus farm, left side of the main entryway. On a table behind a cart full of lemon boxes.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/a304d2a1d9a45/mafia-the-old-country-chapter-3-pizzu-walkthrough-5.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/832f6e345e2aa/mafia-the-old-country-chapter-3-pizzu-walkthrough-6.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/4951c157416bb/mafia-the-old-country-chapter-3-pizzu-walkthrough-7.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c3-under",
+          "kind": "collectible",
+          "name": "Newspaper: Sicily Under Water",
+          "category": "Newspaper",
+          "where": "When you get off at the quarry and the commotion starts at the foreman's office: on a pile of bricks opposite the office.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/4f5505ba86c06/mafia-the-old-country-chapter-3-pizzu-walkthrough-10.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/59df78110034a/mafia-the-old-country-chapter-3-pizzu-walkthrough-11.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/f0b5ef2ab0d53/mafia-the-old-country-chapter-3-pizzu-walkthrough-12.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c3-invent",
+          "kind": "collectible",
+          "name": "Newspaper: Amazing Inventions",
+          "category": "Newspaper",
+          "where": "When Luca sends you to meet Leo and Cesare at the Porto Almaro bar: opposite the bar, hop the wall down to the pier. On boxes next to a coil of rope.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/e250e42e57da6/mafia-the-old-country-chapter-3-pizzu-walkthrough-13.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/0f850ed3f2f49/mafia-the-old-country-chapter-3-pizzu-walkthrough-14.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/e03f27a565a99/mafia-the-old-country-chapter-3-pizzu-walkthrough-15.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c3-coin1",
+          "kind": "collectible",
+          "name": "Trinacria coin",
+          "category": "Trinacria coin",
+          "where": "Forced stealth, the area where you search crates: take the left-most path from the entrance. On a table. Clear the guards first.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/2ad2b3ac0447b/mafia-the-old-country-chapter-3-pizzu-walkthrough-16.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/d7d2d2bb4a614/mafia-the-old-country-chapter-3-pizzu-walkthrough-17.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c3-fox",
+          "kind": "collectible",
+          "name": "Mystery Fox",
+          "category": "Mystery Fox",
+          "where": "Whiskey warehouse, after the coin: far left corner, on a wooden box behind crates and barrels. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/b8034d6b95bad/mafia-the-old-country-chapter-3-pizzu-walkthrough-29.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/ccee1da50cc08/mafia-the-old-country-chapter-3-pizzu-walkthrough-30.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c3-outlaw",
+          "kind": "collectible",
+          "name": "Newspaper: Outlaw Captured",
+          "category": "Newspaper",
+          "where": "Riding out of Porto Almaro with Luca and Cesare: building on the right before you leave town. Courtyard behind an abandoned trailer, on a stone bench.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/0fefeae5efada/mafia-the-old-country-chapter-3-pizzu-walkthrough-18.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/9f2775515de3c/mafia-the-old-country-chapter-3-pizzu-walkthrough-19.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/d4d8a9cfdb116/mafia-the-old-country-chapter-3-pizzu-walkthrough-20.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c3-explorer",
+          "kind": "collectible",
+          "name": "Newspaper: Italian Explorer",
+          "category": "Newspaper",
+          "where": "When you get off at Fichera's: take the stairs immediately on the left. Small bench beside the doorway.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/4d52b4fd0d445/mafia-the-old-country-chapter-3-pizzu-walkthrough-21.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/63dc293eef68b/mafia-the-old-country-chapter-3-pizzu-walkthrough-22.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/849845c605107/mafia-the-old-country-chapter-3-pizzu-walkthrough-23.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c3-ingegnoso",
+          "kind": "collectible",
+          "name": "Charm: Ingegnoso",
+          "category": "Charm",
+          "where": "After the short bandit shootout, follow Cesare inside. Before he shows you the rifle: on the support beam in the middle of the room.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/5217e51fb60b9/mafia-the-old-country-chapter-3-pizzu-walkthrough-24.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/107fb78a6706a/mafia-the-old-country-chapter-3-pizzu-walkthrough-25.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/770455a8c7a57/mafia-the-old-country-chapter-3-pizzu-walkthrough-26.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c3-coin2",
+          "kind": "collectible",
+          "name": "Trinacria coin",
+          "category": "Trinacria coin",
+          "where": "Knife open the back door of that room, step into the backyard, turn round, look above the door frame. Shoot it down.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/8fa667e6776eb/mafia-the-old-country-chapter-3-pizzu-walkthrough-27.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/4c0e85becc952/mafia-the-old-country-chapter-3-pizzu-walkthrough-28.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough"
+            }
+          ]
+        }
+      ],
+      "missableNote": "Open the citrus farm safe with 10-20-30 before you read the Farmer's Romantic Poem next to the doorway. It is the only missable trophy."
+    },
+    {
+      "id": "chapter-4",
+      "title": "Chapter 4: Il Barone",
+      "short": "4",
+      "items": [
+        {
+          "id": "c4-crank",
+          "kind": "optional",
+          "heading": "Collectibles in order",
+          "name": "Crank the broken-down car",
+          "where": "Story step early on. This is likely where Good as New (fix a vehicle with the crank) pops. If not, any broken car later works."
+        },
+        {
+          "id": "c4-card",
+          "kind": "collectible",
+          "name": "Saints' Card: San Vito",
+          "category": "Saints' Card",
+          "where": "At a shrine out in the open, left of where you crank the car at the start of the chapter."
+        },
+        {
+          "id": "c4-photo",
+          "kind": "collectible",
+          "name": "Photograph: The Temple Complex",
+          "category": "Photograph",
+          "where": "Story photo with Isabella at the overlook, you can't miss it. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/89ffe781357e5/large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-4-il-barone"
+            },
+            {
+              "url": "https://images.pushsquare.com/cc6aea1616c8b/mafia-the-old-country-chapter-4-il-barone-walkthrough-3.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-4-il-barone"
+            }
+          ]
+        },
+        {
+          "id": "c4-fantasma",
+          "kind": "collectible",
+          "name": "Charm: Fantasma",
+          "category": "Charm",
+          "where": "Immediately on your right when you take control at Messina's camp.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/218c3f30f40c9/mafia-the-old-country-chapter-4-il-barone-walkthrough-4.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-4-il-barone"
+            },
+            {
+              "url": "https://images.pushsquare.com/aaccf464b0bd6/mafia-the-old-country-chapter-4-il-barone-walkthrough-5.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-4-il-barone"
+            },
+            {
+              "url": "https://images.pushsquare.com/65135bbb366d6/mafia-the-old-country-chapter-4-il-barone-walkthrough-6.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-4-il-barone"
+            }
+          ]
+        },
+        {
+          "id": "c4-russo",
+          "kind": "collectible",
+          "name": "Newspaper: Russo-Japanese War",
+          "category": "Newspaper",
+          "where": "Deeper in Messina's camp you enter a large cave. In the middle, behind a natural pillar, on some boxes. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/9fa445db2b3c7/mafia-the-old-country-chapter-4-il-barone-walkthrough-7.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-4-il-barone"
+            },
+            {
+              "url": "https://images.pushsquare.com/e3f0dce731897/mafia-the-old-country-chapter-4-il-barone-walkthrough-8.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-4-il-barone"
+            },
+            {
+              "url": "https://images.pushsquare.com/e20ac6c89d5c9/mafia-the-old-country-chapter-4-il-barone-walkthrough-9.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-4-il-barone"
+            }
+          ]
+        },
+        {
+          "id": "c4-fox",
+          "kind": "collectible",
+          "name": "Mystery Fox",
+          "category": "Mystery Fox",
+          "where": "Coming out of the large cave, go right to a campfire. Right of the fire, on a platform overlooking the view. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/499706296e197/mafia-the-old-country-chapter-4-il-barone-walkthrough-10.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-4-il-barone"
+            },
+            {
+              "url": "https://images.pushsquare.com/abfb60dfba8a2/mafia-the-old-country-chapter-4-il-barone-walkthrough-11.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-4-il-barone"
+            }
+          ]
+        },
+        {
+          "id": "c4-end",
+          "kind": "trophy",
+          "heading": "Trophies",
+          "name": "A Trip to the Coast",
+          "where": "Pops when you finish the chapter.",
+          "trophyIds": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-5",
+      "title": "Chapter 5: Vendetta D'Onore",
+      "short": "5",
+      "items": [
+        {
+          "id": "c5-wave",
+          "kind": "collectible",
+          "heading": "1. Villa Torrisi",
+          "name": "Newspaper: Wave of Anarchy",
+          "category": "Newspaper",
+          "where": "Upstairs, walk past the Don's office door. On the bureau beside the balcony.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/3c5ee8d25f999/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-2.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/b248a358e92c2/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-3.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/6bc6cd1e7e25c/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-4.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c5-crate",
+          "kind": "optional",
+          "name": "Carry Isabella's crate to the table",
+          "where": "Unlocks extra dialogue only. Then pick a car."
+        },
+        {
+          "id": "c5-races",
+          "kind": "collectible",
+          "heading": "2. The lookout",
+          "name": "Newspaper: Races in Palermo",
+          "category": "Newspaper",
+          "where": "Building north of Porto Almaro where you park. Stone table next to a crate of fruit.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/73b9a98932ab3/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-5.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/b39f5675cf8f1/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-6.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/2fa043a4dc8ea/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-7.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c5-f1",
+          "kind": "step",
+          "heading": "3. Fantasma: sneak into the villa",
+          "headingNote": "If anyone spots you, reload the checkpoint right away.",
+          "name": "Left side gate",
+          "where": "Cut the lock, choke the guard, hide him in the big blue stash.",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "c5-f2",
+          "kind": "step",
+          "name": "Upper garden",
+          "where": "Climb from the stash, move left. Distract the two talking guards with a coin or bottle.",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "c5-f3",
+          "kind": "step",
+          "name": "Ramp, ladder, into the building",
+          "where": "Slip left while they look away, climb the ladder, open the door.",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "c5-coin1",
+          "kind": "collectible",
+          "name": "Trinacria coin",
+          "category": "Trinacria coin",
+          "where": "Workshop table on your left as you pass through the shed.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/36f9888529529/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-16.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/8a105928d27ba/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-17.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c5-parades",
+          "kind": "collectible",
+          "name": "Newspaper: Sicilian Parades",
+          "category": "Newspaper",
+          "where": "Through the door next to the stash. Bench against the wall, under the light.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/f5f9ba0671d67/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-13.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/a837d51297743/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-14.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/69b6a267a8014/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-15.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c5-f4",
+          "kind": "step",
+          "name": "Past the stair guards",
+          "where": "Ignore the two at the car. Throw a bottle right of the pair by the stairs, sneak up.",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "c5-f5",
+          "kind": "step",
+          "name": "Entrance guard",
+          "where": "Wait for him to turn, then knock him out.",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "c5-charm",
+          "kind": "collectible",
+          "name": "Charm: Caricato",
+          "category": "Charm",
+          "where": "Room on the left inside the entrance, small wooden table.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/e681e69501c45/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-8.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/98e2197883757/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-9.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/5b5403e5ad958/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-10.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c5-coin2",
+          "kind": "collectible",
+          "name": "Trinacria coin",
+          "category": "Trinacria coin",
+          "where": "Same room, green table beside the clock.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/7b03d96ede311/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-18.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/492d3689081a4/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-19.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c5-fantasma",
+          "kind": "trophy",
+          "name": "Fantasma",
+          "where": "Pops when you interact with the white door.",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "c5-fox",
+          "kind": "collectible",
+          "heading": "4. The fight",
+          "name": "Mystery Fox",
+          "category": "Mystery Fox",
+          "where": "After the balcony fight, back in the study: room with the fireplace and big table, far end beside a large plant.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/2b98168e4238c/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-20.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/e60c123167a8f/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-21.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c5-tie",
+          "kind": "step",
+          "name": "Take Ludovici",
+          "where": "Beat him with your fists, tie him up, put him in the car."
+        },
+        {
+          "id": "c5-moh",
+          "kind": "trophy",
+          "heading": "5. The cliff",
+          "name": "Man of Honor",
+          "where": "Don't shoot. Wait until Tino kills you and the trophy pops.",
+          "trophyIds": [
+            35
+          ]
+        },
+        {
+          "id": "c5-shoot",
+          "kind": "step",
+          "name": "Reload and shoot Ludovici",
+          "where": "You must kill him to continue."
+        },
+        {
+          "id": "c5-coin3",
+          "kind": "collectible",
+          "heading": "6. New apartment",
+          "name": "Trinacria coin",
+          "category": "Trinacria coin",
+          "where": "Kitchen counter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/9c529b5090935/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-11.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/7acaf85652d24/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough-12.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c5-end",
+          "kind": "trophy",
+          "name": "This Thing of Ours",
+          "where": "Talk to Cesare, then use the bedside table to finish the chapter.",
+          "trophyIds": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-6",
+      "title": "Chapter 6: La Difesa Siciliana",
+      "short": "6",
+      "items": [
+        {
+          "id": "c6-labor",
+          "kind": "collectible",
+          "heading": "Collectibles in order",
+          "name": "Newspaper: Labor Protests",
+          "category": "Newspaper",
+          "where": "Once you take control after the counterfeit plan, go into the room on the left. On the table. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/adaa24ac69b8b/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-2.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/b6a417045eefd/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-3.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/6ae3e9c444ea8/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-4.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c6-games",
+          "kind": "collectible",
+          "name": "Newspaper: Traditional Games",
+          "category": "Newspaper",
+          "where": "Before getting in Cesare's car, go left of the car and follow the staircase round. On a stone bench.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/a48ecc648054d/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-5.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/11fe6bcc16498/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-6.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/64cb19bc2b8c5/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-7.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c6-messina",
+          "kind": "collectible",
+          "name": "Newspaper: Disaster in Messina",
+          "category": "Newspaper",
+          "where": "Driving into San Celeste, the building north of Enzo's apartment. On the set dinner table in the courtyard.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/ee45c73eae97e/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-8.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/b23704bb54ba8/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-9.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/c35336cce188e/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-10.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c6-wheel",
+          "kind": "collectible",
+          "name": "Newspaper: Wheel of Death",
+          "category": "Newspaper",
+          "where": "On the way to the market square, turn left into the courtyard behind the church. Stone bench behind a wall with a big tree.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/792b05ec187c4/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-11.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/cc3a1196b0828/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-12.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/e730461686099/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-13.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c6-tunnel",
+          "kind": "collectible",
+          "name": "Newspaper: Tunnel Completed",
+          "category": "Newspaper",
+          "where": "The informant leads you into a government building. On the desk in the first room. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/fd15f91a33420/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-14.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/b3dae1bcf9e00/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-15.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/6bef1d2cd142a/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-16.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c6-abile",
+          "kind": "collectible",
+          "name": "Charm: Abile",
+          "category": "Charm",
+          "where": "After the forced stealth part, left of Giuseppe's cell, on a barrel.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/5faeeca1512b8/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-17.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/bb50001f8744c/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-18.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c6-coin",
+          "kind": "collectible",
+          "name": "Trinacria coin",
+          "category": "Trinacria coin",
+          "where": "Wooden table inside Giuseppe's cell.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/07c7a5bdf4542/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-19.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/9aca3ede82a86/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-20.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c6-fox",
+          "kind": "collectible",
+          "name": "Mystery Fox",
+          "category": "Mystery Fox",
+          "where": "Sneaking into the town hall for the presses: upstairs, go right past the Guardie to the room in the north-east corner. In the corner next to a wooden chest. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/6a067608834d8/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-25.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/e8033d3b8518b/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-26.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c6-acuto",
+          "kind": "collectible",
+          "name": "Charm: Acuto",
+          "category": "Charm",
+          "where": "Room with the safe, on the table left of the doorway.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/731fc70929b5c/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-21.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/c20b0c7bad061/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-22.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c6-safe",
+          "kind": "optional",
+          "name": "Safe: code 02-19-62",
+          "where": "The code is in the note Monthly Reminders.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/6c52792a483a7/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-23.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/11bc896b8c6a8/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough-24.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c6-end",
+          "kind": "trophy",
+          "heading": "Trophies",
+          "name": "Lira for Lira",
+          "where": "Pops when you finish the chapter.",
+          "trophyIds": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-7",
+      "title": "Chapter 7: Spirito Sportivo",
+      "short": "7",
+      "items": [
+        {
+          "id": "c7-train",
+          "kind": "trophy",
+          "heading": "Trophies",
+          "headingNote": "Crash during a race? Restart the checkpoint, not the whole race.",
+          "name": "Full Steam Ahead",
+          "where": "Test race against the train: hold accelerate the whole way and never slow down.",
+          "trophyIds": [
+            31
+          ]
+        },
+        {
+          "id": "c7-fast",
+          "kind": "trophy",
+          "name": "Fastest Man in Sicily",
+          "where": "Win the main race in under 8:00. Shortcuts make it easy, no perfect driving needed.",
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "c7-end",
+          "kind": "trophy",
+          "name": "Everything's Golden",
+          "where": "Pops when you finish the chapter.",
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "c7-astuto",
+          "kind": "collectible",
+          "heading": "Collectibles in order",
+          "name": "Charm: Astuto",
+          "category": "Charm",
+          "where": "Right at the start, after the goods from Empire Bay. On the table to your left.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/41798fe0d2fb2/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough-2.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/6b9440f74185f/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough-3.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/3b862de24d09e/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough-4.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c7-strike",
+          "kind": "collectible",
+          "name": "Newspaper: Workers Strike",
+          "category": "Newspaper",
+          "where": "After dropping the car with Pasquale, before talking to Leo. On a table right of the entrance.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/d5d1396a10a93/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough-5.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/ddfa0c28a1a82/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough-6.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/a9be32665c76d/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough-7.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c7-fox",
+          "kind": "collectible",
+          "name": "Mystery Fox",
+          "category": "Mystery Fox",
+          "where": "Start of the stealth part: through the iron gates on the right, up the stairs to the woman in the blue dress. Behind the tree to her left. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/320dd5908a441/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough-15.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/08fef283c3bf9/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough-16.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c7-coin",
+          "kind": "collectible",
+          "name": "Trinacria coin",
+          "category": "Trinacria coin",
+          "where": "Finding a vantage point for the photo, after the rooftops. On the bureau left of the doorway.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/3edd15b72d9e6/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough-8.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/dadb394f63a13/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough-9.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c7-medicale",
+          "kind": "collectible",
+          "name": "Charm: Medicale",
+          "category": "Charm",
+          "where": "Same room as the coin, opposite side. On a box on the floor.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/d9294c4a337fd/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough-10.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/06139a05b6e4c/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough-11.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/7c3891c09aa39/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough-12.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c7-photo1",
+          "kind": "collectible",
+          "name": "Photograph: Marquis Siragusa",
+          "category": "Photograph",
+          "where": "Part of the story, you take it automatically.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/ecb4a8f82a154/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough-13.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/09526e62a0ad8/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough-14.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c7-photo2",
+          "kind": "collectible",
+          "name": "Photograph: The Winning Team",
+          "category": "Photograph",
+          "where": "Unlocks automatically in the story."
+        }
+      ]
+    },
+    {
+      "id": "chapter-8",
+      "title": "Chapter 8: Disgrazia",
+      "short": "8",
+      "items": [
+        {
+          "id": "c8-coin",
+          "kind": "collectible",
+          "heading": "Collectibles",
+          "name": "Trinacria coin",
+          "category": "Trinacria coin",
+          "where": "Sneaking toward the Tannery, drop into the canal. On a box.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/2b29f68fc49f4/large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-8-disgrazia-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/5b0f13abac313/mafia-the-old-country-chapter-8-disgrazia-walkthrough-3.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-8-disgrazia-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c8-heat",
+          "kind": "collectible",
+          "name": "Newspaper: Heatwave",
+          "category": "Newspaper",
+          "where": "Where you stop tailing L'Ombra by car, the run-down building left of the area you enter on foot. On the window sill.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/4c7da8cc1e941/mafia-the-old-country-chapter-8-disgrazia-walkthrough-4.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-8-disgrazia-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/015f8d19f3a15/mafia-the-old-country-chapter-8-disgrazia-walkthrough-5.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-8-disgrazia-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/49587f0819653/mafia-the-old-country-chapter-8-disgrazia-walkthrough-6.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-8-disgrazia-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c8-end",
+          "kind": "trophy",
+          "heading": "Trophies",
+          "name": "The Rat",
+          "where": "Pops when you finish the chapter.",
+          "trophyIds": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-9",
+      "title": "Chapter 9: Industria",
+      "short": "9",
+      "items": [
+        {
+          "id": "c9-w1",
+          "kind": "step",
+          "heading": "The Old Ways: reach the foreman unseen",
+          "headingNote": "If anyone spots you, reload the checkpoint. Collectibles save the moment you pick them up. If a guard spots you while grabbing one, reload the checkpoint and it stays collected.",
+          "name": "Small gate right of the main gate",
+          "where": "Take down the guard there and pry the gate open with your knife.",
+          "trophyIds": [
+            37
+          ]
+        },
+        {
+          "id": "c9-w2",
+          "kind": "step",
+          "name": "Two guards on the right",
+          "where": "Take them both down, then enter the factory from the right.",
+          "trophyIds": [
+            37
+          ]
+        },
+        {
+          "id": "c9-w3",
+          "kind": "step",
+          "name": "Inside the factory",
+          "where": "Wait for the two guards to finish talking. When one walks off, take down the one who stays.",
+          "trophyIds": [
+            37
+          ]
+        },
+        {
+          "id": "c9-w4",
+          "kind": "step",
+          "name": "Left exit halfway through",
+          "where": "Ignore the two guards at the far end. Outside, take down the two guards, go up the middle path, take down the patrol.",
+          "trophyIds": [
+            37
+          ]
+        },
+        {
+          "id": "c9-w5",
+          "kind": "step",
+          "name": "Last room",
+          "where": "Wait for the talk to end and the third guard to look away. Take all three down one by one.",
+          "trophyIds": [
+            37
+          ]
+        },
+        {
+          "id": "c9-oldways",
+          "kind": "trophy",
+          "name": "The Old Ways",
+          "where": "Climb the stairs at the end and open the foreman's office door.",
+          "trophyIds": [
+            37
+          ]
+        },
+        {
+          "id": "c9-fox1",
+          "kind": "collectible",
+          "heading": "Collectibles",
+          "name": "Mystery Fox 1",
+          "category": "Mystery Fox",
+          "where": "Finding a way into Lorenzetti's office: behind the entrance, under the balcony, in a storage alcove. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/c014e3da22221/large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/f1b9f318e4705/mafia-the-old-country-chapter-9-industria-walkthrough-3.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c9-card",
+          "kind": "collectible",
+          "name": "Saints' Card: San Francesco D'Assisi",
+          "category": "Saints' Card",
+          "where": "From that alcove go south-west through a gate and up the hill to a small church. On the altar.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/6325949fadbc7/mafia-the-old-country-chapter-9-industria-walkthrough-4.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/abc9d92c35cb0/mafia-the-old-country-chapter-9-industria-walkthrough-5.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/9178197f2f3e4/mafia-the-old-country-chapter-9-industria-walkthrough-6.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c9-tower",
+          "kind": "collectible",
+          "name": "Newspaper: Running the Tower",
+          "category": "Newspaper",
+          "where": "Just north past the office. Next to a wooden table by a fence.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/96339f371219f/mafia-the-old-country-chapter-9-industria-walkthrough-7.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/6b6d2ca4320fb/mafia-the-old-country-chapter-9-industria-walkthrough-8.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/0720abca048c2/mafia-the-old-country-chapter-9-industria-walkthrough-9.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c9-persev",
+          "kind": "collectible",
+          "name": "Charm: Perseveranza",
+          "category": "Charm",
+          "where": "Climb to the balcony into the office. On the table.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/fe2cf1aa1d2c3/mafia-the-old-country-chapter-9-industria-walkthrough-10.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/250e998f1eae0/mafia-the-old-country-chapter-9-industria-walkthrough-11.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/01bb866b627bb/mafia-the-old-country-chapter-9-industria-walkthrough-12.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c9-tbilisi",
+          "kind": "collectible",
+          "name": "Newspaper: Chaos in Tbilisi",
+          "category": "Newspaper",
+          "where": "In the factory: through the main building from the east, out the midway exit on the west side. On a pile of crates. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/2762ff1b73568/mafia-the-old-country-chapter-9-industria-walkthrough-18.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/5c4c5fedae6e8/mafia-the-old-country-chapter-9-industria-walkthrough-19.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/d0eb4973d4595/mafia-the-old-country-chapter-9-industria-walkthrough-20.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c9-fox2",
+          "kind": "collectible",
+          "name": "Mystery Fox 2",
+          "category": "Mystery Fox",
+          "where": "Outside on the west side of the factory building. Inside a crate under the shade covers. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/2a6d2b5b23abd/mafia-the-old-country-chapter-9-industria-walkthrough-13.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/1130670857707/mafia-the-old-country-chapter-9-industria-walkthrough-14.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c9-brutale",
+          "kind": "collectible",
+          "name": "Charm: Brutale",
+          "category": "Charm",
+          "where": "Top of the stairs outside the foreman's office. On the wooden bench by the door.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/28c44013ddc8e/mafia-the-old-country-chapter-9-industria-walkthrough-15.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/0ac6d434b4784/mafia-the-old-country-chapter-9-industria-walkthrough-16.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/9876cb5484690/mafia-the-old-country-chapter-9-industria-walkthrough-17.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c9-end",
+          "kind": "trophy",
+          "name": "Total Shutdown",
+          "where": "Pops when you finish the chapter.",
+          "trophyIds": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-10",
+      "title": "Chapter 10: La Festa",
+      "short": "10",
+      "items": [
+        {
+          "id": "c10-marathon",
+          "kind": "collectible",
+          "heading": "Collectibles",
+          "name": "Newspaper: Marathon Scandal",
+          "category": "Newspaper",
+          "where": "Escorting Isabella, you enter a marketplace. Right when she asks to talk, it's on the market stall. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/7d5f40d37c7c3/mafia-the-old-country-chapter-10-la-festa-walkthrough-2.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-10-la-festa-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/80d69a35b2f27/mafia-the-old-country-chapter-10-la-festa-walkthrough-3.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-10-la-festa-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/358ce8881b0cd/mafia-the-old-country-chapter-10-la-festa-walkthrough-4.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-10-la-festa-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c10-end",
+          "kind": "trophy",
+          "heading": "Trophies",
+          "name": "No More Running",
+          "where": "Pops when you finish the chapter.",
+          "trophyIds": [
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-11",
+      "title": "Chapter 11: Mattanza",
+      "short": "11",
+      "items": [
+        {
+          "id": "c11-trail",
+          "kind": "trophy",
+          "heading": "Trophies",
+          "name": "Trail of Destruction",
+          "where": "Defend the truck: shoot each chasing car's engine until it burns. A burning car counts. There are more than 10. If it doesn't pop, replay the chapter and wreck a few extra.",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "c11-end",
+          "kind": "trophy",
+          "name": "Neutral Ground",
+          "where": "Pops when you finish the chapter.",
+          "trophyIds": [
+            12
+          ]
+        },
+        {
+          "id": "c11-fox",
+          "kind": "collectible",
+          "heading": "Collectibles",
+          "name": "Mystery Fox",
+          "category": "Mystery Fox",
+          "where": "Once the tuna factory shootout starts, clear the enemies and go up to the walkway. On top of a box. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/6358e5a957f7d/large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-11-mattanza-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/4078c93880350/mafia-the-old-country-chapter-11-mattanza-walkthrough-3.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-11-mattanza-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c11-coin",
+          "kind": "collectible",
+          "name": "Trinacria coin",
+          "category": "Trinacria coin",
+          "where": "After the Don lays Luca down and you look for an exit: go through the blue doorway and look back up above the door frame.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/c3d11c5e3b9bc/mafia-the-old-country-chapter-11-mattanza-walkthrough-4.large.jpg",
+              "caption": "photo",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-11-mattanza-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c11-crowds",
+          "kind": "collectible",
+          "name": "Newspaper: Crowds at Car Race",
+          "category": "Newspaper",
+          "where": "After meeting Leo in the courtyard as the Don carries Luca out: turn right back into an outbuilding. Wooden table opposite the entry. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/5e5fc07ce6e47/mafia-the-old-country-chapter-11-mattanza-walkthrough-5.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-11-mattanza-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/25c0dc406b250/mafia-the-old-country-chapter-11-mattanza-walkthrough-6.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-11-mattanza-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/b4ab355130a21/mafia-the-old-country-chapter-11-mattanza-walkthrough-7.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-11-mattanza-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c11-farm",
+          "kind": "optional",
+          "heading": "Good place to farm",
+          "name": "Weapon and kill trophies",
+          "where": "Enemies here drop every weapon type. Restart checkpoints to farm the six Rare Weapons Expert trophies, headshots, explosive kills and stealth takedowns."
+        }
+      ]
+    },
+    {
+      "id": "chapter-12",
+      "title": "Chapter 12: La Forza Del Destino",
+      "short": "12",
+      "items": [
+        {
+          "id": "c12-card",
+          "kind": "collectible",
+          "heading": "Collectibles in order",
+          "headingNote": "Collectibles save the moment you pick them up. If a guard spots you while grabbing one, reload the checkpoint and it stays collected.",
+          "name": "Saints' Card: Santa Rosalia",
+          "category": "Saints' Card",
+          "where": "Arriving in Palermo, follow the priest. Altar directly on your left in the stone wall: pray at it. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/5528fa523e131/large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/0df1ccb6261ee/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough-2.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c12-paziente",
+          "kind": "collectible",
+          "name": "Charm: Paziente",
+          "category": "Charm",
+          "where": "After the cellar fight and parting from Father Clemente: on the right before the stairs up to the opera house, on a wooden crate.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/234b8c1685a02/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough-3.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/4a5bbb6d69e5e/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough-4.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c12-fox1",
+          "kind": "collectible",
+          "name": "Mystery Fox 1",
+          "category": "Mystery Fox",
+          "where": "Backstage, two Guardie talk about the Baron's guest. Slip behind them up the small stairs, left behind the curtain, over the big crates. Inside the open basket. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/d1a5a08e71a57/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough-5.large.jpg",
+              "caption": "photo",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c12-camel",
+          "kind": "collectible",
+          "name": "Newspaper: Camel Riders",
+          "category": "Newspaper",
+          "where": "Up the two ladders to the catwalk over the stage, go right at the far end, opposite the marker. On a wooden box in the dark. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/f694f877584d2/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough-6.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/45e85f4839d73/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough-7.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c12-fox2",
+          "kind": "collectible",
+          "name": "Mystery Fox 2",
+          "category": "Mystery Fox",
+          "where": "Top of the stairs where Guardia and Security talk. Once they move, go down: immediately left, in the corner behind the wall next to a chest of drawers. Be quick. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/5a98ab54d06bb/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough-8.large.jpg",
+              "caption": "photo",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c12-fox3",
+          "kind": "collectible",
+          "name": "Mystery Fox 3",
+          "category": "Mystery Fox",
+          "where": "Chasing Don Spadaro once the fire starts: in the dressing room, go left past the mirror table, around the corner behind wooden blinds. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/671e280b28ff3/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough-9.large.jpg",
+              "caption": "photo",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c12-end",
+          "kind": "trophy",
+          "heading": "Trophies",
+          "name": "Most Dutiful Soldier",
+          "where": "Pops when you finish the chapter.",
+          "trophyIds": [
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-13",
+      "title": "Chapter 13: Capiregime",
+      "short": "13",
+      "items": [
+        {
+          "id": "c13-crack",
+          "kind": "collectible",
+          "heading": "Silent Hunter: kill Mazzone unseen",
+          "headingNote": "If anyone spots you, reload the checkpoint.",
+          "name": "Newspaper: Mafia Crackdown",
+          "category": "Newspaper",
+          "where": "At the camp meeting Valerio, go right from the objective. On top of a barrel.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/cc1e8f49f19a5/mafia-the-old-country-chapter-13-capiregime-walkthrough-2.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-13-capiregime-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/c042c4590f7c8/mafia-the-old-country-chapter-13-capiregime-walkthrough-3.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-13-capiregime-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/4b5698d20989e/mafia-the-old-country-chapter-13-capiregime-walkthrough-4.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-13-capiregime-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c13-s1",
+          "kind": "step",
+          "name": "First guard and the stream",
+          "where": "Take the first guard from behind. Go right down to the stream, climb the wall when the guard on top walks left, sneak off right.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "c13-s2",
+          "kind": "step",
+          "name": "Two talking guards",
+          "where": "Grab a bottle on the right, throw it to their far left, sneak up the stairs behind them.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "c13-s3",
+          "kind": "step",
+          "name": "Last guard",
+          "where": "Sneak behind the single enemy to reach Mazzone.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "c13-silent",
+          "kind": "trophy",
+          "name": "Silent Hunter",
+          "where": "When Mazzone turns his back, Circle for a knife stealth kill.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "c13-destrezza",
+          "kind": "collectible",
+          "name": "Charm: Destrezza",
+          "category": "Charm",
+          "where": "Right after killing Mazzone: back of the room, on a barrel.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/ea2028763bf1c/mafia-the-old-country-chapter-13-capiregime-walkthrough-5.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-13-capiregime-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/a3b951219b4c7/mafia-the-old-country-chapter-13-capiregime-walkthrough-6.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-13-capiregime-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/d78a2ba4b7c43/mafia-the-old-country-chapter-13-capiregime-walkthrough-7.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-13-capiregime-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c13-car",
+          "kind": "step",
+          "heading": "Not So Fast: stop Caccini",
+          "name": "Destroy Caccini's car",
+          "where": "Ride to Help Cesare. When it changes to Kill Caccini, ignore the enemies and go left to the two parked cars. Destroy the left one, parked farther back.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "c13-fast",
+          "kind": "trophy",
+          "name": "Not So Fast",
+          "where": "Without his car he gets stuck in front of the wreck. Kill him there.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "c13-police",
+          "kind": "collectible",
+          "name": "Newspaper: Police Shootout",
+          "category": "Newspaper",
+          "where": "Heading toward the church: courtyard on the left of the path, on the table.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/070dee2e11278/mafia-the-old-country-chapter-13-capiregime-walkthrough-8.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-13-capiregime-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/a1e6087fc0b41/mafia-the-old-country-chapter-13-capiregime-walkthrough-9.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-13-capiregime-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/3f3a28dcec0db/mafia-the-old-country-chapter-13-capiregime-walkthrough-10.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-13-capiregime-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c13-end",
+          "kind": "trophy",
+          "name": "Everything You Deserve",
+          "where": "Pops when you finish the chapter.",
+          "trophyIds": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-14",
+      "title": "Chapter 14: La Merica",
+      "short": "14",
+      "items": [
+        {
+          "id": "c14-photo",
+          "kind": "collectible",
+          "heading": "Collectibles",
+          "name": "Photograph: Chiesa di Maria",
+          "category": "Photograph",
+          "where": "At the start, before knocking on the door, go north of the nearby church and line up the camera.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/d487474281c5d/large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-14-la-merica-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/0fbdf3099f138/mafia-the-old-country-chapter-14-la-merica-walkthrough-2.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-14-la-merica-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c14-court",
+          "kind": "collectible",
+          "name": "Newspaper: Courtroom Drama",
+          "category": "Newspaper",
+          "where": "After the Cesare fight, in the sulfur mine a watchtower gets hit by volcano debris and burns. Clear the area, sniper at the back too. Right of the burnt watchtower. Only in this chapter.",
+          "images": [
+            {
+              "url": "https://images.pushsquare.com/e9e28b676f1fc/mafia-the-old-country-chapter-14-la-merica-walkthrough-4.large.jpg",
+              "caption": "photo 1",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-14-la-merica-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/91c3f8df60fe4/mafia-the-old-country-chapter-14-la-merica-walkthrough-5.large.jpg",
+              "caption": "photo 2",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-14-la-merica-walkthrough"
+            },
+            {
+              "url": "https://images.pushsquare.com/b4a526ba09460/mafia-the-old-country-chapter-14-la-merica-walkthrough-6.large.jpg",
+              "caption": "photo 3",
+              "credit": "Push Square",
+              "sourcePage": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-14-la-merica-walkthrough"
+            }
+          ]
+        },
+        {
+          "id": "c14-t1",
+          "kind": "step",
+          "heading": "Worthy Opponent: knife fight with the Don",
+          "headingNote": "Getting hit is fine as long as you reload: the fight has checkpoints at about a third and two thirds of his health.",
+          "name": "Stab and break his guard",
+          "where": "Triangle to stab. When he blocks, press R1 two or three times in a row to break it.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "c14-t2",
+          "kind": "step",
+          "name": "Dodge, don't block",
+          "where": "When he isn't blocking, dodge backwards instead of trying to time blocks.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "c14-worthy",
+          "kind": "trophy",
+          "name": "Worthy Opponent",
+          "where": "Win without taking a hit.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "c14-end",
+          "kind": "trophy",
+          "name": "Only One Way Out",
+          "where": "Finish the chapter. If you played all on Hard, The Old Country and True Soldato pop too.",
+          "trophyIds": [
+            15
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 1,
+      "tip": "Story trophy: pops when you finish the Prologue.",
+      "itemIds": [
+        "c0-end"
+      ]
+    },
+    {
+      "trophyId": 2,
+      "tip": "Story trophy: pops when you finish Chapter 1.",
+      "itemIds": [
+        "c1-end"
+      ]
+    },
+    {
+      "trophyId": 3,
+      "tip": "Story trophy: pops when you finish Chapter 2.",
+      "itemIds": [
+        "c2-end"
+      ]
+    },
+    {
+      "trophyId": 4,
+      "tip": "Story trophy: pops when you finish Chapter 3.",
+      "itemIds": [
+        "c3-end"
+      ]
+    },
+    {
+      "trophyId": 5,
+      "tip": "Story trophy: pops when you finish Chapter 4.",
+      "itemIds": [
+        "c4-end"
+      ]
+    },
+    {
+      "trophyId": 6,
+      "tip": "Story trophy: pops when you finish Chapter 5.",
+      "itemIds": [
+        "c5-end"
+      ]
+    },
+    {
+      "trophyId": 7,
+      "tip": "Story trophy: pops when you finish Chapter 6.",
+      "itemIds": [
+        "c6-end"
+      ]
+    },
+    {
+      "trophyId": 8,
+      "tip": "Story trophy: pops when you finish Chapter 7.",
+      "itemIds": [
+        "c7-end"
+      ]
+    },
+    {
+      "trophyId": 9,
+      "tip": "Story trophy: pops when you finish Chapter 8.",
+      "itemIds": [
+        "c8-end"
+      ]
+    },
+    {
+      "trophyId": 10,
+      "tip": "Story trophy: pops when you finish Chapter 9.",
+      "itemIds": [
+        "c9-end"
+      ]
+    },
+    {
+      "trophyId": 11,
+      "tip": "Story trophy: pops when you finish Chapter 10.",
+      "itemIds": [
+        "c10-end"
+      ]
+    },
+    {
+      "trophyId": 12,
+      "tip": "Story trophy: pops when you finish Chapter 11.",
+      "itemIds": [
+        "c11-end"
+      ]
+    },
+    {
+      "trophyId": 13,
+      "tip": "Story trophy: pops when you finish Chapter 12.",
+      "itemIds": [
+        "c12-end"
+      ]
+    },
+    {
+      "trophyId": 14,
+      "tip": "Story trophy: pops when you finish Chapter 13.",
+      "itemIds": [
+        "c13-end"
+      ]
+    },
+    {
+      "trophyId": 15,
+      "tip": "Story trophy: pops when you finish Chapter 14.",
+      "itemIds": [
+        "c14-end"
+      ]
+    },
+    {
+      "trophyId": 16,
+      "tip": "20 kills with this weapon. Chapter 11 is the place: enemies there drop every weapon type, and restarting the checkpoint brings them back.",
+      "itemIds": [
+        "c11-farm"
+      ]
+    },
+    {
+      "trophyId": 17,
+      "tip": "Finish the story on any difficulty. If you play on Hard, True Soldato pops at the same time.",
+      "itemIds": [
+        "c14-end"
+      ]
+    },
+    {
+      "trophyId": 18,
+      "tip": "Finish the story on Hard without ever lowering the difficulty. The Old Country pops with it.",
+      "itemIds": [
+        "c14-end"
+      ]
+    },
+    {
+      "trophyId": 19,
+      "tip": "Chapter 5: Pops when you interact with the white door.",
+      "itemIds": [
+        "c5-f1",
+        "c5-f2",
+        "c5-f3",
+        "c5-f4",
+        "c5-f5",
+        "c5-fantasma"
+      ]
+    },
+    {
+      "trophyId": 20,
+      "tip": "Chapter 13: When Mazzone turns his back, Circle for a knife stealth kill.",
+      "itemIds": [
+        "c13-s1",
+        "c13-s2",
+        "c13-s3",
+        "c13-silent"
+      ]
+    },
+    {
+      "trophyId": 21,
+      "tip": "Chapter 11: Defend the truck: shoot each chasing car's engine until it burns. A burning car counts. There are more than 10. If it doesn't pop, replay the chapter and wreck a few extra.",
+      "itemIds": [
+        "c11-trail"
+      ]
+    },
+    {
+      "trophyId": 22,
+      "tip": "Chapter 3: Right at the start, while the objective says meet Luca at the stables: follow the white marker instead. Down the stairs on the left, through the open gate, along the path to the garden gates. Open them for the scene with Isabella. You also get the Astuzia charm.",
+      "itemIds": [
+        "c3-garden"
+      ]
+    },
+    {
+      "trophyId": 23,
+      "tip": "Chapter 14: Win without taking a hit.",
+      "itemIds": [
+        "c14-t1",
+        "c14-t2",
+        "c14-worthy"
+      ]
+    },
+    {
+      "trophyId": 24,
+      "tip": "Chapter 7: Win the main race in under 8:00. Shortcuts make it easy, no perfect driving needed.",
+      "itemIds": [
+        "c7-fast"
+      ]
+    },
+    {
+      "trophyId": 25,
+      "tip": "20 kills with this weapon. Chapter 11 is the place: enemies there drop every weapon type, and restarting the checkpoint brings them back.",
+      "itemIds": [
+        "c11-farm"
+      ]
+    },
+    {
+      "trophyId": 26,
+      "tip": "20 kills with this weapon. Chapter 11 is the place: enemies there drop every weapon type, and restarting the checkpoint brings them back.",
+      "itemIds": [
+        "c11-farm"
+      ]
+    },
+    {
+      "trophyId": 27,
+      "tip": "Chapter 13: Without his car he gets stuck in front of the wreck. Kill him there.",
+      "itemIds": [
+        "c13-car",
+        "c13-fast"
+      ]
+    },
+    {
+      "trophyId": 29,
+      "tip": "Pops with your first Mystery Fox.",
+      "itemIds": [
+        "c3-fox"
+      ]
+    },
+    {
+      "trophyId": 31,
+      "tip": "Chapter 7: Test race against the train: hold accelerate the whole way and never slow down.",
+      "itemIds": [
+        "c7-train"
+      ]
+    },
+    {
+      "trophyId": 32,
+      "tip": "Do every knife special action 5 times with each knife class."
+    },
+    {
+      "trophyId": 33,
+      "tip": "Equip any charm in the rosary. Father Ciccone leaves the first one in Chapter 1.",
+      "itemIds": [
+        "c1-agata"
+      ]
+    },
+    {
+      "trophyId": 34,
+      "tip": "Pops with your first Trinacria coin.",
+      "itemIds": [
+        "c3-coin1"
+      ]
+    },
+    {
+      "trophyId": 35,
+      "tip": "Chapter 5: Don't shoot. Wait until Tino kills you and the trophy pops.",
+      "itemIds": [
+        "c5-moh"
+      ]
+    },
+    {
+      "trophyId": 36,
+      "tip": "Pops with your first newspaper.",
+      "itemIds": [
+        "c1-opera"
+      ]
+    },
+    {
+      "trophyId": 37,
+      "tip": "Chapter 9: Climb the stairs at the end and open the foreman's office door.",
+      "itemIds": [
+        "c9-w1",
+        "c9-w2",
+        "c9-w3",
+        "c9-w4",
+        "c9-w5",
+        "c9-oldways"
+      ]
+    },
+    {
+      "trophyId": 38,
+      "tip": "10 explosive kills. Chapter 11 is the place: enemies there drop every weapon type, and restarting the checkpoint brings them back.",
+      "itemIds": [
+        "c11-farm"
+      ]
+    },
+    {
+      "trophyId": 39,
+      "tip": "20 kills with this weapon. Chapter 11 is the place: enemies there drop every weapon type, and restarting the checkpoint brings them back.",
+      "itemIds": [
+        "c11-farm"
+      ]
+    },
+    {
+      "trophyId": 40,
+      "tip": "20 stealth knife takedowns. Chapter 11 is the place: enemies there drop every weapon type, and restarting the checkpoint brings them back.",
+      "itemIds": [
+        "c11-farm"
+      ]
+    },
+    {
+      "trophyId": 41,
+      "tip": "20 kills with this weapon. Chapter 11 is the place: enemies there drop every weapon type, and restarting the checkpoint brings them back.",
+      "itemIds": [
+        "c11-farm"
+      ]
+    },
+    {
+      "trophyId": 42,
+      "tip": "30 headshots. Chapter 11 is the place: enemies there drop every weapon type, and restarting the checkpoint brings them back.",
+      "itemIds": [
+        "c11-farm"
+      ]
+    },
+    {
+      "trophyId": 43,
+      "tip": "20 kills with this weapon. Chapter 11 is the place: enemies there drop every weapon type, and restarting the checkpoint brings them back.",
+      "itemIds": [
+        "c11-farm"
+      ]
+    },
+    {
+      "trophyId": 44,
+      "tip": "Chapter 3: Citrus farm safe: open it with 10-20-30 WITHOUT reading the Farmer's Romantic Poem note left of the doorway. Missable.",
+      "missable": true,
+      "itemIds": [
+        "c3-safe"
+      ]
+    },
+    {
+      "trophyId": 45,
+      "tip": "Find all 50 Mystery Foxes. The story ones are listed in the Collectibles tab; the rest are in Free Roam and not in this guide yet."
+    },
+    {
+      "trophyId": 46,
+      "tip": "Find all 23 photos, 20 Saints' Cards, 50 newspapers, 50 foxes. The ones you find during the story are in the Chapters and Collectibles tabs; the rest are in Free Roam and not in this guide yet."
+    },
+    {
+      "trophyId": 47,
+      "tip": "The broken-down car you crank at the start of Chapter 4 is the likely spot. If it does not pop there, crank any broken car later.",
+      "itemIds": [
+        "c4-crank"
+      ]
+    },
+    {
+      "trophyId": 49,
+      "tip": "Buy all 7 cars from Pasquale."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Push Square: Prologue (Tremori) walkthrough",
+      "url": "https://www.pushsquare.com/guides/mafia-the-old-country-prologue-tremori-walkthrough",
+      "kind": "guide"
+    },
+    {
+      "title": "Push Square: Chapter 1 (Famiglia) walkthrough",
+      "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-1-famiglia-walkthrough",
+      "kind": "guide"
+    },
+    {
+      "title": "Push Square: Chapter 2 (Palio) walkthrough",
+      "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-2-palio-walkthrough",
+      "kind": "guide"
+    },
+    {
+      "title": "Push Square: Chapter 3 (Pizzu) walkthrough",
+      "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-3-pizzu-walkthrough",
+      "kind": "guide"
+    },
+    {
+      "title": "Push Square: Chapter 4 (Il Barone) walkthrough",
+      "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-4-il-barone",
+      "kind": "guide"
+    },
+    {
+      "title": "Push Square: Chapter 5 (Vendetta D'Onore) walkthrough",
+      "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-5-vendetta-donore-walkthrough",
+      "kind": "guide"
+    },
+    {
+      "title": "Push Square: Chapter 6 (La Difesa Siciliana) walkthrough",
+      "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-6-la-difesa-siciliana-walkthrough",
+      "kind": "guide"
+    },
+    {
+      "title": "Push Square: Chapter 7 (Spirito Sportivo) walkthrough",
+      "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-7-spirito-sportivo-walkthrough",
+      "kind": "guide"
+    },
+    {
+      "title": "Push Square: Chapter 8 (Disgrazia) walkthrough",
+      "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-8-disgrazia-walkthrough",
+      "kind": "guide"
+    },
+    {
+      "title": "Push Square: Chapter 9 (Industria) walkthrough",
+      "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-9-industria-walkthrough",
+      "kind": "guide"
+    },
+    {
+      "title": "Push Square: Chapter 10 (La Festa) walkthrough",
+      "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-10-la-festa-walkthrough",
+      "kind": "guide"
+    },
+    {
+      "title": "Push Square: Chapter 11 (Mattanza) walkthrough",
+      "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-11-mattanza-walkthrough",
+      "kind": "guide"
+    },
+    {
+      "title": "Push Square: Chapter 12 (La Forza Del Destino) walkthrough",
+      "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-12-la-forza-del-destino-walkthrough",
+      "kind": "guide"
+    },
+    {
+      "title": "Push Square: Chapter 13 (Capiregime) walkthrough",
+      "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-13-capiregime-walkthrough",
+      "kind": "guide"
+    },
+    {
+      "title": "Push Square: Chapter 14 (La Merica) walkthrough",
+      "url": "https://www.pushsquare.com/guides/mafia-the-old-country-chapter-14-la-merica-walkthrough",
+      "kind": "guide"
+    },
+    {
+      "title": "Your Old Country Trophy Tracker (Claude artifact)",
+      "url": "https://claude.ai/artifact/Jg1Pqzw4wtNmUjA1hanPNd",
+      "kind": "other"
+    }
+  ]
+}

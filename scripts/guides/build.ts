@@ -109,15 +109,27 @@ async function main(): Promise<void> {
     const urls = guides.flatMap((g) =>
       g.guide.sections.flatMap((s) => s.items.flatMap((i) => (i.images ?? []).map((img) => ({ slug: g.slug, item: i.id, url: img.url })))),
     );
-    let broken = 0;
+    // Report per site: one blocked site would otherwise flood the log with one line per picture.
+    const bySite = new Map<string, { total: number; broken: { item: string; url: string; problem: string }[] }>();
     for (const u of urls) {
+      const site = new URL(u.url).hostname;
+      const entry = bySite.get(site) ?? { total: 0, broken: [] };
+      entry.total++;
       const problem = await checkImage(u.url);
-      if (problem) {
-        broken++;
-        console.log(`::warning::Picture does not load (${problem}): ${u.slug} / ${u.item} / ${u.url}. The app shows "Open on site" instead.`);
-      }
+      if (problem) entry.broken.push({ item: `${u.slug}/${u.item}`, url: u.url, problem });
+      bySite.set(site, entry);
     }
-    console.log(`Pictures: ${urls.length - broken} of ${urls.length} load without a referrer.`);
+    for (const [site, e] of bySite) {
+      if (!e.broken.length) {
+        console.log(`Pictures from ${site}: all ${e.total} load.`);
+        continue;
+      }
+      console.log(
+        `::warning::Pictures from ${site}: ${e.broken.length} of ${e.total} do not load inside the app (${e.broken[0]!.problem}). The app shows "Open on ${site}" for those.`,
+      );
+      for (const b of e.broken.slice(0, 5)) console.log(`  ${b.item}: ${b.url} (${b.problem})`);
+      if (e.broken.length > 5) console.log(`  ...and ${e.broken.length - 5} more.`);
+    }
   }
 }
 

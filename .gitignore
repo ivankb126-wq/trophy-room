@@ -2,6 +2,7 @@ node_modules/
 dist/
 # Trophy data is written by the sync and goes into the Pages build only.
 public/data/psn/
+public/data/guides/
 # Never commit secrets.
 .env
 .env.*
