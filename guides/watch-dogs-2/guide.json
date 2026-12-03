@@ -1,0 +1,774 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Watch Dogs 2",
+  "npCommunicationId": "NPWR10664_00",
+  "sectionLabel": "Areas",
+  "overview": {
+    "difficulty": "Easy",
+    "time": "The rest of the story plus a few hours of clean-up",
+    "playthroughs": "One. Free roam stays open after the story",
+    "onlineTrophies": "One of the Gang, Natural Born Killer, Please Marcus and the Showd0wn DLC trophy need online play. Whether those modes still find players in 2026 is not confirmed",
+    "missableTrophies": "None",
+    "notes": "The DLC trophies (Human Conditions, No Compromise, Showd0wn) have no guide yet: they are listed with the mission names only. The Key Data list gives the skill each one unlocks plus a jump into the PowerPyx video, because the written guide has no spot descriptions."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Finish the story",
+      "steps": [
+        {
+          "id": "s1-1",
+          "text": "Play through to \"Hack teh World\". The four story trophies come on their own."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Clean-up",
+      "steps": [
+        {
+          "id": "s2-1",
+          "text": "Do the city errands and vehicle trophies in the Areas tabs; fast travel makes them quick."
+        },
+        {
+          "id": "s2-2",
+          "text": "Work through the 24 Key Data with the video (each one plays the clip from its puzzle)."
+        },
+        {
+          "id": "s2-3",
+          "text": "Try the online trophies early in case the servers are flaky."
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "title": "DLC",
+      "steps": [
+        {
+          "id": "s3-1",
+          "text": "Play the Human Conditions and No Compromise operations from the map."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "story",
+      "short": "St",
+      "title": "Story operations",
+      "items": [
+        {
+          "id": "sheeple",
+          "kind": "trophy",
+          "name": "Make Every Voice Count",
+          "where": "Finish Operation \"Power to the Sheeple\". Comes with the story.",
+          "trophyIds": [
+            45
+          ]
+        },
+        {
+          "id": "robot-wars",
+          "kind": "trophy",
+          "name": "The Itsy Bitsy Spider",
+          "where": "Finish Operation \"Robot Wars\". Comes with the story.",
+          "trophyIds": [
+            46
+          ]
+        },
+        {
+          "id": "shanghaied",
+          "kind": "trophy",
+          "name": "You're On A Boat!",
+          "where": "Finish Operation \"Shanghaied\". Comes with the story.",
+          "trophyIds": [
+            47
+          ]
+        },
+        {
+          "id": "hack-world",
+          "kind": "trophy",
+          "name": "Hack the World",
+          "where": "Finish the last Operation, \"Hack teh World\".",
+          "trophyIds": [
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "id": "city",
+      "short": "Ci",
+      "title": "Around the city",
+      "items": [
+        {
+          "id": "shoes",
+          "kind": "trophy",
+          "name": "In Style",
+          "where": "Buy the pink Gatorfeet \"Whine Country\" shoes ($65) at the Plainstock clothing store in eastern Oakland.",
+          "trophyIds": [
+            4
+          ]
+        },
+        {
+          "id": "cable-car",
+          "kind": "trophy",
+          "name": "DedSec-A-Roni",
+          "where": "Ride a cable car in central San Francisco, near the Transamerica Pyramid. They run on a small loop: follow the tracks or wait.",
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "nudle",
+          "kind": "trophy",
+          "name": "Only God Can Judge Me",
+          "where": "Fast travel to the Nudle vending machine in southern Silicon Valley and buy a $5 T-shirt.",
+          "trophyIds": [
+            6
+          ]
+        },
+        {
+          "id": "dogs",
+          "kind": "trophy",
+          "name": "Doggyland",
+          "where": "Pet dogs 10 times. PowerPyx says petting the same dog 10 times works; there is always a dog at Pier 39 in San Francisco, and sunny beaches have many.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "boat",
+          "kind": "trophy",
+          "name": "Bad Boys",
+          "where": "Hijack a boat: plenty spawn near the Yacht Club in Marin, north of the map.",
+          "trophyIds": [
+            10
+          ]
+        },
+        {
+          "id": "bus",
+          "kind": "trophy",
+          "name": "Something To Ride",
+          "where": "Hijack a bus (Triangle). They show up most in inner-city San Francisco traffic.",
+          "trophyIds": [
+            11
+          ]
+        },
+        {
+          "id": "vomit",
+          "kind": "trophy",
+          "name": "Hold My Hair",
+          "where": "Take a photo of someone throwing up. They appear at random on the pier at Jack London Square in Oakland: walk up and down until one does.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "donut",
+          "kind": "trophy",
+          "name": "Feeding Frenzy",
+          "where": "Buy \"APB: Suspect Located\" and \"Botnet Upgrade\" (6 research points). In daytime, use \"Call the cops\" on the man in the donut costume by the donut shop in Haight-Ashbury (near the Dye Dude kiosk).",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "scoutx",
+          "kind": "trophy",
+          "name": "Got The Shutterbug",
+          "where": "Take 25 of the 57 ScoutX photos. The ScoutX app shows the nearest spot with a reference picture.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "apps",
+          "kind": "trophy",
+          "name": "App'ing Around",
+          "where": "Download every app in the phone's App Shop (press X on each).",
+          "trophyIds": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vehicles",
+      "short": "Ve",
+      "title": "Vehicles and races",
+      "items": [
+        {
+          "id": "merengue",
+          "kind": "trophy",
+          "name": "Miniroadtrip!",
+          "where": "Buy a Merengue at Total Motors ($43,125) or order it with Car on Demand, then drive it 4 km. The trophy pops when you stop.",
+          "trophyIds": [
+            14
+          ]
+        },
+        {
+          "id": "jump",
+          "kind": "trophy",
+          "name": "Jump Around",
+          "where": "Jump 140 m in a vehicle. PowerPyx uses the \"Sayonara\" motorbike and a ramp shown in its video; the Engine Override nitro helps.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "roof-ride",
+          "kind": "trophy",
+          "name": "Let Me Ride",
+          "where": "Buy the \"Vehicle Directional Hack\" skill (2 research points). Stand on a car roof, hack it with L1 and Triangle, and ride 200 m on top.",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "garage",
+          "kind": "trophy",
+          "name": "One-Man Garage",
+          "where": "Buy 25 cars at dealerships. The cheapest 25 at Total Motors add up to about $269,000.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "drone-race",
+          "kind": "trophy",
+          "name": "I Get Around",
+          "where": "Finish any one drone race (green map icons after some story progress; the drone is bought at Hacker HQ).",
+          "trophyIds": [
+            32
+          ]
+        },
+        {
+          "id": "bike-race",
+          "kind": "trophy",
+          "name": "Ain't No Stopping",
+          "where": "Finish any one bike race (green map icons).",
+          "trophyIds": [
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-data",
+      "short": "KD",
+      "title": "Key Data (24)",
+      "items": [
+        {
+          "id": "key-1",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 1: Speed Boost",
+          "where": "Unlocks the Remote Ctrl skill \"Speed Boost\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 5,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-2",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 2: Enhanced Spring",
+          "where": "Unlocks the Remote Ctrl skill \"Enhanced Spring\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 68,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-3",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 3: Expert RC Engineering",
+          "where": "Unlocks the Remote Ctrl skill \"Expert RC Engineering\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 122,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-4",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 4: Remote Gadgets",
+          "where": "Unlocks the Remote Ctrl skill \"Remote Gadgets\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 156,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-5",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 5: Engine Override",
+          "where": "Unlocks the Vehicle Hacking skill \"Engine Override\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 190,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-6",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 6: Massive Vehicle Hack",
+          "where": "Unlocks the Vehicle Hacking skill \"Massive Vehicle Hack\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 220,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-7",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 7: Botnet Savings: Vehicle Hacks",
+          "where": "Unlocks the Vehicle Hacking skill \"Botnet Savings: Vehicle Hacks\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 274,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-8",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 8: Chopper Retreat Exploit",
+          "where": "Unlocks the Vehicle Hacking skill \"Chopper Retreat Exploit\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 313,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-9",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 9: Gang War",
+          "where": "Unlocks the Social Engineering skill \"Gang War\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 357,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-10",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 10: Botnet Savings: Personal Devices",
+          "where": "Unlocks the Social Engineering skill \"Botnet Savings: Personal Devices\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 394,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-11",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 11: Security System Shutdown",
+          "where": "Unlocks the City Disruption skill \"Security System Shutdown\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 433,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-12",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 12: Botnet Savings: City Hacking",
+          "where": "Unlocks the City Disruption skill \"Botnet Savings: City Hacking\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 471,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-13",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 13: Massive System Crash",
+          "where": "Unlocks the City Disruption skill \"Massive System Crash\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 591,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-14",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 14: System Crash Upgrade: Blackout",
+          "where": "Unlocks the City Disruption skill \"System Crash Upgrade: Blackout\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 698,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-15",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 15: Tweaked Blast",
+          "where": "Unlocks the Tinkering skill \"Tweaked Blast\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 735,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-16",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 16: Explosive Optimization",
+          "where": "Unlocks the Tinkering skill \"Explosive Optimization\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 764,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-17",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 17: Expert Tinkering",
+          "where": "Unlocks the Tinkering skill \"Expert Tinkering\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 824,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-18",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 18: Electro Shock Optimization",
+          "where": "Unlocks the Tinkering skill \"Electro Shock Optimization\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 866,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-19",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 19: Stun Amp Up",
+          "where": "Unlocks the Marksmanship skill \"Stun Amp Up\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 969,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-20",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 20: Fast Trigger Finger",
+          "where": "Unlocks the Marksmanship skill \"Fast Trigger Finger\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 1206,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-21",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 21: Steady Hands",
+          "where": "Unlocks the Marksmanship skill \"Steady Hands\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 1230,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-22",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 22: Keen Eye",
+          "where": "Unlocks the Marksmanship skill \"Keen Eye\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 1255,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-23",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 23: Strong Grip",
+          "where": "Unlocks the Marksmanship skill \"Strong Grip\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 1288,
+            "credit": "PowerPyx"
+          }
+        },
+        {
+          "id": "key-24",
+          "kind": "collectible",
+          "category": "Key Data",
+          "name": "Key Data 24: Target Weakness",
+          "where": "Unlocks the Marksmanship skill \"Target Weakness\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "trophyIds": [
+            12
+          ],
+          "locationConfirmed": false,
+          "video": {
+            "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+            "startSeconds": 1312,
+            "credit": "PowerPyx"
+          }
+        }
+      ]
+    },
+    {
+      "id": "online",
+      "short": "On",
+      "title": "Online",
+      "items": [
+        {
+          "id": "dedsec-events",
+          "kind": "trophy",
+          "name": "One of the Gang",
+          "where": "Do 5 DedSec Events in online co-op free roam with a partner. They pop up at random, so stay near your partner. A patch made them able to show up solo too.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "hunter",
+          "kind": "trophy",
+          "name": "Natural Born Killer",
+          "where": "Options > Multiplayer > Bounty Hunter > Trigger Bounty, then kill one player hunting you (quadcopter explosives or a one-shot sniper help).",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "bounties",
+          "kind": "trophy",
+          "name": "Please Marcus, Don't Hurt Them",
+          "where": "Options > Multiplayer > Bounty Hunter > Find a Target, then take down 5 players who are being chased by police.",
+          "trophyIds": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlc",
+      "short": "DLC",
+      "title": "DLC",
+      "items": [
+        {
+          "id": "bad-medicine",
+          "kind": "trophy",
+          "name": "Not the Pizza Guy",
+          "where": "Human Conditions DLC: finish Operation \"Bad Medicine\". Location not confirmed: no guide found.",
+          "trophyIds": [
+            50
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "automata",
+          "kind": "trophy",
+          "name": "The Score of Your Life",
+          "where": "Human Conditions DLC: finish Operation \"Automata\". Location not confirmed: no guide found.",
+          "trophyIds": [
+            51
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "caustic",
+          "kind": "trophy",
+          "name": "Nanotriumph",
+          "where": "Human Conditions DLC: finish Operation \"Caustic Progress\". Location not confirmed: no guide found.",
+          "trophyIds": [
+            52
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "off-hook",
+          "kind": "trophy",
+          "name": "Prize Catch",
+          "where": "Human Conditions DLC: finish Operation \"Off the Hook\". Location not confirmed: no guide found.",
+          "trophyIds": [
+            53
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "moscow",
+          "kind": "trophy",
+          "name": "That Escalated Quickly",
+          "where": "No Compromise DLC: finish Operation \"Moscow Gambit\". Location not confirmed: no guide found.",
+          "trophyIds": [
+            54
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "showdown",
+          "kind": "trophy",
+          "name": "It's the Final Showd0wn",
+          "where": "Showd0wn (online player vs player) DLC: reach the top win streak bonus. No guide found, and whether this mode still has players in 2026 is unknown.",
+          "trophyIds": [
+            55
+          ],
+          "locationConfirmed": false
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 12,
+      "tip": "24 Key Data puzzles, shown on the map. Only one needs a skill (\"Environmental RC\", 2 points)."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Watch Dogs 2 trophy guide",
+      "url": "https://www.powerpyx.com/watch-dogs-2-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all Key Data locations",
+      "url": "https://www.powerpyx.com/watch-dogs-2-all-key-data-locations-solutions-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Key Data video",
+      "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+      "kind": "video"
+    }
+  ],
+  "platform": "PS4"
+}

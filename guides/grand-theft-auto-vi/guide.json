@@ -1,0 +1,509 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Grand Theft Auto VI",
+  "npCommunicationId": "NPWR21085_00",
+  "sectionLabel": "Areas",
+  "overview": {
+    "difficulty": "Moderate: long rather than hard",
+    "time": "Long: 100% completion is the bulk",
+    "playthroughs": "One. Free roam continues after the story (no mission replay)",
+    "onlineTrophies": "None",
+    "missableTrophies": "None according to PowerPyx",
+    "notes": "Cheats turn off trophies and saving. There are 15 manual save slots: save at the start and end of each chapter. Jason and Lucia can roam together from \"Coffee Break\" (hold right on the d-pad, then Triangle). This guide is from the first week after release (PowerPyx, 18 November 2026), so details may still change."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Story",
+      "steps": [
+        {
+          "id": "s1-1",
+          "text": "Play the story, picking up side characters as they call. Bank jobs and jewellery robberies unlock in Chapters 3 and 4."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Clean-up",
+      "steps": [
+        {
+          "id": "s2-1",
+          "text": "Work through the Areas tabs: activities, crimes, then collecting."
+        },
+        {
+          "id": "s2-2",
+          "text": "Open the 100% checklist after the story and finish what is left for A Long Road."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "story",
+      "short": "St",
+      "title": "Story",
+      "items": [
+        {
+          "id": "cartel-heist",
+          "kind": "trophy",
+          "name": "Break the Bank",
+          "where": "Chapter 3 main mission \"The Cartel Heist\".",
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "vice-city",
+          "kind": "trophy",
+          "name": "Vice City, Baby!",
+          "where": "Story: pops after the first two Chapter 4 missions (\"Ocean Beach\" and \"Another Life\").",
+          "trophyIds": [
+            4
+          ]
+        },
+        {
+          "id": "childs-play",
+          "kind": "trophy",
+          "name": "Family Matters",
+          "where": "Chapter 4 main mission \"Child's Play\".",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "headliners",
+          "kind": "trophy",
+          "name": "DWNFALL",
+          "where": "Chapter 4 main mission \"Headliners\".",
+          "trophyIds": [
+            10
+          ]
+        },
+        {
+          "id": "vcia",
+          "kind": "trophy",
+          "name": "Hi-Jacked",
+          "where": "Chapter 4 main mission \"VCIA Takedown\".",
+          "trophyIds": [
+            11
+          ]
+        },
+        {
+          "id": "top-world",
+          "kind": "trophy",
+          "name": "Top Of The World, Ma",
+          "where": "Finish Chapter 4 (\"Starting From Zero\").",
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "savage-glory",
+          "kind": "trophy",
+          "name": "Snow Storm",
+          "where": "Chapter 5 main mission \"Operation Savage Glory\".",
+          "trophyIds": [
+            12
+          ]
+        },
+        {
+          "id": "final",
+          "kind": "trophy",
+          "name": "You Gotta Know When to Get Off",
+          "where": "Finish the final mission.",
+          "trophyIds": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strands",
+      "short": "Si",
+      "title": "Side characters",
+      "items": [
+        {
+          "id": "andy",
+          "kind": "trophy",
+          "name": "Road to Rehabilitation",
+          "where": "Lucia only. Andy's 5 quests start in Chapter 3 after a call and text; the last is \"Puff Puff Pass\".",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "kenton",
+          "kind": "trophy",
+          "name": "This Was No Boat Accident",
+          "where": "Kenton's quests (after Chapter 1): dive for treasure at his sites, then \"Maritime Dispute\" (from Chapter 3).",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "billy",
+          "kind": "trophy",
+          "name": "The Lone Rider",
+          "where": "Billy's 5 quests (after \"Coffee Break\" in Chapter 2); the last is \"Hometown Heroes\".",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "randy",
+          "kind": "trophy",
+          "name": "Supply & Demand",
+          "where": "Randy's quests (after you get the Key Cloner in Chapter 3): steal cars from his Wish List; the last quest is \"Delivery Day\".",
+          "trophyIds": [
+            25
+          ]
+        },
+        {
+          "id": "tyrone",
+          "kind": "trophy",
+          "name": "Spin On This!",
+          "where": "Jason only. Destroy the kitty litter labs for Tyrone, then \"Spin On This\".",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "bret",
+          "kind": "trophy",
+          "name": "Fair Game",
+          "where": "Jason only, after \"Veteran Hunted\" in Chapter 2. Hunt a unique animal for Bret: through his Target Decks, or photograph one of the 9 unique animals and call him.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "strangers",
+          "kind": "trophy",
+          "name": "Strangers & Freaks",
+          "where": "Finish 8 stranger strands. Only these count: Kirk, Kyle, Alvan, Yago, Pilot Pete, Dr. Merle, Freddie and Papa Audacity.",
+          "trophyIds": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "activities",
+      "short": "Ac",
+      "title": "Activities",
+      "items": [
+        {
+          "id": "master-none",
+          "kind": "trophy",
+          "name": "Master of None",
+          "where": "Try each activity once: fishing, hunting, golf, shooting range, pool, basketball hoops, an arcade game, winning a race (drone races count) and a stunt.",
+          "trophyIds": [
+            15
+          ]
+        },
+        {
+          "id": "shootist",
+          "kind": "trophy",
+          "name": "The Shootist",
+          "where": "Gold medals in all 12 shooting range challenges at the 2 ranges.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "drones",
+          "kind": "trophy",
+          "name": "Top Fun",
+          "where": "Win a Top Fun drone race at all 14 locations.",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "races",
+          "kind": "trophy",
+          "name": "Earn Cash, Not Kudos",
+          "where": "Win 20 different races (40 exist).",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "arcade",
+          "kind": "trophy",
+          "name": "Stick Fiddler",
+          "where": "Beat every level of one arcade game. Three of them play on the TV at home; \"Bang For Your Buck\" is on arcade machines.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "stunts",
+          "kind": "trophy",
+          "name": "Cunning Stunts",
+          "where": "Do 250 of 397 stunts (jumps, Under the Bridges, Knife Flights, Base Jumps). Under the Bridges are quickest. Progress > Activities > Stunts.",
+          "trophyIds": [
+            14
+          ]
+        },
+        {
+          "id": "meditate",
+          "kind": "trophy",
+          "name": "Positive Mental Attitude",
+          "where": "Meditate at all 18 spots (purple icons). Doing it with both characters counts double. The Chapter 1 house spot is not needed.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "fitness",
+          "kind": "trophy",
+          "name": "Personal Best",
+          "where": "Max Strength for Jason and Lucia (Touchpad > Jason & Lucia). Work out together at fitness clubs from Chapter 2.",
+          "trophyIds": [
+            46
+          ]
+        },
+        {
+          "id": "challenges",
+          "kind": "trophy",
+          "name": "One Last Thing",
+          "where": "Complete 50 of the 80 challenges (Progress > Challenges).",
+          "trophyIds": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crime",
+      "short": "Cr",
+      "title": "Crime and chaos",
+      "items": [
+        {
+          "id": "hot-together",
+          "kind": "trophy",
+          "name": "Hot Together",
+          "where": "With your partner, lose a 4-star wanted level and escape the red zone. PowerPyx suggests the train tunnel north of Ambrosia.",
+          "trophyIds": [
+            32
+          ]
+        },
+        {
+          "id": "retail",
+          "kind": "trophy",
+          "name": "Retail Therapy",
+          "where": "With your partner, rob 3 shops in a row without losing your wanted level (armour and sticky bombs help). The three northern Vice City jewellery stores work. Can take 30 seconds to pop.",
+          "trophyIds": [
+            33
+          ]
+        },
+        {
+          "id": "gunslinger",
+          "kind": "trophy",
+          "name": "Gunslinger",
+          "where": "Take down 5 enemies in one Combat Focus (L3 and R3 while aiming). The bikers on the roof at the Irons Building Supply gang operation in Ambrosia work well.",
+          "trophyIds": [
+            35
+          ]
+        },
+        {
+          "id": "plane",
+          "kind": "trophy",
+          "name": "Catch Me If You Can",
+          "where": "Steal a passenger plane at a VCIA gate (E3 or E4) and fly about 1 km away.",
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "tank",
+          "kind": "trophy",
+          "name": "Challenging Tank",
+          "where": "Steal a tank at Mile Zero Air Station (southwest island, Mariana County) and shoot enemies.",
+          "trophyIds": [
+            37
+          ]
+        },
+        {
+          "id": "jewelry",
+          "kind": "trophy",
+          "name": "Sneakthief",
+          "where": "After Yasmani's jewellery jobs (Chapter 3), open a jewellery store's back door with the Snap Gun, use the safe code from the back-room note, and switch off the alarm and footage. Richardson Jewelry & Diamonds is suggested.",
+          "trophyIds": [
+            38
+          ]
+        },
+        {
+          "id": "vaults",
+          "kind": "trophy",
+          "name": "Maximum Withdrawal",
+          "where": "Rob 5 of the 8 bank vaults and escape. Unlocked by the Chapter 4 side mission \"That's Where The Money Is\"; buy tips from Yasmani.",
+          "trophyIds": [
+            39
+          ]
+        },
+        {
+          "id": "armored",
+          "kind": "trophy",
+          "name": "A Classic Blitz Play",
+          "where": "Rob an armoured truck and escape (a bank vault robbery also counts).",
+          "trophyIds": [
+            40
+          ]
+        },
+        {
+          "id": "gangs",
+          "kind": "trophy",
+          "name": "Pest Control",
+          "where": "Rob one illegal operation from each of the 9 gangs (Progress > Gangs).",
+          "trophyIds": [
+            42
+          ]
+        },
+        {
+          "id": "showroom",
+          "kind": "trophy",
+          "name": "Capital Offense",
+          "where": "After the Key Cloner (Chapter 3), steal the blue Banshee in the southern Vice City showroom and drive out through the window.",
+          "trophyIds": [
+            44
+          ]
+        },
+        {
+          "id": "payday",
+          "kind": "trophy",
+          "name": "Bad Luck, I Guess",
+          "where": "After \"Credit Check\" (Chapter 3), as Lucia alone, rob Little Cuba Payday Loans again and escape on foot.",
+          "trophyIds": [
+            48
+          ]
+        },
+        {
+          "id": "kicks",
+          "kind": "trophy",
+          "name": "Ten Pin",
+          "where": "On a bike, kick 10 people with Square within 60 seconds (busy Vice City or Ocean Beach).",
+          "trophyIds": [
+            50
+          ]
+        },
+        {
+          "id": "actions",
+          "kind": "trophy",
+          "name": "Actions Speak Louder",
+          "where": "500 actions that change your criminal profile. Usually comes on its own.",
+          "trophyIds": [
+            47
+          ]
+        },
+        {
+          "id": "marked-bills",
+          "kind": "trophy",
+          "name": "Dime on the Dollar",
+          "where": "Hand in $250,000 of marked bills to fences in total (Yasmani pays best).",
+          "trophyIds": [
+            51
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "short": "Wo",
+      "title": "Exploring and collecting",
+      "items": [
+        {
+          "id": "map",
+          "kind": "trophy",
+          "name": "The Goodtime State",
+          "where": "Clear all fog on the map: fly a plane over the dark parts.",
+          "trophyIds": [
+            41
+          ]
+        },
+        {
+          "id": "wainks",
+          "kind": "trophy",
+          "name": "You WAiNKer!",
+          "where": "WAiNK-scan 100 of the 108 spots (hold up on the d-pad, then R1).",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "cards",
+          "kind": "trophy",
+          "name": "Don't Touch My Deck",
+          "where": "Finish any 3 of the 18 card sets.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "martini",
+          "kind": "trophy",
+          "name": "In The Beginning…",
+          "where": "At Ocean View Rooftop Bar on Ocean Beach, buy an Apple Martini and drink it next to the bar.",
+          "trophyIds": [
+            43
+          ]
+        },
+        {
+          "id": "ufo",
+          "kind": "trophy",
+          "name": "The Truth Is Out There",
+          "where": "After 2 am, alone, on the road northwest of the Starlet Motel in Kelly County: find the blinking car, follow the path to the UFO, talk to the woman and take her back to her car. It is random, so it can take several nights.",
+          "trophyIds": [
+            49
+          ]
+        },
+        {
+          "id": "spend",
+          "kind": "trophy",
+          "name": "Treat Yo Self",
+          "where": "Spend $100,000 in shops (guns, car mods, tattoos).",
+          "trophyIds": [
+            52
+          ]
+        },
+        {
+          "id": "garages",
+          "kind": "trophy",
+          "name": "Little Boxes",
+          "where": "Buy all 8 garages (about $160,000) in the Vice City Real Estate app, from Chapter 2.",
+          "trophyIds": [
+            53
+          ]
+        },
+        {
+          "id": "scooter",
+          "kind": "trophy",
+          "name": "On the Spot",
+          "where": "Register 10 cars: take stolen cars to Moses in Port Gellhorn and choose Respray and Register. Cheap cars cost less.",
+          "trophyIds": [
+            54
+          ]
+        },
+        {
+          "id": "hundred",
+          "kind": "trophy",
+          "name": "A Long Road",
+          "where": "100% on the checklist (Progress > Stats > 100% Completion, after the story). Most of it comes from the other trophies.",
+          "trophyIds": [
+            13
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: GTA 6 trophy guide",
+      "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+      "kind": "guide"
+    }
+  ],
+  "platform": "PS5"
+}

@@ -1,0 +1,463 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "It Takes Two",
+  "npCommunicationId": "NPWR22459_00",
+  "platform": "PS5",
+  "sectionLabel": "Chapters",
+  "overview": {
+    "difficulty": "Easy, except Platforming Prodigy (Helltower) which needs careful wall jumps",
+    "time": "A few hours with Chapter Select",
+    "playthroughs": "One, then Chapter Select",
+    "onlineTrophies": "Co-op only (couch or online with a friend, no matchmaking). A friend on the Friend's Pass earns no trophies",
+    "missableTrophies": "None: Chapter Select covers everything",
+    "notes": "Several trophies say \"each player must do it\": that means you yourself must do the action, so switch who does it if your partner went first. Chapter Select shows which minigames you are missing, which helps if you are not sure which ones you have."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Mop-up with Chapter Select",
+      "steps": [
+        {
+          "id": "s1-1",
+          "text": "Open Chapter Select and look at the minigame markers to see which of the 25 you still need. Tick the rest here."
+        },
+        {
+          "id": "s1-2",
+          "text": "Work through the Chapters tab in order: trophies and minigames are listed by chapter and section."
+        },
+        {
+          "id": "s1-3",
+          "text": "Minigames only need to be found (started), not won."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "shed",
+      "short": "Sh",
+      "title": "The Shed",
+      "items": [
+        {
+          "id": "minigame-1",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "1. Whack-a-Cody",
+          "where": "The Depths: starts on its own after a cutscene in the sawdust room.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "minigame-2",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "2. Flip the Switch",
+          "where": "The Depths: room with the red DANGER button; take the side path to it before pressing the button at the end.",
+          "trophyIds": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tree",
+      "short": "Tr",
+      "title": "The Tree",
+      "items": [
+        {
+          "id": "minigame-3",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "3. Tug of War",
+          "where": "Captured: the cave after the furnace launch, football on the right, tambourine on the left.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "minigame-4",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "4. Plunger Dunger",
+          "where": "Deeply Rooted: straight ahead after riding the blue catfish, after a cutscene.",
+          "trophyIds": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rose",
+      "short": "RR",
+      "title": "Rose's Room",
+      "items": [
+        {
+          "id": "prison",
+          "kind": "trophy",
+          "name": "Plastic Prison Breakers",
+          "where": "Pillow Fort: near the start, right of the flashlight, climb the pillows to a plastic prison with 2 figures. Both players ground-pound the buttons in front of them at the same time.",
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "minigame-5",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "5. Tank Brothers",
+          "where": "Pillow Fort: on top of the first pillow stack at the start, before the purple star lamp.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "frequencies",
+          "kind": "trophy",
+          "name": "Faraway Frequencies",
+          "where": "Spaced Out: in the yellow portal, take the first yellow bounce pad on the right up the pillow tower. Use the antenna at the top to tune in 4 frequencies and listen to each.",
+          "trophyIds": [
+            6
+          ]
+        },
+        {
+          "id": "minigame-6",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "6. Space Walk",
+          "where": "Spaced Out: inside the space elevator, a hidden opening just below the first 3 portals.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "minigame-7",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "7. Laser Tennis",
+          "where": "Spaced Out: in the space elevator after the first 3 portals, a hidden portal just before the second set.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "minigame-8",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "8. Rodeo",
+          "where": "Hopscotch: go straight to the end instead of the story path on the right; on top of the pillows.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "minigame-9",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "9. Feed the Reptile",
+          "where": "Hopscotch: right after the rail section, to the right, before the yellow bounce pads.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "minigame-10",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "10. Batting Team",
+          "where": "Hopscotch: on the main path, you cannot miss it.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "dino",
+          "kind": "trophy",
+          "name": "Snackosaurus",
+          "where": "Dino Land: Player 1 rides the tall dinosaur. Player 2 stands on the platform Player 1 raises. Line up the head with the left stick pushed down, then press Triangle to eat Player 2.",
+          "trophyIds": [
+            10
+          ]
+        },
+        {
+          "id": "minigame-11",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "11. Birdstar",
+          "where": "Once Upon a Time: TV screen on the left at the end of the courtyard.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "art",
+          "kind": "trophy",
+          "name": "Realize Your Art",
+          "where": "Once Upon a Time: walk straight through the castle courtyard, take the right path to the printer and paint at the end, and jump into the rolling parts at the back of the printer. Each player must do it.",
+          "trophyIds": [
+            11
+          ]
+        },
+        {
+          "id": "train",
+          "kind": "trophy",
+          "name": "On Rails Experience",
+          "where": "Once Upon a Time: at the end of the courtyard, wait by the tracks for the train and press Triangle to hop on. Each player must do it.",
+          "trophyIds": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clock",
+      "short": "CC",
+      "title": "Cuckoo Clock",
+      "items": [
+        {
+          "id": "minigame-12",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "12. Horse Derby",
+          "where": "Gates of Time: town square funfair, far right; use the two horses.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "minigame-13",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "13. Bomb Run",
+          "where": "Gates of Time: on the rooftops a little left of Horse Derby.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "helltower",
+          "kind": "trophy",
+          "name": "Platforming Prodigy",
+          "where": "Gates of Time: at the funfair, both players stand on the two buttons under the HELLTOWER sign to raise it, then climb to the top with timed wall jumps. Each player must reach the top. The hardest one.",
+          "trophyIds": [
+            13
+          ]
+        },
+        {
+          "id": "ocarina",
+          "kind": "trophy",
+          "name": "Force Triangulated",
+          "where": "Gates of Time: from the town square go to the river and both get in the boat. Ride until a small house on the right and go inside. Each player must do it.",
+          "trophyIds": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snow",
+      "short": "SG",
+      "title": "Snow Globe",
+      "items": [
+        {
+          "id": "minigame-14",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "14. Icicle Throwing",
+          "where": "Winter Village: at the left tower (activate it first).",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "minigame-15",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "15. Shuffle Board",
+          "where": "Winter Village: cave at the middle tower with the \"Shuffle Board\" sign (activate the middle tower first).",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "minigame-16",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "16. Snow Warfare",
+          "where": "Winter Village: cave at the right tower with the \"Snowball Arena\" sign (activate it first).",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "turtles",
+          "kind": "trophy",
+          "name": "Lost And Found",
+          "where": "Winter Village: activate the towers so the baby turtles appear, then use magnets to push 4 of them (2 red, 2 blue) to the mother at the back of the frozen lake.",
+          "trophyIds": [
+            15
+          ]
+        },
+        {
+          "id": "swing",
+          "kind": "trophy",
+          "name": "Mood Swing",
+          "where": "Winter Village: ring the bell of the left tower to thaw that side. Under it, at the cliff-side swings at the end of the village, magnet the figure on the red swing until it spins fast.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "minigame-17",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "17. Ice Race",
+          "where": "Beneath the Ice: after the underwater station, swim up to the wooden start line.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "fish",
+          "kind": "trophy",
+          "name": "Something Fishy",
+          "where": "Beneath the Ice: drop into the water at the start, pass the underwater station and surface. Near the Ice Race, use the harpoons on the small boat to catch fish and feed the seals. Each player must do it.",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "pirate",
+          "kind": "trophy",
+          "name": "Terror Of The Seven Seas",
+          "where": "Beneath the Ice: surface as above and swim to the pirate ship in the distance. Open the chest behind the wheel and put on the pirate hat. Each player must do it.",
+          "trophyIds": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden",
+      "short": "Ga",
+      "title": "Garden",
+      "items": [
+        {
+          "id": "minigame-18",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "18. Garden Swings",
+          "where": "Weed Whacking: climb the stones on the right from the start; the swing is below.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "minigame-19",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "19. Larva Basket",
+          "where": "Weed Whacking: after the first watered plant, use the left bounce mushrooms to reach the rocks on top.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "minigame-20",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "20. Snail Race",
+          "where": "Frog Pond: after leaving the frogs and crawling through a tunnel, around the corner right of the big lantern.",
+          "trophyIds": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "attic",
+      "short": "At",
+      "title": "The Attic",
+      "items": [
+        {
+          "id": "minigame-21",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "21. Slotcars",
+          "where": "Setting the Stage: straight ahead from the start, race track on the floor at the end of the first area.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "minigame-22",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "22. Chess",
+          "where": "Setting the Stage (after Rehearsal): ground floor in front of the Symphony entrance; starts on its own.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "minigame-23",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "23. Musical Chairs",
+          "where": "Setting the Stage (after Rehearsal): climb the books, jump on a drum and swing on the hooks; hidden in front of a blue radio.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "meditate",
+          "kind": "trophy",
+          "name": "Meditation Maestro",
+          "where": "Symphony: in the outdoor cloud area where you get the jetpack, go into the big tambourine in front of the golden dome and both sit on the stools. Each player must do it.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "minigame-24",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "24. Volleyball",
+          "where": "Symphony: on a cloud below the starting platform of the cloud area.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "minigame-25",
+          "kind": "collectible",
+          "category": "Minigame",
+          "name": "25. Track Runner",
+          "where": "Setting the Stage (after Symphony): arcade right of the next level entrance in the hub.",
+          "trophyIds": [
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 2,
+      "tip": "Find all 25 minigames (purple floating tambourines). You only need to start each one."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: It Takes Two trophy guide",
+      "url": "https://www.powerpyx.com/it-takes-two-trophy-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all minigame locations",
+      "url": "https://www.powerpyx.com/it-takes-two-all-minigame-locations/",
+      "kind": "guide"
+    }
+  ]
+}

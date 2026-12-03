@@ -1,0 +1,1797 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Alan Wake II",
+  "npCommunicationId": "NPWR39969_00",
+  "sectionLabel": "Chapters",
+  "overview": {
+    "difficulty": "Easy to medium",
+    "time": "About 25 to 30 hours plus DLC",
+    "playthroughs": "One, with backup saves before each point of no return",
+    "onlineTrophies": "None",
+    "missableTrophies": "The Koskela Brothers, The Trail of the Writer and All Smiles in the main game, plus most Lake House trophies. There is no chapter select",
+    "glitchyTrophies": "All Accounted For was fixed in patch 1.000.005. Shape of a Man is reported to need Quality mode",
+    "notes": "Chapter order: Return 1, Return 2, then Initiation 1 to 3, then you can switch at Break Room puddles. Saga's point of no return is the end of Return 6, Alan's is the end of Initiation 8. Some later collectible descriptions came from a summary of the PowerPyx guide, and the guides disagree on two things: the number of charms (14 or 18; duplicate Coffee Mug charms do not count) and on the Koskela 1 deadline. If an entry does not match what you see, check the PowerPyx collectible page."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Saga, Return 1 to 6",
+      "steps": [
+        {
+          "id": "s1-1",
+          "text": "Collect everything in each area: rhymes, charms, stashes, lunch boxes and Koskela TVs."
+        },
+        {
+          "id": "s1-2",
+          "text": "Back up your save before the end of Return 6."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Alan, Initiation 1 to 8",
+      "steps": [
+        {
+          "id": "s2-1",
+          "text": "Trigger every Writer's Journey TV in its chapter (4 to 8 are missable)."
+        },
+        {
+          "id": "s2-2",
+          "text": "Finish Alan's collectibles before the end of Initiation 8."
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "title": "Ending and DLC",
+      "steps": [
+        {
+          "id": "s3-1",
+          "text": "Finish both stories."
+        },
+        {
+          "id": "s3-2",
+          "text": "Night Springs and The Lake House from the main menu; back up before each Lake House floor."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "return-1-2",
+      "short": "R1",
+      "title": "Return 1 and 2 (Saga)",
+      "items": [
+        {
+          "id": "koskela-1",
+          "kind": "collectible",
+          "category": "Koskela commercial",
+          "name": "Koskela commercial 1",
+          "where": "Return 1, Bright Falls police station: walk into the staff lounge to start it. Sources disagree on the deadline: before you first leave Bright Falls (trophy guide) or until the end of Return 3 (collectible guide).",
+          "trophyIds": [
+            11
+          ],
+          "missable": true,
+          "missableNote": "If you are past Return 3 without it, The Koskela Brothers needs a new game."
+        },
+        {
+          "id": "stash-1",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 1",
+          "where": "Return 1: south of the Murder Site, a lockbox outside a trailer. Enter the 3 symbols painted on the trailer walls.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-1",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 1 (2 fragments)",
+          "where": "Return 1, Cauldron Lake: after Deputy Mulligan, take the optional right path to a viewing platform; the box is in the bushes.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-2",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 2 (1 fragments)",
+          "where": "Return 1: northeast of the General Store, at the end of the blocked path.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-3",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 3 (3 fragments)",
+          "where": "Return 1: southwest of the Murder Site, at the campsite in the clearing.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-4",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 4 (1 fragments)",
+          "where": "Return 1: from the Witch's Hut go left over the bridge to the camping chair, round the cliff side.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-5",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 5 (2 fragments)",
+          "where": "Return 1: halfway up the shortcut path behind the FBC station, climb the ledge.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-6",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 6 (5 fragments)",
+          "where": "Return 1: the park east of the Oh Deer Diner, at the foot of a tree at the back right of the gazebo.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "charm-1",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 1: Logan's Charm",
+          "where": "Return 1: already in your inventory at the start.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "sawed-off",
+          "kind": "collectible",
+          "category": "Weapon",
+          "name": "Sawed-Off Shotgun (Saga)",
+          "where": "Return 2: General Store back room, locker cabinet, code 739.",
+          "trophyIds": [
+            57
+          ]
+        },
+        {
+          "id": "rhyme-1",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 1",
+          "where": "Return 2: campsite north of the bridge. Put the Crow doll (left picnic table) on the Sun symbol. Reward: Hammer Charm.",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "charm-2",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 2: Hammer Charm",
+          "where": "Return 2: a bird drops it on the picnic table after Nursery Rhyme 1.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "rhyme-2",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 2",
+          "where": "Return 2: outside the Witchfinder's Station. Hero doll on the Boat, Wolf doll on the Tree (both dolls are upstairs and on the right inside the station).",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "rhyme-3",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 3",
+          "where": "Return 2: Private Cabin. Crow on the Hatchling, Hero on the Heart, Wolf on the House. Pick the dolls up again afterwards.",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "charm-3",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 3: Coffee Mug Charm",
+          "where": "Return 2: inside the enclosure upstairs; follow the new paw prints.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "charm-4",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 4: Kalevala Knights Charm",
+          "where": "Return 2, Streamside: on a fallen birdhouse by a small pool.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "stash-2",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 2",
+          "where": "Return 2: past the driftwood on the shore take the right path to the lockbox and press the 3 buttons in the order they light. Has an inventory upgrade.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-3",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 3",
+          "where": "Return 2, Witch sign area: follow the yellow arrows on rocks west past the wolf for the Stash Key; the stash is in a campsite to the north.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-4",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 4",
+          "where": "Return 2, Streamside: southeast along the river path. Code 658 (glowing numbers on the trees).",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-7",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 7 (9 fragments)",
+          "where": "Return 2: bushes northeast of the Witchfinder's Station, left of the path down to Streamside.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-8",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 8 (9 fragments)",
+          "where": "Return 2: follow the river up to its end.",
+          "trophyIds": [
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "id": "return-3",
+      "short": "R3",
+      "title": "Return 3: Local Girl (Saga)",
+      "items": [
+        {
+          "id": "koskela-2",
+          "kind": "collectible",
+          "category": "Koskela commercial",
+          "name": "Koskela commercial 2",
+          "where": "Elderwood Palace Lodge lobby: plays as you leave. Cannot be missed.",
+          "trophyIds": [
+            11
+          ]
+        },
+        {
+          "id": "koskela-3",
+          "kind": "collectible",
+          "category": "Koskela commercial",
+          "name": "Koskela commercial 3",
+          "where": "Oh Deer Diner (Ahma Beer). Also plays later on the TV in Suomi Hall or at the Lodge.",
+          "trophyIds": [
+            11
+          ]
+        },
+        {
+          "id": "koskela-4",
+          "kind": "collectible",
+          "category": "Koskela commercial",
+          "name": "Koskela commercial 4",
+          "where": "Trailer park entrance, first trailer on the left (Parade Floats).",
+          "trophyIds": [
+            11
+          ]
+        },
+        {
+          "id": "screwdriver",
+          "kind": "trophy",
+          "name": "Finding a Way",
+          "where": "Story pickup at Coffee World (the Percolator).",
+          "trophyIds": [
+            6
+          ]
+        },
+        {
+          "id": "cutout",
+          "kind": "trophy",
+          "name": "Coffee-Themed Fun",
+          "where": "Shoot any cardboard cut-out in Coffee World, for example the bear by the Percolate sign.",
+          "trophyIds": [
+            61
+          ]
+        },
+        {
+          "id": "rhyme-4",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 4",
+          "where": "Ridge after the first Taken Thrower: Moose doll on the Tree (bottom right). The Deer and Moose dolls are on the floor next to it.",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "rhyme-5",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 5",
+          "where": "Southern ledge near the Radio Tower: Deer doll on the House (bottom left).",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "charm-5",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 5: Coffee Mug Charm (copy)",
+          "where": "At the foot of a moose statue. A duplicate: does not count.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "charm-6",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 6: Deer Charm",
+          "where": "Radio Tower area after Nursery Rhyme 5, by a deer carcass guarded by two Taken wolves.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "rhyme-6",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 6",
+          "where": "End of the wharf: Waves and Sweets symbols. The Wise Elder and Bear dolls are at a sink in the fish cleaning station.",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "rhyme-7",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 7",
+          "where": "Cliff by the lighthouse: Waves and Eye symbols.",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "rhyme-8",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 8",
+          "where": "Latte Lagoon wharf: Waves, Jewellery and Boat symbols. The Mother and Child dolls are on a bench on the way.",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "rhyme-9",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 9",
+          "where": "Behind the Ranger Cabin: Tree and Heart symbols.",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "charm-7",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 7: Coffee World Token",
+          "where": "On the fish cleaning bench.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "charm-8",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 8: Lighthouse Charm",
+          "where": "On a rock on the beach south of the bridge.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "charm-9",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 9: Mr. Drippy Charm",
+          "where": "On a boat that drifts to the wharf after Nursery Rhyme 8.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "charm-10",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 10: FBC Charm",
+          "where": "Trailer area, on a bed upstairs.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "charm-11",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 11: Coffee Mug Charm",
+          "where": "In the letterbox outside (trailer area).",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "stash-5",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 5",
+          "where": "Ridge to the east, up the hill: memory puzzle, press the buttons as they flash.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-6",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 6",
+          "where": "Outside the Hunting Shack, code 527. Holds the Crossbow (Greatest Hits).",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-7",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 7",
+          "where": "Coffee World, at the base of the Slow Roaster ride. Code 147.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-8",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 8",
+          "where": "Coffee World, by a tree behind Houtari Well. The key is behind the Mr. Drippy statue.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-9",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 9",
+          "where": "Trailer park: the trailer that is not flooded; key on a light pole behind it.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-10",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 10",
+          "where": "Ledge northwest of the lighthouse; the code is in painted symbols.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-11",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 11",
+          "where": "Southeastern wharf.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-9",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 9 (7 fragments)",
+          "where": "Behind the Radio Tower on the northern ledge.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-10",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 10 (5 fragments)",
+          "where": "Over the bridge to the west, small campsite before Coffee World.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-11",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 11 (9 fragments)",
+          "where": "Coffee World: leave by the southern exit, turn round: the right-hand coffee jug.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-12",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 12 (7 fragments)",
+          "where": "Lighthouse Trailer Park, behind the swing set.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-13",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 13 (6 fragments)",
+          "where": "Between two boats behind the Kalevala Knights Workshop.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-14",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 14 (9 fragments)",
+          "where": "On the ledge beside the stairs outside the Break Room.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "crossbow",
+          "kind": "trophy",
+          "name": "Greatest Hits",
+          "where": "The Crossbow is in Cult Stash 6 (code 527).",
+          "trophyIds": [
+            15
+          ]
+        },
+        {
+          "id": "boss-r3",
+          "kind": "trophy",
+          "name": "Bright Falls' Finest",
+          "where": "Story boss: Mulligan and Thornton.",
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "rhyme-10",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 10",
+          "where": "Watery, behind Suomi Hall: open the building with the Screwdriver; House and Jewellery symbols. The Trickster doll is outside the lighthouse entrance.",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "ch-r3",
+          "kind": "trophy",
+          "name": "Back in Watery",
+          "where": "Finish the chapter \"Local Girl\". Comes with the story.",
+          "trophyIds": [
+            41
+          ]
+        }
+      ]
+    },
+    {
+      "id": "return-4",
+      "short": "R4",
+      "title": "Return 4: No Chance (Saga)",
+      "items": [
+        {
+          "id": "double-barrel",
+          "kind": "trophy",
+          "name": "Yippee Ki-yay",
+          "where": "Return 4: the Double-Barrelled Shotgun lies right in front of you as you leave the lodge. Cannot be missed.",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "ch-r4",
+          "kind": "trophy",
+          "name": "We Watch in the Night",
+          "where": "Finish the chapter \"No Chance\". Comes with the story.",
+          "trophyIds": [
+            42
+          ]
+        }
+      ]
+    },
+    {
+      "id": "return-5",
+      "short": "R5",
+      "title": "Return 5: Old Gods (Saga)",
+      "items": [
+        {
+          "id": "boltcutters",
+          "kind": "trophy",
+          "name": "Cut Short",
+          "where": "Story pickup at Valhalla Nursing Home.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "rifle",
+          "kind": "trophy",
+          "name": "Ready for a Fight",
+          "where": "Wellness Center: solve the security room, then take the box in the Staff Lounge.",
+          "trophyIds": [
+            14
+          ]
+        },
+        {
+          "id": "koskela-5",
+          "kind": "collectible",
+          "category": "Koskela commercial",
+          "name": "Koskela commercial 5",
+          "where": "Rec Room next to the manor: walk into the lounge and back out (Bright Falls Blend).",
+          "trophyIds": [
+            11
+          ]
+        },
+        {
+          "id": "rhyme-11",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 11",
+          "where": "Next to Cult Stash 12: House and Tree symbols. The Maiden and Monster dolls are in an upstairs bedroom dresser (from Return 3).",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "rhyme-12",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 12",
+          "where": "Inside the Ranger Station: House and Sweets symbols.",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "rhyme-13",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 13",
+          "where": "Beach east of Lunch Box 18: Waves, Jewellery and Boat symbols.",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "rhyme-14",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 14",
+          "where": "Boat yard wharf: Waves and Boat symbols.",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "rhyme-15",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 15",
+          "where": "Watery, the trailer with the Boltcutter lock: Eye and Heart symbols.",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "rhyme-16",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 16",
+          "where": "Cauldron Lake, Cabin 4 (past Cabin 5): Hatchling, Eye and Jewellery symbols. Afterwards the Father doll appears in an FBC crate in Cabin 6.",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "rhyme-17",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 17",
+          "where": "Witchfinder's Station: dolls go on symbols around the house on both floors. The last one gives a fourth charm slot.",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "charm-12",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 12: Lantern Charm",
+          "where": "Along the black marks on the path back to the break room.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "charm-13",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 13: Coffee Mug Charm",
+          "where": "Ranger Station: follow the footprints to the bed upstairs.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "charm-14",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 14: Valhalla Nursing Home Charm",
+          "where": "By an upturned boat near two Taken divers.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "charm-15",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 15: Anchor Charm",
+          "where": "Beside the beached boat in the middle of the boat yard.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "charm-16",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 16: Deerfest Charm",
+          "where": "In a low cabinet by the trailer exit.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "charm-17",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 17: Coffee Mug Charm",
+          "where": "Cabin 6, next to the TV. The door stays locked until Nursery Rhyme 16 is done.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "stash-12",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 12",
+          "where": "Northwest of Bunker Woods, up the hill from the break room.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-13",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 13",
+          "where": "South of the break room, in the back of a truck.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-14",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 14",
+          "where": "Short track east of the path, behind a rock with a yellow arrow. Needs the Bunker Woods key.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-15",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 15",
+          "where": "North of the main path past the break room; the code is on rocks.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-16",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 16",
+          "where": "Hill west of the Ranger Station; key by the chimney.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-17",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 17",
+          "where": "Near the Lodge, next to a white van.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-18",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 18",
+          "where": "Shed on the wharf south of the Sheriff Station (Boltcutters). Has an inventory upgrade.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-19",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 19",
+          "where": "Fenced area beside the diner (Boltcutters); the code comes from symbols in the park.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-20",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 20",
+          "where": "Behind the gate next to the Kalevala Knights Workshop.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-21",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 21",
+          "where": "Behind the tree numbered \"2\" to the north for the key; the stash is in Cabin 1.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-15",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 15 (7 fragments)",
+          "where": "Hill west of Cult Stash 12, south of the manor path.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-16",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 16 (5 fragments)",
+          "where": "Right next to the Valhalla map.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-17",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 17 (9 fragments)",
+          "where": "Trees between the two western paths from the Nursing Home (Boltcutters).",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-18",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 18 (8 fragments)",
+          "where": "Northeast of Cult Stash 16, on the lower track.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-19",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 19 (6 fragments)",
+          "where": "Trees right beside the beach.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-20",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 20 (9 fragments)",
+          "where": "Over the bridge, south of the boat yard entrance, by a tree.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-21",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 21 (9 fragments)",
+          "where": "Rental Cabin 2, reached through Cabin 3 (Boltcutters).",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "boss-r5",
+          "kind": "trophy",
+          "name": "Girl in Love",
+          "where": "Story boss: Cynthia.",
+          "trophyIds": [
+            25
+          ]
+        },
+        {
+          "id": "ch-r5",
+          "kind": "trophy",
+          "name": "The Old Gods",
+          "where": "Finish the chapter \"Old Gods\". Comes with the story.",
+          "trophyIds": [
+            43
+          ]
+        }
+      ]
+    },
+    {
+      "id": "return-6-9",
+      "short": "R6",
+      "title": "Return 6 to 9 (Saga)",
+      "items": [
+        {
+          "id": "pump",
+          "kind": "collectible",
+          "category": "Weapon",
+          "name": "Pump-Action Shotgun (Saga)",
+          "where": "Return 6: locked cabinet in Sheriff Tim Breaker's office, code 723.",
+          "trophyIds": [
+            16,
+            57
+          ]
+        },
+        {
+          "id": "stash-22",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 22",
+          "where": "Return 6: Sheriff Station basement, Evidence Room.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "charm-18",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 18: Mayor Setter Charm",
+          "where": "Return 6: on the Suomi Hall stage in Watery, after the Sheriff Station.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "setter",
+          "kind": "trophy",
+          "name": "The Nice Things in Life",
+          "where": "Pet Mayor Setter in Suomi Hall after the Return 6 Scratch part.",
+          "trophyIds": [
+            65
+          ]
+        },
+        {
+          "id": "ponr-saga",
+          "kind": "step",
+          "name": "Saga's point of no return",
+          "where": "The end of Return 6 forces a save and night becomes permanent. Finish Saga's collectibles first and keep a separate manual save."
+        },
+        {
+          "id": "ch-r6",
+          "kind": "trophy",
+          "name": "Seeing Double",
+          "where": "Finish the chapter \"Scratch\". Comes with the story.",
+          "trophyIds": [
+            44
+          ]
+        },
+        {
+          "id": "boss-r7",
+          "kind": "trophy",
+          "name": "Filled with Rage",
+          "where": "Story boss in Return 7: Scratch.",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "ch-r7",
+          "kind": "trophy",
+          "name": "Rock n' Roll, Baby",
+          "where": "Finish the chapter \"Summoning\". Comes with the story.",
+          "trophyIds": [
+            45
+          ]
+        },
+        {
+          "id": "koskela-6",
+          "kind": "collectible",
+          "category": "Koskela commercial",
+          "name": "Koskela commercial 6",
+          "where": "Return 8: enter the Oh Deer Diner once you are back in Bright Falls. Interacting with the bookstand first can make it missable.",
+          "trophyIds": [
+            11
+          ],
+          "missable": true,
+          "missableNote": "Can be lost if you use the bookstand before walking into the diner."
+        },
+        {
+          "id": "ch-r8",
+          "kind": "trophy",
+          "name": "The Final Deerfest",
+          "where": "Finish the chapter \"Deerfest\". Comes with the story.",
+          "trophyIds": [
+            46
+          ]
+        },
+        {
+          "id": "ch-r9",
+          "kind": "trophy",
+          "name": "End of the Road",
+          "where": "Finish the chapter \"Come Home\". Comes with the story.",
+          "trophyIds": [
+            47
+          ]
+        }
+      ]
+    },
+    {
+      "id": "initiation",
+      "short": "In",
+      "title": "Initiation 1 to 9 (Alan)",
+      "items": [
+        {
+          "id": "writer-1",
+          "kind": "collectible",
+          "category": "Writer's Journey video",
+          "name": "Writer's Journey 1",
+          "where": "Initiation 1: plays by itself at the end of the final cutscene.",
+          "trophyIds": [
+            12
+          ]
+        },
+        {
+          "id": "writer-2",
+          "kind": "collectible",
+          "category": "Writer's Journey video",
+          "name": "Writer's Journey 2",
+          "where": "Initiation 1: north of the ringing payphone, at the Vision TV Shop screens.",
+          "trophyIds": [
+            12
+          ]
+        },
+        {
+          "id": "ch-i1",
+          "kind": "trophy",
+          "name": "Talk Show",
+          "where": "Finish the chapter \"Late Night\". Comes with the story.",
+          "trophyIds": [
+            48
+          ]
+        },
+        {
+          "id": "flashlight",
+          "kind": "trophy",
+          "name": "Find the Light",
+          "where": "Initiation 2: Flashlight and Revolver at the end of the northwest alley.",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "word",
+          "kind": "trophy",
+          "name": "Carry his Words",
+          "where": "Initiation 2: steal the lamp light near the Flashlight to open a path to a yellow word circle.",
+          "trophyIds": [
+            31
+          ]
+        },
+        {
+          "id": "dark-presence",
+          "kind": "trophy",
+          "name": "Storm Cloud",
+          "where": "Initiation 2: escape the Dark Presence (story).",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "writer-3",
+          "kind": "collectible",
+          "category": "Writer's Journey video",
+          "name": "Writer's Journey 3",
+          "where": "Initiation 2: during the subway section. Cannot be missed.",
+          "trophyIds": [
+            12
+          ]
+        },
+        {
+          "id": "ch-i2",
+          "kind": "trophy",
+          "name": "New York City",
+          "where": "Finish the chapter \"Casey\". Comes with the story.",
+          "trophyIds": [
+            49
+          ]
+        },
+        {
+          "id": "swap",
+          "kind": "trophy",
+          "name": "The Other Side",
+          "where": "Switch character once at a Break Room puddle (possible after Initiation 3).",
+          "trophyIds": [
+            66
+          ]
+        },
+        {
+          "id": "ch-i3",
+          "kind": "trophy",
+          "name": "Return",
+          "where": "Finish the chapter \"Haunting\". Comes with the story.",
+          "trophyIds": [
+            50
+          ]
+        },
+        {
+          "id": "flare-gun",
+          "kind": "trophy",
+          "name": "Lights Shining",
+          "where": "Initiation 4: the Flare Gun is on the story path.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "writer-4",
+          "kind": "collectible",
+          "category": "Writer's Journey video",
+          "name": "Writer's Journey 4",
+          "where": "Initiation 4: Vision TV Shop screens north of the payphone.",
+          "trophyIds": [
+            12
+          ],
+          "missable": true,
+          "missableNote": "Initiation 4 only."
+        },
+        {
+          "id": "ch-i4",
+          "kind": "trophy",
+          "name": "All His Life",
+          "where": "Finish the chapter \"We Sing\". Comes with the story.",
+          "trophyIds": [
+            51
+          ]
+        },
+        {
+          "id": "writer-5",
+          "kind": "collectible",
+          "category": "Writer's Journey video",
+          "name": "Writer's Journey 5",
+          "where": "Initiation 5: Room 101; the key is in the Ballroom break room on the 2nd floor.",
+          "trophyIds": [
+            12
+          ],
+          "missable": true,
+          "missableNote": "Initiation 5 only."
+        },
+        {
+          "id": "double-barrel-alan",
+          "kind": "collectible",
+          "category": "Weapon",
+          "name": "Double-Barrelled Shotgun (Alan)",
+          "where": "Initiation 5: rooftop bar opposite the locked Oceanview Hotel door; use Light Shift to reach it.",
+          "trophyIds": [
+            57
+          ]
+        },
+        {
+          "id": "ch-i5",
+          "kind": "trophy",
+          "name": "In a Fancy Hotel",
+          "where": "Finish the chapter \"Room 665\". Comes with the story.",
+          "trophyIds": [
+            52
+          ]
+        },
+        {
+          "id": "ch-i6",
+          "kind": "trophy",
+          "name": "Told and Retold",
+          "where": "Finish the chapter \"Return\". Comes with the story.",
+          "trophyIds": [
+            53
+          ]
+        },
+        {
+          "id": "writer-6",
+          "kind": "collectible",
+          "category": "Writer's Journey video",
+          "name": "Writer's Journey 6",
+          "where": "Initiation 7: take Alice's photographs from a shoebox in the basement workshop, then trigger the TV.",
+          "trophyIds": [
+            12
+          ],
+          "missable": true,
+          "missableNote": "Initiation 7 only, and easy to miss."
+        },
+        {
+          "id": "ch-i7",
+          "kind": "trophy",
+          "name": "Behind the Masks",
+          "where": "Finish the chapter \"Masks\". Comes with the story.",
+          "trophyIds": [
+            54
+          ]
+        },
+        {
+          "id": "writer-7",
+          "kind": "collectible",
+          "category": "Writer's Journey video",
+          "name": "Writer's Journey 7",
+          "where": "Initiation 8: break room right of the concession stand in Poet's Cinema.",
+          "trophyIds": [
+            12
+          ],
+          "missable": true,
+          "missableNote": "Initiation 8 only."
+        },
+        {
+          "id": "writer-8",
+          "kind": "collectible",
+          "category": "Writer's Journey video",
+          "name": "Writer's Journey 8",
+          "where": "Initiation 8: hidden area behind the cinema screen once the blue door appears; trigger it in the third loop.",
+          "trophyIds": [
+            12
+          ],
+          "missable": true,
+          "missableNote": "Initiation 8 only."
+        },
+        {
+          "id": "ponr-alan",
+          "kind": "step",
+          "name": "Alan's point of no return",
+          "where": "The end of Initiation 8 has no warning. Finish Alan's collectibles before it."
+        },
+        {
+          "id": "ch-i8",
+          "kind": "trophy",
+          "name": "The Cult of the Word",
+          "where": "Finish the chapter \"Zane's Film\". Comes with the story.",
+          "trophyIds": [
+            55
+          ]
+        },
+        {
+          "id": "ch-i9",
+          "kind": "trophy",
+          "name": "His Way Out",
+          "where": "Finish the chapter \"Gone\". Comes with the story.",
+          "trophyIds": [
+            56
+          ]
+        },
+        {
+          "id": "finish",
+          "kind": "trophy",
+          "name": "The Story Come True",
+          "where": "Finish the game.",
+          "trophyIds": [
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anytime",
+      "short": "Any",
+      "title": "Combat and totals (any time)",
+      "items": [
+        {
+          "id": "grapple",
+          "kind": "trophy",
+          "name": "Escape its Gravity",
+          "where": "Light a Hand Flare when an enemy grabs you (prompt on R2).",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "dodge",
+          "kind": "trophy",
+          "name": "This is the Moment",
+          "where": "Dodge (L1) right before a hit lands. Taken wolves are easiest.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "flare",
+          "kind": "trophy",
+          "name": "Shining in the Night",
+          "where": "Light a Hand Flare with enemies nearby.",
+          "trophyIds": [
+            4
+          ]
+        },
+        {
+          "id": "headshots",
+          "kind": "trophy",
+          "name": "Aimed Ahead",
+          "where": "5 headshot kills on enemies without a visible weak point.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "thrower",
+          "kind": "trophy",
+          "name": "Stop the Monster",
+          "where": "Hit a Taken Thrower with a Flashlight Boost (R1) while it dashes. Save at a break room first.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "flashbang",
+          "kind": "trophy",
+          "name": "Stunning Vistas",
+          "where": "Stun an enemy with a Flashbang.",
+          "trophyIds": [
+            35
+          ]
+        },
+        {
+          "id": "explosion",
+          "kind": "trophy",
+          "name": "Gone for Good",
+          "where": "Kill an enemy with an explosion (shoot a propane tank, or use a rocket flare).",
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "crossbow-kill",
+          "kind": "trophy",
+          "name": "In One Go",
+          "where": "Kill a normal enemy with one charged Crossbow shot. On harder difficulties you need the 15-fragment upgrade.",
+          "trophyIds": [
+            58
+          ]
+        },
+        {
+          "id": "upgrade-1",
+          "kind": "trophy",
+          "name": "Growing Stronger",
+          "where": "Upgrade any weapon once.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "upgrade-max",
+          "kind": "trophy",
+          "name": "All Smiles",
+          "where": "Fully upgrade one weapon. There are not enough fragments for everything, so put them all into one weapon.",
+          "trophyIds": [
+            30
+          ],
+          "missable": true,
+          "missableNote": "Spreading fragments over several weapons can leave you short."
+        },
+        {
+          "id": "mug-revive",
+          "kind": "trophy",
+          "name": "Back to Life",
+          "where": "Equip a Coffee Mug Charm and let yourself die: the charm saves you (and is used up).",
+          "trophyIds": [
+            64
+          ]
+        },
+        {
+          "id": "dolls",
+          "kind": "trophy",
+          "name": "I'll Find You",
+          "where": "All 13 Nursery Rhyme dolls; the last appears once 16 of the 17 rhymes are done.",
+          "trophyIds": [
+            34
+          ]
+        },
+        {
+          "id": "all-weapons",
+          "kind": "trophy",
+          "name": "All Accounted For",
+          "where": "All weapons for both characters (Saga: Sawed-Off, Crossbow, Hunting Rifle, Pump-Action; Alan: Revolver, Flare Gun, Double-Barrelled). The guides disagree on whose Double-Barrelled the Return 4 one is.",
+          "trophyIds": [
+            57
+          ]
+        }
+      ]
+    },
+    {
+      "id": "night-springs",
+      "short": "NS",
+      "title": "DLC: Night Springs",
+      "items": [
+        {
+          "id": "ns-accessories",
+          "kind": "trophy",
+          "name": "Accessorize!",
+          "where": "Episode 1: take the \"accessories\" in the kitchen when you grab the weapons at the start.",
+          "trophyIds": [
+            67
+          ]
+        },
+        {
+          "id": "ns-biscuits",
+          "kind": "trophy",
+          "name": "Hot Biscuits!",
+          "where": "Episode 1: kill 3 Haters with one explosion (a canister or a thrown explosive) in the first fight.",
+          "trophyIds": [
+            68
+          ],
+          "missable": true,
+          "missableNote": "Best chance is the first fight of Episode 1."
+        },
+        {
+          "id": "ns-messages",
+          "kind": "trophy",
+          "name": "I Could Listen to Him All Day",
+          "where": "Episode 1: listen to all 3 Writer messages. The easy one to miss is a book on a path to the right before the cabin.",
+          "trophyIds": [
+            69
+          ],
+          "missable": true,
+          "missableNote": "The book before the cabin is easy to walk past."
+        },
+        {
+          "id": "ns-ep1",
+          "kind": "trophy",
+          "name": "Love Always Wins!",
+          "where": "Finish Episode 1 (the door on the top floor of the mansion).",
+          "trophyIds": [
+            70
+          ]
+        },
+        {
+          "id": "ns-blend",
+          "kind": "trophy",
+          "name": "Smooth Blend",
+          "where": "Episode 2: get into the Warehouse office within 2 tries without a Coffee Mascot catching you. Back up first.",
+          "trophyIds": [
+            71
+          ],
+          "missable": true,
+          "missableNote": "Only two tries count."
+        },
+        {
+          "id": "ns-code",
+          "kind": "trophy",
+          "name": "Dark as the Void",
+          "where": "Episode 2: enter 487 on the keypad by the Roasting Bar in Coffee World.",
+          "trophyIds": [
+            72
+          ]
+        },
+        {
+          "id": "ns-stashes",
+          "kind": "trophy",
+          "name": "Percolate",
+          "where": "Episode 2: open all 6 Coffee World stashes (Simon Says patterns).",
+          "trophyIds": [
+            73
+          ],
+          "missable": true,
+          "missableNote": "Episode 2 only."
+        },
+        {
+          "id": "ns-ep2",
+          "kind": "trophy",
+          "name": "You Are Coffee",
+          "where": "Finish Episode 2 (down the ladder in the Warehouse office).",
+          "trophyIds": [
+            74
+          ]
+        },
+        {
+          "id": "ns-script",
+          "kind": "trophy",
+          "name": "This Page Here",
+          "where": "Episode 3: read the pages on the floor before the body in the Green Room.",
+          "trophyIds": [
+            75
+          ],
+          "missable": true,
+          "missableNote": "Episode 3 only."
+        },
+        {
+          "id": "ns-arcade",
+          "kind": "trophy",
+          "name": "Retro",
+          "where": "Episode 3: survive the arcade reality (5 waves) and take the Energy Node.",
+          "trophyIds": [
+            76
+          ]
+        },
+        {
+          "id": "ns-vortex",
+          "kind": "trophy",
+          "name": "Ride the Vortex",
+          "where": "Episode 3: after the Energy Node, use the Lumivista TV twice at the trailer to reach the Oceanview Hotel.",
+          "trophyIds": [
+            77
+          ]
+        },
+        {
+          "id": "ns-ep3",
+          "kind": "trophy",
+          "name": "Multiversal Agent",
+          "where": "Finish Episode 3 (the text adventure).",
+          "trophyIds": [
+            78
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lake-house",
+      "short": "LH",
+      "title": "DLC: The Lake House",
+      "items": [
+        {
+          "id": "lh-backup",
+          "kind": "step",
+          "name": "Back up first",
+          "where": "Most Lake House trophies are lost once you move on, so keep a manual save."
+        },
+        {
+          "id": "lh-files",
+          "kind": "trophy",
+          "name": "Floor by Floor",
+          "where": "Interact with all 37 FBC files and documents (no need to read them).",
+          "trophyIds": [
+            87
+          ],
+          "missable": true,
+          "missableNote": "Floors cannot all be revisited."
+        },
+        {
+          "id": "lh-passwords",
+          "kind": "trophy",
+          "name": "Hard Work",
+          "where": "Crack the 6-digit passwords of all 5 locked computers.",
+          "trophyIds": [
+            81
+          ],
+          "missable": true,
+          "missableNote": "Cannot be done after leaving the floor."
+        },
+        {
+          "id": "lh-power",
+          "kind": "trophy",
+          "name": "Fault in the System",
+          "where": "Use the Power Core on Sublevel 1 (Painting Production).",
+          "trophyIds": [
+            79
+          ]
+        },
+        {
+          "id": "lh-flashbang",
+          "kind": "trophy",
+          "name": "Whirls of Color",
+          "where": "Flashbang a Painted enemy (they come out of walls on Sublevels 1 and 4).",
+          "trophyIds": [
+            80
+          ],
+          "missable": true,
+          "missableNote": "Only where Painted enemies spawn."
+        },
+        {
+          "id": "lh-launcher",
+          "kind": "trophy",
+          "name": "Trial and Error",
+          "where": "Get the Black Rock Launcher after Keycard 02, back on Sublevel 1.",
+          "trophyIds": [
+            82
+          ]
+        },
+        {
+          "id": "lh-painting",
+          "kind": "trophy",
+          "name": "Pull the Painting Out",
+          "where": "With the Black Rock Launcher, kill a Painted enemy before it leaves the wall (Sublevel 1 or the Level 3 spot).",
+          "trophyIds": [
+            83
+          ],
+          "missable": true,
+          "missableNote": "Needs a Painted enemy still in the wall."
+        },
+        {
+          "id": "lh-rudolf",
+          "kind": "trophy",
+          "name": "Shape of a Man",
+          "where": "Play in Quality mode (players say it glitches in Performance). After Keycard 03, watch the projector in the Subject Observation room on Sublevel 2.",
+          "trophyIds": [
+            84
+          ],
+          "missable": true,
+          "missableNote": "Only in that room."
+        },
+        {
+          "id": "lh-dylan",
+          "kind": "trophy",
+          "name": "Murderer and Victim",
+          "where": "In Dr. Marmont's office flip the light switch 3 times to reach the Oceanview Motel, then talk to Dylan in the Panopticon.",
+          "trophyIds": [
+            86
+          ],
+          "missable": true,
+          "missableNote": "Only from that office."
+        },
+        {
+          "id": "lh-stick",
+          "kind": "trophy",
+          "name": "Less Carrot, More Stick",
+          "where": "On Sublevel 4, kill one of each enemy type (Painted, Taken, teleporting Taken, heavy Taken) with the Black Rock Launcher.",
+          "trophyIds": [
+            85
+          ],
+          "missable": true,
+          "missableNote": "Sublevel 4 only."
+        },
+        {
+          "id": "lh-finish",
+          "kind": "trophy",
+          "name": "Looking for Release",
+          "where": "Beat the Sublevel 5 boss and pull the lever.",
+          "trophyIds": [
+            88
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 11,
+      "tip": "Six Koskela TV ads as Saga: Return 1, 3 (three), 5 and 8. Number 1 is the risky one.",
+      "missable": true,
+      "itemIds": [
+        "koskela-1",
+        "koskela-2",
+        "koskela-3",
+        "koskela-4",
+        "koskela-5",
+        "koskela-6"
+      ]
+    },
+    {
+      "trophyId": 12,
+      "tip": "Eight Writer's Journey TVs as Alan; 4 to 8 are chapter-bound.",
+      "missable": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Alan Wake 2 trophy guide",
+      "url": "https://www.powerpyx.com/alan-wake-2-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all collectible locations",
+      "url": "https://www.powerpyx.com/alan-wake-2-all-collectible-locations-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Night Springs DLC trophy guide",
+      "url": "https://www.powerpyx.com/alan-wake-2-dlc-1-night-springs-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: The Lake House DLC trophy guide",
+      "url": "https://www.powerpyx.com/alan-wake-2-dlc-2-the-lake-house-trophy-guide-roadmap/",
+      "kind": "guide"
+    }
+  ],
+  "platform": "PS5"
+}

@@ -1,0 +1,247 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "LEGO Horizon Adventures",
+  "npCommunicationId": "NPWR37082_00",
+  "sectionLabel": "Areas",
+  "overview": {
+    "difficulty": "Very easy (2/10)",
+    "time": "About 15 hours in total, mostly the level grind",
+    "playthroughs": "One, then Expedition mode",
+    "onlineTrophies": "None",
+    "missableTrophies": "None: story levels can be replayed in Expedition mode after the story",
+    "notes": "Story difficulty and assist options (even invulnerability) do not affect trophies. After the story the Apex Hunting Grounds cannot be replayed, but Expedition mode covers everything you need."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Story",
+      "steps": [
+        {
+          "id": "s1-1",
+          "text": "Play the story. Take Tallneck and Cauldron paths when you can, and open every merchant chest halfway through each level."
+        },
+        {
+          "id": "s1-2",
+          "text": "Spend studs as you go on outfits, roofs, yards and decorations, and do quick Community Jobs."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Clean-up",
+      "steps": [
+        {
+          "id": "s2-1",
+          "text": "Buy the gold XP upgrades, then replay the second Expedition until all 4 heroes reach level 20."
+        },
+        {
+          "id": "s2-2",
+          "text": "Finish the outfit, decoration and roof counts with the studs from the grind."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "story",
+      "short": "St",
+      "title": "Story levels",
+      "items": [
+        {
+          "id": "mountain",
+          "kind": "trophy",
+          "name": "Climb Every Mountain",
+          "where": "Finish the story level \"Thunder in the Mountains\" (end of chapter 2). Comes with the story.",
+          "trophyIds": [
+            3
+          ]
+        },
+        {
+          "id": "jungle",
+          "kind": "trophy",
+          "name": "Farewell to the Jungle",
+          "where": "Finish \"Desperately Seeking Sawtooths\" (end of chapter 3).",
+          "trophyIds": [
+            4
+          ]
+        },
+        {
+          "id": "dune",
+          "kind": "trophy",
+          "name": "Dune and Dusted",
+          "where": "Finish \"Drawing Out Helis\" (end of chapter 4).",
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "spire",
+          "kind": "trophy",
+          "name": "Light My Spire",
+          "where": "Finish the last story level, \"The Buried Shadow\".",
+          "trophyIds": [
+            6
+          ]
+        },
+        {
+          "id": "team",
+          "kind": "trophy",
+          "name": "Together At Last",
+          "where": "Unlock all 4 heroes (Aloy, Teersa, Varl and Erend). Happens through the story.",
+          "trophyIds": [
+            12
+          ]
+        },
+        {
+          "id": "rare",
+          "kind": "trophy",
+          "name": "A Rare Treat",
+          "where": "Halfway through each level a merchant offers three chests, each with a Rare Weapon or a Gadget. Open them all. If you miss any, the merchant also turns up in Expedition levels.",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "gadgets",
+          "kind": "trophy",
+          "name": "All the Toys",
+          "where": "Same merchant chests as A Rare Treat: discover every Gadget.",
+          "trophyIds": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paths",
+      "short": "Pa",
+      "title": "Tallnecks and Cauldrons",
+      "items": [
+        {
+          "id": "tallnecks",
+          "kind": "trophy",
+          "name": "Walking with Giants",
+          "where": "Complete 3 different Tallnecks. When a level lets you pick a path, take the Tallneck one. PowerPyx says Expedition levels 1 and 4 (gates in west Mother's Heart) also work.",
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "first-cauldron",
+          "kind": "trophy",
+          "name": "Factory Setting",
+          "where": "Complete a Cauldron. Sources disagree on whether the first Cauldron counts: GameLeap says yes, PowerPyx and some players say it only popped after the second. It will come with Toil and Trouble either way.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "cauldrons",
+          "kind": "trophy",
+          "name": "Toil and Trouble",
+          "where": "Complete 3 different Cauldrons by taking the Cauldron path when a level offers it, or in Expedition mode.",
+          "trophyIds": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "town",
+      "short": "MH",
+      "title": "Mother's Heart (studs and jobs)",
+      "items": [
+        {
+          "id": "outfits",
+          "kind": "trophy",
+          "name": "Gonna Need a Bigger Wardrobe",
+          "where": "After you meet the Tailor in the story, buy 75 different outfits from the Tailor in Mother's Heart. They are cheap.",
+          "trophyIds": [
+            15
+          ]
+        },
+        {
+          "id": "roofs",
+          "kind": "trophy",
+          "name": "Masterbuilder",
+          "where": "Unlock a Customization station in Mother's Heart (costs Gold Bricks), then buy 20 different Roofs or Yards with studs.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "decor",
+          "kind": "trophy",
+          "name": "Just For Show",
+          "where": "After the Decoration stations unlock in the story, buy 75 different Decorations with studs.",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "jobs",
+          "kind": "trophy",
+          "name": "Community Service",
+          "where": "Once the Community Jobs noticeboard unlocks, finish 20 jobs. There are many more than 20, so pick the quick ones.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "bricks",
+          "kind": "trophy",
+          "name": "Yellow Brick Hoard",
+          "where": "Collect 50 Gold Bricks. Each level gives one when finished and Community Jobs give more. Most players pass 50 during the level grind.",
+          "trophyIds": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grind",
+      "short": "XP",
+      "title": "Level grind",
+      "items": [
+        {
+          "id": "xp-upgrades",
+          "kind": "step",
+          "name": "Buy the gold XP upgrades",
+          "where": "At the All-Mother Tree, buy the gold tier XP upgrades and equip them before grinding."
+        },
+        {
+          "id": "max-one",
+          "kind": "trophy",
+          "name": "Super Hero",
+          "where": "Get one hero to level 20.",
+          "trophyIds": [
+            13
+          ]
+        },
+        {
+          "id": "max-all",
+          "kind": "trophy",
+          "name": "Super Team",
+          "where": "Get all 4 heroes to level 20. PowerPyx's pick is the second Expedition (gate in the northernmost part of Mother's Heart), replayed again and again. Kills with Rare Weapons and Gadgets give bonus XP. A second controller in local co-op levels two heroes at once (players say only Player 1 gets trophies).",
+          "trophyIds": [
+            14
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: LEGO Horizon Adventures trophy guide",
+      "url": "https://powerpyx.com/?p=262545",
+      "kind": "guide"
+    },
+    {
+      "title": "GameLeap: trophy guide",
+      "url": "https://www.gameleap.com/articles/lego-horizon-adventures-trophy-achievement-guide",
+      "kind": "guide"
+    }
+  ],
+  "platform": "PS5,PSPC"
+}

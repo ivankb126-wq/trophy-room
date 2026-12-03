@@ -1,0 +1,810 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Deus Ex: Mankind Divided",
+  "npCommunicationId": "NPWR08844_00",
+  "sectionLabel": "Missions",
+  "overview": {
+    "difficulty": "Medium (4.5/10): the permadeath run is the hard part",
+    "time": "About 30 hours for the story plus about 20 for Breach",
+    "playthroughs": "At least 2: a normal run, then a no-kill, no-alarm run on the hardest (permadeath) difficulty",
+    "onlineTrophies": "Breach needs a connection. Whether its servers still work in 2026 is not confirmed",
+    "missableTrophies": "Many: there is no mission select. Each missable item says when it is lost",
+    "difficultyTrophies": "I Never Asked For This (hardest, permadeath)",
+    "notes": "The DLC trophies (System Rift, A Criminal Past and the Breach DLC) have no guide that I could reach: they are listed with their trophy text only, marked \"Location not confirmed\". Helle's side story (01011000) is also not covered."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Run 1 (any difficulty)",
+      "steps": [
+        {
+          "id": "s1-1",
+          "text": "Save at the start of mission 2 (Time Traveler and Otar's debate exclude each other)."
+        },
+        {
+          "id": "s1-2",
+          "text": "Read every eBook, do all side missions and buy augs for the aug trophies (back up first)."
+        },
+        {
+          "id": "s1-3",
+          "text": "Take the bank heist path after mission 10 for its eBook unless you already have it."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Run 2 (permadeath)",
+      "steps": [
+        {
+          "id": "s2-1",
+          "text": "Stealth, no kills, no alarms, Allison path: Pacifist, Foxiest of the Hounds, I Never Asked For This, God Killer and Ballsy."
+        },
+        {
+          "id": "s2-2",
+          "text": "Keep a copied save off the console in case of death."
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "title": "Breach and DLC",
+      "steps": [
+        {
+          "id": "s3-1",
+          "text": "Breach tiers 1 to 3 and a darknet file from the main menu."
+        },
+        {
+          "id": "s3-2",
+          "text": "System Rift and A Criminal Past from the main menu."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "early",
+      "short": "1-3",
+      "title": "Missions 1 to 3",
+      "items": [
+        {
+          "id": "tutorials",
+          "kind": "trophy",
+          "name": "Adept of the Metaverse",
+          "where": "Mission 1 (Dubai): try every tutorial prompt the mission offers. Not covered in detail by the guide read, so follow the on-screen tutorials one by one.",
+          "trophyIds": [
+            45
+          ],
+          "locationConfirmed": false,
+          "missable": true,
+          "missableNote": "Mission 1 only: needs a new game if missed."
+        },
+        {
+          "id": "keypad",
+          "kind": "trophy",
+          "name": "A Heated Combination",
+          "where": "Mission 1: at the very first keypad, enter 0451.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "backup-m2",
+          "kind": "step",
+          "name": "Manual save at the start of mission 2",
+          "where": "Time Traveler and Honor Holds Us All Together lock each other out, so you need this save to get both."
+        },
+        {
+          "id": "time-traveler",
+          "kind": "trophy",
+          "name": "Time Traveler",
+          "where": "Mission 2: before side mission 4, take the Neuroplasticity Calibrator from the safe on the top floor of the Russian underground casino (hack the keypad) and give it to Koller after mission 3.",
+          "trophyIds": [
+            19
+          ],
+          "missable": true,
+          "missableNote": "Locks out Honor Holds Us All Together: reload the mission 2 save afterwards."
+        },
+        {
+          "id": "otar-debate",
+          "kind": "trophy",
+          "name": "Honor Holds Us All Together",
+          "where": "Side mission 4 (from Koller in mission 4): talk Otar round with Straight, Compliment, Straight. Do not have taken the calibrator before Koller asks.",
+          "trophyIds": [
+            13
+          ],
+          "missable": true,
+          "missableNote": "Lost if you already gave Koller the calibrator early."
+        },
+        {
+          "id": "neon",
+          "kind": "trophy",
+          "name": "Neon Nights",
+          "where": "Side mission 0: in the fenced yard near Adam's apartment (one guard), open the safe and read the pocket secretary to start it.",
+          "trophyIds": [
+            43
+          ]
+        }
+      ]
+    },
+    {
+      "id": "casino",
+      "short": "Aug",
+      "title": "Augmentation trophies",
+      "items": [
+        {
+          "id": "backup-augs",
+          "kind": "step",
+          "name": "Back up before buying augs",
+          "where": "Reloading gives your praxis kits back, so save before buying an aug just for a trophy. The Russian casino in side mission 4 is a good arena."
+        },
+        {
+          "id": "titan",
+          "kind": "trophy",
+          "name": "The Invincible Body, Fighting an Iron Devil",
+          "where": "Fully upgrade Titan and block an enemy grenade with the Titan Shield (enemies only).",
+          "trophyIds": [
+            25
+          ]
+        },
+        {
+          "id": "nanoblade",
+          "kind": "trophy",
+          "name": "Slow & Sharp",
+          "where": "Fully upgrade Nanoblade and Focus. With Focus on, fire an explosive nanoblade that hits three enemies at once (aim at them, not the floor).",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "peps",
+          "kind": "trophy",
+          "name": "This is Great for Spring Cleaning",
+          "where": "Fully upgrade P.E.P.S. and hit enemies with one charged precision shot (hold) and one knockback shot (tap).",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "dash",
+          "kind": "trophy",
+          "name": "Ramming Speed!!",
+          "where": "Fully upgrade Icarus Dash. Charge it while crouched and ram an enemy from far away (the casino's right tunnel works).",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "icarus-typhoon",
+          "kind": "trophy",
+          "name": "Express Elevator to Hell, Going Down",
+          "where": "Fully upgrade Icarus Landing and Typhoon. Drop from a tall building onto an enemy for an Icarus Strike, then Typhoon the rest. PowerPyx used a gang hideout near Adam's apartment.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "drone-hack",
+          "kind": "trophy",
+          "name": "Ground Mail Was a Better Option",
+          "where": "Fully upgrade Remote Hacking and hack the flying drone near Adam's apartment with perfect timing (no red X). Back out and retry if you miss.",
+          "trophyIds": [
+            31
+          ]
+        },
+        {
+          "id": "all-augs",
+          "kind": "trophy",
+          "name": "The Jack of All Augments",
+          "where": "Unlock all 28 aug categories and buy at least one aug in every branch (also buy Typhoon and an experimental aug). Augs carry over into New Game+.",
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "weapon",
+          "kind": "trophy",
+          "name": "Ruthless Efficiency",
+          "where": "Fully upgrade one weapon. PowerPyx uses the Stun Gun with its laser attachment (merchant at Adam's building): about 575 parts. Carries over into New Game+.",
+          "trophyIds": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mid",
+      "short": "7-9",
+      "title": "Missions 7 to 9",
+      "items": [
+        {
+          "id": "cult",
+          "kind": "trophy",
+          "name": "Cult of Personality",
+          "where": "Side mission 2, only during the first or second Prague visit: take the manhole near Adam's apartment into the sewers, find the crumpled poster, install 3 signal scramblers in the lamps, then talk to Richard: Pity, then Mitigate.",
+          "trophyIds": [
+            40
+          ],
+          "missable": true,
+          "missableNote": "Only available on the first or second visit to Prague."
+        },
+        {
+          "id": "penguin",
+          "kind": "trophy",
+          "name": "The Golden Rookery",
+          "where": "Mission 7: after the police stop, climb the left and right ladders to a building with the gold penguin and carry it. In the market, punch through the wall (Punch Through Wall aug) and put it on the chair with the other penguins.",
+          "trophyIds": [
+            15
+          ],
+          "missable": true,
+          "missableNote": "Mission 7 only."
+        },
+        {
+          "id": "cucumbers",
+          "kind": "trophy",
+          "name": "So Many Cucumbers",
+          "where": "Mission 7: after the Rucker debate, in the market greenhouse, get spotted and stand by the cucumbers so an enemy shoots one. Your own shots do not count.",
+          "trophyIds": [
+            18
+          ],
+          "missable": true,
+          "missableNote": "Mission 7 only. It needs enemies to see you, so not in your no-alarm run."
+        },
+        {
+          "id": "family",
+          "kind": "trophy",
+          "name": "All in the Family",
+          "where": "Side mission 9 (\"One Last Favor\", second Prague visit). Needs Otar alive and the side mission 4 choices, plus Gallois dealt with in mission 7. Talk to Masa Kadlek, sneak in, knock out a guard and drag him to a garage unseen. Save first.",
+          "trophyIds": [
+            41
+          ],
+          "missable": true,
+          "missableNote": "Second Prague visit only, and depends on earlier choices."
+        },
+        {
+          "id": "nsn",
+          "kind": "trophy",
+          "name": "The Net is Vast and Infinite",
+          "where": "Mission 9: in the TF29 neural subnet, finish the short simulated level without an alarm. Save first.",
+          "trophyIds": [
+            17
+          ],
+          "missable": true,
+          "missableNote": "Mission 9 only."
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "short": "10+",
+      "title": "Missions 10 to 17",
+      "items": [
+        {
+          "id": "allison",
+          "kind": "trophy",
+          "name": "God Killer",
+          "where": "After mission 10, help Allison (not the bank heist). In mission 11, finish the talk with Allison Stanek; the result does not matter.",
+          "trophyIds": [
+            14
+          ],
+          "missable": true,
+          "missableNote": "The bank heist path skips mission 11. The bank vault eBook is on that path, so this needs a second run or an old save."
+        },
+        {
+          "id": "ballsy",
+          "kind": "trophy",
+          "name": "Ballsy",
+          "where": "Mission 11 (Allison path): in the church backyard, throw a basketball from the roof above the hoop into it.",
+          "trophyIds": [
+            44
+          ],
+          "missable": true,
+          "missableNote": "Mission 11 only, Allison path."
+        },
+        {
+          "id": "harvester",
+          "kind": "trophy",
+          "name": "The Harvester",
+          "where": "Side mission 10, from \"Too Close to Home\" (after mission 11 or 12): clear Radko and Gunn with evidence from their apartments and the Smolinski notes in a police basement (code 0010). Finish it before mission 13.",
+          "trophyIds": [
+            36
+          ],
+          "missable": true,
+          "missableNote": "Must be finished before mission 13."
+        },
+        {
+          "id": "helle",
+          "kind": "trophy",
+          "name": "01011000",
+          "where": "Find out who the mysterious contact is and help Helle remember. Location not confirmed: the guide read did not cover this side story.",
+          "trophyIds": [
+            39
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "cloak",
+          "kind": "trophy",
+          "name": "Invisible War",
+          "where": "Mission 17: buy the Glass-Shield \"Cloak Takedown Support\" upgrade. Near the turret after Marchenko, cloak, walk up to a cloaked guard and take him down fast (no prompt shows). Keep a biocell.",
+          "trophyIds": [
+            30
+          ],
+          "missable": true,
+          "missableNote": "Mission 17 only."
+        }
+      ]
+    },
+    {
+      "id": "ebooks",
+      "short": "eB",
+      "title": "eBooks",
+      "items": [
+        {
+          "id": "all-ebooks",
+          "kind": "collectible",
+          "category": "eBook",
+          "name": "All 75 eBooks",
+          "where": "PowerPyx lists them mission by mission with times in its video. Some depend on the bank heist path and on augs bought after mission 3, and \"A.I.\" is only on the second Prague visit. eBooks do not carry over into New Game+.",
+          "trophyIds": [
+            20
+          ],
+          "video": {
+            "url": "https://www.youtube.com/watch?v=kZZZs8BtB3U",
+            "credit": "PowerPyx"
+          },
+          "missable": true,
+          "missableNote": "No mission select: books in finished missions are gone for that run."
+        }
+      ]
+    },
+    {
+      "id": "hardcore",
+      "short": "Run",
+      "title": "Stealth run (no kills, no alarms)",
+      "items": [
+        {
+          "id": "unlock-inaft",
+          "kind": "step",
+          "name": "Unlocked after one finish",
+          "where": "I Never Asked For This (permadeath) unlocks after beating the game once on any difficulty, and starts from scratch (no New Game+)."
+        },
+        {
+          "id": "backup-inaft",
+          "kind": "step",
+          "name": "Keep a backed-up save",
+          "where": "Keep one manual save and copy it to cloud or USB. If you die, restore the copy."
+        },
+        {
+          "id": "pacifist",
+          "kind": "trophy",
+          "name": "Pacifist",
+          "where": "No kills all game, bosses included. Use tranquiliser, stun gun, gas and takedowns. Sleeping (ZZZ) is fine, a skull means dead. Do not use Marchenko's kill switch: EMP him, then one melee hit. Story deaths do not count.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "foxiest",
+          "kind": "trophy",
+          "name": "Foxiest of the Hounds",
+          "where": "No alarms all game: avoid red laser grids, failed hacks, alarm panels and bodies on camera. At GARM (mission 13) call Vega, not Miller. In mission 15 put down every enemy in CSO 10/10. In mission 16 see Miller before fighting Marchenko.",
+          "trophyIds": [
+            3
+          ]
+        },
+        {
+          "id": "inaft",
+          "kind": "trophy",
+          "name": "I Never Asked For This",
+          "where": "Finish on the hardest (permadeath) difficulty. PowerPyx's plan is to do it in the same run as Pacifist and Foxiest, taking the Allison path.",
+          "trophyIds": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breach",
+      "short": "Br",
+      "title": "Breach",
+      "items": [
+        {
+          "id": "breach-t1",
+          "kind": "trophy",
+          "name": "Data Disciple",
+          "where": "Breach (main menu): clear every server in the Tier 1 network once. Hyperlinks and 100% are not needed.",
+          "trophyIds": [
+            47
+          ]
+        },
+        {
+          "id": "breach-dark",
+          "kind": "trophy",
+          "name": "Data Detective",
+          "where": "Breach: finish a darknet file. The first is in Network_1A; clear its missions once each. Pops after a TV report.",
+          "trophyIds": [
+            48
+          ]
+        },
+        {
+          "id": "breach-t2",
+          "kind": "trophy",
+          "name": "Data Expert",
+          "where": "Breach: clear every server in the Tier 2 network once.",
+          "trophyIds": [
+            49
+          ]
+        },
+        {
+          "id": "breach-t3",
+          "kind": "trophy",
+          "name": "Data Master",
+          "where": "Breach: clear every server in the Tier 3 network once.",
+          "trophyIds": [
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breach-dlc",
+      "short": "BrD",
+      "title": "Breach DLC",
+      "items": [
+        {
+          "id": "hourglass",
+          "kind": "trophy",
+          "name": "Hourglass",
+          "where": "Breach: complete 10 Santeau servers. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            59
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "ashes",
+          "kind": "trophy",
+          "name": "Ashes to Ashes",
+          "where": "Breach: complete the Santeau darknet file. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            60
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "baggage",
+          "kind": "trophy",
+          "name": "Excess Baggage Fees",
+          "where": "Breach: finish a server with 6 expansion items active at once. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            61
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "emperor",
+          "kind": "trophy",
+          "name": "Data Emperor",
+          "where": "Breach: complete 5 Tier 4 servers. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            62
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "dash-40",
+          "kind": "trophy",
+          "name": "The 40-Yard Digital Dash",
+          "where": "Breach: succeed at 3 Data Sphere deliveries. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            63
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "picus-file",
+          "kind": "trophy",
+          "name": "Camera, Action, Red-Handed",
+          "where": "Breach: complete the PICUS darknet file. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            64
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "picus",
+          "kind": "trophy",
+          "name": "A Heist of Olympic Proportions",
+          "where": "Breach: complete 5 PICUS servers. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            65
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "ghost",
+          "kind": "trophy",
+          "name": "Bad Sector",
+          "where": "Breach: complete 5 Ghost servers. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            66
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "cube",
+          "kind": "trophy",
+          "name": "Fire Sale",
+          "where": "Breach: destroy 2 enemies at once with a red Unstable Cube. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            67
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "titan-aug",
+          "kind": "trophy",
+          "name": "Burning Neodymium",
+          "where": "Breach: kill a Prime Unit while Titan.aug is active. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            68
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "alarm-cancel",
+          "kind": "trophy",
+          "name": "Not The Rippers You Are Looking For",
+          "where": "Breach: use Alarm_Cancel.pkg in a server. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            69
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "win-challenges",
+          "kind": "trophy",
+          "name": "Now I'm Feeling A Little Motivated",
+          "where": "Breach: win 3 challenges against other players. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            70
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "send-challenges",
+          "kind": "trophy",
+          "name": "You're Not Worthy As My Opponent",
+          "where": "Breach: send 3 challenges. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            71
+          ],
+          "locationConfirmed": false
+        }
+      ]
+    },
+    {
+      "id": "rift",
+      "short": "SR",
+      "title": "DLC: System Rift",
+      "items": [
+        {
+          "id": "rift-data",
+          "kind": "trophy",
+          "name": "Extract The Data...",
+          "where": "Get the data Pritchard wants from inside the Palisade Blade. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            51
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "rift-truth",
+          "kind": "trophy",
+          "name": "Expose The Truth!",
+          "where": "Decide what to do with the evidence you found. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            52
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "rift-murder",
+          "kind": "trophy",
+          "name": "Murder He Wrote",
+          "where": "Find every piece of evidence about the Saridakis murder. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            53
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "rift-desk",
+          "kind": "trophy",
+          "name": "Help Desk",
+          "where": "Get the Blade lobby desk clerk to help you past security. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            54
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "rift-figure",
+          "kind": "trophy",
+          "name": "Go Figure",
+          "where": "Plant ShadowChild's figurine. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            55
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "rift-slaw",
+          "kind": "trophy",
+          "name": "Knock Knock",
+          "where": "Get Slaw to open the security door inside the Palisade Blade. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            56
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "rift-heateye",
+          "kind": "trophy",
+          "name": "Too Hot to Handle",
+          "where": "Get through the server chamber without being seen by HeatEye cameras or enemies. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            57
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "rift-pacifist",
+          "kind": "trophy",
+          "name": "Clean Sweep",
+          "where": "Finish System Rift without killing anyone. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            58
+          ],
+          "locationConfirmed": false
+        }
+      ]
+    },
+    {
+      "id": "criminal",
+      "short": "CP",
+      "title": "DLC: A Criminal Past",
+      "items": [
+        {
+          "id": "cp-finish",
+          "kind": "trophy",
+          "name": "A Criminal Past",
+          "where": "Finish the DLC. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            72
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "cp-clean",
+          "kind": "trophy",
+          "name": "Winners Don't Use Drugs (or Biocells)",
+          "where": "Finish without using the Fixer Pill or the Altered Biocell. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            73
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "cp-nokill",
+          "kind": "trophy",
+          "name": "Code of Conduct",
+          "where": "Finish without killing anyone. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            74
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "cp-ball",
+          "kind": "trophy",
+          "name": "Don't Reach, Kid",
+          "where": "Find the basketball and put it in the hoop. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            75
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "cp-mejia",
+          "kind": "trophy",
+          "name": "Smooth Like Soap",
+          "where": "Reach Mejia in Cell Block B without an alarm. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            76
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "cp-confess",
+          "kind": "trophy",
+          "name": "Objection!",
+          "where": "Get Mejia to confess to killing Wilburg. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            77
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "cp-trade",
+          "kind": "trophy",
+          "name": "Quid Pro Quo",
+          "where": "Help an inmate by making a trade. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            78
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "cp-jumpsuit",
+          "kind": "trophy",
+          "name": "Dressed for the Occasion",
+          "where": "Blend in with the right prisoner jumpsuit. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            79
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "cp-biocell",
+          "kind": "trophy",
+          "name": "A Just Cause",
+          "where": "Decide what to do with the Altered Biocell. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            80
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "cp-fixer",
+          "kind": "trophy",
+          "name": "Umlauts or no Umlauts",
+          "where": "Decide the Fixer's fate. Location not confirmed: no guide found for this DLC.",
+          "trophyIds": [
+            81
+          ],
+          "locationConfirmed": false
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 20,
+      "tip": "All 75 eBooks in one run; see the eBooks tab for the video.",
+      "missable": true,
+      "itemIds": [
+        "all-ebooks"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Deus Ex Mankind Divided trophy guide",
+      "url": "https://www.powerpyx.com/deus-ex-mankind-divided-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all eBook locations",
+      "url": "https://www.powerpyx.com/deus-ex-mankind-divided-all-ebook-locations-guide-collectibles/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: eBook video",
+      "url": "https://www.youtube.com/watch?v=kZZZs8BtB3U",
+      "kind": "video"
+    }
+  ],
+  "platform": "PS4"
+}

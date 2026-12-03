@@ -1,0 +1,256 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Split Fiction",
+  "npCommunicationId": "NPWR31606_00",
+  "platform": "PS5",
+  "sectionLabel": "Chapters",
+  "overview": {
+    "difficulty": "Easy",
+    "time": "A few hours of Chapter Select once the story is done",
+    "playthroughs": "One, then Chapter Select",
+    "onlineTrophies": "Co-op only (couch or online). A friend on the Friend's Pass earns no trophies, only the owner does",
+    "missableTrophies": "None: every one can be redone with Chapter Select",
+    "notes": "Both players must sit on a bench at the same time and stand up together for it to count. There is one autosave and no manual saves."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Mop-up with Chapter Select",
+      "steps": [
+        {
+          "id": "s1-1",
+          "text": "Finish the story if you have not yet. Chapter Select then lets you load any checkpoint."
+        },
+        {
+          "id": "s1-2",
+          "text": "Go chapter by chapter in the Chapters tab: the trophies and the 6 benches are listed in story order."
+        },
+        {
+          "id": "s1-3",
+          "text": "Turn on \"Allow Skipping to Next Checkpoint\" in accessibility if a section takes too long."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "ch2",
+      "short": "2",
+      "title": "Chapter 2: Neon Revenge",
+      "items": [
+        {
+          "id": "rose",
+          "kind": "trophy",
+          "name": "Rose's Best Friend",
+          "where": "Mission \"Play Me Techno\", near the start. In the next area an elephant sits on top of a shop on the right. Player 2 uses the prompts to grab its foot and its ear.",
+          "trophyIds": [
+            15
+          ]
+        },
+        {
+          "id": "baddies",
+          "kind": "trophy",
+          "name": "Are We the Baddies?",
+          "where": "Mission \"Play Me Techno\", at the start. While crossing by blowing up windows, Player 2 lands under a bridge just before the last window. Break that bridge with the ball.",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "captcha",
+          "kind": "trophy",
+          "name": "You Are Not a Robot",
+          "where": "Mission \"Gravity Bike\". Player 2 has one minute to finish the captcha game on the phone. If it fails, restart the sub-chapter and use the accessibility option \"Allow Skipping to Next Checkpoint\" to get back to the phone quickly, since a checkpoint restart can leave too little time.",
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "robot",
+          "kind": "trophy",
+          "name": "Robot Revolution",
+          "where": "Mission \"Big City Life\". The robot is inside a hotel, reached right after Player 2 throws Player 1 into a portable toilet above the street (PowerPyx says to do the side story Mountain Hike first). Both players hit the robot until the trophy pops.",
+          "trophyIds": [
+            12
+          ]
+        },
+        {
+          "id": "bench-1",
+          "kind": "collectible",
+          "category": "Bench",
+          "name": "Bench 1",
+          "where": "Mission \"Big City Life\": after the pool area and before you hook onto the flying car, on the left side.",
+          "trophyIds": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "short": "3",
+      "title": "Chapter 3: Hopes of Spring",
+      "items": [
+        {
+          "id": "push",
+          "kind": "trophy",
+          "name": "A Friendly Push",
+          "where": "First mission \"The Underlabs\", about halfway. Player 2 sits on the swing on the right; Player 1 turns into the monster form and hits Player 2 on the swing.",
+          "trophyIds": [
+            14
+          ]
+        },
+        {
+          "id": "snowballs",
+          "kind": "trophy",
+          "name": "One Bird, Three Stones",
+          "where": "Start of mission \"Halls of Ice\". Go upstairs and turn left to a snowman with three snowballs next to it. Player 1 throws all three, in any order.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "bench-2",
+          "kind": "collectible",
+          "category": "Bench",
+          "name": "Bench 2",
+          "where": "Mission \"Halls of Ice\": right after entering the castle through the big door, turn left and go forward.",
+          "trophyIds": [
+            6
+          ]
+        },
+        {
+          "id": "gameshow",
+          "kind": "trophy",
+          "name": "Cold Potato",
+          "where": "Side story \"Gameshow\" (reached from mission \"Walking Stick of Doom\"). Clear all 7 rounds without the bomb going off: catch every throw and never hold the bomb too long. If it explodes, restart the whole side story, not just the checkpoint. About 3 minutes.",
+          "trophyIds": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "short": "4",
+      "title": "Chapter 4: Final Dawn",
+      "items": [
+        {
+          "id": "bench-3",
+          "kind": "collectible",
+          "category": "Bench",
+          "name": "Bench 3",
+          "where": "Mission \"Soaring Desperados\": after putting the jetpack on its pedestal, leave the room; the bench is on the left in front of a large window.",
+          "trophyIds": [
+            6
+          ]
+        },
+        {
+          "id": "cake",
+          "kind": "trophy",
+          "name": "The Cake is Not a Lie",
+          "where": "Mission \"Run and Gun\", in the part with purple portals. At the secret spot, wall jump and jump off the opposite wall instead of going into the portal. A hidden area opens.",
+          "trophyIds": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "short": "5",
+      "title": "Chapter 5: Rise of the Dragon Realm",
+      "items": [
+        {
+          "id": "bench-4",
+          "kind": "collectible",
+          "category": "Bench",
+          "name": "Bench 4",
+          "where": "Mission \"Water Temple\": near the end, on the cliffs where both players meet up again.",
+          "trophyIds": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "short": "6",
+      "title": "Chapter 6: Isolation",
+      "items": [
+        {
+          "id": "shark",
+          "kind": "trophy",
+          "name": "We're Gonna Need a Bigger Boat",
+          "where": "Mission \"Hydration Facility\". Player 1 is the boat in the sewers. About halfway, past a waterfall on the left, swim into the bubbles in the water. A shark shows up and both players get the trophy.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "snake",
+          "kind": "trophy",
+          "name": "Snaaaaaaaaake",
+          "where": "Mission \"Prison Courtyard\". After Player 2 crosses the big gap between platforms, Player 2 hides in the box ahead and Player 1 shoots the box.",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "bench-5",
+          "kind": "collectible",
+          "category": "Bench",
+          "name": "Bench 5",
+          "where": "Mission \"Waste Depot\": before lifting the container that opens the hatches, turn right; the bench is next to the container.",
+          "trophyIds": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch7",
+      "short": "7",
+      "title": "Chapter 7: The Hollow",
+      "items": [
+        {
+          "id": "bench-6",
+          "kind": "collectible",
+          "category": "Bench",
+          "name": "Bench 6",
+          "where": "Mission \"Mosaic of Memories\": shortly after the start, once you cross a big gap with your powers, the bench is visible at the end.",
+          "trophyIds": [
+            6
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 6,
+      "tip": "One bench in each of Chapters 2 to 7. Both sit and stand up together.",
+      "itemIds": [
+        "bench-1",
+        "bench-2",
+        "bench-3",
+        "bench-4",
+        "bench-5",
+        "bench-6"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Split Fiction trophy guide",
+      "url": "https://www.powerpyx.com/split-fiction-trophy-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all bench locations",
+      "url": "https://www.powerpyx.com/split-fiction-all-bench-locations/",
+      "kind": "guide"
+    }
+  ]
+}

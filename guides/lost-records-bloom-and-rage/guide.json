@@ -1,0 +1,1853 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Lost Records: Bloom & Rage",
+  "npCommunicationId": "NPWR43878_00",
+  "sectionLabel": "Chapters",
+  "overview": {
+    "difficulty": "Easy",
+    "time": "About 15 hours",
+    "playthroughs": "One, then scene replays for anything missed",
+    "onlineTrophies": "None",
+    "missableTrophies": "Many are tied to one scene, but you can replay scenes from the pause menu (scene select). Replaying a scene in Story Mode locks later scenes until you replay them too, so use collectible mode for clean-up",
+    "notes": "Sources were thin for this game. The memoir editing trophies (Memory Remix, Director's Cut, Cinema Paradiso, Producer's Cut), Butterfly Effect, Lights Out and Geez-o-Meow are marked \"Location not confirmed\". The Tape 1 memoir list is near complete; the Tape 2 list only covers scenes 3 to 9 and 18. Friendship levels are in Extras on the main menu."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Tape 1",
+      "steps": [
+        {
+          "id": "s1-1",
+          "text": "Play scene by scene with the Tape 1 tabs open: trophies first, then memoirs."
+        },
+        {
+          "id": "s1-2",
+          "text": "Change Swann's clothes whenever you can (90s Chic counts scenes in both tapes)."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Tape 2",
+      "steps": [
+        {
+          "id": "s2-1",
+          "text": "Scene 3 (Swann's bedroom) has six small trophies: do them all before leaving."
+        },
+        {
+          "id": "s2-2",
+          "text": "Follow the Tape 2 tab for the choices and side tasks."
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "title": "Clean-up",
+      "steps": [
+        {
+          "id": "s3-1",
+          "text": "Scene select in collectible mode for missed memoirs and trophies."
+        },
+        {
+          "id": "s3-2",
+          "text": "Try the memoir editing trophies in the memoir menu."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "tape-1",
+      "short": "T1",
+      "title": "Tape 1: Bloom (trophies)",
+      "items": [
+        {
+          "id": "alarm",
+          "kind": "trophy",
+          "name": "Gordon, it’s 10:10am",
+          "where": "Tape 1, scene 3 (Swann Holloway 1995). Examine Swann's alarm clock at exactly 10:10. It reads 10:07 on entry, so you have about 3 minutes. If missed, reload the checkpoint.",
+          "trophyIds": [
+            31
+          ],
+          "missable": true,
+          "missableNote": "Scene 3 only. Reload the checkpoint if the clock passes 10:10."
+        },
+        {
+          "id": "cat",
+          "kind": "trophy",
+          "name": "Geez-o-Meow",
+          "where": "Pet your cat on two different days. The cat is in Swann's bedroom in scene 3 and lies on the trunk in scene 14. Steps not fully confirmed.",
+          "trophyIds": [
+            28
+          ],
+          "locationConfirmed": false,
+          "missable": true,
+          "missableNote": "Tied to scenes 3 and 14."
+        },
+        {
+          "id": "bag",
+          "kind": "trophy",
+          "name": "Chekhov's Gun",
+          "where": "Tape 1, scene 4 (Welcome to Velvet Cove). After the flashback, avoid the bathroom (it ends the scene). Go left to the back booth by the window and look at Autumn's bag for a few seconds.",
+          "trophyIds": [
+            32
+          ],
+          "missable": true,
+          "missableNote": "Scene 4 only."
+        },
+        {
+          "id": "dice",
+          "kind": "trophy",
+          "name": "Critical Roll",
+          "where": "Tape 1, scene 5 (The Day We Met). Climb the ladder at the back of the building to the roof, examine the yellow dice on the table near the back, and keep rolling until you get a 20.",
+          "trophyIds": [
+            34
+          ],
+          "missable": true,
+          "missableNote": "Scene 5 only."
+        },
+        {
+          "id": "documentary",
+          "kind": "trophy",
+          "name": "Documentary Filmmaker",
+          "where": "Tape 1, scene 6 (The First Night). Skip recording one of the three new friends on the first play. Then scene select, replay scene 6 in collectibles mode, and record the skipped friend.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "peanut",
+          "kind": "trophy",
+          "name": "Patient Zero",
+          "where": "Tape 1, scene 8 (Reunion), at the very start while seated at the bar. Interact with the peanut basket on the bar top twice so Swann eats a peanut, before talking to Gus.",
+          "trophyIds": [
+            35
+          ],
+          "missable": true,
+          "missableNote": "Only at the very start of scene 8."
+        },
+        {
+          "id": "moo",
+          "kind": "trophy",
+          "name": "MOO!",
+          "where": "Tape 1, scene 9 (Garage Band). As soon as you gain control, look right at the pig-shaped kids buggy. Examine the moo box on its seat and rotate it once.",
+          "trophyIds": [
+            36
+          ],
+          "missable": true,
+          "missableNote": "Scene 9 only."
+        },
+        {
+          "id": "lovelock",
+          "kind": "trophy",
+          "name": "Heartbreak",
+          "where": "Tape 1, scene 10, after the first story memoir cutscene. Walk up the path past the fence of bike locks and interact with Cory and Dylan's padlock. Enter code 0827.",
+          "trophyIds": [
+            37
+          ],
+          "missable": true,
+          "missableNote": "Scene 10 only."
+        },
+        {
+          "id": "cairn",
+          "kind": "trophy",
+          "name": "Jusant",
+          "where": "Tape 1, scene 10, near the end. Take the left path down the hill to the pond, examine the cairn, then add the nearby small rock to it.",
+          "trophyIds": [
+            38
+          ],
+          "missable": true,
+          "missableNote": "Scene 10 only."
+        },
+        {
+          "id": "mary",
+          "kind": "trophy",
+          "name": "Here’s Mary!",
+          "where": "Tape 1, scene 20 (truth or dare by the fire). Choose dare, then go to the outhouse mirror and say bloody mary 13 times total, continuing past the third repeat until a cutscene plays.",
+          "trophyIds": [
+            39
+          ],
+          "missable": true,
+          "missableNote": "Scene 20 only, after choosing dare."
+        },
+        {
+          "id": "lights",
+          "kind": "trophy",
+          "name": "Lights Out",
+          "where": "Use the bar's breaker panel and switch the power off. The panel is in the bar basement in scene 24 (the \"Setting the Stage\" memoir films it). Not confirmed by a trophy guide.",
+          "trophyIds": [
+            40
+          ],
+          "locationConfirmed": false,
+          "missable": true,
+          "missableNote": "Tied to the bar scene."
+        },
+        {
+          "id": "butterfly",
+          "kind": "trophy",
+          "name": "Butterfly Effect",
+          "where": "Alter the story. No guide covered this one, so the exact steps are not confirmed.",
+          "trophyIds": [
+            30
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "ch-autumn",
+          "kind": "trophy",
+          "name": "New Beginnings",
+          "where": "Finish \"Autumn Lockhart, 1995\". Story.",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "ch-abyss",
+          "kind": "trophy",
+          "name": "The Abyss",
+          "where": "Finish \"The Abyss\". Story.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "ch-rage",
+          "kind": "trophy",
+          "name": "The Last Note",
+          "where": "Finish \"...& Rage\". Story.",
+          "trophyIds": [
+            3
+          ]
+        },
+        {
+          "id": "finish-tape-1",
+          "kind": "trophy",
+          "name": "Tape 1: BLOOM",
+          "where": "Finish Tape 1.",
+          "trophyIds": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "editing",
+      "short": "Ed",
+      "title": "Memoir editing (any time)",
+      "items": [
+        {
+          "id": "remix",
+          "kind": "trophy",
+          "name": "Memory Remix",
+          "where": "Replace a piece of footage in a memoir. No guide covered this one, so the exact steps are not confirmed.",
+          "trophyIds": [
+            20
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "directors",
+          "kind": "trophy",
+          "name": "Director's Cut",
+          "where": "Edit a memoir after watching its finished compilation. No guide covered this one, so the exact steps are not confirmed.",
+          "trophyIds": [
+            22
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "favourites",
+          "kind": "trophy",
+          "name": "Cinema Paradiso",
+          "where": "Mark 10 pieces of footage as favourites. No guide covered this one, so the exact steps are not confirmed.",
+          "trophyIds": [
+            24
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "delete",
+          "kind": "trophy",
+          "name": "Producer's Cut",
+          "where": "Delete a piece of footage. No guide covered this one, so the exact steps are not confirmed.",
+          "trophyIds": [
+            25
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "memoirs-20",
+          "kind": "trophy",
+          "name": "Double Feature",
+          "where": "Complete 20% of the collectible memoirs. Comes on its own while filming.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "memoirs-50",
+          "kind": "trophy",
+          "name": "Collector's Edition",
+          "where": "Complete 50% of the memoirs.",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "memoirs-100",
+          "kind": "trophy",
+          "name": "Complete Box Set",
+          "where": "Complete every memoir. Missed ones can be filmed on replays in collectible mode.",
+          "trophyIds": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "memoirs-1",
+      "short": "M1",
+      "title": "Tape 1 memoirs",
+      "items": [
+        {
+          "id": "graffiti-note",
+          "kind": "step",
+          "name": "Graffiti",
+          "where": "Only 10 graffiti are needed for that memoir; the first ones are in scenes 4 and 5."
+        },
+        {
+          "id": "t1-s3-birds-1-15-northern-cardinal",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Birds! 1/15 Northern Cardinal",
+          "where": "Out the bedroom window, bottom right, on a tree branch, after Swann mentions it.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 3"
+        },
+        {
+          "id": "t1-s3-water-tower-1-4",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Water Tower 1/4",
+          "where": "Same window, higher and left of the cardinal.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s3-more-cat-1-9-cat-watching-bird",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "More Cat! 1/9 Cat Watching Bird",
+          "where": "Cat at the bottom of the window, watching the cardinal.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s3-critters-1-6-stick-bug",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Critters 1/6 Stick Bug",
+          "where": "Tank right of the window; zoom in.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s3-more-cat-2-9-scratches",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "More Cat! 2/9 Scratches",
+          "where": "Underside of the dresser holding the critter tank.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s3-more-cat-3-9-cat-toy",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "More Cat! 3/9 Cat Toy",
+          "where": "Floor in front of the closet.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s3-more-cat-4-9-cat-tree",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "More Cat! 4/9 Cat Tree",
+          "where": "Right of the closet, next to the room door.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s3-moving-in-place-1-6-swann-s-fan",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Moving In Place 1/6 Swann's Fan",
+          "where": "Ceiling fan; pull the cord first, then record.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s3-moving-in-place-2-6-newton-s-cradle",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Moving In Place 2/6 Newton's Cradle",
+          "where": "Nightstand right of the bed; interact to start it first.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s4-hunting-1-8-hunting-blind",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Hunting 1/8 Hunting Blind",
+          "where": "Flashback start, after the stag runs off; hunting perch in background.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 4"
+        },
+        {
+          "id": "t1-s4-hunting-2-8-stag",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Hunting 2/8 Stag",
+          "where": "Stag returns to be filmed; another is far right in the next section.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s4-birds-2-15-canada-goose",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Birds! 2/15 Canada Goose",
+          "where": "Middle of the pond, second section; several geese must be in frame.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s4-critters-2-6-squirrel",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Critters 2/6 Squirrel",
+          "where": "Left of the geese, further back on a rock; zoom in.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s4-hunting-3-8-does",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Hunting 3/8 Does",
+          "where": "Two does just beyond the rocks, left of the squirrel.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s4-critters-3-6-frog",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Critters 3/6 Frog",
+          "where": "Back toward the centre, near your feet, blending with a rock.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s4-scenic-view-1-5-the-sun",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Scenic View 1/5 The Sun",
+          "where": "Look straight up into the sun and record it.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s4-hunting-4-10-bow-arrows",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Hunting 4/10 Bow & Arrows",
+          "where": "On the ground by the leaning fence, beside the graffiti spot.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s4-bird-3-15-house-finch",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Bird 3/15 House Finch",
+          "where": "Perched on a log lying in the path, up from the bow.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s4-hunting-5-8-bones",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Hunting 5/8 Bones",
+          "where": "Right of the log, down a tiny side path, on the ground.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s4-critters-3-6-squirrels-mating",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Critters 3/6 Squirrels Mating",
+          "where": "In a tree behind the cardinal perched on the sign, past the log.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s4-graffiti-1-10-and-scene-5-graffiti",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Graffiti 1/10 (and scene 5 graffiti)",
+          "where": "Etched on the leaning wooden fence by a tree. Only 10 graffiti needed game-wide.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s5-critters-5-6-ants",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Critters 5/6 Ants",
+          "where": "Ants circling a cup on the ground at the start.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 5"
+        },
+        {
+          "id": "t1-s5-watch-tower-2-4-water-tower-sunset",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Watch Tower 2/4 Water Tower (sunset)",
+          "where": "Behind the graffiti sign in the background, past the van.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s5-birds-4-15-ring-billed-gull",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Birds! 4/15 Ring-Billed Gull",
+          "where": "Gull on a rooftop, right of the water tower, behind the fence.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s5-critters-6-6-brown-lipped-snail",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Critters 6/6 Brown-Lipped Snail",
+          "where": "Right side of the building by the ice cream stand, on a bucket.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s5-scenic-views-2-5-porcupine-mountains",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Scenic Views 2/5 Porcupine Mountains",
+          "where": "Turn right past the building to see the distant mountains.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s5-moving-in-place-3-6-movie-palace-flag",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Moving In Place 3/6 Movie Palace Flag",
+          "where": "Directly behind the house finch on the roof.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s5-moving-in-place-4-6-shoes",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Moving In Place 4/6 Shoes",
+          "where": "Hanging off the power line directly above the van.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s5-moving-in-place-5-6-fan",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Moving In Place 5/6 Fan",
+          "where": "Right of the workbench; interact to switch it on, then record.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s5-strangers-1-2-7-biker-and-young-girl",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Strangers 1-2/7 Biker and Young Girl",
+          "where": "Look over the roof edge to the ground; record each separately.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s5-strangers-3-7-cashier",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Strangers 3/7 Cashier",
+          "where": "Back of the roof, looking down at the girl in the ice cream shop.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s5-strangers-4-7-skater",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Strangers 4/7 Skater",
+          "where": "Slightly left, the girl sitting on a picnic table.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s5-moving-in-place-6-6-balloon",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Moving In Place 6/6 Balloon",
+          "where": "Story memoir: go through the hole in the chain link fence after the cutscenes.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s5-bullies-1-6-7",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Bullies 1-6/7",
+          "where": "Final cutscene: film the two people each time the option appears (3 times); photograph the biker 3 times.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s6-spotlight-nora-autumn-kat",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Spotlight: Nora, Autumn, Kat",
+          "where": "Start of scene with all three; record each friend 10 times total (more opportunities in later scenes).",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 6"
+        },
+        {
+          "id": "t1-s6-water-tower-3-4-night",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Water Tower 3/4 (Night)",
+          "where": "Behind the swings, from the centre of the playground.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s6-birds-5-15-great-horned-owl",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Birds! 5/15 Great Horned Owl",
+          "where": "Atop playground equipment in front of and right of the water tower; may fly, then land on containers.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s6-moving-in-place-7-6-flag-banner",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Moving In Place 7/6 Flag Banner",
+          "where": "Behind you and right of the shoes, on another playground piece.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s6-moving-in-place-8-6-merry-go-round",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Moving In Place 8/6 Merry-Go-Round",
+          "where": "Centre of the playground; interact to move it, then record.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s6-critters-7-6-moths",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Critters 7/6 Moths",
+          "where": "Look up at the streetlight from the merry-go-round and zoom in.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s6-forgotten-playground-1-6-hopscotch",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Forgotten Playground 1/6 Hopscotch",
+          "where": "On the ground in the middle of the park.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s6-forgotten-playground-2-6-seesaws",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Forgotten Playground 2/6 Seesaws",
+          "where": "Behind the hopscotch, to the right.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s6-forgotten-playground-3-6-sandbox",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Forgotten Playground 3/6 Sandbox",
+          "where": "Back corner of the park, almost directly behind the seesaws.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s6-forgotten-playground-4-6-spring-riders",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Forgotten Playground 4/6 Spring Riders",
+          "where": "Turn right from the sandbox.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s6-forgotten-playground-5-6-swings",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Forgotten Playground 5/6 Swings",
+          "where": "Directly beside the spring riders.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s6-forgotten-playground-6-6-slum-slide",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Forgotten Playground 6/6 Slum Slide",
+          "where": "Right of the swings; the piece the owl starts on.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s6-terrible-toys-1-6-dirty-troll",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Terrible Toys 1/6 Dirty Troll",
+          "where": "Only after finding the keys (stuck on the rocket). Interact with the drain pipe at the back of the park; record the figure on top.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s6-terrible-toys-2-6-playground-doll",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Terrible Toys 2/6 Playground Doll",
+          "where": "In the abandoned homeless area, in front of the tent.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s9-terrible-toys-3-6-bunny-car",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Terrible Toys 3/6 Bunny Car",
+          "where": "As soon as you gain control, look right at the pig-shaped buggy; the same spot holds the Moo! trophy item.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 9"
+        },
+        {
+          "id": "t1-s10-birds-6-15-great-blue-heron",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Birds! 6/15 Great Blue Heron",
+          "where": "Pond just up the path, standing on rocks near the centre.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 10"
+        },
+        {
+          "id": "t1-s10-scenic-view-3-5-pond",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Scenic View 3/5 Pond",
+          "where": "Look up at the treeline behind the heron.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s10-hunting-6-8-arrowhead",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Hunting 6/8 Arrowhead",
+          "where": "Broken fence piece on the ground at the fence line in front of the pond.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s10-hunting-7-8-deer-tracks",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Hunting 7/8 Deer Tracks",
+          "where": "Past the lock fence, in an open patch; tracks in the dirt.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s10-hunting-8-8-poop",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Hunting 8/8 Poop",
+          "where": "From the tracks, look far right along the path.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s10-birds-7-15-black-billed-magpie",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Birds! 7/15 Black-Billed Magpie",
+          "where": "End of the trail past the poop, in trees on a broken tree; walk closer.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s10-scenic-view-4-5-pond",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Scenic View 4/5 Pond",
+          "where": "Centre split, take the far left path down to the pond; also the Jusant cairn.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s10-terrible-toys-4-6-forest-doll",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Terrible Toys 4/6 Forest Doll",
+          "where": "Right path down to the water, far end of the path after a cutscene.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s10-scenic-view-5-5-log-bridge",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Scenic View 5/5 Log Bridge",
+          "where": "Look up from the forest doll at the water and log bridge.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s10-birds-8-15-american-robin",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Birds! 8/15 American Robin",
+          "where": "Right of the last scenic view, in a tree.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s13-birds-9-15-common-raven",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Birds! 9/15 Common Raven",
+          "where": "Perched on top of the cabin.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 13"
+        },
+        {
+          "id": "t1-s13-terrible-toys-5-6-voodoo-dolls",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Terrible Toys 5/6 Voodoo Dolls",
+          "where": "Enter the cabin, go through the attic trap door, and find the doll in the crevice on the left.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s14-more-cat-5-9-cat-on-trunk",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "More Cat! 5/9 Cat On Trunk",
+          "where": "Cat lying on the trunk under the window once you control Swann.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 14"
+        },
+        {
+          "id": "t1-s14-more-cat-6-9-treats",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "More Cat! 6/9 Treats",
+          "where": "Floor right of the door; interact with treats to move the cat off the trunk.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s14-more-cat-7-9-cat-eating-treats",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "More Cat! 7/9 Cat Eating Treats",
+          "where": "Interact with the treats so the cat comes over; record it eating.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s15-birds-10-15-wood-thrush",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Birds! 10/15 Wood Thrush",
+          "where": "Turn almost 180 degrees left at the start; in a tree.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 15"
+        },
+        {
+          "id": "t1-s15-woodland-ruins-1-6-our-cabin",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Woodland Ruins 1/6 Our Cabin",
+          "where": "Step out of the cabin and turn around.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s15-woodland-ruins-2-6-weather-vane",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Woodland Ruins 2/6 Weather Vane",
+          "where": "On the cabin roof.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s15-woodland-ruins-3-6-skull-in-tree",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Woodland Ruins 3/6 Skull In Tree",
+          "where": "Walk right along the cabin to the back corner; skull in the big tree trunk.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s15-woodland-ruins-4-6-bridge",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Woodland Ruins 4/6 Bridge",
+          "where": "Broken bridge on the ground along the path behind the cabin.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s15-woodland-ruins-5-6-chime",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Woodland Ruins 5/6 Chime",
+          "where": "Chimes in a tree beside the broken bridge.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s15-woodland-ruins-6-6-outhouse",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Woodland Ruins 6/6 Outhouse",
+          "where": "Path right around a bush from the chimes.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s16-birds-11-15-mallard",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Birds! 11/15 Mallard",
+          "where": "At the shoreline, a pair of ducks swimming in front of an island.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 16"
+        },
+        {
+          "id": "t1-s18-birds-12-15-tufted-titmouse",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Birds! 12/15 Tufted Titmouse",
+          "where": "At scene start, look right and up into a tree base; atop the birdhouse.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 18"
+        },
+        {
+          "id": "t1-s19-birds-13-15-goldfinch",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Birds! 13/15 Goldfinch",
+          "where": "Water area; take the left hill path, then a few steps up, on a broken tree.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 19"
+        },
+        {
+          "id": "t1-s19-mothgirl-chronicles-2-6",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Mothgirl Chronicles 2/6",
+          "where": "Past the chairs and campfire by the water, on a rock; interact, then record.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s19-birds-14-15-red-headed-woodpecker",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Birds! 14/15 Red-Headed Woodpecker",
+          "where": "Right path from the campfire to the cabin; on a stump left of the cabin side.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s21-bullies-7-7-the-boyfriend",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Bullies 7/7 The Boyfriend",
+          "where": "When Cory berates you, pick the option to film him.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 21"
+        },
+        {
+          "id": "t1-s23-birds-15-15-bluejay",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Birds! 15/15 Bluejay",
+          "where": "Forgotten playground; on the stacked concrete blocks to your left.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 23"
+        },
+        {
+          "id": "t1-s23-water-tower-4-4-day",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Water Tower 4/4 (day)",
+          "where": "From the bluejay, look right and up at the skyline.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s23-mothgirl-chronicles-3-6",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Mothgirl Chronicles 3/6",
+          "where": "Place the mothgirl on a swing, interact, then record.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s23-mothgirl-chronicles-4-6",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Mothgirl Chronicles 4/6",
+          "where": "Place the mothgirl on the normal slide, interact, then record.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s24-mothgirl-chronicles-5-6",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Mothgirl Chronicles 5/6",
+          "where": "Through the back gate (code up, right, left, up, down); lawn chair on the right.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 24"
+        },
+        {
+          "id": "t1-s24-setting-the-stage-1-7-old-boat-trailer",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Setting The Stage 1/7 Old Boat & Trailer",
+          "where": "Very back of the bar, next to the extension cord.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s24-setting-the-stage-2-7-electrical-panel",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Setting The Stage 2/7 Electrical Panel",
+          "where": "Basement of the bar; may need to progress the story first.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s24-setting-the-stage-3-7-employee-area-table",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Setting The Stage 3/7 Employee Area Table",
+          "where": "Picnic table on the way back toward the parking lot.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s24-setting-the-stage-4-7-velvet-code-retreat-billboard",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Setting The Stage 4/7 Velvet Code Retreat Billboard",
+          "where": "Look up across the parking lot after passing through the gate.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s24-setting-the-stage-5-7-not-serving-minors",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Setting The Stage 5/7 Not Serving Minors",
+          "where": "Sign on the wall of the stairs by the entrance; turn left through the gate.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s24-strangers-5-7-3-strangers",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Strangers 5-7 (3 strangers)",
+          "where": "Three people in the parking lot, turning around from the sign.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s24-setting-the-stage-6-7-sedan",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Setting The Stage 6/7 Sedan",
+          "where": "Far right of the parking lot, looking at the bar.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s24-setting-the-stage-7-7-mickaelson-truck",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Setting The Stage 7/7 Mickaelson Truck",
+          "where": "Truck behind the stage where friends gather.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t1-s24-mothgirl-chronicles-6-6",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Mothgirl Chronicles 6/6",
+          "where": "Speaker behind the instruments on the little stage; last Tape 1 memoir.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tape-2",
+      "short": "T2",
+      "title": "Tape 2: Rage (trophies)",
+      "items": [
+        {
+          "id": "screening",
+          "kind": "trophy",
+          "name": "Screening Room",
+          "where": "Tape 2, scene 3 (Alone Again). Interact with the VHS player below the TV.",
+          "trophyIds": [
+            41
+          ]
+        },
+        {
+          "id": "phone",
+          "kind": "trophy",
+          "name": "I’ll see you again in 27 years.",
+          "where": "Tape 2, scene 3. Dial 416-555-0175 on the bedroom phone. That number is found in present-day Swann's car, so it must be obtained earlier.",
+          "trophyIds": [
+            42
+          ]
+        },
+        {
+          "id": "pins",
+          "kind": "trophy",
+          "name": "Nailed it!",
+          "where": "Tape 2, scene 3. Use the pin screen on the bookshelf right of Swann's bed and try every shape (named: Rage, Abyss Circle, Moth). Achievement triggers after all are tried.",
+          "trophyIds": [
+            44
+          ]
+        },
+        {
+          "id": "magic-eye",
+          "kind": "trophy",
+          "name": "Eye See You",
+          "where": "Tape 2, scene 3. Examine the magic-eye book on the bookshelf right of Swann's bed.",
+          "trophyIds": [
+            45
+          ]
+        },
+        {
+          "id": "diary",
+          "kind": "trophy",
+          "name": "Dear Diary",
+          "where": "Tape 2, scene 3. Pull out the box from the hiding space left of Swann's bed and examine every item in it.",
+          "trophyIds": [
+            46
+          ]
+        },
+        {
+          "id": "packing",
+          "kind": "trophy",
+          "name": "Un-Unpacking",
+          "where": "Tape 2, scene 3. Pack all items into the box within three minutes. Put the big, double-layered items in first; you can rearrange.",
+          "trophyIds": [
+            47
+          ]
+        },
+        {
+          "id": "outfits",
+          "kind": "trophy",
+          "name": "90s Chic",
+          "where": "Change Swann's clothes in six scenes: Tape 1 scenes 3, 14, 19; Tape 2 scenes 3 (bedroom closet), 5 (chair in cabin), 7 (shopping bag in Nora's garage). Older game versions had bugs; use the latest patch.",
+          "trophyIds": [
+            43
+          ],
+          "missable": true,
+          "missableNote": "One outfit change per listed scene."
+        },
+        {
+          "id": "pam-book",
+          "kind": "trophy",
+          "name": "Heart Event",
+          "where": "Tape 2, scene 4 (A Tale of Two Sisters). Take the book from the dumpster and return it to Pam.",
+          "trophyIds": [
+            48
+          ]
+        },
+        {
+          "id": "partners",
+          "kind": "trophy",
+          "name": "Partners in Time",
+          "where": "Tape 2, scene 6 (Pieces of Autumn). In the later dialogue with Autumn, pick the option about sticking together, then the option calling the scene's subject beautiful.",
+          "trophyIds": [
+            10
+          ],
+          "missable": true,
+          "missableNote": "Dialogue choice in scene 6."
+        },
+        {
+          "id": "kat",
+          "kind": "trophy",
+          "name": "Dead Poets Society",
+          "where": "Tape 2, scene 9 (Rapunzel). Get the scissors from the wardrobe drawer and the mirror from Kat's backpack front pocket, then give both to Kat.",
+          "trophyIds": [
+            11
+          ]
+        },
+        {
+          "id": "escape",
+          "kind": "trophy",
+          "name": "Breakfast Club",
+          "where": "Tape 2, scene 9 (Infiltration). During the escape from the house, wait until Corey starts moving before you move, using the bushes for cover.",
+          "trophyIds": [
+            12
+          ]
+        },
+        {
+          "id": "lost-found",
+          "kind": "trophy",
+          "name": "Lost and Found",
+          "where": "Story: finish \"Pieces of Autumn Part 2\" (one guide says hugging Autumn in scene 10 triggers it).",
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "deer",
+          "kind": "trophy",
+          "name": "Free Spirit",
+          "where": "Tape 2, scene 12 (Anarchist's Dream). After opening the barn lock, release each deer; when you reach Gertie, pet her.",
+          "trophyIds": [
+            49
+          ]
+        },
+        {
+          "id": "girls",
+          "kind": "trophy",
+          "name": "Stand by Me",
+          "where": "Tape 2, scene 14 (The Coven). Say you'd do it all again, then tell Kat you trust her too. Dialogue choice.",
+          "trophyIds": [
+            13
+          ],
+          "missable": true,
+          "missableNote": "Dialogue choices in scene 14."
+        },
+        {
+          "id": "pact",
+          "kind": "trophy",
+          "name": "The Pact",
+          "where": "Tape 2, scene 16 (Enter the Void). Decide whether to stop Kat or do nothing.",
+          "trophyIds": [
+            6
+          ]
+        },
+        {
+          "id": "remember",
+          "kind": "trophy",
+          "name": "Remember Us",
+          "where": "Tape 2, scene 18 (Remember Us). After leaving the bar, record the last part of the Punk Showdown memoir.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "void",
+          "kind": "trophy",
+          "name": "Enter the Void",
+          "where": "Tape 2, scene 19 (Lost Records). Walk through the forest and interact with the abyss. Scene 16's choice is a separate trophy (The Pact).",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "finish-tape-2",
+          "kind": "trophy",
+          "name": "Tape 2: RAGE",
+          "where": "Finish Tape 2.",
+          "trophyIds": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "memoirs-2",
+      "short": "M2",
+      "title": "Tape 2 memoirs",
+      "items": [
+        {
+          "id": "t2-s3-water-tower",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Water Tower",
+          "where": "Film the water tower out the bedroom window with the camcorder.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 3"
+        },
+        {
+          "id": "t2-s4-consequences",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Consequences",
+          "where": "Film the banner, bloodstain, wrecked music gear, and bar-side graffiti.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 4"
+        },
+        {
+          "id": "t2-s5-empty-nest",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Empty Nest",
+          "where": "Film the cabin exterior, tree graffiti, Bloom & Rage mural, fireplace, and stereo desk.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 5"
+        },
+        {
+          "id": "t2-s5-terrible-toys",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Terrible Toys",
+          "where": "Film the small toy on the side of the stereo.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t2-s7-hazy-days",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Hazy Days",
+          "where": "Film the chair magazine, table cassette, beer bottle, music gear, and ashtray/smoking items.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 7"
+        },
+        {
+          "id": "t2-s7-terrible-toys",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Terrible Toys",
+          "where": "Film the ride-on kids toy in the room.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t2-s9-infiltration-live-with-nora",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Live With Nora",
+          "where": "Film Nora, the house behind her, then Nora again.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 9 (Infiltration)"
+        },
+        {
+          "id": "t2-s9-infiltration-prison-break",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Prison Break",
+          "where": "Film the tree platform, ranch sign, Mikaelsen sign, cabin, and deer sign (move right for one).",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t2-s9-infiltration-cracking-the-code",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Cracking the Code",
+          "where": "Record Kat when she asks for it during the sign-signal sequence.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t2-s9-rapunzel-terrible-toys",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Terrible Toys",
+          "where": "Film the black toy by the bed, stuffed rabbit, and worn bear on the floor.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 9 (Rapunzel)"
+        },
+        {
+          "id": "t2-s9-rapunzel-bullies",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Bullies",
+          "where": "Film the bike seen out the window.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t2-s9-rapunzel-kat-s-birdcade",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Kat's Birdcade",
+          "where": "Film medication, picture frame, painting, CD player, Peter Pan poster, and the games shelf.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "t2-s18-punk-showdown-last-part",
+          "kind": "collectible",
+          "category": "Memoir",
+          "name": "Punk Showdown (last part)",
+          "where": "After leaving the bar, record the final part when prompted.",
+          "trophyIds": [
+            16,
+            17,
+            18
+          ],
+          "heading": "Scene 18"
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 18,
+      "tip": "Every memoir. Scene select in collectible mode lets you film missed ones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gamer Social Club: all Tape 1 memoirs",
+      "url": "https://gamersocialclub.ca/2025/03/09/lost-records-bloom-rage-all-tape-1-memoirs/",
+      "kind": "guide"
+    },
+    {
+      "title": "GameSpew: Tape 2 walkthrough",
+      "url": "https://www.gamespew.com/2025/12/lost-records-bloom-rage-tape-2-walkthrough/",
+      "kind": "guide"
+    },
+    {
+      "title": "NoobFeed: Tape 2 Lost and Found",
+      "url": "https://noobfeed.com/articles/lost-records-bloom-rage-tape-2-guide-how-to-complete-lost-and-found-achievement-trophy",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: Gordon, it's 10:10am",
+      "url": "https://gamersocialclub.ca/2025/02/18/lost-records-bloom-rage-gordon-its-1010am-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: Chekhov's Gun",
+      "url": "https://gamersocialclub.ca/2025/02/21/lost-records-bloom-rage-chekhovs-gun-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: Documentary Filmmaker",
+      "url": "https://gamersocialclub.ca/2025/02/21/lost-records-bloom-rage-documentary-filmmaker-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: Critical Roll",
+      "url": "https://gamersocialclub.ca/2025/02/20/lost-records-bloom-rage-critical-roll-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: Patient Zero",
+      "url": "https://gamersocialclub.ca/2025/02/21/lost-records-bloom-rage-patient-zero-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: MOO!",
+      "url": "https://gamersocialclub.ca/2025/02/22/lost-records-bloom-rage-moo-achievement-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: Heartbreak",
+      "url": "https://gamersocialclub.ca/2025/02/22/lost-records-bloom-rage-heartbreak-achievement-trophy-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: Jusant",
+      "url": "https://gamersocialclub.ca/2025/02/22/lost-records-bloom-rage-jusant-achievement-trophy-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: Here's Mary!",
+      "url": "https://gamersocialclub.ca/2025/02/24/lost-records-bloom-rage-heres-mary-achievement-trophy-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "NoobFeed: 90s Chic",
+      "url": "https://www.noobfeed.com/articles/lost-records-bloom-rage-tape-2-guide-how-to-unlock-90s-chic-achievement-trophy",
+      "kind": "guide"
+    },
+    {
+      "title": "NoobFeed: Nailed it!",
+      "url": "https://www.noobfeed.com/articles/lost-records-bloom-rage-tape-2-guide-how-to-unlock-nailed-it-achievement-trophy",
+      "kind": "guide"
+    }
+  ],
+  "platform": "PS5"
+}

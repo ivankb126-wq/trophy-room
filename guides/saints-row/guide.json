@@ -1,0 +1,553 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Saints Row",
+  "npCommunicationId": "NPWR25341_00",
+  "sectionLabel": "Areas",
+  "overview": {
+    "difficulty": "Easy: everything works on the easiest difficulty",
+    "time": "Long: district completion is the bulk",
+    "playthroughs": "One. Free roam stays open after the story",
+    "onlineTrophies": "Prankster needs online co-op (no split screen)",
+    "missableTrophies": "Only Just Like Old Times (Murder Circus DLC). Heist and Song of Ice and Dust missions cannot be replayed, but their trophies come from simply finishing them",
+    "glitchyTrophies": "Chaos Tamer can rarely bug. Co-op can freeze Challenge progress",
+    "notes": "The whole map is open after the first mission. Ventures cost a lot early on, so do the story and districts together and spend money as it comes."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Story and Ventures",
+      "steps": [
+        {
+          "id": "s1-1",
+          "text": "Play the story, building Ventures when you can afford them (Cutting Edge, KAKTS Radio and Eurekabator! unlock several trophies)."
+        },
+        {
+          "id": "s1-2",
+          "text": "Pick up district work along the way: Side Hustles, Discoveries, Stores, Threats."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Clean-up",
+      "steps": [
+        {
+          "id": "s2-1",
+          "text": "Finish the 15 inner-city districts, then mop up Challenges, perks, clothes and vehicle trophies."
+        },
+        {
+          "id": "s2-2",
+          "text": "Do Prankster last with a manual save."
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "title": "DLC",
+      "steps": [
+        {
+          "id": "s3-1",
+          "text": "Heist DLC from the phone, Song of Ice and Dust from the Missions app, Murder Circus (back up before the groin shot)."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "empire",
+      "short": "Em",
+      "title": "Story and Criminal Empire",
+      "items": [
+        {
+          "id": "tier4",
+          "kind": "trophy",
+          "name": "Masters of Santo Ileso",
+          "where": "Reach Criminal Empire Tier 4: build 10 Ventures, finish 5 Ventures, and complete the main mission \"Good Cop / Bad Cop\".",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "et-tu",
+          "kind": "trophy",
+          "name": "Et tu?",
+          "where": "Story: pops when main mission 31, \"After Party\", starts.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "tier5",
+          "kind": "trophy",
+          "name": "A Golden Age",
+          "where": "Build all 15 Ventures. The 15th is Saints Tower ($8 million) at the Empire Table, which starts the last mission \"Let's Build a Skyscraper\".",
+          "trophyIds": [
+            3
+          ]
+        },
+        {
+          "id": "karaoke",
+          "kind": "trophy",
+          "name": "We could go home, or…",
+          "where": "Comes in the \"Let's Build a Skyscraper\" mission after building Saints Tower: the karaoke scene.",
+          "trophyIds": [
+            11
+          ]
+        },
+        {
+          "id": "showdown",
+          "kind": "trophy",
+          "name": "Showdown",
+          "where": "Finish the last story mission, \"Showdown\".",
+          "trophyIds": [
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "districts",
+      "short": "Di",
+      "title": "Districts and activities",
+      "items": [
+        {
+          "id": "districts-10",
+          "kind": "trophy",
+          "name": "Community Outreach",
+          "where": "Complete 10 districts. A district is done when all its Threats, Side Hustles, Discoveries, Stores and Venture missions are done (gold icon, \"District Complete\"). Threats appear once you build Ventures at the Empire Table.",
+          "trophyIds": [
+            45
+          ]
+        },
+        {
+          "id": "districts-15",
+          "kind": "trophy",
+          "name": "All Mine",
+          "where": "Complete all 15 inner-city districts (the ones with Threats). Desert and lake areas do not count.",
+          "trophyIds": [
+            49
+          ]
+        },
+        {
+          "id": "hustles",
+          "kind": "trophy",
+          "name": "Always Be Hustling",
+          "where": "Finish all 41 Side Hustles. They are part of district completion anyway.",
+          "trophyIds": [
+            14
+          ]
+        },
+        {
+          "id": "stores",
+          "kind": "trophy",
+          "name": "Shopping Spree",
+          "where": "Buy one item in each of the 35 stores (usually $30 to $150). Refilling ammo with Triangle at a gun shop counts. Skip the \"Everything Is a Million Dollars\" store in Lakeshore South. If a store is stuck, buy something again.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "photo-hunt",
+          "kind": "trophy",
+          "name": "Tourist",
+          "where": "Finish all the yellow Photo Hunt discoveries (a few are in the desert).",
+          "trophyIds": [
+            44
+          ]
+        },
+        {
+          "id": "collector",
+          "kind": "trophy",
+          "name": "The Collector",
+          "where": "Photograph 85 of the 115 purple HQ items in the Collectibles app. Story and district rewards already give about 29.",
+          "trophyIds": [
+            10
+          ]
+        },
+        {
+          "id": "wanted-app",
+          "kind": "trophy",
+          "name": "The Professional",
+          "where": "Finish all 12 jobs in the Wanted app (grab the dead drop, take out the target). They unlock through the story.",
+          "trophyIds": [
+            13
+          ]
+        },
+        {
+          "id": "crimes",
+          "kind": "trophy",
+          "name": "Untouchable",
+          "where": "Do 10 Crimes of Opportunity: random minimap events (a guarded cash stash or an armoured truck to destroy), mostly in the inner city.",
+          "trophyIds": [
+            12
+          ]
+        },
+        {
+          "id": "challenges",
+          "kind": "trophy",
+          "name": "Challenge Accepted",
+          "where": "Complete 25 Challenges (Missions app > Challenges). Many come on their own.",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "perks",
+          "kind": "trophy",
+          "name": "Jack of All Trades",
+          "where": "Earn all 34 perks by completing 46 of the 74 Challenges. The Contacts app (from the KAKTS Radio venture) lets you call in factions to farm combat challenges.",
+          "trophyIds": [
+            4
+          ]
+        },
+        {
+          "id": "wingsuit",
+          "kind": "trophy",
+          "name": "It's a Bird!",
+          "where": "Complete the wingsuit challenges in Missions app > Challenges (they unlock bit by bit). PowerPyx does not say which four count, so do all wingsuit ones.",
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "clothes",
+          "kind": "trophy",
+          "name": "Closet Space",
+          "where": "Own 100 different clothing items. Impressions in Lakeshore South has the most; rewards count too. Best done after the story when money is easier.",
+          "trophyIds": [
+            38
+          ]
+        },
+        {
+          "id": "emotes",
+          "kind": "trophy",
+          "name": "Smooth Moves",
+          "where": "Buy 2 emotes at Chicken Dance Studio in East Flats ($1,200 each for the cheapest).",
+          "trophyIds": [
+            40
+          ]
+        },
+        {
+          "id": "hijacked",
+          "kind": "trophy",
+          "name": "Hijacked",
+          "where": "Drive a car slowly into people without killing them until one gets angry (red dot) and pulls you out.",
+          "trophyIds": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combat",
+      "short": "Co",
+      "title": "Weapons and fights",
+      "items": [
+        {
+          "id": "idols",
+          "kind": "trophy",
+          "name": "Chaos Tamer",
+          "where": "Defeat all 6 Idols Collective members (cat helmets), tracked by the challenge \"The Collective\": four in story missions, one from a Threat in Old Town West (build a Venture there first) and one from the Wanted app job \"Litterbugs\". Rarely bugs out.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "minibosses",
+          "kind": "trophy",
+          "name": "Picking Fights",
+          "where": "Build KAKTS Radio ($400,000). At the radio tower icons, use the Contacts app to call each faction and beat all waves; the last wave has the miniboss.",
+          "trophyIds": [
+            33
+          ]
+        },
+        {
+          "id": "pugnus",
+          "kind": "trophy",
+          "name": "Bonus Round",
+          "where": "Unlock Pugnus Sanctus Dei with the Hidden History discoveries St. Thomas Corvacho (East Providencia, the 5 signs) and Meeker Square (Old Town West). Equip it and hit a car until it blows up.",
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "quantum",
+          "kind": "trophy",
+          "name": "Armor Piercing",
+          "where": "Build Eurekabator! ($100,000) and do its first two missions for the Quantum Aperture. At wanted level 5, when tanks come, shoot the driver through the energy field. KAKTS Radio can call the police on demand.",
+          "trophyIds": [
+            35
+          ]
+        },
+        {
+          "id": "pinata",
+          "kind": "trophy",
+          "name": "Fiesta Time",
+          "where": "Pinata Launcher: finish the \"Let's Pretend\" venture. Pinata Stick: give 1 star in the @TCHA side hustle at La Bodega, Marina West. Put the stick on the Crowbar as a visual mod, launch a pinata and hit it.",
+          "trophyIds": [
+            47
+          ]
+        },
+        {
+          "id": "cutting-edge",
+          "kind": "trophy",
+          "name": "Statement Pieces",
+          "where": "Build Cutting Edge ($400,000). Photograph an Edith's Vision Journal (purple icon) item to unlock a material, then put it on a vehicle (garage), a weapon (HQ locker), a clothing item and your skin (Style app).",
+          "trophyIds": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vehicles",
+      "short": "Ve",
+      "title": "Vehicles",
+      "items": [
+        {
+          "id": "mechanic",
+          "kind": "trophy",
+          "name": "The Mechanic",
+          "where": "Buy the Upgrade Kit three times on one car ($130,000 total) at the HQ garage or JimRob's. Needs player level 15 and that car's Signature Ability unlocked.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "signatures",
+          "kind": "trophy",
+          "name": "Heard You Like Wheels",
+          "where": "Unlock all 10 vehicle Signature Abilities through each car's small stunt challenge.",
+          "trophyIds": [
+            46
+          ]
+        },
+        {
+          "id": "backflip",
+          "kind": "trophy",
+          "name": "A Car Named Simone",
+          "where": "Get the Ant from the Pony Express side hustle (Smelterville West). Do two double backflips in it to unlock Super Air Control, turn it on in the garage, then hold L1 and stick down off a rock ramp in West Providencia for four backflips.",
+          "trophyIds": [
+            41
+          ]
+        },
+        {
+          "id": "boost",
+          "kind": "trophy",
+          "name": "Free Refills",
+          "where": "Use a car with the Infinite Boost signature (for example the Attrazione). Buy nitrous ($7,500), do 3 full burns to unlock the ability, switch it on, then burn 3 bars in one hold on the long bridge.",
+          "trophyIds": [
+            42
+          ]
+        }
+      ]
+    },
+    {
+      "id": "online",
+      "short": "On",
+      "title": "Online co-op",
+      "items": [
+        {
+          "id": "prank",
+          "kind": "trophy",
+          "name": "Prankster",
+          "where": "Online co-op only. Both players turn on Co-Op Pranking. Hold left on the d-pad to see a random task, do it, then hold left again to prank. Make a manual save first and do it last: co-op can freeze Challenge progress.",
+          "trophyIds": [
+            39
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heist",
+      "short": "He",
+      "title": "DLC: The Heist and the Hazardous",
+      "items": [
+        {
+          "id": "heist-start",
+          "kind": "step",
+          "name": "Start the DLC",
+          "where": "Starts from your phone once the Saints HQs are unlocked. Its missions cannot be replayed."
+        },
+        {
+          "id": "heist-wanted",
+          "kind": "trophy",
+          "name": "Producer Credit",
+          "where": "Finish the mission \"Stiff Competition\" in Sunshine Springs.",
+          "trophyIds": [
+            51
+          ]
+        },
+        {
+          "id": "heist-prep",
+          "kind": "trophy",
+          "name": "Face Off",
+          "where": "Finish \"Identity Theft\": take the photos without guards spotting you.",
+          "trophyIds": [
+            52
+          ]
+        },
+        {
+          "id": "heist-main",
+          "kind": "trophy",
+          "name": "Hazardous Heist",
+          "where": "Finish \"My Game, My Rules\": dodge the lasers, shoot your way out and escape.",
+          "trophyIds": [
+            53
+          ]
+        }
+      ]
+    },
+    {
+      "id": "circus",
+      "short": "MC",
+      "title": "DLC: Doc Ketchum's Murder Circus",
+      "items": [
+        {
+          "id": "prodigy",
+          "kind": "step",
+          "name": "Buy Prodigy first",
+          "where": "The Prodigy perk (5,000 Boot Coins) doubles XP and cuts the runs needed."
+        },
+        {
+          "id": "consuela",
+          "kind": "trophy",
+          "name": "Viva La Reina",
+          "where": "Get Consuela to level 8 and beat her final rival in the last casket wave.",
+          "trophyIds": [
+            54
+          ]
+        },
+        {
+          "id": "justice",
+          "kind": "trophy",
+          "name": "Guilty as Charged",
+          "where": "Get Chief Justice to level 8 and beat his final rival.",
+          "trophyIds": [
+            55
+          ]
+        },
+        {
+          "id": "daniel",
+          "kind": "trophy",
+          "name": "Living the Dream",
+          "where": "Get Daniel Li to level 8 and beat his final rival.",
+          "trophyIds": [
+            56
+          ]
+        },
+        {
+          "id": "artemis",
+          "kind": "trophy",
+          "name": "Most Dangerous Game",
+          "where": "Get Artemis to level 8 and beat the final rival.",
+          "trophyIds": [
+            57
+          ]
+        },
+        {
+          "id": "gimme-five",
+          "kind": "trophy",
+          "name": "Gimme Five",
+          "where": "Level 5 with all four contestants: comes on the way to level 8.",
+          "trophyIds": [
+            58
+          ]
+        },
+        {
+          "id": "groin",
+          "kind": "trophy",
+          "name": "Just Like Old Times",
+          "where": "With Artemis at level 8, quit and make a backup save. In the final casket wave Professor Genki (big cat mask) comes with 18 others. Kill them, then finish Genki with a shot low between the legs. Reload on a miss.",
+          "trophyIds": [
+            59
+          ],
+          "missable": true,
+          "missableNote": "One shot per run: back up the save before the final casket wave."
+        }
+      ]
+    },
+    {
+      "id": "dust",
+      "short": "SD",
+      "title": "DLC: A Song of Ice and Dust",
+      "items": [
+        {
+          "id": "dust-start",
+          "kind": "step",
+          "name": "Start the DLC",
+          "where": "Start \"The Blue Wedding\" from the Missions app. PowerPyx says if it is missing, finish the story and build Saints Tower. Missions cannot be replayed."
+        },
+        {
+          "id": "blue-wedding",
+          "kind": "trophy",
+          "name": "Blue Survivor",
+          "where": "Finish \"The Blue Wedding\": fight through the halls until you can leave.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "dustfaire",
+          "kind": "trophy",
+          "name": "DustFaire Champion",
+          "where": "Finish the DustFaire Games minigames. In the murder mystery, name Clarissa as the culprit.",
+          "trophyIds": [
+            61
+          ]
+        },
+        {
+          "id": "bowelrun",
+          "kind": "trophy",
+          "name": "Rod Warrior",
+          "where": "Finish \"The BowelRun\" by protecting the vehicle.",
+          "trophyIds": [
+            62
+          ]
+        },
+        {
+          "id": "dust-king",
+          "kind": "trophy",
+          "name": "Forger of Destiny",
+          "where": "Finish \"Return of the Dust King\": find Bones in the fort chests, talk to Carl, go back to DustFaire, destroy the parasites on the dragon, kill the one on top and clear the next area.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "ice-dust",
+          "kind": "trophy",
+          "name": "Dustland Defender",
+          "where": "Finish \"The Battle of Ice and Dust\": defend three areas with your hammer, then beat the Chill Queen in the catacombs.",
+          "trophyIds": [
+            64
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Saints Row trophy guide",
+      "url": "https://www.powerpyx.com/saints-row-2022-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: The Heist and the Hazardous DLC",
+      "url": "https://www.powerpyx.com/saints-row-the-heist-and-the-hazardous-dlc-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Doc Ketchum's Murder Circus DLC",
+      "url": "https://www.powerpyx.com/saints-row-doc-ketchums-murder-circus-dlc-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: A Song of Ice and Dust DLC",
+      "url": "https://www.powerpyx.com/saints-row-a-song-of-ice-and-dust-dlc-trophy-guide-roadmap/",
+      "kind": "guide"
+    }
+  ],
+  "platform": "PS5"
+}

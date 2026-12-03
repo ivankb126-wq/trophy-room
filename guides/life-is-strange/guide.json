@@ -1,0 +1,1113 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Life is Strange",
+  "npCommunicationId": "NPWR07875_00",
+  "sectionLabel": "Episodes",
+  "overview": {
+    "difficulty": "Very easy",
+    "time": "About 15 hours",
+    "playthroughs": "One, then replay chapters for any photos you missed",
+    "onlineTrophies": "None",
+    "missableTrophies": "The optional photos are tied to their scene, but you can replay a chapter from the main menu (Collectible Mode) to pick up ones you missed",
+    "notes": "Each episode has 10 optional photos and a bronze for each, plus one for the full set. Several need a rewind or a dialogue choice first; the steps say when. Story choices do not affect any trophy."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Play the episodes",
+      "steps": [
+        {
+          "id": "s1-1",
+          "text": "In each scene, check the Episodes tab before moving on and take every photo listed for it."
+        },
+        {
+          "id": "s1-2",
+          "text": "If you miss one, finish the episode and replay that chapter from the main menu."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "episode-1",
+      "short": "E1",
+      "title": "Episode 1: Chrysalis",
+      "items": [
+        {
+          "id": "e1-photo-1",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 1",
+          "where": "Classroom at the start: look at the writing on your desk and photograph it.",
+          "trophyIds": [
+            2,
+            12
+          ],
+          "images": [
+            {
+              "url": "https://gamepressure.com/lifeisstrange/gfx/word/108258219.jpg",
+              "caption": "Photo 1",
+              "credit": "Gamepressure",
+              "sourcePage": "https://gamepressure.com/lifeisstrange/chrysalis-photos/z57338"
+            }
+          ]
+        },
+        {
+          "id": "e1-photo-2",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 2",
+          "where": "Outside near the statue: walk up to it and take the picture.",
+          "trophyIds": [
+            3,
+            12
+          ],
+          "images": [
+            {
+              "url": "https://gamepressure.com/lifeisstrange/gfx/word/108258235.jpg",
+              "caption": "Photo 2",
+              "credit": "Gamepressure",
+              "sourcePage": "https://gamepressure.com/lifeisstrange/chrysalis-photos/z57338"
+            }
+          ]
+        },
+        {
+          "id": "e1-photo-3",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 3",
+          "where": "Talk to Justin, rewind to learn the right answer (Tre Flip), then photograph his friend after the fall.",
+          "trophyIds": [
+            4,
+            12
+          ],
+          "images": [
+            {
+              "url": "https://gamepressure.com/lifeisstrange/gfx/word/108258251.jpg",
+              "caption": "Photo 3",
+              "credit": "Gamepressure",
+              "sourcePage": "https://gamepressure.com/lifeisstrange/chrysalis-photos/z57338"
+            }
+          ]
+        },
+        {
+          "id": "e1-photo-4",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 4",
+          "where": "On the way to the dorms, while Victoria's group blocks the steps: go left to a tree with a squirrel.",
+          "trophyIds": [
+            5,
+            12
+          ],
+          "images": [
+            {
+              "url": "https://gamepressure.com/lifeisstrange/gfx/word/108258266.jpg",
+              "caption": "Photo 4",
+              "credit": "Gamepressure",
+              "sourcePage": "https://gamepressure.com/lifeisstrange/chrysalis-photos/z57338"
+            }
+          ]
+        },
+        {
+          "id": "e1-photo-5",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 5",
+          "where": "Your dorm room: take a selfie at the mirror.",
+          "trophyIds": [
+            6,
+            12
+          ],
+          "images": [
+            {
+              "url": "https://gamepressure.com/lifeisstrange/gfx/word/108258282.jpg",
+              "caption": "Photo 5",
+              "credit": "Gamepressure",
+              "sourcePage": "https://gamepressure.com/lifeisstrange/chrysalis-photos/z57338"
+            }
+          ]
+        },
+        {
+          "id": "e1-photo-6",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 6",
+          "where": "Victoria's room: get close to the wall, knock the pinned photos, then photograph them.",
+          "trophyIds": [
+            7,
+            12
+          ],
+          "images": [
+            {
+              "url": "https://gamepressure.com/lifeisstrange/gfx/word/108258297.jpg",
+              "caption": "Photo 6",
+              "credit": "Gamepressure",
+              "sourcePage": "https://gamepressure.com/lifeisstrange/chrysalis-photos/z57338"
+            }
+          ]
+        },
+        {
+          "id": "e1-photo-7",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 7",
+          "where": "After warning Alyssa about the ball, photograph the broken window.",
+          "trophyIds": [
+            8,
+            12
+          ],
+          "images": [
+            {
+              "url": "https://gamepressure.com/lifeisstrange/gfx/word/108258313.jpg",
+              "caption": "Photo 7",
+              "credit": "Gamepressure",
+              "sourcePage": "https://gamepressure.com/lifeisstrange/chrysalis-photos/z57338"
+            }
+          ]
+        },
+        {
+          "id": "e1-photo-8",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 8",
+          "where": "Parking lot: draw on the van window, then photograph the drawing.",
+          "trophyIds": [
+            9,
+            12
+          ],
+          "images": [
+            {
+              "url": "https://gamepressure.com/lifeisstrange/gfx/word/108258329.jpg",
+              "caption": "Photo 8",
+              "credit": "Gamepressure",
+              "sourcePage": "https://gamepressure.com/lifeisstrange/chrysalis-photos/z57338"
+            }
+          ]
+        },
+        {
+          "id": "e1-photo-9",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 9",
+          "where": "Path after Chloe's house, before the lighthouse: turn round and photograph the big rock, then the bird on it.",
+          "trophyIds": [
+            10,
+            12
+          ],
+          "images": [
+            {
+              "url": "https://gamepressure.com/lifeisstrange/gfx/word/108258344.jpg",
+              "caption": "Photo 9",
+              "credit": "Gamepressure",
+              "sourcePage": "https://gamepressure.com/lifeisstrange/chrysalis-photos/z57338"
+            }
+          ]
+        },
+        {
+          "id": "e1-photo-10",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 10",
+          "where": "At the lighthouse, stand behind Chloe as she sits and take the shot.",
+          "trophyIds": [
+            11,
+            12
+          ],
+          "images": [
+            {
+              "url": "https://gamepressure.com/lifeisstrange/gfx/word/108258360.jpg",
+              "caption": "Photo 10",
+              "credit": "Gamepressure",
+              "sourcePage": "https://gamepressure.com/lifeisstrange/chrysalis-photos/z57338"
+            }
+          ]
+        },
+        {
+          "id": "finish-1",
+          "kind": "trophy",
+          "name": "Chrysalis",
+          "where": "Finish Episode 1.",
+          "trophyIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "episode-2",
+      "short": "E2",
+      "title": "Episode 2: Out of Time",
+      "items": [
+        {
+          "id": "e2-photo-1",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 1",
+          "where": "Chapter 1, Kate's room: go to the rabbit cage.",
+          "trophyIds": [
+            14,
+            24
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/597736426.jpg",
+              "caption": "Photo 1",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/out-of-time-photos/z575de"
+            }
+          ]
+        },
+        {
+          "id": "e2-photo-2",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 2",
+          "where": "Outside the dorm: put candy from the bin on the bench, step back until a squirrel comes, then move closer.",
+          "trophyIds": [
+            15,
+            24
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/597736441.jpg",
+              "caption": "Photo 2",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/out-of-time-photos/z575de"
+            }
+          ]
+        },
+        {
+          "id": "e2-photo-3",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 3",
+          "where": "Two Whales diner: photograph the whale sign above the door.",
+          "trophyIds": [
+            16,
+            24
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/597736457.jpg",
+              "caption": "Photo 3",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/out-of-time-photos/z575de"
+            }
+          ]
+        },
+        {
+          "id": "e2-photo-4",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 4",
+          "where": "Car park trailer with the guard dog: go round the diner to the back alley and shoot from the fence.",
+          "trophyIds": [
+            17,
+            24
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/597736472.jpg",
+              "caption": "Photo 4",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/out-of-time-photos/z575de"
+            }
+          ]
+        },
+        {
+          "id": "e2-photo-5",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 5",
+          "where": "Diner restroom: check the mirror for a note and photograph it.",
+          "trophyIds": [
+            18,
+            24
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/597736488.jpg",
+              "caption": "Photo 5",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/out-of-time-photos/z575de"
+            }
+          ]
+        },
+        {
+          "id": "e2-photo-6",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 6",
+          "where": "Junkyard: approach the school bus from its left side.",
+          "trophyIds": [
+            19,
+            24
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/597736504.jpg",
+              "caption": "Photo 6",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/out-of-time-photos/z575de"
+            }
+          ]
+        },
+        {
+          "id": "e2-photo-7",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 7",
+          "where": "Behind the school bus, in a small clearing: the deer.",
+          "trophyIds": [
+            20,
+            24
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/597736519.jpg",
+              "caption": "Photo 7",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/out-of-time-photos/z575de"
+            }
+          ]
+        },
+        {
+          "id": "e2-photo-8",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 8",
+          "where": "After Chloe's photo series, when she lies on the car bonnet: approach from the left.",
+          "trophyIds": [
+            21,
+            24
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/597736535.jpg",
+              "caption": "Photo 8",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/out-of-time-photos/z575de"
+            }
+          ]
+        },
+        {
+          "id": "e2-photo-9",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 9",
+          "where": "Helping Warren in class: rewind, ask the teacher (chlorine), give Warren that answer, then photograph the experiment.",
+          "trophyIds": [
+            22,
+            24
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/597736550.jpg",
+              "caption": "Photo 9",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/out-of-time-photos/z575de"
+            }
+          ]
+        },
+        {
+          "id": "e2-photo-10",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 10",
+          "where": "In class: photograph Alyssa from behind.",
+          "trophyIds": [
+            23,
+            24
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/597736566.jpg",
+              "caption": "Photo 10",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/out-of-time-photos/z575de"
+            }
+          ]
+        },
+        {
+          "id": "finish-2",
+          "kind": "trophy",
+          "name": "Out of Time",
+          "where": "Finish Episode 2.",
+          "trophyIds": [
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": "episode-3",
+      "short": "E3",
+      "title": "Episode 3: Chaos Theory",
+      "items": [
+        {
+          "id": "e3-photo-1",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 1",
+          "where": "Chapter 1, Victoria's room: the glowing figure on the dresser.",
+          "trophyIds": [
+            26,
+            36
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/108010771.jpg",
+              "caption": "Photo 1",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/chaos-theory-photos/z37840"
+            }
+          ]
+        },
+        {
+          "id": "e3-photo-2",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 2",
+          "where": "Right after leaving the dorms: at the bench, rewind so the squirrel is still there, then shoot.",
+          "trophyIds": [
+            27,
+            36
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/108010786.jpg",
+              "caption": "Photo 2",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/chaos-theory-photos/z37840"
+            }
+          ]
+        },
+        {
+          "id": "e3-photo-3",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 3",
+          "where": "Chapter 2, chemistry lab: switch on the aquarium light first.",
+          "trophyIds": [
+            28,
+            36
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/108010802.jpg",
+              "caption": "Photo 3",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/chaos-theory-photos/z37840"
+            }
+          ]
+        },
+        {
+          "id": "e3-photo-4",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 4",
+          "where": "Chemistry lab: the skeleton beside the sodium chlorate shelf.",
+          "trophyIds": [
+            29,
+            36
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/108010817.jpg",
+              "caption": "Photo 4",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/chaos-theory-photos/z37840"
+            }
+          ]
+        },
+        {
+          "id": "e3-photo-5",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 5",
+          "where": "Principal's office: examine the bronze statue on the desk, then look at Chloe to get the option.",
+          "trophyIds": [
+            30,
+            36
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/108010833.jpg",
+              "caption": "Photo 5",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/chaos-theory-photos/z37840"
+            }
+          ]
+        },
+        {
+          "id": "e3-photo-6",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 6",
+          "where": "Chloe's house: leave her room, go to the bathroom instead of downstairs, and photograph the mirror.",
+          "trophyIds": [
+            31,
+            36
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/108010849.jpg",
+              "caption": "Photo 6",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/chaos-theory-photos/z37840"
+            }
+          ]
+        },
+        {
+          "id": "e3-photo-7",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 7",
+          "where": "Joyce's kitchen: shoo the bird from the fridge, cupboard and fireplace until it flies out, then shoot it from the marked spot in the yard.",
+          "trophyIds": [
+            32,
+            36
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/108010864.jpg",
+              "caption": "Photo 7",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/chaos-theory-photos/z37840"
+            }
+          ]
+        },
+        {
+          "id": "e3-photo-8",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 8",
+          "where": "Diner: talk to the trucker, rewind and pick the 1977 Needham answer; he lets you photograph his truck across the road.",
+          "trophyIds": [
+            33,
+            36
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/108010880.jpg",
+              "caption": "Photo 8",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/chaos-theory-photos/z37840"
+            }
+          ]
+        },
+        {
+          "id": "e3-photo-9",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 9",
+          "where": "Last chapter: walk round the diner to find the ant swirl.",
+          "trophyIds": [
+            34,
+            36
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/108010895.jpg",
+              "caption": "Photo 9",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/chaos-theory-photos/z37840"
+            }
+          ]
+        },
+        {
+          "id": "e3-photo-10",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 10",
+          "where": "Last chapter: the camera on the kitchen worktop to Chloe's left.",
+          "trophyIds": [
+            35,
+            36
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/108010911.jpg",
+              "caption": "Photo 10",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/chaos-theory-photos/z37840"
+            }
+          ]
+        },
+        {
+          "id": "finish-3",
+          "kind": "trophy",
+          "name": "Chaos Theory",
+          "where": "Finish Episode 3.",
+          "trophyIds": [
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "episode-4",
+      "short": "E4",
+      "title": "Episode 4: Dark Room",
+      "items": [
+        {
+          "id": "e4-photo-1",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 1",
+          "where": "Chapter 2, after waking: get off the bed and walk behind Chloe as she sits.",
+          "trophyIds": [
+            38,
+            48
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/527184396.jpg",
+              "caption": "Photo 1",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/dark-room-photos/zf7a34"
+            }
+          ]
+        },
+        {
+          "id": "e4-photo-2",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 2",
+          "where": "David's garage: move the desk blocking the gate to expose the nest.",
+          "trophyIds": [
+            39,
+            48
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/527184412.jpg",
+              "caption": "Photo 2",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/dark-room-photos/zf7a34"
+            }
+          ]
+        },
+        {
+          "id": "e4-photo-3",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 3",
+          "where": "The rocks in front of the dorms, near the statue.",
+          "trophyIds": [
+            40,
+            48
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/527184427.jpg",
+              "caption": "Photo 3",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/dark-room-photos/zf7a34"
+            }
+          ]
+        },
+        {
+          "id": "e4-photo-4",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 4",
+          "where": "Talk to Samuel about the town, pick the Squirrel option, then lure the second squirrel with the food next to him.",
+          "trophyIds": [
+            41,
+            48
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/527184443.jpg",
+              "caption": "Photo 4",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/dark-room-photos/zf7a34"
+            }
+          ]
+        },
+        {
+          "id": "e4-photo-5",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 5",
+          "where": "Dorm: skip Nathan's room, turn right and photograph the window.",
+          "trophyIds": [
+            42,
+            48
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/527184459.jpg",
+              "caption": "Photo 5",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/dark-room-photos/zf7a34"
+            }
+          ]
+        },
+        {
+          "id": "e4-photo-6",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 6",
+          "where": "Chapter 3, before Frank's camper: walk to the barrier and photograph the dead whales.",
+          "trophyIds": [
+            43,
+            48
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/527184474.jpg",
+              "caption": "Photo 6",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/dark-room-photos/zf7a34"
+            }
+          ]
+        },
+        {
+          "id": "e4-photo-7",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 7",
+          "where": "Before entering the barn: if the bird flies off, step back and rewind, then shoot.",
+          "trophyIds": [
+            44,
+            48
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/527184490.jpg",
+              "caption": "Photo 7",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/dark-room-photos/zf7a34"
+            }
+          ]
+        },
+        {
+          "id": "e4-photo-8",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 8",
+          "where": "Barn, first floor: the sleeping owl.",
+          "trophyIds": [
+            45,
+            48
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/527184505.jpg",
+              "caption": "Photo 8",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/dark-room-photos/zf7a34"
+            }
+          ]
+        },
+        {
+          "id": "e4-photo-9",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 9",
+          "where": "Start of the Vortex Club party: walk to the trampoline and look right.",
+          "trophyIds": [
+            46,
+            48
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/527184521.jpg",
+              "caption": "Photo 9",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/dark-room-photos/zf7a34"
+            }
+          ]
+        },
+        {
+          "id": "e4-photo-10",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 10",
+          "where": "Party bathroom, left of the VIP entrance.",
+          "trophyIds": [
+            47,
+            48
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/527184537.jpg",
+              "caption": "Photo 10",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/dark-room-photos/zf7a34"
+            }
+          ]
+        },
+        {
+          "id": "finish-4",
+          "kind": "trophy",
+          "name": "Dark Room",
+          "where": "Finish Episode 4.",
+          "trophyIds": [
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "id": "episode-5",
+      "short": "E5",
+      "title": "Episode 5: Polarized",
+      "items": [
+        {
+          "id": "e5-photo-1",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 1",
+          "where": "After waking in Jefferson's classroom (Dark Room): walk to Kate, choose Comfort, talk, then photograph her.",
+          "trophyIds": [
+            50,
+            60
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/432240394.jpg",
+              "caption": "Photo 1",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/photos/z77df6"
+            }
+          ]
+        },
+        {
+          "id": "e5-photo-2",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 2",
+          "where": "Gallery, lower level: check the camera beside the woman sitting with her back to you, then shoot.",
+          "trophyIds": [
+            51,
+            60
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/432240409.jpg",
+              "caption": "Photo 2",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/photos/z77df6"
+            }
+          ]
+        },
+        {
+          "id": "e5-photo-3",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 3",
+          "where": "Talk with Jefferson: choose \"One last picture?\".",
+          "trophyIds": [
+            52,
+            60
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/432240425.jpg",
+              "caption": "Photo 3",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/photos/z77df6"
+            }
+          ]
+        },
+        {
+          "id": "e5-photo-4",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 4",
+          "where": "Dead whale at the entrance of the Two Whales: put out the fire first.",
+          "trophyIds": [
+            53,
+            60
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/432240441.jpg",
+              "caption": "Photo 4",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/photos/z77df6"
+            }
+          ]
+        },
+        {
+          "id": "e5-photo-5",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 5",
+          "where": "Next to the Two Whales entrance: look up at the car on the roof of the building nearby.",
+          "trophyIds": [
+            54,
+            60
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/432240456.jpg",
+              "caption": "Photo 5",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/photos/z77df6"
+            }
+          ]
+        },
+        {
+          "id": "e5-photo-6",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 6",
+          "where": "Jefferson's classroom: change the text on the middle table to \"Chloe 4 Life\" and photograph it.",
+          "trophyIds": [
+            55,
+            60
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/432240472.jpg",
+              "caption": "Photo 6",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/photos/z77df6"
+            }
+          ]
+        },
+        {
+          "id": "e5-photo-7",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 7",
+          "where": "Nightmare, fourth part as Max: the window on the right of the corridor, two squirrels.",
+          "trophyIds": [
+            56,
+            60
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/432240487.jpg",
+              "caption": "Photo 7",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/photos/z77df6"
+            }
+          ]
+        },
+        {
+          "id": "e5-photo-8",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 8",
+          "where": "After leaving the classroom, before the bathroom: turn right to the skeleton, rewind to the right moment, then shoot.",
+          "trophyIds": [
+            57,
+            60
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/432240503.jpg",
+              "caption": "Photo 8",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/photos/z77df6"
+            }
+          ]
+        },
+        {
+          "id": "e5-photo-9",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 9",
+          "where": "School lockers part: go right to Max's locker, open it and photograph it.",
+          "trophyIds": [
+            58,
+            60
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/432240519.jpg",
+              "caption": "Photo 9",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/photos/z77df6"
+            }
+          ]
+        },
+        {
+          "id": "e5-photo-10",
+          "kind": "collectible",
+          "category": "Optional photo",
+          "name": "Photo 10",
+          "where": "Junkyard, after collecting the five bottles (four on orange cars, one in the room with a chair).",
+          "trophyIds": [
+            59,
+            60
+          ],
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/lifeisstrange/gfx/word/432240534.jpg",
+              "caption": "Photo 10",
+              "credit": "Gamepressure",
+              "sourcePage": "https://www.gamepressure.com/lifeisstrange/photos/z77df6"
+            }
+          ]
+        },
+        {
+          "id": "finish-5",
+          "kind": "trophy",
+          "name": "Polarized",
+          "where": "Finish Episode 5.",
+          "trophyIds": [
+            49
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 12,
+      "tip": "All 10 optional photos in Episode 1."
+    },
+    {
+      "trophyId": 24,
+      "tip": "All 10 optional photos in Episode 2."
+    },
+    {
+      "trophyId": 36,
+      "tip": "All 10 optional photos in Episode 3."
+    },
+    {
+      "trophyId": 48,
+      "tip": "All 10 optional photos in Episode 4."
+    },
+    {
+      "trophyId": 60,
+      "tip": "All 10 optional photos in Episode 5."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gamepressure: Episode 1 photos",
+      "url": "https://gamepressure.com/lifeisstrange/chrysalis-photos/z57338",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamepressure: Episode 2 photos",
+      "url": "https://www.gamepressure.com/lifeisstrange/out-of-time-photos/z575de",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamepressure: Episode 3 photos",
+      "url": "https://www.gamepressure.com/lifeisstrange/chaos-theory-photos/z37840",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamepressure: Episode 4 photos",
+      "url": "https://www.gamepressure.com/lifeisstrange/dark-room-photos/zf7a34",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamepressure: Episode 5 photos",
+      "url": "https://www.gamepressure.com/lifeisstrange/photos/z77df6",
+      "kind": "guide"
+    }
+  ],
+  "platform": "PS4"
+}

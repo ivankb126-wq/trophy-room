@@ -1,0 +1,1538 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Life is Strange: Double Exposure",
+  "npCommunicationId": "NPWR40463_00",
+  "sectionLabel": "Chapters",
+  "overview": {
+    "difficulty": "Easy",
+    "time": "About 15 hours",
+    "playthroughs": "2 (Bay or Bae needs both Chapter 1 answers), or 1 plus a replay from Chapter 1 with Chapter Select",
+    "onlineTrophies": "None",
+    "missableTrophies": "Most are tied to a scene, but Chapter Select brings them back. Use \"Explore Scene\", not \"Restart Scene\", which overwrites later progress",
+    "glitchyTrophies": "Frame Fatale: several players report it not popping",
+    "notes": "Polaroids are found (they count for each chapter's photo trophy); snapshots are taken with the camera (they count for Frame Fatale). In Chapter 5 some snapshots depend on whether you romanced Vinh. Cat items need the free Exclusive Cat Content DLC and are not needed for the platinum."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "First playthrough",
+      "steps": [
+        {
+          "id": "s1-1",
+          "text": "Play chapter by chapter with the Chapters tab open: grab polaroids, take snapshots and do the side trophies in each scene."
+        },
+        {
+          "id": "s1-2",
+          "text": "Pick one romance result in Chapter 3."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Mop-up",
+      "steps": [
+        {
+          "id": "s2-1",
+          "text": "Use Chapter Select > Explore Scene for missed items and the other three romance results."
+        },
+        {
+          "id": "s2-2",
+          "text": "Replay from Chapter 1 with the other answer about Chloe and finish again for Bay or Bae."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "chapter-1",
+      "short": "1",
+      "title": "Chapter 1: Still Life",
+      "items": [
+        {
+          "id": "puzzle-box",
+          "kind": "trophy",
+          "name": "Thinking Outside the Box",
+          "where": "Part 1, \"Back to School Blues\": pick up Reggie's puzzle box, ask \"What's this puzzle box?\", then turn it and press the eye, the founder statue, the bird, and the founder statue again. Part 2 is in Chapter 2.",
+          "trophyIds": [
+            29
+          ],
+          "missable": true,
+          "missableNote": "Two scenes, Chapters 1 and 2. Replay with Chapter Select (Explore Scene) if you miss it."
+        },
+        {
+          "id": "mail",
+          "kind": "trophy",
+          "name": "The Mail Gaze",
+          "where": "\"Back to School Blues\": talk to Vinh in the Admin Building, go down the hall into the room on the left (by the man on the bench), take the package from the mail bin and bring it to Vinh. Needed for Favor Saver too.",
+          "trophyIds": [
+            17
+          ],
+          "missable": true,
+          "missableNote": "Chapter 1 only. Replay with Chapter Select (Explore Scene) if you miss it."
+        },
+        {
+          "id": "cap",
+          "kind": "trophy",
+          "name": "Putting the \"Cap\" in \"Caper\"",
+          "where": "\"Things Are Looking Up\": get the bottle cap from Moses on the roof, hide it in the sour candy next to Safi's chair, then ask Safi \"Want some candy?\".",
+          "trophyIds": [
+            31
+          ],
+          "missable": true,
+          "missableNote": "Chapter 1 only. Replay with Chapter Select (Explore Scene) if you miss it."
+        },
+        {
+          "id": "bay-bae",
+          "kind": "trophy",
+          "name": "Bay or Bae",
+          "where": "Turtle Bar with Safi after the bowling alley: she asks what happened to Chloe. \"She Died\" is the Bay ending, \"We Broke Up\" the Bae ending. You need both, so finish the game twice (or replay from here).",
+          "trophyIds": [
+            13
+          ],
+          "missable": true,
+          "missableNote": "Needs a second playthrough with the other answer."
+        },
+        {
+          "id": "polaroid-1",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 1",
+          "where": "Turtle Bar: far end of the bar, by a door (after the painting).",
+          "trophyIds": [
+            2,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-7.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "polaroid-2",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 2",
+          "where": "Leaving the rooftop: on the ground on the left at a crossing.",
+          "trophyIds": [
+            2,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-12.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "polaroid-3",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 3",
+          "where": "Downstairs, turn right: on the window by the telescope.",
+          "trophyIds": [
+            2,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-13.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-1",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 1",
+          "where": "Bar, after the bar photo: the stain on the left wall where Safi stands.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-2.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-2",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 2",
+          "where": "Bowling lanes on the right, a little further on (story).",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-3.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-3",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 3",
+          "where": "Bowling shoes on the right, before you climb the shoe rack.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-4.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-4",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 4",
+          "where": "Next room past the shoe shelf: the red ball hanging from the ceiling (story).",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-5.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-5",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 5",
+          "where": "Rooftop: walk up to Moses.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-10.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-6",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 6",
+          "where": "Rooftop: Safi, before you talk to her.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-11.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "ch1",
+          "kind": "trophy",
+          "name": "Split Decision",
+          "where": "Finish Chapter 1.",
+          "trophyIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "short": "2",
+      "title": "Chapter 2: Penumbra",
+      "items": [
+        {
+          "id": "loyal-flush",
+          "kind": "trophy",
+          "name": "Loyal Flush",
+          "where": "\"Table for Three\": after Safi and Yasmin leave, talk to the two men by the bar opposite the toilets, switch to the Dead World and listen again. Take the Bathroom Key opposite the Employees Only door and put it back in the same spot in the Living World.",
+          "trophyIds": [
+            15
+          ],
+          "missable": true,
+          "missableNote": "Chapter 2 only. Replay with Chapter Select (Explore Scene) if you miss it."
+        },
+        {
+          "id": "favor",
+          "kind": "trophy",
+          "name": "Favor Saver",
+          "where": "\"By the Horns\": in the Dead World, Vinh gives you the passcode; choose \"Save it for later\". Needs The Mail Gaze from Chapter 1.",
+          "trophyIds": [
+            30
+          ],
+          "missable": true,
+          "missableNote": "Chapter 2 only. Replay with Chapter Select (Explore Scene) if you miss it."
+        },
+        {
+          "id": "platypus",
+          "kind": "trophy",
+          "name": "Platypus Genius",
+          "where": "Sign up at the platypus flyer by the statue in front of the bank (Dead World), then read all six messages as they arrive up to Chapter 5.",
+          "trophyIds": [
+            32
+          ],
+          "missable": true,
+          "missableNote": "The sign-up is in Chapter 2. Replay with Chapter Select (Explore Scene) if you miss it."
+        },
+        {
+          "id": "crime",
+          "kind": "trophy",
+          "name": "Be Great, Do Crime!",
+          "where": "\"Avoiding Detection\": Agree when Detective Alderman asks. Then at the end, \"Photo Finished\", choose \"I'm not actually going to cooperate\" with Moses.",
+          "trophyIds": [
+            23
+          ],
+          "missable": true,
+          "missableNote": "Two choices in Chapter 2. Replay with Chapter Select (Explore Scene) if you miss it."
+        },
+        {
+          "id": "plants",
+          "kind": "step",
+          "name": "Water both plants (Thirst Trip)",
+          "where": "\"By the Horns\": the plant by the aquarium in Gwen's office (Dead World). \"Photo Finished\": the big plant in the corner of Max's living room (Living World).",
+          "trophyIds": [
+            25
+          ],
+          "missable": true,
+          "missableNote": "Chapter 2 only. Replay with Chapter Select (Explore Scene) if you miss it."
+        },
+        {
+          "id": "busts",
+          "kind": "step",
+          "name": "Remove the beards from the three library busts (Clutterbug)",
+          "where": "Part of the decorations for Clutterbug. The other decorations (the mascot toys and roses in Chapter 1) are in the PowerPyx collectible guide.",
+          "trophyIds": [
+            24
+          ],
+          "missable": true,
+          "missableNote": "Decorations sit in Chapters 1 and 2. Replay with Chapter Select (Explore Scene) if you miss it."
+        },
+        {
+          "id": "puzzle-box-2",
+          "kind": "trophy",
+          "name": "Thinking Outside the Box (part 2)",
+          "where": "\"Photo Finished\", kitchen: set the sliders, the Abraxas logo face and the dials, then take off the lid.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "gwen-books",
+          "kind": "step",
+          "name": "Read Gwen's books 1 and 2 (Page Turner)",
+          "where": "Chapter 2. Lucas's books are in Chapter 3.",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "cat-prep",
+          "kind": "step",
+          "name": "Cat DLC: let the cat in, feed it, make it a bed",
+          "where": "\"Photo Finished\". Needed for both cat trophies in Chapter 4.",
+          "trophyIds": [
+            33,
+            34
+          ]
+        },
+        {
+          "id": "polaroid-4",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 4",
+          "where": "Dead World: round the corner from the entrance, on a table.",
+          "trophyIds": [
+            4,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-15.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "polaroid-5",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 5",
+          "where": "Living World: table near the abstract sculpture, after the platypus flyer.",
+          "trophyIds": [
+            4,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-16.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "polaroid-6",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 6",
+          "where": "Crime scene: on the bench, pick it up as soon as you arrive.",
+          "trophyIds": [
+            4,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-22.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "polaroid-7",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 7",
+          "where": "Moses's lab, Dead World: on the table with the computer.",
+          "trophyIds": [
+            4,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-23.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "polaroid-8",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 8",
+          "where": "Max's living room, Dead World: on the radio.",
+          "trophyIds": [
+            4,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-24.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-7",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 7",
+          "where": "Bar: turn round when you get control and snap Safi and Yasmin.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-14.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-8",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 8",
+          "where": "Snowman on the pond shore: walk round the pond after Polaroid 5.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-17.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-9",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 9",
+          "where": "Phone booth in the Fine Arts cafe, opposite Gwen's office.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-18.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-10",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 10",
+          "where": "Bookend on the bookshelf, after watering the plant in the Dead World.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-19.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-11",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 11",
+          "where": "Lucas by his vandalised expo stand (story).",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-20.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-12",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 12",
+          "where": "Vinh in the Dead World, before you talk to him.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-21.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-13",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 13",
+          "where": "A mug up a tree on the right: go back before the policeman at the gate (also Clue 3).",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-96.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-95.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-14",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 14",
+          "where": "Mural in Moses's lab area: interact with it, then take the photo from upstairs.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-72.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-73.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-15",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 15",
+          "where": "Cat DLC only: the cat in Max's house after letting it in and making its bed.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-25.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "ch2",
+          "kind": "trophy",
+          "name": "Bullet, Proof",
+          "where": "Finish Chapter 2.",
+          "trophyIds": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "short": "3",
+      "title": "Chapter 3: Spin",
+      "items": [
+        {
+          "id": "lucas-books",
+          "kind": "step",
+          "name": "Read Lucas's books 1 to 3 (Page Turner)",
+          "where": "\"Re: Verses\". Book 3 comes with the story.",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "romance-amanda",
+          "kind": "trophy",
+          "name": "A Nice Girl Who Runs a Bar",
+          "where": "\"Nobody Wants to Drink Alone\", Turtle Bar: talk to Amanda and Vinh; kiss Amanda, pass on Vinh. Pops when you leave the bar.",
+          "trophyIds": [
+            19
+          ],
+          "missable": true,
+          "missableNote": "One romance result per run. Replay with Chapter Select (Explore Scene) if you miss it."
+        },
+        {
+          "id": "romance-vinh",
+          "kind": "trophy",
+          "name": "Only Eyes for the Bad Boy",
+          "where": "Same scene: kiss Vinh, pass on Amanda.",
+          "trophyIds": [
+            20
+          ],
+          "missable": true,
+          "missableNote": "One romance result per run. Replay with Chapter Select (Explore Scene) if you miss it."
+        },
+        {
+          "id": "romance-none",
+          "kind": "trophy",
+          "name": "Romantically Disentangled",
+          "where": "Same scene: pass on both.",
+          "trophyIds": [
+            21
+          ],
+          "missable": true,
+          "missableNote": "One romance result per run. Replay with Chapter Select (Explore Scene) if you miss it."
+        },
+        {
+          "id": "romance-both",
+          "kind": "trophy",
+          "name": "It's Complicated",
+          "where": "Same scene: kiss both.",
+          "trophyIds": [
+            22
+          ],
+          "missable": true,
+          "missableNote": "One romance result per run. Replay with Chapter Select (Explore Scene) if you miss it."
+        },
+        {
+          "id": "polaroid-9",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 9",
+          "where": "Coffee bar near Gwen's office, on the last table.",
+          "trophyIds": [
+            6,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-27.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "polaroid-10",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 10",
+          "where": "Dead World, Vinh's office: on the table to the right.",
+          "trophyIds": [
+            6,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-29.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "polaroid-11",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 11",
+          "where": "Lucas's office, left of the golden typewriter.",
+          "trophyIds": [
+            6,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-32.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "polaroid-12",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 12",
+          "where": "Turtle Bar: at the end of the bar turn left, on a barrel.",
+          "trophyIds": [
+            6,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-33.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "polaroid-13",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 13",
+          "where": "Dead World: on a table in the living room corner, after the cat snapshot.",
+          "trophyIds": [
+            6,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-37.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-16",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 16",
+          "where": "Snowdrops next to the first bench at the crime scene.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-26.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-17",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 17",
+          "where": "Stained glass window of the Fine Arts building: interact behind the tree, then snap it from the front.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-101.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-102.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-18",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 18",
+          "where": "Record player in Gwen's office, on the right as you enter.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-28.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-19",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 19",
+          "where": "Hedgehog on Vinh's desk: turn round after picking up Polaroid 10.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-30.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-20",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 20",
+          "where": "Golden typewriter in Lucas's office, on the right as you enter.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-31.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-21",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 21",
+          "where": "Vinh, after the story talk with him.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-34.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-22",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 22",
+          "where": "Amanda, after the story talk with Vinh.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-35.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-23",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 23",
+          "where": "Cat DLC only: the cat on the fridge in Max's kitchen.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-heavy-petting-5.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "ch3",
+          "kind": "trophy",
+          "name": "Face to Façade",
+          "where": "Finish Chapter 3.",
+          "trophyIds": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "short": "4",
+      "title": "Chapter 4: Diptych",
+      "items": [
+        {
+          "id": "gingerbread",
+          "kind": "trophy",
+          "name": "Home Sweet Home",
+          "where": "\"No Party Like a Krampus Party\": talk to Moses in the Dead World about his gingerbread house, ask Safi for the broken chimney with the second option (Circle), and give it to Moses in the Dead World.",
+          "trophyIds": [
+            16
+          ],
+          "missable": true,
+          "missableNote": "Chapter 4 only. Replay with Chapter Select (Explore Scene) if you miss it."
+        },
+        {
+          "id": "cat-owner",
+          "kind": "trophy",
+          "name": "Nothing Lasts Fur-Ever",
+          "where": "Cat DLC: after the Chapter 2 cat prep, in \"No Party Like a Krampus Party\" look once at Loretta's red cat flyer by Diamond and Moses in the Turtle Bar and scan its QR code.",
+          "trophyIds": [
+            33
+          ],
+          "missable": true,
+          "missableNote": "Chapter 4 only. Replay with Chapter Select (Explore Scene) if you miss it."
+        },
+        {
+          "id": "cat-pet",
+          "kind": "trophy",
+          "name": "Heavy Petting",
+          "where": "Cat DLC: in \"I Thought I Was the Only One\" go upstairs in the Living World and pet the cat on the bed.",
+          "trophyIds": [
+            34
+          ],
+          "missable": true,
+          "missableNote": "Chapter 4 only. Replay with Chapter Select (Explore Scene) if you miss it."
+        },
+        {
+          "id": "polaroid-14",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 14",
+          "where": "Max's living room corner, Dead World, at the start of the chapter.",
+          "trophyIds": [
+            8,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-38.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "polaroid-15",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 15",
+          "where": "Dead World: on a table right next to the stage.",
+          "trophyIds": [
+            8,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-42.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "polaroid-16",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 16",
+          "where": "Next to Lucas and Safi (as Loretta): pick it up before talking to them.",
+          "trophyIds": [
+            8,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-45.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "polaroid-17",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 17",
+          "where": "Table near the abstract sculpture and red memory stone, after exposing Lucas.",
+          "trophyIds": [
+            8,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-46.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-24",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 24",
+          "where": "Cat DLC only: the cat on the bed upstairs (Living World), after Polaroid 14.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-39.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-25",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 25",
+          "where": "Bar, right of Reggie: the Abraxas Kid.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-40.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-26",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 26",
+          "where": "Behind the Abraxas Kid: the stage, standing in front of the projector.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-41.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-27",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 27",
+          "where": "Diamond and Moses, before asking Moses for help with the projector.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-43.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-28",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 28",
+          "where": "The gingerbread house, once fixed.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-44.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "ch4",
+          "kind": "trophy",
+          "name": "Fade to White",
+          "where": "Finish Chapter 4.",
+          "trophyIds": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-5",
+      "short": "5",
+      "title": "Chapter 5: Decoherence",
+      "items": [
+        {
+          "id": "polaroid-18",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 18",
+          "where": "Rooftop with Moses: cross it and go to the railing.",
+          "trophyIds": [
+            10,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-47.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "polaroid-19",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 19",
+          "where": "Bathroom: turn round as soon as you control Max.",
+          "trophyIds": [
+            10,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-48.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "polaroid-20",
+          "kind": "collectible",
+          "category": "Polaroid",
+          "name": "Polaroid 20",
+          "where": "Dead World: table in front of the stage, after the bowling area and the Turtle Bar.",
+          "trophyIds": [
+            10,
+            11
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-51.jpg",
+              "caption": "polaroid",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-29",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 29",
+          "where": "Bowling alley: Lucas, after talking to him at the cherry blossom tree.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-50.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-30",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 30",
+          "where": "Gwen outside the bar, before you talk to her.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-52.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-31",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 31",
+          "where": "Reggie by the big red stone in front of the school, after talking to him (if you romanced Vinh).",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-53.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-32",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 32",
+          "where": "Loretta next to Reggie, after talking to her (if you romanced Vinh; otherwise you get 33).",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-54.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-33",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 33",
+          "where": "Loretta with the cat, after talking to her (if you did not romance Vinh).",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-70.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-34",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 34",
+          "where": "The founder statue in front of the school, with Lucas sitting by it.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-55.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-35",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 35",
+          "where": "Turtle Bar: Moses, after talking to him.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-56.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-36",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 36",
+          "where": "Turtle Bar: Vinh, after talking to him (if you romanced him; otherwise you get 37).",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-57.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-37",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 37",
+          "where": "Turtle Bar: Reggie and Vinh together (if you did not romance Vinh).",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-71.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-38",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 38",
+          "where": "Turtle Bar: Amanda, after talking to her.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-58.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-39",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 39",
+          "where": "Turtle Bar: Diamond, after talking to her.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-59.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "snapshot-40",
+          "kind": "collectible",
+          "category": "Snapshot",
+          "name": "Snapshot 40",
+          "where": "Turtle Bar: Gwen, after talking to her. May not appear, depending on choices.",
+          "trophyIds": [
+            18
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/life-is-strange-double-exposure-collectibles-110.jpg",
+              "caption": "snapshot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "ch5",
+          "kind": "trophy",
+          "name": "Tempest Fugit",
+          "where": "Finish Chapter 5.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "ending",
+          "kind": "trophy",
+          "name": "Commencement",
+          "where": "Finish the game.",
+          "trophyIds": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "across",
+      "short": "All",
+      "title": "Across all chapters",
+      "items": [
+        {
+          "id": "clues",
+          "kind": "trophy",
+          "name": "Clue Me In",
+          "where": "All 5 clues: 1 the roses (Chapter 1), 2 a Lucas book (Chapter 2), 3 the mug in the tree (Snapshot 13), 4 the candy after leaving the university, 5 the USB stick (save it when Gwen burns the evidence).",
+          "trophyIds": [
+            28
+          ],
+          "missable": true,
+          "missableNote": "Each clue is tied to its scene. Replay with Chapter Select (Explore Scene) if you miss it."
+        },
+        {
+          "id": "projects",
+          "kind": "trophy",
+          "name": "Patronizing (The Good Kind)",
+          "where": "Interact with everyone's project: the origami flower, Loretta's projects, the Abraxas Kids, the art project, Diamond's project and Safi's book. PowerPyx's entry for this was unfinished; one player says it popped after photographing the mural in Chapter 3. Location not fully confirmed.",
+          "trophyIds": [
+            27
+          ],
+          "missable": true,
+          "missableNote": "Projects sit in different chapters. Replay with Chapter Select (Explore Scene) if you miss it.",
+          "locationConfirmed": false
+        },
+        {
+          "id": "all-snapshots",
+          "kind": "trophy",
+          "name": "Frame Fatale",
+          "where": "Take every snapshot (Snapshot items in each chapter). Several players say it did not pop for them even after all snapshots, so it may be glitched.",
+          "trophyIds": [
+            18
+          ],
+          "missable": true,
+          "missableNote": "Snapshots are scene-bound. Replay with Chapter Select (Explore Scene) if you miss it."
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 11,
+      "tip": "All 20 polaroids (3, 5, 5, 4 and 3 per chapter)."
+    },
+    {
+      "trophyId": 13,
+      "tip": "Turtle Bar in Chapter 1: \"She Died\" and \"We Broke Up\" on two finished runs.",
+      "missable": true,
+      "itemIds": [
+        "bay-bae"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Double Exposure trophy guide",
+      "url": "https://www.powerpyx.com/life-is-strange-double-exposure-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: collectible locations",
+      "url": "https://www.powerpyx.com/life-is-strange-double-exposure-collectible-locations-guide/",
+      "kind": "guide"
+    }
+  ],
+  "platform": "PS5"
+}
