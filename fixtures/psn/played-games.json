@@ -1,0 +1,26 @@
+[
+ {
+  "titleId": "PPSA90001_00",
+  "name": "A Plague Tale: Requiem",
+  "imageUrl": "https://example.invalid/fixture-icon.png",
+  "lastPlayedDateTime": "2026-11-29T21:00:00Z"
+ },
+ {
+  "titleId": "PPSA90003_00",
+  "name": "Cyberpunk 2077",
+  "imageUrl": "https://example.invalid/fixture-icon.png",
+  "lastPlayedDateTime": "2026-12-01T20:00:00Z"
+ },
+ {
+  "titleId": "CUSA90002_00",
+  "name": "Cyberpunk 2077",
+  "imageUrl": "https://example.invalid/fixture-icon.png",
+  "lastPlayedDateTime": "2021-03-02T20:00:00Z"
+ },
+ {
+  "titleId": "PPSA90008_00",
+  "name": "Mafia: The Old Country",
+  "imageUrl": "https://example.invalid/fixture-icon.png",
+  "lastPlayedDateTime": "2026-12-02T19:30:00Z"
+ }
+]

@@ -1,0 +1,37 @@
+{
+  "$comment": "Games tracked by Trophy Room. 'slug' never changes (ticks and guides are saved by it). The sync links each game to a PSN trophy list by npCommunicationId when it is set here, otherwise by name ('aliases' lists other spellings) and 'platform'. After the first real sync, pin npCommunicationId for every game so EU and US versions can never be mixed up.",
+  "psnId": "Bistry_",
+  "games": [
+    { "slug": "a-plague-tale-requiem", "name": "A Plague Tale: Requiem", "group": "close" },
+    { "slug": "banishers-ghosts-of-new-eden", "name": "Banishers: Ghosts of New Eden", "group": "close" },
+    { "slug": "kena-bridge-of-spirits", "name": "Kena: Bridge of Spirits", "group": "close" },
+    { "slug": "cyberpunk-2077", "name": "Cyberpunk 2077", "platform": "PS5", "group": "close" },
+    { "slug": "the-outer-worlds", "name": "The Outer Worlds", "group": "close" },
+    { "slug": "dishonored-2", "name": "Dishonored 2", "group": "close" },
+    { "slug": "mafia-iii", "name": "Mafia III", "aliases": ["Mafia III: Definitive Edition"], "group": "close" },
+    { "slug": "mass-effect-andromeda", "name": "Mass Effect: Andromeda", "group": "close" },
+    { "slug": "watch-dogs", "name": "Watch Dogs", "aliases": ["Watch_Dogs"], "group": "close" },
+    { "slug": "assassins-creed-iii", "name": "Assassin's Creed III", "aliases": ["Assassin's Creed III Remastered", "Assassin's Creed III: Remastered"], "group": "close" },
+    { "slug": "star-wars-outlaws", "name": "Star Wars Outlaws", "group": "close" },
+    { "slug": "vampyr", "name": "Vampyr", "group": "close" },
+    { "slug": "the-outer-worlds-2", "name": "The Outer Worlds 2", "group": "close" },
+    { "slug": "watch-dogs-2", "name": "Watch Dogs 2", "aliases": ["Watch_Dogs 2"], "group": "close" },
+
+    { "slug": "the-devil-in-me", "name": "The Dark Pictures Anthology: The Devil in Me", "aliases": ["The Devil in Me"], "group": "started" },
+    { "slug": "split-fiction", "name": "Split Fiction", "group": "started" },
+    { "slug": "it-takes-two", "name": "It Takes Two", "group": "started" },
+    { "slug": "saints-row", "name": "Saints Row", "group": "started" },
+    { "slug": "deus-ex-mankind-divided", "name": "Deus Ex: Mankind Divided", "group": "started" },
+    { "slug": "horizon-forbidden-west", "name": "Horizon Forbidden West", "group": "started" },
+    { "slug": "lego-horizon-adventures", "name": "LEGO Horizon Adventures", "group": "started" },
+    { "slug": "alan-wake-2", "name": "Alan Wake II", "aliases": ["Alan Wake 2"], "group": "started" },
+    { "slug": "avatar-frontiers-of-pandora", "name": "Avatar: Frontiers of Pandora", "group": "started" },
+    { "slug": "lost-records-bloom-and-rage", "name": "Lost Records: Bloom & Rage", "aliases": ["Lost Records: Bloom and Rage"], "group": "started" },
+    { "slug": "mafia-the-old-country", "name": "Mafia: The Old Country", "group": "started" },
+
+    { "slug": "life-is-strange", "name": "Life is Strange", "aliases": ["Life is Strange Remastered", "Life is Strange: Remastered"], "group": "barely" },
+    { "slug": "grand-theft-auto-vi", "name": "Grand Theft Auto VI", "group": "barely" },
+    { "slug": "indiana-jones-and-the-great-circle", "name": "Indiana Jones and the Great Circle", "group": "barely" },
+    { "slug": "life-is-strange-double-exposure", "name": "Life is Strange: Double Exposure", "group": "barely" }
+  ]
+}

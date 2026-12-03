@@ -1,0 +1,266 @@
+[
+ {
+  "npServiceName": "trophy2",
+  "npCommunicationId": "NPWR90001_00",
+  "trophySetVersion": "01.00",
+  "trophyTitleName": "A Plague Tale: Requiem",
+  "trophyTitleIconUrl": "https://example.invalid/fixture-icon.png",
+  "trophyTitlePlatform": "PS5",
+  "hasTrophyGroups": false,
+  "definedTrophies": {
+   "platinum": 1,
+   "gold": 3,
+   "silver": 7,
+   "bronze": 25
+  },
+  "progress": 94,
+  "earnedTrophies": {
+   "platinum": 0,
+   "gold": 2,
+   "silver": 7,
+   "bronze": 25
+  },
+  "hiddenFlag": false,
+  "lastUpdatedDateTime": "2026-11-28T20:14:00Z"
+ },
+ {
+  "npServiceName": "trophy",
+  "npCommunicationId": "NPWR90002_00",
+  "trophySetVersion": "01.00",
+  "trophyTitleName": "Cyberpunk 2077",
+  "trophyTitleIconUrl": "https://example.invalid/fixture-icon.png",
+  "trophyTitlePlatform": "PS4",
+  "hasTrophyGroups": false,
+  "definedTrophies": {
+   "platinum": 1,
+   "gold": 5,
+   "silver": 14,
+   "bronze": 24
+  },
+  "progress": 30,
+  "earnedTrophies": {
+   "platinum": 0,
+   "gold": 1,
+   "silver": 3,
+   "bronze": 9
+  },
+  "hiddenFlag": false,
+  "lastUpdatedDateTime": "2021-03-02T19:00:00Z"
+ },
+ {
+  "npServiceName": "trophy2",
+  "npCommunicationId": "NPWR90003_00",
+  "trophySetVersion": "01.00",
+  "trophyTitleName": "Cyberpunk 2077",
+  "trophyTitleIconUrl": "https://example.invalid/fixture-icon.png",
+  "trophyTitlePlatform": "PS5",
+  "hasTrophyGroups": true,
+  "definedTrophies": {
+   "platinum": 1,
+   "gold": 6,
+   "silver": 15,
+   "bronze": 36
+  },
+  "progress": 69,
+  "earnedTrophies": {
+   "platinum": 0,
+   "gold": 4,
+   "silver": 11,
+   "bronze": 25
+  },
+  "hiddenFlag": false,
+  "lastUpdatedDateTime": "2026-11-30T21:40:00Z"
+ },
+ {
+  "npServiceName": "trophy",
+  "npCommunicationId": "NPWR90004_00",
+  "trophySetVersion": "01.00",
+  "trophyTitleName": "Watch_Dogs®",
+  "trophyTitleIconUrl": "https://example.invalid/fixture-icon.png",
+  "trophyTitlePlatform": "PS4",
+  "hasTrophyGroups": false,
+  "definedTrophies": {
+   "platinum": 1,
+   "gold": 4,
+   "silver": 12,
+   "bronze": 33
+  },
+  "progress": 86,
+  "earnedTrophies": {
+   "platinum": 0,
+   "gold": 3,
+   "silver": 10,
+   "bronze": 30
+  },
+  "hiddenFlag": false,
+  "lastUpdatedDateTime": "2025-06-11T18:05:00Z"
+ },
+ {
+  "npServiceName": "trophy2",
+  "npCommunicationId": "NPWR90005_00",
+  "trophySetVersion": "01.00",
+  "trophyTitleName": "Alan Wake 2",
+  "trophyTitleIconUrl": "https://example.invalid/fixture-icon.png",
+  "trophyTitlePlatform": "PS5",
+  "hasTrophyGroups": false,
+  "definedTrophies": {
+   "platinum": 1,
+   "gold": 5,
+   "silver": 13,
+   "bronze": 41
+  },
+  "progress": 28,
+  "earnedTrophies": {
+   "platinum": 0,
+   "gold": 1,
+   "silver": 4,
+   "bronze": 12
+  },
+  "hiddenFlag": false,
+  "lastUpdatedDateTime": "2026-10-02T22:31:00Z"
+ },
+ {
+  "npServiceName": "trophy",
+  "npCommunicationId": "NPWR90006_00",
+  "trophySetVersion": "01.00",
+  "trophyTitleName": "Life is Strange",
+  "trophyTitleIconUrl": "https://example.invalid/fixture-icon.png",
+  "trophyTitlePlatform": "PS4",
+  "hasTrophyGroups": false,
+  "definedTrophies": {
+   "platinum": 1,
+   "gold": 4,
+   "silver": 10,
+   "bronze": 45
+  },
+  "progress": 7,
+  "earnedTrophies": {
+   "platinum": 0,
+   "gold": 0,
+   "silver": 1,
+   "bronze": 3
+  },
+  "hiddenFlag": false,
+  "lastUpdatedDateTime": "2024-01-20T17:00:00Z"
+ },
+ {
+  "npServiceName": "trophy",
+  "npCommunicationId": "NPWR90007_00",
+  "trophySetVersion": "01.00",
+  "trophyTitleName": "Life is Strange: Before the Storm",
+  "trophyTitleIconUrl": "https://example.invalid/fixture-icon.png",
+  "trophyTitlePlatform": "PS4",
+  "hasTrophyGroups": false,
+  "definedTrophies": {
+   "platinum": 1,
+   "gold": 3,
+   "silver": 8,
+   "bronze": 30
+  },
+  "progress": 100,
+  "earnedTrophies": {
+   "platinum": 1,
+   "gold": 3,
+   "silver": 8,
+   "bronze": 30
+  },
+  "hiddenFlag": false,
+  "lastUpdatedDateTime": "2023-05-05T17:00:00Z"
+ },
+ {
+  "npServiceName": "trophy2",
+  "npCommunicationId": "NPWR90008_00",
+  "trophySetVersion": "01.00",
+  "trophyTitleName": "Mafia: The Old Country",
+  "trophyTitleIconUrl": "https://example.invalid/fixture-icon.png",
+  "trophyTitlePlatform": "PS5",
+  "hasTrophyGroups": false,
+  "definedTrophies": {
+   "platinum": 1,
+   "gold": 4,
+   "silver": 12,
+   "bronze": 46
+  },
+  "progress": 16,
+  "earnedTrophies": {
+   "platinum": 0,
+   "gold": 1,
+   "silver": 2,
+   "bronze": 7
+  },
+  "hiddenFlag": false,
+  "lastUpdatedDateTime": "2026-12-01T21:02:00Z"
+ },
+ {
+  "npServiceName": "trophy",
+  "npCommunicationId": "NPWR90009_00",
+  "trophySetVersion": "01.00",
+  "trophyTitleName": "Kena: Bridge of Spirits",
+  "trophyTitleIconUrl": "https://example.invalid/fixture-icon.png",
+  "trophyTitlePlatform": "PS4",
+  "hasTrophyGroups": false,
+  "definedTrophies": {
+   "platinum": 1,
+   "gold": 4,
+   "silver": 9,
+   "bronze": 28
+  },
+  "progress": 5,
+  "earnedTrophies": {
+   "platinum": 0,
+   "gold": 0,
+   "silver": 0,
+   "bronze": 2
+  },
+  "hiddenFlag": false,
+  "lastUpdatedDateTime": "2021-09-25T12:00:00Z"
+ },
+ {
+  "npServiceName": "trophy2",
+  "npCommunicationId": "NPWR90010_00",
+  "trophySetVersion": "01.00",
+  "trophyTitleName": "Kena: Bridge of Spirits",
+  "trophyTitleIconUrl": "https://example.invalid/fixture-icon.png",
+  "trophyTitlePlatform": "PS5",
+  "hasTrophyGroups": false,
+  "definedTrophies": {
+   "platinum": 1,
+   "gold": 4,
+   "silver": 9,
+   "bronze": 28
+  },
+  "progress": 81,
+  "earnedTrophies": {
+   "platinum": 0,
+   "gold": 3,
+   "silver": 7,
+   "bronze": 24
+  },
+  "hiddenFlag": false,
+  "lastUpdatedDateTime": "2022-02-14T12:00:00Z"
+ },
+ {
+  "npServiceName": "trophy",
+  "npCommunicationId": "NPWR90011_00",
+  "trophySetVersion": "01.00",
+  "trophyTitleName": "Horizon Zero Dawn",
+  "trophyTitleIconUrl": "https://example.invalid/fixture-icon.png",
+  "trophyTitlePlatform": "PS4",
+  "hasTrophyGroups": false,
+  "definedTrophies": {
+   "platinum": 1,
+   "gold": 5,
+   "silver": 12,
+   "bronze": 60
+  },
+  "progress": 100,
+  "earnedTrophies": {
+   "platinum": 1,
+   "gold": 5,
+   "silver": 12,
+   "bronze": 60
+  },
+  "hiddenFlag": false,
+  "lastUpdatedDateTime": "2019-08-01T12:00:00Z"
+ }
+]

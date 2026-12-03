@@ -1,0 +1,747 @@
+{
+ "groups": {
+  "trophySetVersion": "01.00",
+  "trophyTitleName": "Kena: Bridge of Spirits",
+  "trophyTitleIconUrl": "https://example.invalid/fixture-icon.png",
+  "trophyTitlePlatform": "PS4",
+  "definedTrophies": {
+   "platinum": 1,
+   "gold": 4,
+   "silver": 9,
+   "bronze": 28
+  },
+  "trophyGroups": [
+   {
+    "trophyGroupId": "default",
+    "trophyGroupName": "Kena: Bridge of Spirits",
+    "trophyGroupIconUrl": "https://example.invalid/fixture-icon.png",
+    "definedTrophies": {
+     "platinum": 1,
+     "gold": 4,
+     "silver": 9,
+     "bronze": 28
+    }
+   }
+  ]
+ },
+ "trophies": [
+  {
+   "trophyId": 0,
+   "trophyHidden": false,
+   "trophyType": "platinum",
+   "trophyName": "Kena: Bridge of Spirits platinum trophy 1",
+   "trophyDetail": "Made-up platinum trophy number 1 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 1,
+   "trophyHidden": false,
+   "trophyType": "gold",
+   "trophyName": "Kena: Bridge of Spirits gold trophy 1",
+   "trophyDetail": "Made-up gold trophy number 1 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 2,
+   "trophyHidden": false,
+   "trophyType": "gold",
+   "trophyName": "Kena: Bridge of Spirits gold trophy 2",
+   "trophyDetail": "Made-up gold trophy number 2 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 3,
+   "trophyHidden": true,
+   "trophyType": "gold",
+   "trophyName": "Kena: Bridge of Spirits gold trophy 3",
+   "trophyDetail": "Made-up gold trophy number 3 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 4,
+   "trophyHidden": false,
+   "trophyType": "gold",
+   "trophyName": "Kena: Bridge of Spirits gold trophy 4",
+   "trophyDetail": "Made-up gold trophy number 4 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 5,
+   "trophyHidden": false,
+   "trophyType": "silver",
+   "trophyName": "Kena: Bridge of Spirits silver trophy 1",
+   "trophyDetail": "Made-up silver trophy number 1 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 6,
+   "trophyHidden": false,
+   "trophyType": "silver",
+   "trophyName": "Kena: Bridge of Spirits silver trophy 2",
+   "trophyDetail": "Made-up silver trophy number 2 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 7,
+   "trophyHidden": false,
+   "trophyType": "silver",
+   "trophyName": "Kena: Bridge of Spirits silver trophy 3",
+   "trophyDetail": "Made-up silver trophy number 3 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 8,
+   "trophyHidden": false,
+   "trophyType": "silver",
+   "trophyName": "Kena: Bridge of Spirits silver trophy 4",
+   "trophyDetail": "Made-up silver trophy number 4 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 9,
+   "trophyHidden": false,
+   "trophyType": "silver",
+   "trophyName": "Kena: Bridge of Spirits silver trophy 5",
+   "trophyDetail": "Made-up silver trophy number 5 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 10,
+   "trophyHidden": true,
+   "trophyType": "silver",
+   "trophyName": "Kena: Bridge of Spirits silver trophy 6",
+   "trophyDetail": "Made-up silver trophy number 6 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 11,
+   "trophyHidden": false,
+   "trophyType": "silver",
+   "trophyName": "Kena: Bridge of Spirits silver trophy 7",
+   "trophyDetail": "Made-up silver trophy number 7 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 12,
+   "trophyHidden": false,
+   "trophyType": "silver",
+   "trophyName": "Kena: Bridge of Spirits silver trophy 8",
+   "trophyDetail": "Made-up silver trophy number 8 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 13,
+   "trophyHidden": false,
+   "trophyType": "silver",
+   "trophyName": "Kena: Bridge of Spirits silver trophy 9",
+   "trophyDetail": "Made-up silver trophy number 9 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 14,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 1",
+   "trophyDetail": "Made-up bronze trophy number 1 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 15,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 2",
+   "trophyDetail": "Made-up bronze trophy number 2 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 16,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 3",
+   "trophyDetail": "Made-up bronze trophy number 3 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 17,
+   "trophyHidden": true,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 4",
+   "trophyDetail": "Made-up bronze trophy number 4 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 18,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 5",
+   "trophyDetail": "Made-up bronze trophy number 5 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 19,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 6",
+   "trophyDetail": "Made-up bronze trophy number 6 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 20,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 7",
+   "trophyDetail": "Made-up bronze trophy number 7 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 21,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 8",
+   "trophyDetail": "Made-up bronze trophy number 8 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 22,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 9",
+   "trophyDetail": "Made-up bronze trophy number 9 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 23,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 10",
+   "trophyDetail": "Made-up bronze trophy number 10 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 24,
+   "trophyHidden": true,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 11",
+   "trophyDetail": "Made-up bronze trophy number 11 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 25,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 12",
+   "trophyDetail": "Made-up bronze trophy number 12 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 26,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 13",
+   "trophyDetail": "Made-up bronze trophy number 13 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 27,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 14",
+   "trophyDetail": "Made-up bronze trophy number 14 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 28,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 15",
+   "trophyDetail": "Made-up bronze trophy number 15 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 29,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 16",
+   "trophyDetail": "Made-up bronze trophy number 16 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 30,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 17",
+   "trophyDetail": "Made-up bronze trophy number 17 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 31,
+   "trophyHidden": true,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 18",
+   "trophyDetail": "Made-up bronze trophy number 18 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 32,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 19",
+   "trophyDetail": "Made-up bronze trophy number 19 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 33,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 20",
+   "trophyDetail": "Made-up bronze trophy number 20 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 34,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 21",
+   "trophyDetail": "Made-up bronze trophy number 21 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 35,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 22",
+   "trophyDetail": "Made-up bronze trophy number 22 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 36,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 23",
+   "trophyDetail": "Made-up bronze trophy number 23 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 37,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 24",
+   "trophyDetail": "Made-up bronze trophy number 24 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 38,
+   "trophyHidden": true,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 25",
+   "trophyDetail": "Made-up bronze trophy number 25 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 39,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 26",
+   "trophyDetail": "Made-up bronze trophy number 26 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 40,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 27",
+   "trophyDetail": "Made-up bronze trophy number 27 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  },
+  {
+   "trophyId": 41,
+   "trophyHidden": false,
+   "trophyType": "bronze",
+   "trophyName": "Kena: Bridge of Spirits bronze trophy 28",
+   "trophyDetail": "Made-up bronze trophy number 28 for tests.",
+   "trophyIconUrl": "https://example.invalid/fixture-icon.png",
+   "trophyGroupId": "default"
+  }
+ ],
+ "earned": [
+  {
+   "trophyId": 0,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "platinum",
+   "trophyRare": 1,
+   "trophyEarnedRate": "5.4"
+  },
+  {
+   "trophyId": 1,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "gold",
+   "trophyRare": 1,
+   "trophyEarnedRate": "42.4"
+  },
+  {
+   "trophyId": 2,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "gold",
+   "trophyRare": 1,
+   "trophyEarnedRate": "79.4"
+  },
+  {
+   "trophyId": 3,
+   "trophyHidden": true,
+   "earned": false,
+   "trophyType": "gold",
+   "trophyRare": 1,
+   "trophyEarnedRate": "26.4"
+  },
+  {
+   "trophyId": 4,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "gold",
+   "trophyRare": 1,
+   "trophyEarnedRate": "63.4"
+  },
+  {
+   "trophyId": 5,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "silver",
+   "trophyRare": 1,
+   "trophyEarnedRate": "10.4"
+  },
+  {
+   "trophyId": 6,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "silver",
+   "trophyRare": 1,
+   "trophyEarnedRate": "47.4"
+  },
+  {
+   "trophyId": 7,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "silver",
+   "trophyRare": 1,
+   "trophyEarnedRate": "84.4"
+  },
+  {
+   "trophyId": 8,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "silver",
+   "trophyRare": 1,
+   "trophyEarnedRate": "31.4"
+  },
+  {
+   "trophyId": 9,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "silver",
+   "trophyRare": 1,
+   "trophyEarnedRate": "68.4"
+  },
+  {
+   "trophyId": 10,
+   "trophyHidden": true,
+   "earned": false,
+   "trophyType": "silver",
+   "trophyRare": 1,
+   "trophyEarnedRate": "15.4"
+  },
+  {
+   "trophyId": 11,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "silver",
+   "trophyRare": 1,
+   "trophyEarnedRate": "52.4"
+  },
+  {
+   "trophyId": 12,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "silver",
+   "trophyRare": 1,
+   "trophyEarnedRate": "89.4"
+  },
+  {
+   "trophyId": 13,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "silver",
+   "trophyRare": 1,
+   "trophyEarnedRate": "36.4"
+  },
+  {
+   "trophyId": 14,
+   "trophyHidden": false,
+   "earned": true,
+   "earnedDateTime": "2021-09-25T12:00:00Z",
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "73.4"
+  },
+  {
+   "trophyId": 15,
+   "trophyHidden": false,
+   "earned": true,
+   "earnedDateTime": "2021-09-25T12:00:00Z",
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "20.4"
+  },
+  {
+   "trophyId": 16,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "57.4"
+  },
+  {
+   "trophyId": 17,
+   "trophyHidden": true,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "94.4"
+  },
+  {
+   "trophyId": 18,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "41.4"
+  },
+  {
+   "trophyId": 19,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "78.4"
+  },
+  {
+   "trophyId": 20,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "25.4"
+  },
+  {
+   "trophyId": 21,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "62.4"
+  },
+  {
+   "trophyId": 22,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "9.4"
+  },
+  {
+   "trophyId": 23,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "46.4"
+  },
+  {
+   "trophyId": 24,
+   "trophyHidden": true,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "83.4"
+  },
+  {
+   "trophyId": 25,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "30.4"
+  },
+  {
+   "trophyId": 26,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "67.4"
+  },
+  {
+   "trophyId": 27,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "14.4"
+  },
+  {
+   "trophyId": 28,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "51.4"
+  },
+  {
+   "trophyId": 29,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "88.4"
+  },
+  {
+   "trophyId": 30,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "35.4"
+  },
+  {
+   "trophyId": 31,
+   "trophyHidden": true,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "72.4"
+  },
+  {
+   "trophyId": 32,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "19.4"
+  },
+  {
+   "trophyId": 33,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "56.4"
+  },
+  {
+   "trophyId": 34,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "93.4"
+  },
+  {
+   "trophyId": 35,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "40.4"
+  },
+  {
+   "trophyId": 36,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "77.4"
+  },
+  {
+   "trophyId": 37,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "24.4"
+  },
+  {
+   "trophyId": 38,
+   "trophyHidden": true,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "61.4"
+  },
+  {
+   "trophyId": 39,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "8.4"
+  },
+  {
+   "trophyId": 40,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "45.4"
+  },
+  {
+   "trophyId": 41,
+   "trophyHidden": false,
+   "earned": false,
+   "trophyType": "bronze",
+   "trophyRare": 1,
+   "trophyEarnedRate": "82.4"
+  }
+ ]
+}

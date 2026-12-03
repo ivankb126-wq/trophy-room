@@ -1,0 +1,100 @@
+name: Sync trophies and deploy
+
+on:
+  schedule:
+    # About 06:00 and 18:00 in Zagreb. Cron runs in UTC: 05:00 and 17:00 UTC is
+    # 06:00 and 18:00 in winter, 07:00 and 19:00 in summer. GitHub may start it a little late.
+    - cron: '0 5,17 * * *'
+  # "Run workflow" button on the Actions page (the Sync now button in the app opens it).
+  workflow_dispatch:
+  # Every change to the app is deployed with fresh trophy data.
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  issues: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  sync-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Lint, type check, tests, sync dry run
+        run: npm run check
+
+      - name: Read Pages settings
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Sync trophies from PSN
+        id: sync
+        env:
+          PSN_NPSSO: ${{ secrets.PSN_NPSSO }}
+        run: node scripts/sync/index.ts --out public/data/psn --fallback-url "${{ steps.pages.outputs.base_url }}/"
+
+      - name: Build the app
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}/
+        run: npm run build
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v5
+
+      - name: Open a "PSN token expired" issue
+        if: steps.sync.outputs.result == 'token-expired'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search 'in:title "PSN token expired"' --json number --jq '.[0].number // empty')
+          if [ -z "$open" ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "PSN token expired" --body-file .github/token-expired.md
+          fi
+
+      - name: Close the token issue after a good sync
+        if: steps.sync.outputs.result == 'ok'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search 'in:title "PSN token expired"' --json number --jq '.[].number'); do
+            gh issue close "$n" --repo "$GITHUB_REPOSITORY" --comment "Trophy sync works again. Closing."
+          done
+
+      - name: Report the sync result
+        if: steps.sync.outputs.result != 'ok'
+        run: |
+          case "${{ steps.sync.outputs.result }}" in
+            missing-token)
+              echo "::warning::The PSN_NPSSO secret is not set yet, so no trophies were synced. The app was deployed without trophy data."
+              ;;
+            token-expired)
+              echo "::error::The PSN token has expired. The app keeps the last good data. See the 'PSN token expired' issue for how to renew it."
+              exit 1
+              ;;
+            *)
+              echo "::error::Trophy sync failed. The app keeps the last good data. See the 'Sync trophies from PSN' step for details."
+              exit 1
+              ;;
+          esac
