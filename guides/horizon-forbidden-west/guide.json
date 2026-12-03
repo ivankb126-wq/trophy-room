@@ -1,0 +1,1641 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Horizon Forbidden West",
+  "npCommunicationId": "NPWR21008_00",
+  "platform": "PS5",
+  "sectionLabel": "Areas",
+  "overview": {
+    "difficulty": "3 of 10 (PowerPyx)",
+    "time": "About 30 to 40 hours for the base game, about 10 for Burning Shores, plus New Game+",
+    "playthroughs": "1 for the base game and DLC; New Game+ trophies need 2 more runs (one can be Ultra Hard)",
+    "missableTrophies": "1: All Machine Types Scanned (Specter and Specter Prime in the final quest). In Burning Shores, scan the Horus in its last quest",
+    "onlineTrophies": "None",
+    "glitchyTrophies": "None officially; readers mention occasional trouble with Defeated Asera and the Burning Shores North aerial capture",
+    "difficultyTrophies": "Completed Ultra Hard only. Everything else works on Story difficulty",
+    "notes": "Built around the 61 trophies you still need. Sections follow activities, not the map. Burning Shores items have PowerPyx screenshots."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Stage 1: the story",
+      "steps": [
+        {
+          "id": "s1-warrior",
+          "text": "Put early skill points into the Warrior tree for melee combos."
+        },
+        {
+          "id": "s1-story",
+          "text": "Play the 17 main quests. Scan Specter and Specter Prime in the last one."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Stage 2: the open world",
+      "steps": [
+        {
+          "id": "s2-poi",
+          "text": "Tallnecks, the 4 open-world Cauldrons, Hunting Grounds (bronze is enough), the Melee Pits and The Enduring, all 6 Rebel Camps, 4 Rebel Outposts, 2 Gauntlet Runs, the easiest Arena set."
+        },
+        {
+          "id": "s2-side",
+          "text": "The trophy side quests: Arrowhand trio, What Was Lost, The Second Verse, Forbidden Legacy, 2 flying mount quests."
+        },
+        {
+          "id": "s2-cleanup",
+          "text": "Clean-up: machine kills and scans, overrides, pouches, one full skill tree, dye flowers, level 50."
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "title": "Stage 3: Burning Shores",
+      "steps": [
+        {
+          "id": "s3-story",
+          "text": "Play the DLC story and side quests; scan the Horus in the last quest."
+        },
+        {
+          "id": "s3-collect",
+          "text": "Figurines (plus the quiz codes), 7 Delver Trinkets and the trove, 6 Aerial Captures, Cauldron THETA, and the combat trophies."
+        }
+      ]
+    },
+    {
+      "id": "stage-4",
+      "title": "Stage 4: New Game+",
+      "steps": [
+        {
+          "id": "s4-ng1",
+          "text": "New Game+ on Story, doing side content to collect Champion's Tokens."
+        },
+        {
+          "id": "s4-ng2",
+          "text": "A second New Game+ on Ultra Hard (story only) and buy every New Game+ reward (125 tokens)."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "story",
+      "short": "S",
+      "title": "Main story",
+      "items": [
+        {
+          "id": "mq1",
+          "kind": "step",
+          "name": "Main quest 1: Reach for the Stars",
+          "heading": "Main quests in order",
+          "headingNote": "Spend your first skill points in the Warrior tree: you need its melee combos for the Melee Pits and The Enduring."
+        },
+        {
+          "id": "mq2",
+          "kind": "step",
+          "name": "Main quest 2: The Point of the Lance"
+        },
+        {
+          "id": "mq3",
+          "kind": "step",
+          "name": "Main quest 3: To The Brink"
+        },
+        {
+          "id": "mq4",
+          "kind": "step",
+          "name": "Main quest 4: The Embassy"
+        },
+        {
+          "id": "mq5",
+          "kind": "step",
+          "name": "Main quest 5: Death's Door"
+        },
+        {
+          "id": "mq6",
+          "kind": "step",
+          "name": "Main quest 6: The Dying Lands",
+          "where": "Includes Cauldron TAU, which unlocks the Bristleback override."
+        },
+        {
+          "id": "mq7",
+          "kind": "step",
+          "name": "Main quest 7: The Eye of the Earth",
+          "where": "Unlocks the Fabrication Terminal at The Base, where some overrides are crafted."
+        },
+        {
+          "id": "mq8",
+          "kind": "step",
+          "name": "Main quest 8: The Broken Sky"
+        },
+        {
+          "id": "mq9",
+          "kind": "trophy",
+          "name": "Main quest 9: The Kulrut",
+          "where": "Recovered AETHER pops at the end. The Arena opens after this quest.",
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "mq10",
+          "kind": "trophy",
+          "name": "Main quest 10: Cradle of Echoes",
+          "where": "Follow Beta's distress signal and bring her back to base.",
+          "trophyIds": [
+            11
+          ]
+        },
+        {
+          "id": "mq11",
+          "kind": "trophy",
+          "name": "Main quest 11: The Sea of Sands",
+          "where": "Drain Las Vegas and recover POSEIDON.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "mq12",
+          "kind": "trophy",
+          "name": "Main quest 12: Seeds of the Past",
+          "where": "Meet the Quen and recover DEMETER.",
+          "trophyIds": [
+            10
+          ]
+        },
+        {
+          "id": "mq13",
+          "kind": "trophy",
+          "name": "Main quest 13: Faro's Tomb",
+          "where": "Survive Thebes and befriend the Quen.",
+          "trophyIds": [
+            12
+          ]
+        },
+        {
+          "id": "mq14",
+          "kind": "step",
+          "name": "Main quest 14: Gemini",
+          "where": "Includes Cauldron GEMINI, which unlocks the Sunwing (flying mount) override."
+        },
+        {
+          "id": "mq15",
+          "kind": "step",
+          "name": "Main quest 15: All That Remains"
+        },
+        {
+          "id": "mq16",
+          "kind": "trophy",
+          "name": "Main quest 16: The Wings of the Ten",
+          "where": "Defeat Regalla. The Shining Wastes Tallneck is overridden during this quest, and the flying mount is yours afterwards.",
+          "trophyIds": [
+            13
+          ]
+        },
+        {
+          "id": "mq17-scan",
+          "kind": "step",
+          "heading": "The final quest",
+          "name": "Scan Specter and Specter Prime",
+          "where": "During main quest 17 (Singularity), Focus-scan a Specter and the Specter Prime. They only appear in this quest.",
+          "missable": true,
+          "missableNote": "Only in the final quest. Patches add Specter Prime after the story and let you scan Specter in New Game+, but scanning now is easiest.",
+          "trophyIds": [
+            33
+          ]
+        },
+        {
+          "id": "mq17",
+          "kind": "trophy",
+          "name": "Main quest 17: Singularity",
+          "where": "Finish the story. Dialogue choices do not matter. You can keep playing in the open world afterwards.",
+          "trophyIds": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "side-quests",
+      "short": "SQ",
+      "title": "Side quests for trophies",
+      "items": [
+        {
+          "id": "sq-desert",
+          "kind": "trophy",
+          "name": "Chose a Desert Commander",
+          "where": "Three side quests that start in Arrowhand: Thirst for the Hunt, The Wound in the Sand, and The Gate of the Vanquished. Help both Drakka and Yarra, then pick the better one.",
+          "trophyIds": [
+            15
+          ]
+        },
+        {
+          "id": "sq-kotallo",
+          "kind": "trophy",
+          "name": "Aided Kotallo",
+          "where": "Side quest What Was Lost: help Kotallo build and test his mechanical arm.",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "sq-landgods",
+          "kind": "trophy",
+          "name": "Healed the Land-gods",
+          "where": "Side quest The Second Verse with Zo.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "sq-alva",
+          "kind": "trophy",
+          "name": "Recovered Alva's Data",
+          "where": "Side quest Forbidden Legacy with Alva.",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "sq-flying",
+          "kind": "trophy",
+          "name": "Completed 2 Flying Mount Quests",
+          "where": "After main quest 16, finish any 2 of: Shining Example, First to Fly, The Way Home, Tides of Justice.",
+          "trophyIds": [
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tallnecks",
+      "short": "T",
+      "title": "Tallnecks (6)",
+      "items": [
+        {
+          "id": "t-cinnabar",
+          "kind": "collectible",
+          "category": "Tallneck",
+          "name": "Tallneck: Cinnabar Sands",
+          "where": "Shoot down the yellow ladder behind the satellite dish and climb up. Take the power cell from a ledge and power the generator under the dish and the console. Shoot the clamps so the dish rises, climb it and glide onto the Tallneck's head.",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "t-stillsands",
+          "kind": "collectible",
+          "category": "Tallneck",
+          "name": "Tallneck: The Stillsands",
+          "where": "Track the quest under Quests > Tallnecks. Use the three ballistas to fire weights onto its weak points until it falls, then run up to its head.",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "t-sentinels",
+          "kind": "collectible",
+          "category": "Tallneck",
+          "name": "Tallneck: The Stand of the Sentinels",
+          "where": "Kill the Stalkers nearby first. From the middle of the search area glide to the ledges, climb the ropes and platforms, jump onto the circling Tallneck and climb to its head.",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "t-landfall",
+          "kind": "collectible",
+          "category": "Tallneck",
+          "name": "Tallneck: Landfall",
+          "where": "Underwater and missing two parts: one is in a scrap nest by a flying machine, the other in a rooftop nest in a building you reach by pulling a box up. Fit both on its underwater power cells, then climb onto its back from the sunken ruins.",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "t-shining",
+          "kind": "collectible",
+          "category": "Tallneck",
+          "name": "Tallneck: The Shining Wastes",
+          "where": "Cannot be reached early: it is overridden automatically during main quest 16, The Wings of the Ten.",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "t-saltbite",
+          "kind": "collectible",
+          "category": "Tallneck",
+          "name": "Tallneck: Salt Bite",
+          "where": "Not on the map: it is inside Cauldron IOTA and gets repaired and overridden at the end of that Cauldron.",
+          "trophyIds": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cauldrons",
+      "short": "C",
+      "title": "Cauldrons",
+      "items": [
+        {
+          "id": "c-story",
+          "kind": "optional",
+          "heading": "Story Cauldrons",
+          "headingNote": "TAU (main quest 6) and GEMINI (main quest 14) happen in the story. The trophy needs the four open-world ones below as well.",
+          "name": "TAU and GEMINI",
+          "where": "Done during the story."
+        },
+        {
+          "id": "c-mu",
+          "kind": "collectible",
+          "category": "Cauldron",
+          "heading": "Open-world Cauldrons",
+          "name": "Cauldron MU",
+          "where": "South-east of the map, south-west of the Cinnabar Sands Tallneck. Suggested level 18. Unlocks overrides for Burrower, Scrounger, Grazer, Scrapper, Fanghorn, Widemaw.",
+          "trophyIds": [
+            25
+          ]
+        },
+        {
+          "id": "c-iota",
+          "kind": "collectible",
+          "category": "Cauldron",
+          "name": "Cauldron IOTA",
+          "where": "Northern edge of the central map, north of the Shining Wastes Tallneck; go in through a crack in the mountain wall. Level 22. Unlocks the Clawstrider override (needed for Rode All Regular Mounts) and the Salt Bite Tallneck.",
+          "trophyIds": [
+            25
+          ]
+        },
+        {
+          "id": "c-chi",
+          "kind": "collectible",
+          "category": "Cauldron",
+          "name": "Cauldron CHI",
+          "where": "South-west of the map, south of the Stand of the Sentinels Tallneck. Level 30.",
+          "trophyIds": [
+            25
+          ]
+        },
+        {
+          "id": "c-kappa",
+          "kind": "collectible",
+          "category": "Cauldron",
+          "name": "Cauldron KAPPA",
+          "where": "North-west coast, north-west of the Stand of the Sentinels Tallneck. Level 40.",
+          "trophyIds": [
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rebels",
+      "short": "R",
+      "title": "Rebel Camps and Outposts",
+      "items": [
+        {
+          "id": "r-eastern-lie",
+          "kind": "collectible",
+          "category": "Rebel Camp",
+          "heading": "Rebel Camps (all 6)",
+          "headingNote": "One reader says dying in the Devil's Grasp fight caused trouble with the trophy; save before it.",
+          "name": "Rebel Camp: Eastern Lie",
+          "where": "Marked on the map; follow Quests > Rebel Camps.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "r-hive",
+          "kind": "collectible",
+          "category": "Rebel Camp",
+          "name": "Rebel Camp: The Hive",
+          "where": "Marked on the map.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "r-devils-grasp",
+          "kind": "collectible",
+          "category": "Rebel Camp",
+          "name": "Rebel Camp: Devil's Grasp",
+          "where": "Marked on the map.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "r-fenrise",
+          "kind": "collectible",
+          "category": "Rebel Camp",
+          "name": "Rebel Camp: Fenrise",
+          "where": "Marked on the map.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "r-breached-rock",
+          "kind": "collectible",
+          "category": "Rebel Camp",
+          "name": "Rebel Camp: Breached Rock",
+          "where": "Marked on the map.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "r-first-forge",
+          "kind": "trophy",
+          "name": "Rebel Camp: First Forge (Defeated Asera)",
+          "where": "Opens after the other five. Talk to Erend at Hidden Ember in the southern desert; he marks the camp in the north-west. Beat Asera there.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "r-outposts",
+          "kind": "trophy",
+          "heading": "Rebel Outposts (any 4 of 17)",
+          "name": "Completed 4 Rebel Outposts",
+          "where": "Blue skull icons on the map. In each, kill the leader, loot him and leave the area. The Deadfalls is done in the side quest The Bristlebacks. Others: Jagged Deeps, Plainsong, The High Turning, The Dry Yearn, Shining Wastes North and South, three in the Stillsands, Runner's Wild, Bonewhite Tear, Stand of the Sentinels, The Graypeak, three in the Raintrace.",
+          "trophyIds": [
+            38
+          ]
+        }
+      ]
+    },
+    {
+      "id": "activities",
+      "short": "A",
+      "title": "Hunting Grounds, races, Arena, pits",
+      "items": [
+        {
+          "id": "hg-daunt",
+          "kind": "collectible",
+          "category": "Hunting Ground",
+          "heading": "Hunting Grounds",
+          "headingNote": "Each ground has 3 trials. A Quarter Stripe (bronze) in all 12 is enough; gold is not needed.",
+          "name": "Hunting Ground: The Daunt",
+          "where": "Trials: Tear, Shock, Shock and Trap.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "hg-plainsong",
+          "kind": "collectible",
+          "category": "Hunting Ground",
+          "name": "Hunting Ground: Plainsong",
+          "where": "Trials: Silent Looting, Silent Strike, Silent Gliding.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "hg-sheerside",
+          "kind": "collectible",
+          "category": "Hunting Ground",
+          "name": "Hunting Ground: Sheerside Mountains",
+          "where": "Trials: Frost, Shredder Catch, Plasma Blast.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "hg-raintrace",
+          "kind": "collectible",
+          "category": "Hunting Ground",
+          "name": "Hunting Ground: The Raintrace",
+          "where": "Trials: Shock and Remove, Mounted Combat (needs the Clawstrider override from Cauldron IOTA), Heavy Weapons.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "a-gauntlet",
+          "kind": "trophy",
+          "heading": "Races and games",
+          "name": "Won 2 Gauntlet Runs",
+          "where": "Charger races done in order: Dry Yearn first (the valley south-west of The Base), then Cliffs of the Cry. Win first place in two.",
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "a-arena",
+          "kind": "trophy",
+          "name": "Completed Arena Challenge Set",
+          "where": "After main quest 9: the Arena is in the middle of the map, north of The Memorial Grove. Talk to Arena Master Kalla (\"Opening the Arena\") and beat the 4 fights of the Amateur (easiest) set in time.",
+          "trophyIds": [
+            40
+          ]
+        },
+        {
+          "id": "a-strike",
+          "kind": "trophy",
+          "name": "Defeated Machine Strike Challengers",
+          "where": "Learn it with Salma in the Chainscrape tavern (\"Learning Machine Strike\", after main quest 2). Beat 2 different opponents; the one in Barren Light, just south of Chainscrape, is easy on his first board.",
+          "trophyIds": [
+            41
+          ]
+        },
+        {
+          "id": "a-pit-chainscrape",
+          "kind": "step",
+          "heading": "Melee Pits and The Enduring",
+          "headingNote": "Unlock melee combos in the Warrior tree first. Each pit ends with a Pit Master.",
+          "name": "Melee Pit: Chainscrape",
+          "where": "Finish its challenges and beat the Pit Master.",
+          "trophyIds": [
+            49
+          ]
+        },
+        {
+          "id": "a-pit-scalding",
+          "kind": "step",
+          "name": "Melee Pit: Scalding Spear",
+          "where": "Finish its challenges and beat the Pit Master.",
+          "trophyIds": [
+            49
+          ]
+        },
+        {
+          "id": "a-pit-bulwark",
+          "kind": "step",
+          "name": "Melee Pit: The Bulwark",
+          "where": "Finish its challenges and beat the Pit Master.",
+          "trophyIds": [
+            49
+          ]
+        },
+        {
+          "id": "a-pit-thornmarsh",
+          "kind": "step",
+          "name": "Melee Pit: Thornmarsh",
+          "where": "Finish its challenges and beat the Pit Master.",
+          "trophyIds": [
+            49
+          ]
+        },
+        {
+          "id": "a-enduring",
+          "kind": "trophy",
+          "name": "Defeated the Enduring",
+          "where": "Track the errand \"The Enduring\": search north of Scalding Spear for a tent with black smoke, follow her to the pit and win.",
+          "trophyIds": [
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "id": "machines",
+      "short": "M",
+      "title": "Machines and combat",
+      "items": [
+        {
+          "id": "m-acq",
+          "kind": "trophy",
+          "heading": "Kill one of every type",
+          "headingNote": "Track under Notebook > Statistics > Machines Killed. Aloy has to land the kill.",
+          "name": "All Acquisition Machines Killed",
+          "where": "All 18 Acquisition types.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "m-recon",
+          "kind": "trophy",
+          "name": "All Recon Machines Killed",
+          "where": "Burrower, Skydrifter, Longleg and Redeye Watcher (Tallnecks cannot be killed).",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "m-combat",
+          "kind": "trophy",
+          "name": "All Combat Machines Killed",
+          "where": "The Combat types (it may pop at 13 of 15).",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "m-transport",
+          "kind": "trophy",
+          "name": "All Transport Machines Killed",
+          "where": "Leaplasher, Bellowback, Shell-Walker, Rollerback and Behemoth.",
+          "trophyIds": [
+            31
+          ]
+        },
+        {
+          "id": "m-scan",
+          "kind": "trophy",
+          "name": "All Machine Types Scanned",
+          "where": "Focus-scan one of each of the 43 types (Notebook > Machine Catalogue). Specter and Specter Prime only in the final quest.",
+          "trophyIds": [
+            33
+          ]
+        },
+        {
+          "id": "m-mounts",
+          "kind": "trophy",
+          "heading": "Overrides and mounts",
+          "name": "Rode All Regular Mounts",
+          "where": "Override and ride a Charger (from the start), a Bristleback (after Cauldron TAU, main quest 6) and a Clawstrider (after Cauldron IOTA).",
+          "trophyIds": [
+            32
+          ]
+        },
+        {
+          "id": "m-overrides",
+          "kind": "trophy",
+          "name": "10 Types of Machine Overridden",
+          "where": "Do the Cauldrons, then sneak up and hold Triangle on 10 different types. Easy ones: Grazer, Lancehorn, Charger. Some overrides are crafted at The Base. Apex machines cannot be overridden.",
+          "trophyIds": [
+            48
+          ]
+        },
+        {
+          "id": "m-heavy",
+          "kind": "trophy",
+          "heading": "Combat",
+          "name": "Picked up 5 Heavy Weapons",
+          "where": "Shoot heavy weapons off 5 different machine types and pick them up (for example Stalker, Ravager, Thunderjaw, Tremortusk, Shellsnapper). Dropped ones from humans do not count.",
+          "trophyIds": [
+            47
+          ]
+        },
+        {
+          "id": "m-components",
+          "kind": "trophy",
+          "name": "Tore off 100 Components",
+          "where": "Shoot off 100 machine parts in total; it comes with normal fighting.",
+          "trophyIds": [
+            46
+          ]
+        },
+        {
+          "id": "m-elemental",
+          "kind": "trophy",
+          "name": "Used all Elemental States",
+          "where": "Apply Frost, Acid, Shock, Fire, Purgewater and Plasma at least once each (Notebook > Statistics > Combat).",
+          "trophyIds": [
+            43
+          ]
+        },
+        {
+          "id": "m-combos",
+          "kind": "trophy",
+          "name": "Performed 3 Melee Combos",
+          "where": "Buy 3 melee combos in the Warrior tree and land them; happens in the Melee Pits.",
+          "trophyIds": [
+            44
+          ]
+        },
+        {
+          "id": "m-glide",
+          "kind": "trophy",
+          "name": "Completed a Long Glide",
+          "where": "With the flying mount (after main quest 16), fly very high, jump off, open the glider at once and glide for 60 seconds without stopping.",
+          "trophyIds": [
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gear",
+      "short": "G",
+      "title": "Gear, skills and levels",
+      "items": [
+        {
+          "id": "g-weapons",
+          "kind": "trophy",
+          "name": "Obtained All Weapon Classes",
+          "where": "Own one of each class: Hunter Bow, Warrior Bow, Sharpshot Bow, Blastsling, Tripcaster, Ropecaster, Shredder Gauntlet, Spike Thrower, Boltblaster. Hunter merchants sell them.",
+          "trophyIds": [
+            42
+          ]
+        },
+        {
+          "id": "g-pouches",
+          "kind": "trophy",
+          "name": "Upgraded Every Pouch Type",
+          "where": "At a workbench, upgrade the Food pouch (buy food from a cook first), the Potion pouch (buy a potion from a herbalist), the Resource and Trap pouches, and any one ammo pouch.",
+          "trophyIds": [
+            53
+          ]
+        },
+        {
+          "id": "g-tree",
+          "kind": "trophy",
+          "name": "Skill Tree Learned",
+          "where": "Buy every skill in one tree. Trapper is the cheapest: 40 skill points.",
+          "trophyIds": [
+            56
+          ]
+        },
+        {
+          "id": "g-dye",
+          "kind": "trophy",
+          "name": "Used Dye Flowers",
+          "where": "Pick blooms (they grow on climbable mountain walls, never on the ground) and use a bloom dye at a Dyer: Plainsong, Scalding Spear or Thornmarsh.",
+          "trophyIds": [
+            58
+          ]
+        },
+        {
+          "id": "g-l30",
+          "kind": "trophy",
+          "name": "Reached Level 30",
+          "where": "The story gets you to about 25 to 30.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "g-l50",
+          "kind": "trophy",
+          "name": "Reached Level 50",
+          "where": "Comes with doing the trophy activities. Faster: on Story difficulty, kill big machines (Tremortusk) at night and fast travel between their sites.",
+          "trophyIds": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-game-plus",
+      "short": "NG",
+      "title": "New Game+",
+      "items": [
+        {
+          "id": "ng-1",
+          "kind": "trophy",
+          "name": "Completed New Game+",
+          "where": "Finish a New Game+ run on any difficulty. PowerPyx suggests doing this one on Story and doing the side content for Champion's Tokens (about 95).",
+          "trophyIds": [
+            59
+          ]
+        },
+        {
+          "id": "ng-ultra",
+          "kind": "trophy",
+          "name": "Completed Ultra Hard",
+          "where": "Finish a run on Ultra Hard (new game or New Game+). PowerPyx suggests a second New Game+ on Ultra Hard, story only, with a maxed Wings of the Ten and explosive coils. You cannot change difficulty during a run.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "ng-rewards",
+          "kind": "trophy",
+          "name": "Obtained All New Game+ Rewards",
+          "where": "Buy 8 legendary weapons, 4 dyes and 5 face paints with Champion's Tokens (125 in total) from the Hunter, Dyer and Painter merchants in New Game+.",
+          "trophyIds": [
+            61
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burning-shores",
+      "short": "BS",
+      "title": "Burning Shores (DLC)",
+      "missableNote": "Starts after the main story. Scan the Horus during \"His Final Act\": it cannot be found afterwards.",
+      "items": [
+        {
+          "id": "bs-ascension",
+          "kind": "trophy",
+          "heading": "Story",
+          "name": "Discovered the Ascension",
+          "where": "Main quest 3: The Stars in Their Eyes. You get the Specter Gauntlet here.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "bs-londra",
+          "kind": "trophy",
+          "name": "Confronted Londra",
+          "where": "Main quest 4: For His Amusement. Pangea Park opens here.",
+          "trophyIds": [
+            64
+          ]
+        },
+        {
+          "id": "bs-horus-scan",
+          "kind": "step",
+          "name": "Scan the Horus",
+          "where": "Focus-scan the Horus during main quest 5. Scan Bileguts, Stingspawn and Waterwings too when you first see them.",
+          "missable": true,
+          "missableNote": "The Horus cannot be scanned after the story.",
+          "trophyIds": [
+            73
+          ]
+        },
+        {
+          "id": "bs-horus",
+          "kind": "trophy",
+          "name": "Defeated Londra and His Horus",
+          "where": "Main quest 5: His Final Act.",
+          "trophyIds": [
+            66
+          ]
+        },
+        {
+          "id": "bs-quen",
+          "kind": "trophy",
+          "heading": "Side quests",
+          "name": "Aided the Quen",
+          "where": "Side quests The Splinter Within and In His Wake, both from Fleet's End.",
+          "trophyIds": [
+            65
+          ]
+        },
+        {
+          "id": "bs-gauntlet",
+          "kind": "trophy",
+          "name": "Specter Gauntlet Upgraded",
+          "where": "In In His Wake (talk to Otosu at Fleet's End), kill the railgun enemy on a ledge near the end and loot the upgrade. Fit it at the workbench in Fleet's End.",
+          "trophyIds": [
+            71
+          ]
+        },
+        {
+          "id": "bs-all",
+          "kind": "trophy",
+          "name": "All Quests Completed",
+          "where": "All 5 main and 3 side quests. Readers say the epilogue counts too: talk to Sylens at the base afterwards.",
+          "trophyIds": [
+            62
+          ]
+        },
+        {
+          "id": "bs-theta",
+          "kind": "trophy",
+          "name": "Cauldron THETA Core Overridden",
+          "where": "East side of the map. Shoot chillwater canisters from the drones into the lava to make geysers for the Shieldwing. Beat the Apex Bilegut to reach the core.",
+          "trophyIds": [
+            72
+          ]
+        },
+        {
+          "id": "bs-fig-1",
+          "kind": "collectible",
+          "category": "Pangea Figurine",
+          "heading": "Pangea Figurines (Dino Digits)",
+          "headingNote": "Collect all 5, then enter the quiz codes at the 5 consoles around the central statue in Pangea Park, left to right facing the statue: 6837, 4331, 378, 785, 1051.",
+          "name": "Figurine 1",
+          "where": "By the Fire Fanghorn carcass, pull the rubble wall open with the Pullcaster. Follow the Shell-Walker tracks downhill into the water, clear the enemies and open the Shell-Walker crates in the middle.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-dino-digits-quiz-solution/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-2.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-dino-digits-quiz-solution/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-3.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-dino-digits-quiz-solution/"
+            }
+          ],
+          "trophyIds": [
+            74
+          ]
+        },
+        {
+          "id": "bs-fig-2",
+          "kind": "collectible",
+          "category": "Pangea Figurine",
+          "name": "Figurine 2: Dimorphodon",
+          "where": "The code 111464 is carved on the ground on top of the tallest tower nearby. Enter it at the console, go into the room and take the figurine from the floor.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-9.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-dino-digits-quiz-solution/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-10.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-dino-digits-quiz-solution/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-11.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-dino-digits-quiz-solution/"
+            }
+          ],
+          "trophyIds": [
+            74
+          ]
+        },
+        {
+          "id": "bs-fig-3",
+          "kind": "collectible",
+          "category": "Pangea Figurine",
+          "name": "Figurine 3",
+          "where": "Scan the datapoint in the building called In For It: the figurine was stolen and is in a parking garage nearby. On the lowest, flooded level, pry open a car bonnet.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-14.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-dino-digits-quiz-solution/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-15.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-dino-digits-quiz-solution/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-16.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-dino-digits-quiz-solution/"
+            }
+          ],
+          "trophyIds": [
+            74
+          ]
+        },
+        {
+          "id": "bs-fig-4",
+          "kind": "collectible",
+          "category": "Pangea Figurine",
+          "name": "Figurine 4",
+          "where": "Destroy the purple firegleam on a rooftop, drop in and scan the underwater datapoint. Then fly the Waterwing to the mansion to the east and open the hatch on its roof.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-19.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-dino-digits-quiz-solution/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-20.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-dino-digits-quiz-solution/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-21.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-dino-digits-quiz-solution/"
+            }
+          ],
+          "trophyIds": [
+            74
+          ]
+        },
+        {
+          "id": "bs-fig-5",
+          "kind": "collectible",
+          "category": "Pangea Figurine",
+          "name": "Figurine 5: Reggie the Pterodactyl",
+          "where": "Inside Pangea Park: on the right side of the building, pull open a hatch, crawl through the shaft and open the second hatch.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-25.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-dino-digits-quiz-solution/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-26.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-dino-digits-quiz-solution/"
+            }
+          ],
+          "trophyIds": [
+            74
+          ]
+        },
+        {
+          "id": "bs-trinket-1",
+          "kind": "collectible",
+          "category": "Delver Trinket",
+          "heading": "Delver Trinkets (Delvers' Trove)",
+          "headingNote": "Find all 7, then dig up the trove at the marked spot: 15 Brimshine, which also covers Used Brimshine.",
+          "name": "Trinket: Cherished Flask",
+          "where": "From the campfire, drop into the water by the zip line and enter the cave. Push the floating crate over to use it as a step up to the ledges.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-2.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-3.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-4.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            }
+          ],
+          "trophyIds": [
+            75
+          ]
+        },
+        {
+          "id": "bs-trinket-2",
+          "kind": "collectible",
+          "category": "Delver Trinket",
+          "name": "Trinket: Mighty Pint",
+          "where": "PowerPyx shows this one only in pictures; it is marked on the map once found nearby.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-5.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-6.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-7.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            }
+          ],
+          "trophyIds": [
+            75
+          ]
+        },
+        {
+          "id": "bs-trinket-3",
+          "kind": "collectible",
+          "category": "Delver Trinket",
+          "name": "Trinket: Old Pot",
+          "where": "PowerPyx shows this one only in pictures.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-8.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-9.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-10.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            }
+          ],
+          "trophyIds": [
+            75
+          ]
+        },
+        {
+          "id": "bs-trinket-4",
+          "kind": "collectible",
+          "category": "Delver Trinket",
+          "name": "Trinket: Lucky Porker",
+          "where": "At the marked spot, pull open a rubble wall to reveal an underground escalator. The trinket is at the bottom.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-11.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-12.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-13.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            }
+          ],
+          "trophyIds": [
+            75
+          ]
+        },
+        {
+          "id": "bs-trinket-5",
+          "kind": "collectible",
+          "category": "Delver Trinket",
+          "name": "Trinket: Music Box",
+          "where": "PowerPyx shows this one only in pictures.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-17.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-18.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-19.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            }
+          ],
+          "trophyIds": [
+            75
+          ]
+        },
+        {
+          "id": "bs-trinket-6",
+          "kind": "collectible",
+          "category": "Delver Trinket",
+          "name": "Trinket: Delver's Cap",
+          "where": "Take the yellow zip line nearby to a ledge, then destroy the fire pot on the ledge above to get up to it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-21.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-22.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-23.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            }
+          ],
+          "trophyIds": [
+            75
+          ]
+        },
+        {
+          "id": "bs-trinket-7",
+          "kind": "collectible",
+          "category": "Delver Trinket",
+          "name": "Trinket: Hef the Hammer",
+          "where": "Climb the wooden platform nearby to reach a cave with the trinket inside.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-25.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-26.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-27.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            }
+          ],
+          "trophyIds": [
+            75
+          ]
+        },
+        {
+          "id": "bs-trove",
+          "kind": "trophy",
+          "name": "Dig up the Delvers' Trove",
+          "where": "After all 7 trinkets, dig at the spot marked on the map.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-29.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-30.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-31.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/"
+            }
+          ],
+          "trophyIds": [
+            75
+          ]
+        },
+        {
+          "id": "bs-air-1",
+          "kind": "collectible",
+          "category": "Aerial Capture",
+          "heading": "Aerial Captures",
+          "headingNote": "Follow each Waterwing Focus trail to its eye symbol. Do them in this order and save before each one (the North one has been buggy).",
+          "name": "Aerial Capture: North",
+          "where": "The trail starts just off the cliff where the black box is.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-aerial-capture-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-aerial-capture-2.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-aerial-capture-3.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/"
+            }
+          ],
+          "trophyIds": [
+            76
+          ]
+        },
+        {
+          "id": "bs-air-2",
+          "kind": "collectible",
+          "category": "Aerial Capture",
+          "name": "Aerial Capture: Northeast",
+          "where": "The trail starts east of the black box, in the area with red grass.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-aerial-capture-4.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-aerial-capture-5.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-aerial-capture-6.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/"
+            }
+          ],
+          "trophyIds": [
+            76
+          ]
+        },
+        {
+          "id": "bs-air-3",
+          "kind": "collectible",
+          "category": "Aerial Capture",
+          "name": "Aerial Capture: East",
+          "where": "The trail starts far east, at Pangea Park.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-aerial-capture-8.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-aerial-capture-9.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-aerial-capture-10.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/"
+            }
+          ],
+          "trophyIds": [
+            76
+          ]
+        },
+        {
+          "id": "bs-air-4",
+          "kind": "collectible",
+          "category": "Aerial Capture",
+          "name": "Aerial Capture: Northwest",
+          "where": "The trail starts right outside the hole in the wall where the black box is.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-aerial-capture-12.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-aerial-capture-13.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-aerial-capture-14.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/"
+            }
+          ],
+          "trophyIds": [
+            76
+          ]
+        },
+        {
+          "id": "bs-air-5",
+          "kind": "collectible",
+          "category": "Aerial Capture",
+          "name": "Aerial Capture: West",
+          "where": "Track the Stormbird up into the clouds, kill and loot it, then open the door of the central building for the black box. The trail starts above the shore by the island campfire.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-aerial-capture-16.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-aerial-capture-17.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-aerial-capture-18.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/"
+            }
+          ],
+          "trophyIds": [
+            76
+          ]
+        },
+        {
+          "id": "bs-air-6",
+          "kind": "collectible",
+          "category": "Aerial Capture",
+          "name": "Aerial Capture: South",
+          "where": "Appears on the map after the first five.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-aerial-capture-23.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-aerial-capture-24.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/"
+            }
+          ],
+          "trophyIds": [
+            76
+          ]
+        },
+        {
+          "id": "bs-grapple",
+          "kind": "trophy",
+          "heading": "Skills and combat",
+          "name": "Used Grapple Strike on Machines",
+          "where": "Buy Machine Grapple Strike (Hunter tree). Knock down a weak machine (Grazer, Charger, Lancehorn) with a Knockdown Shot, then Grapple Strike it. 5 different machines.",
+          "trophyIds": [
+            77
+          ]
+        },
+        {
+          "id": "bs-glide-kills",
+          "kind": "trophy",
+          "name": "Killed Machines While Gliding",
+          "where": "Buy Glide Targeting (Hunter tree). Jump off a Waterwing, open the Shieldwing and shoot weak machines with the Specter Gauntlet while gliding; the Charger site south of Chainscrape works. If the counter sticks, get 5 in one glide.",
+          "trophyIds": [
+            78
+          ]
+        },
+        {
+          "id": "bs-bileguts",
+          "kind": "trophy",
+          "name": "Killed Bileguts and Stingspawn",
+          "where": "Kill 5 Bileguts and 50 Stingspawn: Bilegut sites have Stingspawn eggs, and Cauldron THETA has plenty. Rest at a campfire to respawn them.",
+          "trophyIds": [
+            79
+          ]
+        },
+        {
+          "id": "bs-skills",
+          "kind": "trophy",
+          "name": "All New Skills Learned",
+          "where": "Buy all 18 new skills (72 points). Short of points: save, reset the skill trees, buy the new ones, get the trophy, reload.",
+          "trophyIds": [
+            67
+          ]
+        },
+        {
+          "id": "bs-brimshine",
+          "kind": "trophy",
+          "name": "Used Brimshine",
+          "where": "Spend Brimshine on one legendary outfit and one legendary weapon at Fleet's End (8 each). The Delvers' Trove gives 15.",
+          "trophyIds": [
+            69
+          ]
+        },
+        {
+          "id": "bs-elite",
+          "kind": "trophy",
+          "name": "Equipped an Elite Coil or Weave",
+          "where": "Buy or loot one and slot it: Inventory, pick the outfit or weapon, Square to edit, choose the slot.",
+          "trophyIds": [
+            70
+          ]
+        },
+        {
+          "id": "bs-l60",
+          "kind": "trophy",
+          "name": "Reached Level 60",
+          "where": "You reach about 56 with the DLC story; the side content does the rest.",
+          "trophyIds": [
+            68
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 33,
+      "tip": "Scan all 43 machine types. Specter and Specter Prime only appear in the final main quest, Singularity.",
+      "missable": true
+    },
+    {
+      "trophyId": 21,
+      "tip": "Six Tallnecks: four you climb yourself, The Shining Wastes in main quest 16, and Salt Bite inside Cauldron IOTA."
+    },
+    {
+      "trophyId": 25,
+      "tip": "Reach the core of every Cauldron: TAU and GEMINI in the story, plus MU, IOTA, CHI and KAPPA."
+    },
+    {
+      "trophyId": 23,
+      "tip": "Clear the five Rebel Camps, then First Forge with Erend."
+    },
+    {
+      "trophyId": 27,
+      "tip": "Bronze (Quarter Stripe) in all 12 trials of the 4 Hunting Grounds."
+    },
+    {
+      "trophyId": 49,
+      "tip": "Finish all 4 Melee Pits, then find The Enduring north of Scalding Spear."
+    },
+    {
+      "trophyId": 61,
+      "tip": "125 Champion's Tokens across two New Game+ runs: 8 weapons, 4 dyes, 5 face paints."
+    },
+    {
+      "trophyId": 74,
+      "tip": "All 5 Pangea Figurines, then codes 6837, 4331, 378, 785, 1051 at the consoles around the statue."
+    },
+    {
+      "trophyId": 75,
+      "tip": "All 7 Delver Trinkets, then dig up the trove (15 Brimshine)."
+    },
+    {
+      "trophyId": 76,
+      "tip": "Six Aerial Captures in order; the sixth appears after the first five."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Horizon Forbidden West trophy guide and roadmap",
+      "url": "https://www.powerpyx.com/horizon-forbidden-west-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all Tallneck locations",
+      "url": "https://www.powerpyx.com/horizon-forbidden-west-all-tallneck-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all Cauldron locations",
+      "url": "https://www.powerpyx.com/horizon-forbidden-west-all-cauldron-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all Rebel Camp locations",
+      "url": "https://www.powerpyx.com/horizon-forbidden-west-all-rebel-camp-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all Rebel Outpost locations",
+      "url": "https://www.powerpyx.com/horizon-forbidden-west-all-rebel-outpost-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Hunting Grounds trials",
+      "url": "https://www.powerpyx.com/horizon-forbidden-west-hunting-grounds-trials-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Gauntlet Runs",
+      "url": "https://www.powerpyx.com/horizon-forbidden-west-all-gauntlet-runs-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Arena location",
+      "url": "https://www.powerpyx.com/horizon-forbidden-west-arena-location/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Melee Pit challenges",
+      "url": "https://www.powerpyx.com/horizon-forbidden-west-melee-pit-challenges-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all Dyer locations",
+      "url": "https://www.powerpyx.com/horizon-forbidden-west-all-dyer-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: New Game+ trophy guide",
+      "url": "https://www.powerpyx.com/horizon-forbidden-west-new-game-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Burning Shores trophy guide",
+      "url": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-dlc-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Pangea Figurines and Dino Digits",
+      "url": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-pangea-figurine-locations-dino-digits-quiz-solution/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Delver Trinkets",
+      "url": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-delver-trinket-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Aerial Captures",
+      "url": "https://www.powerpyx.com/horizon-forbidden-west-burning-shores-all-aerial-capture-locations/",
+      "kind": "guide"
+    }
+  ]
+}
