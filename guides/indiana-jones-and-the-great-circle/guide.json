@@ -1,0 +1,1644 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Indiana Jones and the Great Circle",
+  "npCommunicationId": "NPWR47914_00",
+  "platform": "PS5",
+  "sectionLabel": "Areas",
+  "overview": {
+    "difficulty": "3 of 10 (PowerPyx); the DLC 2 of 10",
+    "time": "40 to 50 hours, plus 8 to 10 for The Order of Giants",
+    "playthroughs": "1. Everything can be cleaned up in free roam after the story",
+    "missableTrophies": "None",
+    "onlineTrophies": "None",
+    "glitchyTrophies": "None listed; readers say Archivist can be fussy about notes",
+    "difficultyTrophies": "None: play on the easiest difficulty if you like",
+    "notes": "Areas follow the story order. Exact spots are given for all 50 Ancient Relics, the 8 radio frequencies and the Vatican inscriptions. Stelae, most Lost Artifacts, Adventure books and journal notes are not listed spot by spot here: the regional books sold in game mark them, and the PowerPyx region pages list them."
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Stage 1: story with collectibles",
+      "steps": [
+        {
+          "id": "s1-story",
+          "text": "Play the story on any difficulty and pick up what you pass: relics, frequencies, books, notes."
+        },
+        {
+          "id": "s1-region",
+          "text": "In each big region (Vatican, Gizeh, Sukhothai) do the 3 Fieldwork missions, the mysteries and the boxing ring before moving on."
+        },
+        {
+          "id": "s1-fun",
+          "text": "Tick off the quick ones as they come: foods, guitar, fly swatter, apple, the fighting trophies, Ernesto's photo."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Stage 2: clean-up in free roam",
+      "steps": [
+        {
+          "id": "s2-books",
+          "text": "Buy the regional Artifacts, Relics and Notes books from the shop keepers to show what is left on the map."
+        },
+        {
+          "id": "s2-vault",
+          "text": "With all 50 relics, open the Secret Vault for the last notes (Archivist)."
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "title": "Stage 3: The Order of Giants",
+      "steps": [
+        {
+          "id": "s3-dlc",
+          "text": "Villa Pia in the Vatican, then Rome: story, cat, Mithraic Artifacts, mysteries, books and notes."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "marshall",
+      "short": "MC",
+      "title": "Marshall College",
+      "items": [
+        {
+          "id": "mc-break-in",
+          "kind": "trophy",
+          "name": "The Break-In",
+          "where": "Story: finish the Marshall College chapter.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "mc-apple",
+          "kind": "trophy",
+          "name": "Apple of Discord",
+          "where": "Pick up an apple (they lie around at Marshall College and in the Vatican), aim and throw it at an enemy.",
+          "trophyIds": [
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vatican",
+      "short": "V",
+      "title": "Vatican City",
+      "items": [
+        {
+          "id": "v-cat-mummy",
+          "kind": "trophy",
+          "heading": "Story",
+          "name": "The Stolen Cat Mummy",
+          "where": "Story chapter in the Vatican.",
+          "trophyIds": [
+            3
+          ]
+        },
+        {
+          "id": "v-ecco",
+          "kind": "trophy",
+          "name": "Ecco!",
+          "where": "During The Stolen Cat Mummy, buy the camera from Ernesto at the Vatican Post Office, then take his photo.",
+          "trophyIds": [
+            11
+          ]
+        },
+        {
+          "id": "v-cornetto",
+          "kind": "trophy",
+          "name": "Little Horn",
+          "where": "Eat a Cornetto: the first time you reach Antonio's office, it is in the basket on the table by the window. They come back, and whip-yank boxes can hold them too.",
+          "trophyIds": [
+            41
+          ]
+        },
+        {
+          "id": "v-swatter",
+          "kind": "trophy",
+          "name": "Pest Control",
+          "where": "Castel Sant'Angelo: take the fly swatter from the crate by the spotlight outside the Captain's office and hit an enemy with it.",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "v-revisit",
+          "kind": "trophy",
+          "name": "Filling in the Blanks",
+          "where": "Once you are in the Vatican: Journal, Travels tab, pick a place you have been and travel back.",
+          "trophyIds": [
+            44
+          ]
+        },
+        {
+          "id": "v-mad-priest",
+          "kind": "trophy",
+          "name": "Fieldwork: The Mad Priest",
+          "where": "Complete this Fieldwork mission in this region.",
+          "trophyIds": [
+            32
+          ],
+          "heading": "Fieldwork (3)"
+        },
+        {
+          "id": "v-savage-discovery",
+          "kind": "trophy",
+          "name": "Fieldwork: A Savage Discovery",
+          "where": "Complete this Fieldwork mission in this region.",
+          "trophyIds": [
+            33
+          ]
+        },
+        {
+          "id": "v-nun",
+          "kind": "trophy",
+          "name": "Fieldwork: A Nun in Trouble",
+          "where": "Complete this Fieldwork mission in this region.",
+          "trophyIds": [
+            34
+          ]
+        },
+        {
+          "id": "v-m-bulls",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: The Bulls of Blood",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            16
+          ],
+          "heading": "Mysteries (8)",
+          "headingNote": "All 8 for When in Rome."
+        },
+        {
+          "id": "v-m-date",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: A Date to Remember",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "v-m-secret",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: Secret of Secrets",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "v-m-house",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: House of God",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "v-m-spirit",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: A Free Spirit",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "v-m-snake",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: A Snake in the Garden",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "v-m-father",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: Father and Son",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "v-m-signs",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: Signs of Trouble",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "v-i-museum",
+          "kind": "collectible",
+          "category": "Inscription",
+          "heading": "Inscriptions (Path of Junia)",
+          "headingNote": "During The Secret of Giants, photograph all 10 inscriptions (search zones on the map), then bring the photos to Antonio. He gives you an Ancient Relic.",
+          "name": "Inscriptions: Museum Wing",
+          "where": "Up the stairs on the north-west side of the hedge maze."
+        },
+        {
+          "id": "v-i-sewers",
+          "kind": "collectible",
+          "category": "Inscription",
+          "name": "Inscription: sewers",
+          "where": "On top of a storage tank near the end of the sewers, before the Apostolic Palace."
+        },
+        {
+          "id": "v-i-roof",
+          "kind": "collectible",
+          "category": "Inscription",
+          "name": "Inscription: Apostolic Palace roof",
+          "where": "On the roof near the Sistine Chapel."
+        },
+        {
+          "id": "v-i-cellar",
+          "kind": "collectible",
+          "category": "Inscription",
+          "name": "Inscription: Post Office cellar",
+          "where": "In the cellar, opened with the Cellar Door Key from A Savage Discovery."
+        },
+        {
+          "id": "v-i-belvedere",
+          "kind": "collectible",
+          "category": "Inscription",
+          "name": "Inscriptions: Belvedere Courtyard",
+          "where": "On the side of the fountain and on the balcony above the stage."
+        },
+        {
+          "id": "v-i-fountain",
+          "kind": "collectible",
+          "category": "Inscription",
+          "name": "Inscriptions: Fountain of Confession",
+          "where": "The balcony just south of it, and the left and right columns."
+        },
+        {
+          "id": "v-i-garden",
+          "kind": "collectible",
+          "category": "Inscription",
+          "name": "Inscription: Museum Garden",
+          "where": "North-east corner, west of the pharmacy."
+        },
+        {
+          "id": "v-i-laundry",
+          "kind": "collectible",
+          "category": "Inscription",
+          "name": "Inscription: laundry area",
+          "where": "West side, where you find the Blackshirt disguise."
+        },
+        {
+          "id": "v-i-excavation",
+          "kind": "collectible",
+          "category": "Inscription",
+          "name": "Inscription: excavation site",
+          "where": "North-west corner of the site."
+        },
+        {
+          "id": "v-junia",
+          "kind": "trophy",
+          "name": "Path of Junia",
+          "where": "Hand the inscription photos to Antonio.",
+          "trophyIds": [
+            15
+          ]
+        },
+        {
+          "id": "v-r1",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Beneath the Library",
+          "where": "Secret passage under the Apostolic Library: on a table past the gate at the bottom of the lab stairs.",
+          "trophyIds": [
+            22
+          ],
+          "heading": "Ancient Relics (10)"
+        },
+        {
+          "id": "v-r2",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Underworld 1",
+          "where": "After leaving the tomb: a tunnel in the wall of a watery pit. Hang from the edge, let the whip down and swing into it.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "v-r3",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Underworld 2",
+          "where": "Through the gap with water running down: carry a torch round and throw it through a high hole in the west wall.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "v-r4",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Underworld 3",
+          "where": "In the north room off the room with two busts and pedestals.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "v-r5",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Underworld 4",
+          "where": "In the room north-west of the Nike statue.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "v-r6",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Underworld 5",
+          "where": "Past the previous one: the bust-and-pedestal puzzle behind a locked gate and a hole leads into a locked room.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "v-r7",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Antonio's reward",
+          "where": "Antonio gives it to you for the inscription photos.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "v-r8",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Path of Tribulations",
+          "where": "On a broken pillar in the pit on the south side of the room.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "v-r9",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Gold Trial",
+          "where": "A bust on a platform: go through the closed room east of the hole past the gate, then into the next room.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "v-r10",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Vatican Treasury",
+          "where": "In the room Gina unlocks after Voss leaves the treasury.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "v-a-mirror",
+          "kind": "collectible",
+          "category": "Lost Artifact",
+          "heading": "Lost Artifacts (5)",
+          "name": "Lost Artifact: Bronze Mirror",
+          "where": "Tower of Nicholas V: break the wall behind the sleeping Blackshirt by the sewer bridge; the mirror is in a pool in the middle of the room."
+        },
+        {
+          "id": "v-a-others",
+          "kind": "collectible",
+          "category": "Lost Artifact",
+          "name": "Lost Artifacts: the other 4",
+          "where": "Location not confirmed in this guide. Ernesto sells a Vatican Artifacts book that marks them, and the PowerPyx Vatican page lists them.",
+          "locationConfirmed": false
+        },
+        {
+          "id": "v-boxing",
+          "kind": "step",
+          "heading": "Boxing (3 champions)",
+          "name": "Vatican boxing ring",
+          "where": "Get in with the Blackshirt disguise and beat the 3 champions.",
+          "trophyIds": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gizeh",
+      "short": "G",
+      "title": "Gizeh",
+      "items": [
+        {
+          "id": "g-ra",
+          "kind": "trophy",
+          "heading": "Story",
+          "name": "The Idol of Ra",
+          "where": "Story chapter in Gizeh.",
+          "trophyIds": [
+            4
+          ]
+        },
+        {
+          "id": "g-bread",
+          "kind": "trophy",
+          "name": "Bread is Life",
+          "where": "Eat an Aish Baladi bread: common in the Gizeh Workers' Camp, Gizeh Village, barracks and compounds.",
+          "trophyIds": [
+            42
+          ]
+        },
+        {
+          "id": "g-guitar",
+          "kind": "trophy",
+          "name": "The Right Note",
+          "where": "Pick up a guitar (barracks and the Nazi Recreational Area) and break it over an enemy's head.",
+          "trophyIds": [
+            25
+          ]
+        },
+        {
+          "id": "g-queen",
+          "kind": "trophy",
+          "name": "Fieldwork: Secret of the Queen Mother",
+          "where": "Complete this Fieldwork mission in this region.",
+          "trophyIds": [
+            35
+          ],
+          "heading": "Fieldwork (3)"
+        },
+        {
+          "id": "g-sanctuary",
+          "kind": "trophy",
+          "name": "Fieldwork: Sanctuary of the Guardians",
+          "where": "Complete this Fieldwork mission in this region.",
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "g-predicament",
+          "kind": "trophy",
+          "name": "Fieldwork: Savage Predicament",
+          "where": "Complete this Fieldwork mission in this region.",
+          "trophyIds": [
+            37
+          ]
+        },
+        {
+          "id": "g-m-seat",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: Seat of Eternity",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            18
+          ],
+          "heading": "Mysteries (6)",
+          "headingNote": "All 6 for Secrets in the Sand."
+        },
+        {
+          "id": "g-m-fortune",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: Fortune's Reach",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "g-m-bright",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: Bright Future",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "g-m-haunting",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: The Haunting",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "g-m-cloud",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: Cloud Atlas",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "g-m-thief",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: A Thief's Promise",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "g-stelae",
+          "kind": "collectible",
+          "category": "Stele",
+          "name": "Stelae (all 10)",
+          "where": "Location not confirmed in this guide: the PowerPyx pages do not describe each spot. Recover all 10 and hand them to the delivery boy (he gives an Ancient Relic).",
+          "locationConfirmed": false,
+          "heading": "Stelae (10)"
+        },
+        {
+          "id": "g-museum",
+          "kind": "trophy",
+          "name": "It Belongs in a Museum!",
+          "where": "Comes with recovering all 10 stelae.",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "g-f1",
+          "kind": "collectible",
+          "category": "Radio frequency",
+          "name": "Radio frequency: Voss's headquarters",
+          "where": "On a table on the second floor of the Nazi HQ in the compound.",
+          "trophyIds": [
+            9
+          ],
+          "heading": "Radio frequencies (4)",
+          "headingNote": "Bring all 8 (4 here, 4 in Sukhothai) to Gina for Tuned In."
+        },
+        {
+          "id": "g-f2",
+          "kind": "collectible",
+          "category": "Radio frequency",
+          "name": "Radio frequency: Khafre excavation",
+          "where": "In the lockers of the barracks next to the mess hall at the Khafre Excavation Site.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "g-f3",
+          "kind": "collectible",
+          "category": "Radio frequency",
+          "name": "Radio frequency: Vehicle garage",
+          "where": "On a table in the Kommunikationszentrale near the south entrance of the Nazi Vehicle Garage.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "g-f4",
+          "kind": "collectible",
+          "category": "Radio frequency",
+          "name": "Radio frequency: Meteorological Station",
+          "where": "On a desk in the west building of the Meteorological Station.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "g-r1",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: The Haunting",
+          "where": "In the caved-in room inside The Haunting.",
+          "trophyIds": [
+            22
+          ],
+          "heading": "Ancient Relics (15)"
+        },
+        {
+          "id": "g-r2",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Seat of Eternity",
+          "where": "Inside the sarcophagus you open in the Seat of Eternity mystery.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "g-r3",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Laundry room safe",
+          "where": "In the safe on the first floor of the Nazi HQ; the code is on a note in the same building.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "g-r4",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Compound, 4th floor",
+          "where": "In an open crate in the far east corner, 4th floor of the Nazi Compound.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "g-r5",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Sealed building",
+          "where": "In a foot locker in a sealed building south of the previous one; get in through the westmost window.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "g-r6",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Flooded Chamber",
+          "where": "On the ground south of the room where you electrocute the soldiers: across a platform and over a wall.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "g-r7",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: West Sphinx Ruins",
+          "where": "In a short hallway north of the stairs west of the West Sphinx Ruins tunnel.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "g-r8",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Inside the Sphinx 1",
+          "where": "Inside the Sphinx during Sanctuary of the Guardians (first of three).",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "g-r9",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Inside the Sphinx 2",
+          "where": "Inside the Sphinx during Sanctuary of the Guardians (second of three).",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "g-r10",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Inside the Sphinx 3",
+          "where": "Inside the Sphinx during Sanctuary of the Guardians (third of three).",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "g-r11",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Stelae reward",
+          "where": "The delivery boy gives it to you for the stelae.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "g-r12",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Eternal Rest Mural",
+          "where": "On the rocks past the Eternal Rest Mural: follow the path, jump the chasm, climb.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "g-r13",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Light Chamber",
+          "where": "On the floor of a room through the south-west door and then the right-hand door.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "g-r14",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Bridge Cavern ledge",
+          "where": "On a ledge south-west of the Bridge Cavern, after a row of whip swings.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "g-r15",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Bridge Cavern door",
+          "where": "Behind the stone door that opens to the right after the relic puzzle in the Bridge Cavern.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "g-a-mask",
+          "kind": "collectible",
+          "category": "Lost Artifact",
+          "heading": "Lost Artifacts (5)",
+          "name": "Lost Artifact: Ivory Mask",
+          "where": "East of the Sphinx road, across from the crashed bulldozer: crawl through the gap in the stones."
+        },
+        {
+          "id": "g-a-baal",
+          "kind": "collectible",
+          "category": "Lost Artifact",
+          "name": "Lost Artifact: Ba'al Statuette",
+          "where": "Gizeh Village: a lockbox in a foot locker under a banana crate in the back of the truck by the parked car."
+        },
+        {
+          "id": "g-a-others",
+          "kind": "collectible",
+          "category": "Lost Artifact",
+          "name": "Lost Artifacts: the other 3",
+          "where": "Location not confirmed in this guide. Asmaa's stand in Gizeh Village sells a Gizeh Artifacts book that marks them.",
+          "locationConfirmed": false
+        },
+        {
+          "id": "g-boxing",
+          "kind": "step",
+          "heading": "Boxing (3 champions)",
+          "name": "Gizeh boxing ring",
+          "where": "Get in with the Wehrmacht disguise and beat the 3 champions.",
+          "trophyIds": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "himalayas",
+      "short": "H",
+      "title": "Himalayas",
+      "items": [
+        {
+          "id": "h-climb",
+          "kind": "trophy",
+          "name": "A Harsh Climb",
+          "where": "Story chapter.",
+          "trophyIds": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shanghai",
+      "short": "SH",
+      "title": "Shanghai",
+      "items": [
+        {
+          "id": "sh-fire",
+          "kind": "trophy",
+          "name": "Into the Fire",
+          "where": "Story chapter.",
+          "trophyIds": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sukhothai",
+      "short": "SU",
+      "title": "Sukhothai",
+      "items": [
+        {
+          "id": "su-pearl",
+          "kind": "trophy",
+          "heading": "Story",
+          "name": "The Blessed Pearl",
+          "where": "Story chapter in Sukhothai.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "su-fruit",
+          "kind": "trophy",
+          "name": "Celestial Delight",
+          "where": "Eat a Star Fruit: common in Khaimuk Saksit village, enemy camps, barracks and mess tents.",
+          "trophyIds": [
+            43
+          ]
+        },
+        {
+          "id": "su-kid",
+          "kind": "trophy",
+          "name": "Fieldwork: The Kid Who Vanished",
+          "where": "Complete this Fieldwork mission in this region.",
+          "trophyIds": [
+            38
+          ],
+          "heading": "Fieldwork (3)"
+        },
+        {
+          "id": "su-fear",
+          "kind": "trophy",
+          "name": "Fieldwork: A Study in Fear",
+          "where": "Complete this Fieldwork mission in this region.",
+          "trophyIds": [
+            39
+          ]
+        },
+        {
+          "id": "su-past",
+          "kind": "trophy",
+          "name": "Fieldwork: Lost in the Past",
+          "where": "Complete this Fieldwork mission in this region.",
+          "trophyIds": [
+            40
+          ]
+        },
+        {
+          "id": "su-m-tigers",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: Path of Tigers",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            20
+          ],
+          "heading": "Mysteries (8)",
+          "headingNote": "All 8 for Beneath the Surface."
+        },
+        {
+          "id": "su-m-monkey",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: Monkey Business",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "su-m-child",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: Child's Play",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "su-m-elephant",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: Elephant in the Room",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "su-m-wits",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: A Game of Wits",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "su-m-letters",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: Counting Letters",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "su-m-timely",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: Timely Arrival",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "su-m-serpent",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: The Serpent's Chest",
+          "where": "Solve it in this region; the PowerPyx region page has the solution.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "su-f1",
+          "kind": "collectible",
+          "category": "Radio frequency",
+          "name": "Radio frequency: Voss's camp",
+          "where": "North corner of the headquarters building.",
+          "trophyIds": [
+            9
+          ],
+          "heading": "Radio frequencies (4)"
+        },
+        {
+          "id": "su-f2",
+          "kind": "collectible",
+          "category": "Radio frequency",
+          "name": "Radio frequency: Wat Sa Si",
+          "where": "In the large grey tent at the Wat Sa Si camp, by a radio kit.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "su-f3",
+          "kind": "collectible",
+          "category": "Radio frequency",
+          "name": "Radio frequency: Wat Chana Songkhram",
+          "where": "In the west guard post of the Royal Army camp.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "su-f4",
+          "kind": "collectible",
+          "category": "Radio frequency",
+          "name": "Radio frequency: Wat Mahathat",
+          "where": "In the radio tent.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "su-tuned-in",
+          "kind": "trophy",
+          "name": "Tuned In",
+          "where": "Bring all 8 frequencies to Gina.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "su-r1",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Pyramid Approach",
+          "where": "On the river path to the hidden pyramid: whip across the gap in the broken stone bridge; the relic is in the building.",
+          "trophyIds": [
+            22
+          ],
+          "heading": "Ancient Relics (24)",
+          "headingNote": "Six of them come from the cogwheel puzzles, which are also Gear Head."
+        },
+        {
+          "id": "su-r2",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Sunken Tower",
+          "where": "The north-eastern sunken tower outside the pyramid: climb it from the north side, the relic is on the rubble.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r3",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Pyramid Entrance",
+          "where": "After you surface inside the pyramid, take the path south.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r4",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Stone Library",
+          "where": "Jump along the row of platforms heading north from the entrance.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r5",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Climbing the Tower",
+          "where": "After the Retribution climb, jump the gap and a root; it is at the top.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r6",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Waterfall Puzzle",
+          "where": "Behind the waterfall.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r7",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Serpent's Chest",
+          "where": "Inside the Serpent's Chest.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r8",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Wat Si Sawai",
+          "where": "In the straight hall after you meet Gina again and open a door together.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r9",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Pipeworks",
+          "where": "Break the wall in the room south of the previous relic.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r10",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Shiva Shrine",
+          "where": "At the foot of the Shiva statue.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r11",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Secret Khmer Vault",
+          "where": "During A Study in Fear, using cogwheels and ledges.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r12",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Khmer Water Mill",
+          "where": "On rubble through a doorway in the north wall, east of where Annika pulls you out of the water.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r13",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Khmer Burial Chamber",
+          "where": "Whip-climb the west wall and swing across.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r14",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Wat Sa Si Prayer Wheel",
+          "where": "Crawl through a hole in the north wall past the stream, then climb to the top.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r15",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Secret Armory",
+          "where": "In the tent east of the Fascist Armory, beyond the antenna.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r16",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Cogwheel: Waterfall Ruins",
+          "where": "Reward for the cogwheel puzzle at the Waterfall Ruins.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r17",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Cogwheel: Village",
+          "where": "Reward for the village cogwheel puzzle.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r18",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Cogwheel: Wat Mahathat",
+          "where": "Reward for the cogwheel puzzle at Wat Mahathat.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r19",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Cogwheel: Wat Si Sawai",
+          "where": "Reward for the cogwheel puzzle at Wat Si Sawai.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r20",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Cogwheel: Hidden Platform",
+          "where": "Reward for the Hidden Platform cogwheel puzzle.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r21",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Cogwheel: River Bank",
+          "where": "Reward for the River Bank cogwheel puzzle.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r22",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Wat Mahathat underwater",
+          "where": "On the floor of the room where you fall into the water.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r23",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Messenger Statue",
+          "where": "Swing across from the stairs, then jump to the platform.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-r24",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Leech Lake",
+          "where": "Cross the platforms and swing east to the last one.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "su-gear",
+          "kind": "trophy",
+          "name": "Gear Head",
+          "where": "Solve all 6 cogwheel puzzles (the six relics above).",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "su-a-ganesha",
+          "kind": "collectible",
+          "category": "Lost Artifact",
+          "heading": "Lost Artifacts (5)",
+          "name": "Lost Artifact: Ganesha Statue",
+          "where": "Behind crates and acetylene tanks, swim through a flooded tunnel and head north towards a lit area; it is next to you after you climb up."
+        },
+        {
+          "id": "su-a-others",
+          "kind": "collectible",
+          "category": "Lost Artifact",
+          "name": "Lost Artifacts: the other 4",
+          "where": "Location not confirmed in this guide. Tongdang sells a Sukhothai Artifacts book (after the pyramid) that marks them.",
+          "locationConfirmed": false
+        },
+        {
+          "id": "su-boxing",
+          "kind": "step",
+          "heading": "Boxing (3 champions)",
+          "name": "Sukhothai boxing ring",
+          "where": "Get in with the Royal Army disguise and beat the 3 champions.",
+          "trophyIds": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iraq",
+      "short": "I",
+      "title": "Iraq and the end",
+      "items": [
+        {
+          "id": "i-atonements",
+          "kind": "trophy",
+          "name": "Atonements",
+          "where": "Final story chapter.",
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "i-r1",
+          "kind": "collectible",
+          "category": "Ancient Relic",
+          "name": "Ancient Relic: Voss's tent",
+          "where": "In Voss's tent at the end of the level; you can get it after the credits.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "i-vault",
+          "kind": "step",
+          "name": "The Secret Vault",
+          "where": "After the story, with all Ancient Relics, solve the Secret Vault puzzle. Its notes count for Archivist.",
+          "trophyIds": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anywhere",
+      "short": "A",
+      "title": "Anywhere: fighting, books, notes",
+      "items": [
+        {
+          "id": "a-tumble",
+          "kind": "trophy",
+          "heading": "Fighting",
+          "name": "A Little Tumble",
+          "where": "Push an enemy off a ledge; guards in watchtowers are easy.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "a-medicine",
+          "kind": "trophy",
+          "name": "Your Own Medicine",
+          "where": "Whip a weapon out of an enemy's hands, pick it up and knock him out with it. Light enemies are easiest.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "a-counters",
+          "kind": "trophy",
+          "name": "Offensive Defense",
+          "where": "Knock one enemy out using only counters: block just before his punch, then hit once. Repeat.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "a-dodge",
+          "kind": "trophy",
+          "name": "A Slippery Customer",
+          "where": "When a Heavyweight brings both hands together for a power punch, dodge sideways.",
+          "trophyIds": [
+            31
+          ]
+        },
+        {
+          "id": "a-boxing",
+          "kind": "trophy",
+          "name": "Tour de Force",
+          "where": "Beat all 9 boxing champions: 3 each in the Vatican, Gizeh and Sukhothai.",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "a-repatriation",
+          "kind": "trophy",
+          "heading": "Collectibles",
+          "name": "Repatriation",
+          "where": "Return all 15 Lost Artifacts: 5 each in the Vatican, Gizeh and Sukhothai.",
+          "trophyIds": [
+            10
+          ]
+        },
+        {
+          "id": "a-relics",
+          "kind": "trophy",
+          "name": "Shadows out of Time",
+          "where": "All 50 Ancient Relics: 10 Vatican, 15 Gizeh, 24 Sukhothai, 1 Iraq.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "a-literary",
+          "kind": "trophy",
+          "heading": "Adventure books",
+          "headingNote": "Some books are sold for local money (and medicine bottles), so check money pouches, lockboxes and foot lockers in each region. Books from the fight-ring shops are only sold in that region. The PowerPyx region pages list every book.",
+          "name": "Literary Bug",
+          "where": "Learn one ability from an Adventure book.",
+          "trophyIds": [
+            13
+          ]
+        },
+        {
+          "id": "a-bookworm",
+          "kind": "trophy",
+          "name": "Bookworm",
+          "where": "Learn 10 abilities from Adventure books.",
+          "trophyIds": [
+            12
+          ]
+        },
+        {
+          "id": "a-bookman",
+          "kind": "trophy",
+          "name": "Bookman",
+          "where": "Learn every ability from the 55 Adventure books.",
+          "trophyIds": [
+            14
+          ]
+        },
+        {
+          "id": "a-field-survey",
+          "kind": "trophy",
+          "heading": "Notes and photos",
+          "headingNote": "There are 497 journal notes. The regional \"Notes\" books sold by the shop keepers mark them on the map. Readers report that a few notes occasionally fail to register, so check the count per region.",
+          "name": "Field Survey",
+          "where": "Collect 50 journal notes.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "a-archivist",
+          "kind": "trophy",
+          "name": "Archivist",
+          "where": "Collect all journal notes, including the Secret Vault after the story.",
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "a-shutterbug",
+          "kind": "trophy",
+          "name": "Shutterbug",
+          "where": "Take 50 journal photographs; they come while you work on Archivist.",
+          "trophyIds": [
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rome",
+      "short": "R",
+      "title": "The Order of Giants (DLC, Rome)",
+      "items": [
+        {
+          "id": "r-villa",
+          "kind": "trophy",
+          "name": "Locked Doors Hide Secrets",
+          "where": "Vatican: in Father Ricci's office, take the zip line from the north window and pick up the key under a note on a chest. Zip line down to the grounds and open Villa Pia (the Castila).",
+          "trophyIds": [
+            46
+          ]
+        },
+        {
+          "id": "r-out",
+          "kind": "trophy",
+          "name": "Out of the Vatican",
+          "where": "Story: leave the sewers after Junia's Tomb and reach Rome. After the DLC story, travel to Rome by fast travel.",
+          "trophyIds": [
+            47
+          ]
+        },
+        {
+          "id": "r-giants",
+          "kind": "trophy",
+          "name": "The Order of Giants",
+          "where": "Story: defeat Abgal.",
+          "trophyIds": [
+            48
+          ]
+        },
+        {
+          "id": "r-cat",
+          "kind": "trophy",
+          "name": "Pet the Cat",
+          "where": "Via Giulia, before Palazzo Ricci: pet the cat in the room with the Vitamins Adventure book.",
+          "trophyIds": [
+            55
+          ]
+        },
+        {
+          "id": "r-mithraic",
+          "kind": "collectible",
+          "category": "Mithraic Artifact",
+          "name": "Mithraic Artifacts (all 7)",
+          "where": "Location not confirmed in this guide; the PowerPyx Order of Giants walkthrough lists them.",
+          "locationConfirmed": false,
+          "trophyIds": [
+            52
+          ]
+        },
+        {
+          "id": "r-symbol",
+          "kind": "trophy",
+          "name": "Symbol of Initiation",
+          "where": "Pick up your first Mithraic Artifact.",
+          "trophyIds": [
+            51
+          ]
+        },
+        {
+          "id": "r-books",
+          "kind": "trophy",
+          "name": "Books of Power",
+          "where": "Learn the abilities from both Adventure books in Rome.",
+          "trophyIds": [
+            53
+          ]
+        },
+        {
+          "id": "r-mysteries",
+          "kind": "trophy",
+          "name": "Depths of the City",
+          "where": "Solve the 3 Rome mysteries.",
+          "trophyIds": [
+            54
+          ]
+        },
+        {
+          "id": "r-chronicler",
+          "kind": "trophy",
+          "name": "Chronicler",
+          "where": "25 journal notes in Rome.",
+          "trophyIds": [
+            49
+          ]
+        },
+        {
+          "id": "r-scholar",
+          "kind": "trophy",
+          "name": "Roman Scholar",
+          "where": "All 118 journal notes in Rome (including the Mithraic Artifacts).",
+          "trophyIds": [
+            50
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 22,
+      "tip": "50 Ancient Relics: 10 Vatican, 15 Gizeh, 24 Sukhothai, 1 Iraq. All listed in the Areas tab."
+    },
+    {
+      "trophyId": 9,
+      "tip": "8 radio frequencies (4 Gizeh, 4 Sukhothai) for Gina."
+    },
+    {
+      "trophyId": 10,
+      "tip": "15 Lost Artifacts, 5 per big region. The regional Artifacts books from the shop keepers mark them."
+    },
+    {
+      "trophyId": 17,
+      "tip": "10 stelae in Gizeh, handed to the delivery boy."
+    },
+    {
+      "trophyId": 21,
+      "tip": "9 boxing champions: 3 each in the Vatican (Blackshirt disguise), Gizeh (Wehrmacht disguise) and Sukhothai (Royal Army disguise)."
+    },
+    {
+      "trophyId": 24,
+      "tip": "497 journal notes, including the Secret Vault after the story. Use the regional Notes books."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Indiana Jones and the Great Circle trophy guide",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: 100% walkthrough, all collectibles",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-100-walkthrough-all-collectibles/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Vatican collectibles",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-vatican-collectible-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Gizeh collectibles",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-gizeh-collectible-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Sukhothai collectibles",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-sukhothai-collectible-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Iraq collectibles",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-iraq-collectible-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: The Order of Giants trophy guide",
+      "url": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-dlc-trophy-guide-roadmap/",
+      "kind": "guide"
+    }
+  ]
+}
