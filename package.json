@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "trophy-room",
   "private": true,
   "version": "0.1.0",
@@ -28,6 +28,7 @@
     "@preact/preset-vite": "^2.10.6",
     "@types/node": "^26.6.11",
     "eslint": "^10.16.0",
+    "fake-indexeddb": "^6.2.8",
     "globals": "^17.15.0",
     "psn-api": "^2.18.1",
     "typescript": "^6.0.3",

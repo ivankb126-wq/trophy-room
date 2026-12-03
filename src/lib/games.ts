@@ -26,6 +26,24 @@ export function sortClosestToPlatinum(games: TrackedGame[]): TrackedGame[] {
   );
 }
 
+export type GamesSort = 'closest' | 'played' | 'az';
+
+/** Most recently played first (falls back to the last trophy date). */
+export function sortLastPlayed(games: TrackedGame[]): TrackedGame[] {
+  const when = (g: TrackedGame) => g.lastPlayedAt ?? g.lastTrophyAt ?? '';
+  return [...games].sort((a, b) => when(b).localeCompare(when(a)) || a.name.localeCompare(b.name));
+}
+
+export function sortAZ(games: TrackedGame[]): TrackedGame[] {
+  return [...games].sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
+}
+
+export function sortGames(games: TrackedGame[], sort: GamesSort): TrackedGame[] {
+  if (sort === 'played') return sortLastPlayed(games);
+  if (sort === 'az') return sortAZ(games);
+  return sortClosestToPlatinum(games);
+}
+
 /**
  * Two letters for the cover fallback, from the part before a colon, ignoring "The":
  * "A Plague Tale: Requiem" -> "AP", "The Outer Worlds" -> "OW", "Kena: Bridge of Spirits" -> "KE".

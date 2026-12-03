@@ -64,6 +64,8 @@ export interface TrackedGame {
   /** Last time the game was played, from the PSN game list. */
   lastPlayedAt?: string;
   hasTrophyGroups?: boolean;
+  /** Ids of earned trophies, so manual ticks can be checked without loading the game file. */
+  earnedIds?: number[];
 }
 
 export interface TitlesFile {

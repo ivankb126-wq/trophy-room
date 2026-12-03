@@ -1,0 +1,204 @@
+import type { ComponentChildren } from 'preact';
+import { useEffect, useState } from 'preact/hooks';
+import type { SyncStatus, TrackedGame } from '../shared/psn-types.ts';
+import { SYNC_WORKFLOW_URL } from '../config.ts';
+import { formatSyncTime, hasPlatinum, initials } from '../lib/games.ts';
+
+// ---- Icons (simple line icons, currentColor) -------------------------------
+
+type IconProps = { size?: number };
+const svg = (size: number, children: ComponentChildren) => (
+  <svg
+    width={size}
+    height={size}
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    aria-hidden="true"
+  >
+    {children}
+  </svg>
+);
+
+export const WarningIcon = ({ size = 22 }: IconProps) =>
+  svg(
+    size,
+    <>
+      <path d="M12 3 2 20h20L12 3Z" />
+      <path d="M12 10v4M12 17v.5" />
+    </>,
+  );
+export const CupIcon = ({ size = 24 }: IconProps) =>
+  svg(
+    size,
+    <>
+      <path d="M7 4h10v5a5 5 0 0 1-10 0V4Z" />
+      <path d="M7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8" />
+    </>,
+  );
+export const ArrowIcon = ({ size = 24 }: IconProps) => svg(size, <path d="M5 12h14M13 6l6 6-6 6" />);
+export const SearchIcon = ({ size = 24 }: IconProps) =>
+  svg(
+    size,
+    <>
+      <circle cx="11" cy="11" r="6.5" />
+      <path d="m16 16 4.5 4.5" />
+    </>,
+  );
+export const SlidersIcon = ({ size = 24 }: IconProps) =>
+  svg(
+    size,
+    <>
+      <path d="M4 8h9M17 8h3M4 16h3M11 16h9" />
+      <circle cx="15" cy="8" r="2" />
+      <circle cx="9" cy="16" r="2" />
+    </>,
+  );
+export const BackIcon = ({ size = 22 }: IconProps) => svg(size, <path d="m15 5-7 7 7 7" />);
+export const CheckIcon = ({ size = 18 }: IconProps) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="m5 12.5 4.5 4.5L19 7.5" />
+  </svg>
+);
+
+// ---- Cover tile and progress ring ------------------------------------------
+
+export function Cover({ game, size = 56 }: { game: TrackedGame; size?: 56 | 40 }) {
+  const [failed, setFailed] = useState(false);
+  const src = game.coverUrl ?? game.iconUrl;
+  return (
+    <div class={`cover cover-${size}`} aria-hidden="true">
+      {src && !failed ? (
+        <img src={src} alt="" loading="lazy" referrerpolicy="no-referrer" onError={() => setFailed(true)} />
+      ) : (
+        initials(game.name)
+      )}
+    </div>
+  );
+}
+
+export function Ring({ game }: { game: TrackedGame }) {
+  const p = Math.max(0, Math.min(100, Math.round(game.progress ?? 0)));
+  return (
+    <div class={`ring${hasPlatinum(game) ? ' platinum' : ''}`} style={{ '--p': p }} role="img" aria-label={`${p} percent`}>
+      <span>{p}%</span>
+    </div>
+  );
+}
+
+// ---- Chips, tick box -------------------------------------------------------
+
+export function Chip(props: { active: boolean; onClick: () => void; children: ComponentChildren; disabled?: boolean }) {
+  return (
+    <button
+      type="button"
+      class={`chip${props.active ? ' active' : ''}`}
+      aria-pressed={props.active}
+      disabled={props.disabled}
+      onClick={props.onClick}
+    >
+      {props.children}
+    </button>
+  );
+}
+
+export function TickBox(props: { checked: boolean; label: string; onChange?: (next: boolean) => void; locked?: boolean }) {
+  return (
+    <button
+      type="button"
+      role="checkbox"
+      class={`tickbox${props.checked ? ' checked' : ''}${props.locked ? ' locked' : ''}`}
+      aria-checked={props.checked}
+      aria-label={props.label}
+      aria-disabled={props.locked}
+      onClick={(e) => {
+        e.stopPropagation();
+        if (!props.locked) props.onChange?.(!props.checked);
+      }}
+    >
+      <span class="tickbox-box">{props.checked ? <CheckIcon /> : null}</span>
+    </button>
+  );
+}
+
+// ---- Sync banner -----------------------------------------------------------
+
+export function SyncBanner({ status, syncedAt }: { status: SyncStatus; syncedAt: string | null }) {
+  if (status.ok) return null;
+  const since = syncedAt ? `Showing trophies from ${formatSyncTime(syncedAt)}.` : 'No trophies synced yet.';
+  if (status.error === 'missing-token' || status.error === 'token-expired') {
+    const title = status.error === 'missing-token' ? 'Trophy sync is not set up yet' : 'Trophy sync stopped';
+    return (
+      <div class="banner" role="alert">
+        <WarningIcon />
+        <div>
+          <p class="banner-title">{title}</p>
+          <p>
+            {since} <a href="#/renew-token">{status.error === 'missing-token' ? 'Add your PSN token' : 'Renew your PSN token'}</a>
+          </p>
+        </div>
+      </div>
+    );
+  }
+  return (
+    <div class="banner" role="alert">
+      <WarningIcon />
+      <div>
+        <p class="banner-title">The last trophy sync failed</p>
+        <p>
+          {since} It will try again at the next sync. <a href={SYNC_WORKFLOW_URL}>See what happened</a>
+        </p>
+      </div>
+    </div>
+  );
+}
+
+// ---- Bottom tab bar --------------------------------------------------------
+
+export type MainTab = 'games' | 'up-next' | 'search';
+
+export function TabBar({ current }: { current: MainTab | null }) {
+  const tabs: { id: MainTab; label: string; href: string; icon: ComponentChildren }[] = [
+    { id: 'games', label: 'Games', href: '#/', icon: <CupIcon /> },
+    { id: 'up-next', label: 'Up next', href: '#/up-next', icon: <ArrowIcon /> },
+    { id: 'search', label: 'Search', href: '#/search', icon: <SearchIcon /> },
+  ];
+  return (
+    <nav class="tabbar" aria-label="Main">
+      {tabs.map((t) => (
+        <a key={t.id} href={t.href} class={`tabbar-item${current === t.id ? ' active' : ''}`} aria-current={current === t.id ? 'page' : undefined}>
+          {t.icon}
+          <span>{t.label}</span>
+        </a>
+      ))}
+    </nav>
+  );
+}
+
+// ---- Bottom sheet ----------------------------------------------------------
+
+export function Sheet(props: { open: boolean; onClose: () => void; label: string; children: ComponentChildren }) {
+  useEffect(() => {
+    if (!props.open) return;
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && props.onClose();
+    document.addEventListener('keydown', onKey);
+    document.body.classList.add('no-scroll');
+    return () => {
+      document.removeEventListener('keydown', onKey);
+      document.body.classList.remove('no-scroll');
+    };
+  }, [props.open]);
+
+  if (!props.open) return null;
+  return (
+    <div class="sheet-backdrop" onClick={props.onClose}>
+      <div class="sheet" role="dialog" aria-modal="true" aria-label={props.label} onClick={(e) => e.stopPropagation()}>
+        <div class="sheet-handle" aria-hidden="true" />
+        {props.children}
+      </div>
+    </div>
+  );
+}

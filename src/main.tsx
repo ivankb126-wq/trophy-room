@@ -12,5 +12,10 @@ import '@fontsource/inter/latin-ext-600.css';
 import '@fontsource/inter/latin-ext-700.css';
 import './styles.css';
 import { App } from './App.tsx';
+import { requestPersistence } from './lib/db.ts';
+import { initStore } from './lib/store.ts';
 
-render(<App />, document.getElementById('app')!);
+void initStore().then(() => {
+  render(<App />, document.getElementById('app')!);
+  void requestPersistence();
+});

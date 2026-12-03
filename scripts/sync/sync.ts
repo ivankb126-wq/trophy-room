@@ -135,6 +135,8 @@ export async function runSync(
     }
 
     const playedEntry = newestPlayed(playedByList.get(t.npCommunicationId) ?? []);
+    const file = await fetchGameTrophies(client, t, syncedAt);
+    gameFiles.push(file);
     tracked.push({
       slug: game.slug,
       name: game.name,
@@ -151,8 +153,8 @@ export async function runSync(
       lastTrophyAt: t.lastUpdatedDateTime,
       lastPlayedAt: playedEntry?.lastPlayedDateTime,
       hasTrophyGroups: t.hasTrophyGroups,
+      earnedIds: file.trophies.filter((x) => x.earned).map((x) => x.id),
     });
-    gameFiles.push(await fetchGameTrophies(client, t, syncedAt));
   }
 
   return {

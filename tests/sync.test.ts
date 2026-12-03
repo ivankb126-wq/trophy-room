@@ -48,6 +48,7 @@ describe('runSync on fixture data', async () => {
     const summary = bySlug.get('cyberpunk-2077')!.earned!;
     expect(earned).toBe(summary.platinum + summary.gold + summary.silver + summary.bronze);
     expect(cp.trophies.every((t) => t.earned === Boolean(t.earnedAt))).toBe(true);
+    expect(bySlug.get('cyberpunk-2077')!.earnedIds).toEqual(cp.trophies.filter((t) => t.earned).map((t) => t.id));
   });
 
   it('marks games that are not on the account', () => {
