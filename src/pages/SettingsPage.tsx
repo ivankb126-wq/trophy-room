@@ -4,6 +4,7 @@ import { BackIcon, TickBox } from '../components/ui.tsx';
 import { REPO_URL, SYNC_WORKFLOW_URL } from '../config.ts';
 import { backupFileName, backupFilesToBlobs, describeBackup, makeBackup, parseBackup, recordsToAdd } from '../lib/backup.ts';
 import { formatDay, formatSyncTime } from '../lib/games.ts';
+import { backFromPage } from '../lib/nav.ts';
 import {
   addAll,
   allFiles,
@@ -95,7 +96,7 @@ export function SettingsPage({ data }: { data: TitlesFile | null }) {
   return (
     <main class="page has-tabbar settings">
       <header class="game-header">
-        <a class="icon-button" href="#/" aria-label="Back to games">
+        <a class="icon-button" href={backFromPage('settings')} aria-label="Back">
           <BackIcon />
         </a>
         <h1 class="game-title">Settings</h1>

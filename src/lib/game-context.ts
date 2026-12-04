@@ -4,7 +4,7 @@
 import type { Guide, GuideItem } from '../shared/guide-types.ts';
 import type { GameTrophiesFile, TrackedGame, TrophyInfo } from '../shared/psn-types.ts';
 import { loadGameTrophies } from './data.ts';
-import { trophiesCompletedBy, type Lookup } from './guide-progress.ts';
+import { provesWholeSet, trophiesCompletedBy, type Lookup } from './guide-progress.ts';
 import { guideFor, loadGuide, useLoaded, type Loaded } from './guides.ts';
 import { isItemTicked, manualTicksFor, setItemTicked, setManualTick, useStore } from './store.ts';
 import { trophyState } from './trophies.ts';
@@ -18,13 +18,21 @@ export interface GameContext {
   lookup: Lookup;
 }
 
-export function makeLookup(slug: string, gameId: string | undefined, trophyById: Map<number, TrophyInfo>): Lookup {
+export function makeLookup(slug: string, gameId: string | undefined, trophyById: Map<number, TrophyInfo>, guide?: Guide): Lookup {
   const manual = gameId ? manualTicksFor(gameId) : new Map();
+  // A trophy tied to exactly one collectible ("Take optional photo #1") proves that one.
+  const linked = new Map<number, number>();
+  for (const s of guide?.sections ?? [])
+    for (const i of s.items) if (i.kind === 'collectible') for (const t of i.trophyIds ?? []) linked.set(t, (linked.get(t) ?? 0) + 1);
   return {
     itemTicked: (id) => isItemTicked(slug, id),
     trophy: (id) => {
       const t = trophyById.get(id);
       return t ? trophyState(t, manual.has(id)) : manual.has(id) ? 'manual' : 'missing';
+    },
+    provesSet: (id) => {
+      const t = trophyById.get(id);
+      return Boolean(t?.earned) && (linked.get(id) === 1 || provesWholeSet(t!));
     },
   };
 }
@@ -46,7 +54,7 @@ export function useGameContext(game: TrackedGame): Loaded<GameContext> {
       guide: guide.value,
       trophies: file,
       trophyById,
-      lookup: makeLookup(game.slug, game.npCommunicationId, trophyById),
+      lookup: makeLookup(game.slug, game.npCommunicationId, trophyById, guide.value),
     },
   };
 }
@@ -65,6 +73,6 @@ export function toggleItem(ctx: GameContext, item: GuideItem, next: boolean): nu
     }
   }
   if (!next || item.kind !== 'collectible') return [];
-  const fresh = makeLookup(ctx.slug, gameId, ctx.trophyById);
+  const fresh = makeLookup(ctx.slug, gameId, ctx.trophyById, ctx.guide);
   return trophiesCompletedBy(ctx.guide, item.id, fresh);
 }

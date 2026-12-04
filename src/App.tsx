@@ -3,7 +3,9 @@ import type { TitlesFile } from './shared/psn-types.ts';
 import { TabBar, type MainTab } from './components/ui.tsx';
 import { loadTitles } from './lib/data.ts';
 import { loadGuideIndex } from './lib/guides.ts';
-import { getSetting, setSetting } from './lib/store.ts';
+import { isFinishedGame } from './lib/games.ts';
+import { noteScreen } from './lib/nav.ts';
+import { getSetting, isPinned, setPinned, setSetting } from './lib/store.ts';
 import { newVersionAvailable } from './lib/update.ts';
 import { GamePage } from './pages/GamePage.tsx';
 import { GamesPage } from './pages/GamesPage.tsx';
@@ -48,9 +50,11 @@ function useHash(): string {
   const [hash, setHash] = useState(location.hash);
   useEffect(() => {
     let current = location.hash;
+    noteScreen(current);
     const onChange = () => {
       scrollMemory.set(screenKey(current), window.scrollY);
       current = location.hash;
+      noteScreen(current);
       setHash(current);
     };
     window.addEventListener('hashchange', onChange);
@@ -145,6 +149,11 @@ export function App() {
   }, []);
 
   const data = load.state === 'ready' ? load.data : null;
+
+  // A game whose platinum has synced is done: take it out of "Playing now".
+  useEffect(() => {
+    for (const g of data?.games ?? []) if (isFinishedGame(g) && isPinned(g.slug)) setPinned(g.slug, false);
+  }, [data]);
   const tab: MainTab | null =
     route.name === 'games' || route.name === 'game' ? 'games' : route.name === 'up-next' || route.name === 'search' ? route.name : null;
 

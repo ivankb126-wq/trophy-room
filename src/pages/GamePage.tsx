@@ -3,6 +3,7 @@ import { BackIcon, Cover, PinIcon } from '../components/ui.tsx';
 import { useGameContext } from '../lib/game-context.ts';
 import { hasData, total } from '../lib/games.ts';
 import { guideFor } from '../lib/guides.ts';
+import { backFromGame } from '../lib/nav.ts';
 import { getLastTab, isPinned, manualTicksFor, setLastTab, setPinned, useStore } from '../lib/store.ts';
 import { pendingManualIds } from '../lib/trophies.ts';
 import { ChaptersTab, CollectiblesTab, RoadmapTab } from './GuideTabs.tsx';
@@ -74,14 +75,14 @@ export function GamePage({ data, slug, tab, sub = [] }: { data: TitlesFile; slug
   return (
     <main class="page has-tabbar">
       <header class="game-header">
-        <a class="icon-button" href="#/" aria-label="Back to games">
+        <a class="icon-button" href={backFromGame(slug)} aria-label="Back">
           <BackIcon />
         </a>
         <Cover game={game} size={40} />
         <div class="game-header-text">
           <h1 class="game-title">{game.name}</h1>
           <p class="subtitle">
-            {hasData(game) ? `${total(game.earned)} of ${total(game.defined)} trophies` : 'no trophy data'}
+            {hasData(game) ? `${total(game.earned)} of ${total(game.defined)} trophies` : 'trophies not synced yet'}
             {pending ? <span class="pending"> +{pending} not synced</span> : null}
           </p>
         </div>

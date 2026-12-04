@@ -76,8 +76,8 @@ async function main(): Promise<void> {
       const trophies = JSON.parse(await readFile(dataFile, 'utf8')) as GameTrophiesFile;
       trophyIds = new Set(trophies.trophies.map((t) => t.id));
     } else if (args.strict) {
-      console.error(`::error file=${path}::No synced trophy list for ${npId}, so trophy ids cannot be checked.`);
-      failed = true;
+      // A new guide can arrive before the game's first sync. Publish it anyway; the ids are checked once the list is here.
+      console.log(`::warning file=${path}::No synced trophy list for ${npId} yet, so trophy ids are not checked until the game syncs.`);
     } else {
       console.log(`  ${slug}: no synced trophy list here, trophy ids not checked.`);
     }

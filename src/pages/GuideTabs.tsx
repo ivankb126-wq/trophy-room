@@ -384,13 +384,23 @@ export function CollectiblesTab({ ctx }: { ctx: GameContext }) {
   const ticker = useItemTicker(ctx);
   const [expanded, setExpanded] = useState<string | null>(null);
   const groups = collectibleGroups(ctx.guide);
+  const hideDone = getSetting('hideDone');
+  const isOpen = (item: GuideItem) => !isDone(itemStatus(item, ctx.lookup));
 
   if (!groups.length) return <p class="empty">This guide has no collectibles.</p>;
 
   return (
     <section aria-label="Collectibles">
+      <div class="chapter-tools collectibles-tools">
+        <span />
+        <label class="hide-done">
+          <input type="checkbox" checked={hideDone} onChange={(e) => setSetting('hideDone', e.currentTarget.checked)} />
+          Hide done
+        </label>
+      </div>
       {groups.map((g) => {
-        const done = g.entries.filter((e) => isDone(itemStatus(e.item, ctx.lookup))).length;
+        const done = g.entries.filter((e) => !isOpen(e.item)).length;
+        const shown = g.entries.filter((e) => !hideDone || expanded === e.item.id || isOpen(e.item));
         return (
           <div key={g.category} class="collectible-group">
             <div class="chapter-head">
@@ -400,23 +410,40 @@ export function CollectiblesTab({ ctx }: { ctx: GameContext }) {
               </span>
             </div>
             <ProgressBar done={done} total={g.entries.length} />
-            <div class="find-video-row">
-              <FindVideoButton url={youtubeSearchUrl(ctx.guide.title, 'all', plural(g.category), 'locations')} label={`Find a video: all ${plural(g.category)}`} />
-            </div>
-            <ul class="item-list">
-              {g.entries.map(({ item, section }) => (
-                <ItemCard
-                  key={item.id}
-                  ctx={ctx}
-                  item={item}
-                  section={section}
-                  expanded={expanded === item.id}
-                  onToggleExpand={() => setExpanded(expanded === item.id ? null : item.id)}
-                  onTick={(next) => ticker.tick(item, next)}
-                  onOpenPhotos={gallery.show}
-                />
-              ))}
-            </ul>
+            {done < g.entries.length ? (
+              <div class="find-video-row">
+                <FindVideoButton url={youtubeSearchUrl(ctx.guide.title, 'all', plural(g.category), 'locations')} label={`Find a video: all ${plural(g.category)}`} />
+              </div>
+            ) : null}
+            {shown.length ? (
+              <ul class="item-list">
+                {shown.map(({ item, section }) => (
+                  <ItemCard
+                    key={item.id}
+                    ctx={ctx}
+                    item={item}
+                    section={section}
+                    expanded={expanded === item.id}
+                    onToggleExpand={() => setExpanded(expanded === item.id ? null : item.id)}
+                    onTick={(next) => {
+                      ticker.tick(item, next);
+                      if (!next || expanded !== item.id) return;
+                      // Open the next one of this type still to find, like on the chapter screen.
+                      const at = g.entries.findIndex((e) => e.item.id === item.id);
+                      const open = (e: (typeof g.entries)[number]) => e.item.id !== item.id && isOpen(e.item);
+                      const nextOpen = g.entries.slice(at + 1).find(open) ?? g.entries.slice(0, at).find(open);
+                      setExpanded(nextOpen?.item.id ?? null);
+                      if (nextOpen) {
+                        setTimeout(() => document.getElementById(`item-${nextOpen.item.id}`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }), 60);
+                      }
+                    }}
+                    onOpenPhotos={gallery.show}
+                  />
+                ))}
+              </ul>
+            ) : (
+              <p class="hand done small all-found">All {g.entries.length} found.</p>
+            )}
           </div>
         );
       })}

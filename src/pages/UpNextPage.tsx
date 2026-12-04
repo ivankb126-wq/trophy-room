@@ -54,9 +54,9 @@ export function UpNextPage({ data }: { data: TitlesFile }) {
   }, [data]);
 
   const showSpoilers = getSetting('showSpoilers');
-  const lookupFor = (game: TrackedGame) => {
+  const lookupFor = (game: TrackedGame, guide?: Guide) => {
     const file = game.npCommunicationId ? files.get(game.npCommunicationId) : undefined;
-    return makeLookup(game.slug, game.npCommunicationId, new Map((file?.trophies ?? []).map((t) => [t.id, t])));
+    return makeLookup(game.slug, game.npCommunicationId, new Map((file?.trophies ?? []).map((t) => [t.id, t])), guide);
   };
 
   // Games 1 to 3 trophies away from the platinum.
@@ -93,7 +93,7 @@ export function UpNextPage({ data }: { data: TitlesFile }) {
           const game = gamesBySlug.get(entry.slug)!;
           const guide = guides.get(entry.slug);
           if (!guide) return loading ? null : <p key={entry.slug} class="section-note">Could not load the guide for {game.name}.</p>;
-          const lookup = lookupFor(game);
+          const lookup = lookupFor(game, guide);
           const currentId = getCurrentSection(entry.slug);
           const section = guide.sections.find((s) => s.id === currentId) ?? firstUnfinishedSection(guide, lookup);
           const idx = guide.sections.indexOf(section);
@@ -176,7 +176,7 @@ export function UpNextPage({ data }: { data: TitlesFile }) {
             const game = gamesBySlug.get(entry.slug)!;
             const guide = guides.get(entry.slug);
             if (!guide) return null;
-            const lookup = lookupFor(game);
+            const lookup = lookupFor(game, guide);
             const left = guideProgress(guide, lookup);
             const collectiblesLeft = collectibleGroups(guide)
               .map((g) => ({ category: g.category, left: g.entries.filter((e) => !isDone(itemStatus(e.item, lookup))).length }))

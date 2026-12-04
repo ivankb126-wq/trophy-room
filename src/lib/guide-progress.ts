@@ -9,6 +9,11 @@ export interface Lookup {
   itemTicked(id: string): boolean;
   /** State of a PSN trophy (synced, manual or missing). */
   trophy(trophyId: number): TrophyState;
+  /**
+   * The trophy is synced and its text says it needs the whole set ("Find all..."),
+   * so every collectible linked to it is done. Not for partial ones ("Solve five", "20%").
+   */
+  provesSet?(trophyId: number): boolean;
 }
 
 export type ItemStatus =
@@ -23,6 +28,7 @@ export type ItemStatus =
 export function itemStatus(item: GuideItem, lookup: Lookup): ItemStatus {
   const trophies = item.kind === 'trophy' || item.kind === 'step' ? (item.trophyIds ?? []) : [];
   if (trophies.length && trophies.every((t) => lookup.trophy(t) === 'synced')) return 'synced';
+  if (item.kind === 'collectible' && (item.trophyIds ?? []).some((t) => lookup.provesSet?.(t))) return 'synced';
   if (lookup.itemTicked(item.id)) return 'ticked';
   if (item.kind === 'trophy' && trophies.length && trophies.every((t) => lookup.trophy(t) !== 'missing')) return 'manual-trophy';
   return 'open';
@@ -42,6 +48,13 @@ export function itemBlocks(section: GuideSection): ItemBlock[] {
     blocks[blocks.length - 1]!.items.push(item);
   }
   return blocks;
+}
+
+/** "Find all the Charms" proves the whole set; "Solve five puzzles" or "20% of all" does not. */
+export function provesWholeSet(t: { name: string; detail: string }): boolean {
+  const text = `${t.name} ${t.detail}`;
+  if (/\d\s*%/.test(text)) return false;
+  return /\b(all|every|each)\b/i.test(text);
 }
 
 export const isDone = (s: ItemStatus) => s !== 'open';

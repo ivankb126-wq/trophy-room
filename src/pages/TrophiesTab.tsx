@@ -69,7 +69,13 @@ export function TrophiesTab({ game, openTrophyId }: { game: TrackedGame; openTro
     };
   }, [gameId]);
 
-  if (!gameId) return <p class="empty">This game is not on your PSN trophy list yet.</p>;
+  if (!gameId)
+    return (
+      <p class="empty">
+        This game is not on your PSN trophy list yet. Its trophies show up here after the next sync (twice a day), once you have started it
+        on your PlayStation.
+      </p>
+    );
   if (load.state === 'loading') return <p class="empty">Loading trophies...</p>;
   if (load.state === 'error') return <p class="empty">Could not load the trophies ({load.message}). Check your connection and try again.</p>;
 
@@ -279,7 +285,7 @@ function TipBox(props: { t: TrophyInfo; gameId: string; slug: string; guide: Gui
   const tip = guide.trophyTips?.find((x) => x.trophyId === t.id);
   const online = guide.onlineTrophyIds?.includes(t.id) ?? false;
   const linked = itemsForTrophy(guide, t.id);
-  const lookup = makeLookup(props.slug, props.gameId, new Map(props.trophies.map((x) => [x.id, x])));
+  const lookup = makeLookup(props.slug, props.gameId, new Map(props.trophies.map((x) => [x.id, x])), guide);
   const doneCount = linked.filter((l) => isDone(itemStatus(l.item, lookup))).length;
   return (
     <div class="tip-box">

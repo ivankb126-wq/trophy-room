@@ -1,8 +1,9 @@
 ﻿import { useState } from 'preact/hooks';
 import type { Grade, TitlesFile, TrackedGame } from '../shared/psn-types.ts';
 import { Chip, Cover, Ring, SlidersIcon, SyncBanner } from '../components/ui.tsx';
-import { formatDay, formatEstimate, formatSyncTime, hasData, hasPlatinum, sortGames, total, type GamesSort } from '../lib/games.ts';
+import { formatDay, formatEstimate, formatSyncTime, hasData, hasPlatinum, isFinishedGame, sortGames, total, type GamesSort } from '../lib/games.ts';
 import { guideFor } from '../lib/guides.ts';
+import { matches, normalizeText } from '../lib/search.ts';
 import { getSetting, manualTicksFor, setSetting, useStore } from '../lib/store.ts';
 import { pendingManualIds } from '../lib/trophies.ts';
 
@@ -20,6 +21,10 @@ const SORTS: { id: GamesSort; label: string }[] = [
   { id: 'az', label: 'A to Z' },
 ];
 
+// Kept while the app is open, so coming back from a game keeps the search and the Finished list as they were.
+let lastQuery = '';
+let finishedOpen = false;
+
 /** Missable trophies from the guide that are not earned or ticked yet. */
 function missablesLeft(game: TrackedGame): number {
   const ids = guideFor(game.slug)?.missableTrophyIds ?? [];
@@ -33,15 +38,17 @@ function GameCard({ game, synced }: { game: TrackedGame; synced: boolean }) {
   const guide = guideFor(game.slug);
 
   if (!hasData(game)) {
+    // Still opens: the guide works before the first trophy sync.
     return (
       <li>
-        <div class="game-card">
+        <a class="game-card" href={`#/game/${game.slug}`}>
           <Cover game={game} />
           <div class="game-body">
             <p class="game-name">{game.name}</p>
-            {synced ? <p class="tag warn">not found on your trophy list</p> : <p class="tag">no trophy data yet</p>}
+            {synced ? <p class="tag warn">trophies not synced yet</p> : <p class="tag">no trophy data yet</p>}
+            <p class="tag">{guide ? <span class="done">guide ready</span> : <span>no guide yet</span>}</p>
           </div>
-        </div>
+        </a>
       </li>
     );
   }
@@ -98,13 +105,21 @@ export function GamesPage({ data }: { data: TitlesFile }) {
   const sort = getSetting('gamesSort');
   const [onlyGuides, setOnlyGuides] = useState(false);
   const [onlyMissables, setOnlyMissables] = useState(false);
+  const [query, setQuery] = useState(lastQuery);
+  const searching = normalizeText(query) !== '';
+  const named = (g: TrackedGame) => !searching || matches(g.name, query);
 
   const pinnedSlugs = getSetting('pinnedGames');
-  const pinnedGames = pinnedSlugs.map((s) => data.games.find((g) => g.slug === s)).filter((g): g is TrackedGame => Boolean(g));
+  const pinnedGames = pinnedSlugs
+    .map((s) => data.games.find((g) => g.slug === s))
+    .filter((g): g is TrackedGame => Boolean(g) && !isFinishedGame(g!) && named(g!));
 
-  let games = sortGames(data.games, sort, (g) => guideFor(g.slug)?.platinumEstimate).filter((g) => !pinnedSlugs.includes(g.slug));
+  const sorted = sortGames(data.games, sort, (g) => guideFor(g.slug)?.platinumEstimate).filter(named);
+  const finished = sorted.filter(isFinishedGame);
+  let games = sorted.filter((g) => !pinnedSlugs.includes(g.slug) && !isFinishedGame(g));
   if (onlyGuides) games = games.filter((g) => guideFor(g.slug));
   if (onlyMissables) games = games.filter((g) => missablesLeft(g) > 0);
+  const filtering = onlyGuides || onlyMissables;
 
   const withData = data.games.filter(hasData);
   const over90 = withData.filter((g) => !hasPlatinum(g) && (g.progress ?? 0) >= 90).length;
@@ -138,6 +153,18 @@ export function GamesPage({ data }: { data: TitlesFile }) {
         </div>
       </section>
 
+      <input
+        type="search"
+        class="search-input game-search"
+        placeholder="Find a game by name"
+        aria-label="Find a game by name"
+        value={query}
+        onInput={(e) => {
+          lastQuery = e.currentTarget.value;
+          setQuery(lastQuery);
+        }}
+      />
+
       <div class="chip-row" role="group" aria-label="Sort and filter">
         {SORTS.map((s) => (
           <Chip key={s.id} active={sort === s.id} onClick={() => setSetting('gamesSort', s.id)}>
@@ -153,7 +180,7 @@ export function GamesPage({ data }: { data: TitlesFile }) {
         </Chip>
       </div>
 
-      {missing > 0 && data.syncedAt && !onlyGuides && !onlyMissables ? (
+      {missing > 0 && data.syncedAt && !filtering && !searching ? (
         <p class="section-note">
           {missing} {missing === 1 ? 'game is' : 'games are'} not on your PSN trophy list yet, or the name did not match.
         </p>
@@ -169,17 +196,21 @@ export function GamesPage({ data }: { data: TitlesFile }) {
           </ul>
           <h2 class="section-title">All games</h2>
         </>
-      ) : (
+      ) : searching ? null : (
         <p class="section-note">Tip: open a game and tap the pin at the top right to keep it here while you play it.</p>
       )}
 
       {games.length === 0 ? (
         <p class="empty">
-          {onlyMissables
-            ? 'No game has missable trophies left. Nice!'
-            : pinnedGames.length
-              ? 'Every game here is pinned above.'
-              : 'No game matches these filters.'}
+          {searching
+            ? `No game left to play matches "${query.trim()}".`
+            : onlyMissables
+              ? 'No game has missable trophies left. Nice!'
+              : pinnedGames.length
+                ? 'Every game here is pinned above.'
+                : filtering
+                  ? 'No game matches these filters.'
+                  : 'Every game is finished. Nice!'}
         </p>
       ) : (
         <ul class="game-list">
@@ -188,6 +219,19 @@ export function GamesPage({ data }: { data: TitlesFile }) {
           ))}
         </ul>
       )}
+
+      {finished.length && !filtering ? (
+        <details class="finished-games" open={searching || finishedOpen} onToggle={(e) => (finishedOpen = e.currentTarget.open)}>
+          <summary class="section-title">
+            Finished <span class="hand small muted">{finished.length}</span>
+          </summary>
+          <ul class="game-list">
+            {finished.map((g) => (
+              <GameCard game={g} key={g.slug} synced={Boolean(data.syncedAt)} />
+            ))}
+          </ul>
+        </details>
+      ) : null}
     </main>
   );
 }

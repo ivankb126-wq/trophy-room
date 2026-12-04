@@ -1,6 +1,7 @@
 import { useState } from 'preact/hooks';
 import { NPSSO_URL, SECRETS_URL, SYNC_WORKFLOW_URL } from '../config.ts';
 import { formatDay } from '../lib/games.ts';
+import { backFromPage } from '../lib/nav.ts';
 import { getSetting, setSetting } from '../lib/store.ts';
 
 export function RenewTokenPage() {
@@ -12,7 +13,7 @@ export function RenewTokenPage() {
   };
   return (
     <main class="page howto">
-      <a class="back" href="#/" aria-label="Back">
+      <a class="back" href={backFromPage('renew-token')} aria-label="Back">
         ‹
       </a>
       <h1>Renew your PSN token</h1>

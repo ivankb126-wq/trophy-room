@@ -120,3 +120,10 @@ export function formatDay(iso: string, now: Date = new Date(), timeZone?: string
     timeZone,
   });
 }
+
+/** Finished: the platinum is earned, or every trophy is earned in a game without one. */
+export function isFinishedGame(g: TrackedGame): boolean {
+  if (!hasData(g)) return false;
+  if (hasPlatinum(g)) return true;
+  return (g.defined?.platinum ?? 0) === 0 && total(g.defined) > 0 && total(g.earned) >= total(g.defined);
+}

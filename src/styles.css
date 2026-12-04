@@ -1857,3 +1857,51 @@ a.polaroid-link .polaroid-photo {
 .find-video {
   font-size: 14px;
 }
+
+/* Games screen: name search and the Finished list */
+.game-search {
+  margin: 4px 0 12px;
+  min-height: 46px;
+  font-size: 16px;
+}
+
+.finished-games {
+  margin-top: 8px;
+}
+
+.finished-games > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  min-height: 44px;
+}
+
+.finished-games > summary::-webkit-details-marker {
+  display: none;
+}
+
+.finished-games > summary::after {
+  content: '›';
+  margin-left: auto;
+  color: var(--muted);
+  transition: transform 0.15s;
+}
+
+.finished-games[open] > summary::after {
+  transform: rotate(90deg);
+}
+
+.finished-games .muted {
+  color: var(--muted);
+}
+
+/* Collectibles tab */
+.collectibles-tools {
+  margin-bottom: 4px;
+}
+
+.all-found {
+  margin: 8px 0 0;
+}
