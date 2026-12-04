@@ -105,7 +105,7 @@
           "id": "lunch-2",
           "kind": "collectible",
           "category": "Lunch Box",
-          "name": "Lunch Box 2 (1 fragments)",
+          "name": "Lunch Box 2 (1 fragment)",
           "where": "Return 1: northeast of the General Store, at the end of the blocked path.",
           "trophyIds": [
             60
@@ -125,7 +125,7 @@
           "id": "lunch-4",
           "kind": "collectible",
           "category": "Lunch Box",
-          "name": "Lunch Box 4 (1 fragments)",
+          "name": "Lunch Box 4 (1 fragment)",
           "where": "Return 1: from the Witch's Hut go left over the bridge to the camping chair, round the cliff side.",
           "trophyIds": [
             60

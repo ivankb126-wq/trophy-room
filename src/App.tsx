@@ -60,7 +60,14 @@ function useHash(): string {
     window.scrollTo(0, scrollMemory.get(screenKey(hash)) ?? 0);
   }, [hash]);
   useEffect(() => {
-    const keep = hash && !hash.startsWith('#/renew-token') ? hash : '#/';
+    // Remember the screen, but not a single item from a link (it may be done by next time).
+    const r = parseRoute(hash);
+    const keep =
+      r.name === 'game'
+        ? `#/game/${[r.slug, r.tab, r.sub[0]].filter(Boolean).map((p) => encodeURIComponent(p!)).join('/')}`
+        : hash && !hash.startsWith('#/renew-token')
+          ? hash
+          : '#/';
     if (getSetting('lastScreen') !== keep) setSetting('lastScreen', keep);
   }, [hash]);
   return hash;

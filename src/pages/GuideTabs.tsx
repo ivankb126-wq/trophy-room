@@ -203,6 +203,10 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
   const href = (s: GuideSection) => `#/game/${slug}/chapters/${s.id}`;
   const next = guide.sections[index + 1];
   const nextMissables = next ? openMissables(next, lookup) : [];
+  // Collectible types still open here, so the video search looks only for what is left.
+  const openTypes = [
+    ...new Set(selected.items.filter((i) => i.kind === 'collectible' && i.category && !isDone(itemStatus(i, lookup))).map((i) => i.category!)),
+  ];
   const shown = (item: GuideItem) => !hideDone || expanded === item.id || !isDone(itemStatus(item, lookup));
 
   return (
@@ -226,12 +230,6 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
         </span>
       </div>
       <ProgressBar done={progress.done} total={progress.total} />
-      {selected.items.some((i) => i.kind === 'collectible') ? (
-        <div class="find-video-row">
-          <FindVideoButton url={youtubeSearchUrl(guide.title, selected.title, 'all collectibles')} label={`Find a video: this ${one}'s collectibles`} />
-        </div>
-      ) : null}
-
       {selected.missableNote && (missables.length || !selected.items.some((i) => i.missable)) ? (
         <MissableBanner text={selected.missableNote} />
       ) : null}
@@ -240,6 +238,15 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
         <p class="warn-text small-warn">
           {missables.length === 1 ? '1 missable is' : `${missables.length} missables are`} still open in this {one}.
         </p>
+      ) : null}
+
+      {openTypes.length ? (
+        <div class="find-video-row">
+          <FindVideoButton
+            url={youtubeSearchUrl(guide.title, selected.title, openTypes.length <= 2 ? openTypes.map(plural).join(' ') : 'all collectibles')}
+            label={openTypes.length <= 2 ? `Find a video: ${openTypes.map(plural).join(' and ')} here` : `Find a video: this ${one}'s collectibles`}
+          />
+        </div>
       ) : null}
 
       <div class="chapter-tools">
@@ -287,7 +294,9 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
                     ticker.tick(item, ticked);
                     if (!ticked) return;
                     // Ticking something here means this is the chapter he is on.
-                    if (current !== selected.id) setCurrentSection(slug, selected.id);
+                    // Only move forward: a late find in an earlier chapter does not move him back.
+                    const currentIndex = guide.sections.findIndex((s) => s.id === current);
+                    if (index > currentIndex) setCurrentSection(slug, selected.id);
                     if (expanded === item.id) {
                       // Open the next unfinished item below, else the first one left above.
                       const at = selected.items.indexOf(item);
@@ -346,7 +355,7 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
                 }
               }
               // Moving on means he is on the next chapter now.
-              if (current === selected.id) setCurrentSection(slug, next.id);
+              if (!current || current === selected.id) setCurrentSection(slug, next.id);
             }}
           >
             Next: {next.title} ›
