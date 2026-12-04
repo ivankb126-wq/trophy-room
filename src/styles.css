@@ -1848,3 +1848,12 @@ a.polaroid-link .polaroid-photo {
   margin: 0;
   font-size: 15px;
 }
+
+/* "Find a video" YouTube search, one per chapter or collectible type */
+.find-video-row {
+  margin: 10px 0 4px;
+}
+
+.find-video {
+  font-size: 14px;
+}

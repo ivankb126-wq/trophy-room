@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type { GuideItem, GuideSection } from '../shared/guide-types.ts';
-import { Gallery, MissableBanner, ProgressBar, VideoButton, type Photo } from '../components/guide-ui.tsx';
+import { FindVideoButton, Gallery, MissableBanner, ProgressBar, VideoButton, youtubeSearchUrl, type Photo } from '../components/guide-ui.tsx';
 import { ItemCard } from '../components/ItemCard.tsx';
 import { TickBox } from '../components/ui.tsx';
 import { toggleItem, type GameContext } from '../lib/game-context.ts';
@@ -226,6 +226,11 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
         </span>
       </div>
       <ProgressBar done={progress.done} total={progress.total} />
+      {selected.items.some((i) => i.kind === 'collectible') ? (
+        <div class="find-video-row">
+          <FindVideoButton url={youtubeSearchUrl(guide.title, selected.title, 'all collectibles')} label={`Find a video: this ${one}'s collectibles`} />
+        </div>
+      ) : null}
 
       {selected.missableNote && (missables.length || !selected.items.some((i) => i.missable)) ? (
         <MissableBanner text={selected.missableNote} />
@@ -357,8 +362,12 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
 
 // ---- Collectibles ----------------------------------------------------------
 
-function plural(category: string): string {
-  return /s$/i.test(category) ? category : `${category}s`;
+/** "Cult Stash" -> "Cult Stashes", "Mystery" -> "Mysteries", "Key Data" stays. */
+export function plural(category: string): string {
+  if (/(s|data)$/i.test(category)) return category;
+  if (/(sh|ch|x|z)$/i.test(category)) return `${category}es`;
+  if (/[^aeiou]y$/i.test(category)) return `${category.slice(0, -1)}ies`;
+  return `${category}s`;
 }
 
 export function CollectiblesTab({ ctx }: { ctx: GameContext }) {
@@ -382,6 +391,9 @@ export function CollectiblesTab({ ctx }: { ctx: GameContext }) {
               </span>
             </div>
             <ProgressBar done={done} total={g.entries.length} />
+            <div class="find-video-row">
+              <FindVideoButton url={youtubeSearchUrl(ctx.guide.title, 'all', plural(g.category), 'locations')} label={`Find a video: all ${plural(g.category)}`} />
+            </div>
             <ul class="item-list">
               {g.entries.map(({ item, section }) => (
                 <ItemCard

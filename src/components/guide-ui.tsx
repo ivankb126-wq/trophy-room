@@ -306,6 +306,30 @@ export function VideoButton({ video, label }: { video: GuideVideo; label?: strin
   );
 }
 
+/**
+ * Opens a YouTube search (the YouTube app on iPhone), for one whole chapter or one type of collectible,
+ * so there is no need for a video per item.
+ */
+export function youtubeSearchUrl(...words: string[]): string {
+  const query = words
+    .join(' ')
+    .replace(/\([^)]*\)/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return `https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`;
+}
+
+export function FindVideoButton({ url, label }: { url: string; label: string }) {
+  return (
+    <a class="button-video find-video" href={url} target="_blank" rel="noreferrer">
+      <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M6 4v16l14-8z" fill="currentColor" />
+      </svg>
+      {label}
+    </a>
+  );
+}
+
 // ---- Add my screenshot -----------------------------------------------------
 
 /** Shrinks big photos (max 1600 px, JPEG) so they do not fill the phone or the backup. */
