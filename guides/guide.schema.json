@@ -170,6 +170,9 @@
             "minLength": 1,
             "maxLength": 3
           },
+          "anyTime": {
+            "type": "boolean"
+          },
           "missableNote": {
             "type": "string",
             "minLength": 1

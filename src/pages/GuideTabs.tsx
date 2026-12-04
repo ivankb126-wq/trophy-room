@@ -240,7 +240,7 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
         </p>
       ) : null}
 
-      {openTypes.length ? (
+      {openTypes.length && !selected.anyTime ? (
         <div class="find-video-row">
           <FindVideoButton
             url={youtubeSearchUrl(guide.title, selected.title, openTypes.length <= 2 ? openTypes.map(plural).join(' ') : 'all collectibles')}
@@ -250,7 +250,9 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
       ) : null}
 
       <div class="chapter-tools">
-        {current === selected.id ? (
+        {selected.anyTime ? (
+          <p class="on-chapter small">Do these any time. Ticks here keep your story {one}.</p>
+        ) : current === selected.id ? (
           <p class="on-chapter hand">You are on this {one}.</p>
         ) : (
           <button type="button" class="button-outline small-button" onClick={() => setCurrentSection(slug, selected.id)}>
@@ -296,7 +298,7 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
                     // Ticking something here means this is the chapter he is on.
                     // Only move forward: a late find in an earlier chapter does not move him back.
                     const currentIndex = guide.sections.findIndex((s) => s.id === current);
-                    if (index > currentIndex) setCurrentSection(slug, selected.id);
+                    if (index > currentIndex && !selected.anyTime) setCurrentSection(slug, selected.id);
                     if (expanded === item.id) {
                       // Open the next unfinished item below, else the first one left above.
                       const at = selected.items.indexOf(item);
@@ -355,7 +357,7 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
                 }
               }
               // Moving on means he is on the next chapter now.
-              if (!current || current === selected.id) setCurrentSection(slug, next.id);
+              if (!next.anyTime && (!current || current === selected.id)) setCurrentSection(slug, next.id);
             }}
           >
             Next: {next.title} ›

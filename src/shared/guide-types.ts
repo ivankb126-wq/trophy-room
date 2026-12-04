@@ -55,6 +55,8 @@ export interface GuideSection {
   title: string;
   /** Label on the chapter picker chip, for example "3" or "P". */
   short?: string;
+  /** Not a story chapter (open world, DLC): do it any time; ticking here never moves the current chapter. */
+  anyTime?: boolean;
   /** Warning shown at the top of the chapter. */
   missableNote?: string;
   items: GuideItem[];
