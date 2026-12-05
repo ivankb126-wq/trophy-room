@@ -1,5 +1,6 @@
 /* Neon Tide design tokens (spec section 7). */
 :root {
+  --platinum: linear-gradient(135deg, #f7f9fc 0%, #cfdae6 35%, #93a7bc 55%, #e8eef5 75%, #b4c3d3 100%);
   --bg: #071417;
   --surface: #0f2227;
   --surface-2: #16303a;
@@ -319,7 +320,60 @@ a {
 }
 
 .ring.platinum {
-  background: var(--gradient);
+  background: var(--platinum);
+  box-shadow: 0 0 14px rgba(201, 214, 227, 0.25);
+}
+
+.ring .plat-badge {
+  position: relative;
+}
+
+.ring .ring-small {
+  position: absolute;
+  bottom: -6px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 12px;
+}
+
+/* Platinum mark: dark cup on a brushed platinum disc. */
+.plat-badge {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--platinum);
+  color: #1b2330;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.7), 0 1px 3px rgba(0, 0, 0, 0.45);
+  vertical-align: middle;
+}
+
+.plat-badge svg {
+  width: 64%;
+  height: 64%;
+}
+
+.cover-wrap {
+  position: relative;
+  flex: none;
+  display: inline-block;
+}
+
+.cover-wrap .plat-badge {
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+}
+
+.plat-text {
+  color: #dfe7ef;
+}
+
+.summary-number .plat-badge {
+  margin-right: 10px;
+  position: relative;
+  top: -4px;
 }
 
 /* Footer */

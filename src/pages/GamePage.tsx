@@ -1,7 +1,7 @@
 import type { TitlesFile, TrackedGame } from '../shared/psn-types.ts';
-import { BackIcon, Cover, PinIcon } from '../components/ui.tsx';
+import { BackIcon, Cover, PinIcon, PlatinumBadge } from '../components/ui.tsx';
 import { useGameContext } from '../lib/game-context.ts';
-import { hasData, total } from '../lib/games.ts';
+import { hasData, hasPlatinum, total } from '../lib/games.ts';
 import { guideFor } from '../lib/guides.ts';
 import { backFromGame } from '../lib/nav.ts';
 import { getLastTab, isPinned, manualTicksFor, setLastTab, setPinned, useStore } from '../lib/store.ts';
@@ -78,10 +78,14 @@ export function GamePage({ data, slug, tab, sub = [] }: { data: TitlesFile; slug
         <a class="icon-button" href={backFromGame(slug)} aria-label="Back">
           <BackIcon />
         </a>
-        <Cover game={game} size={40} />
+        <span class="cover-wrap">
+          <Cover game={game} size={40} />
+          {hasPlatinum(game) ? <PlatinumBadge size={20} label="Platinum earned" /> : null}
+        </span>
         <div class="game-header-text">
           <h1 class="game-title">{game.name}</h1>
           <p class="subtitle">
+            {hasPlatinum(game) ? <span class="plat-text">Platinum · </span> : null}
             {hasData(game) ? `${total(game.earned)} of ${total(game.defined)} trophies` : 'trophies not synced yet'}
             {pending ? <span class="pending"> +{pending} not synced</span> : null}
           </p>

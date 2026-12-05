@@ -1769,8 +1769,19 @@
   ],
   "trophyTips": [
     {
+      "trophyId": 16,
+      "tip": "Complete 20% of all memoirs. The guide does not list every memoir yet.",
+      "incompleteList": true
+    },
+    {
+      "trophyId": 17,
+      "tip": "Complete 50% of all memoirs. The guide does not list every memoir yet.",
+      "incompleteList": true
+    },
+    {
       "trophyId": 18,
-      "tip": "Every memoir. Scene select in collectible mode lets you film missed ones."
+      "tip": "Every memoir. Scene select in collectible mode lets you film missed ones.",
+      "incompleteList": true
     }
   ],
   "sources": [

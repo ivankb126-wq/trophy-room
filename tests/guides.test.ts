@@ -10,6 +10,7 @@ import {
   itemBlocks,
   itemStatus,
   itemsForTrophy,
+  itemsNeeded,
   sectionProgress,
   trophiesCompletedBy,
   videoLink,
@@ -150,6 +151,27 @@ describe('guide progress', () => {
     expect(trophiesCompletedBy(demo, 'c2-card-3', lookup(['p-card-1', 'c1-card-2', 'c2-card-3']))).toEqual([30]);
     expect(trophiesCompletedBy(demo, 'c1-card-2', lookup(['p-card-1', 'c1-card-2']))).toEqual([]);
     expect(trophiesCompletedBy(demo, 'c2-card-3', lookup(['p-card-1', 'c1-card-2', 'c2-card-3'], { 30: 'synced' }))).toEqual([]);
+  });
+
+  it('reads how many items a trophy needs from its text', () => {
+    expect(itemsNeeded('Find all the Charms', 18)).toBe(18);
+    expect(itemsNeeded('Solve five Nursery Rhyme puzzles', 17)).toBe(5);
+    expect(itemsNeeded('[Tape 1] Completed 20% of all Collectible Memoirs.', 104)).toBe(21);
+    expect(itemsNeeded('Relax on all 6 benches', 6)).toBe(6);
+    expect(itemsNeeded('Take optional photo #10 in Episode 1: Chrysalis', 1)).toBe(1);
+    expect(itemsNeeded('Collect all 8 Burner Phones', 5)).toBeNull();
+  });
+
+  it('asks at the count in the trophy text, once', () => {
+    const text = () => 'Find two cards';
+    expect(trophiesCompletedBy(demo, 'c1-card-2', lookup(['p-card-1', 'c1-card-2']), text)).toEqual([30]);
+    expect(trophiesCompletedBy(demo, 'c2-card-3', lookup(['p-card-1', 'c1-card-2', 'c2-card-3']), text)).toEqual([]);
+  });
+
+  it('never asks when the guide marks the list incomplete', () => {
+    const g = clone();
+    g.trophyTips = [...(g.trophyTips ?? []).filter((t) => t.trophyId !== 30), { trophyId: 30, tip: 'x', incompleteList: true }];
+    expect(trophiesCompletedBy(g, 'c2-card-3', lookup(['p-card-1', 'c1-card-2', 'c2-card-3']))).toEqual([]);
   });
 });
 

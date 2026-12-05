@@ -127,17 +127,43 @@ export function itemsForTrophy(guide: Guide, trophyId: number): Located[] {
   return allItems(guide).filter((l) => ids.has(l.item.id) || (l.item.trophyIds ?? []).includes(trophyId));
 }
 
+const NUMBER_WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
+
 /**
- * After ticking `itemId`, the trophies whose every linked collectible is now done
- * but which are not earned yet ("That was the last one. Tick the trophy?").
+ * How many of the `listed` guide items a trophy needs, read from its text:
+ * "Solve five puzzles" -> 5, "20% of all memoirs" -> 20% of the list, "Find all charms" -> the whole list.
+ * null when the text asks for more than the guide lists (the list is missing some).
+ * Numbers that only name a place ("photo #3", "Episode 2", "[Tape 1]") are ignored.
  */
-export function trophiesCompletedBy(guide: Guide, itemId: string, lookup: Lookup): number[] {
+export function itemsNeeded(text: string, listed: number): number | null {
+  const clean = text.replace(/#\s*\d+|\b(episode|chapter|tape|act|part|level|scene|day)\s+\d+/gi, ' ');
+  const pct = clean.match(/(\d+(?:\.\d+)?)\s*%/);
+  if (pct) return Math.max(1, Math.ceil((Number(pct[1]) / 100) * listed));
+  const digits = clean.match(/\b(\d{1,4})\b/);
+  const word = clean.toLowerCase().match(new RegExp(`\\b(${NUMBER_WORDS.slice(2).join('|')})\\b`));
+  const n = digits ? Number(digits[1]) : word ? NUMBER_WORDS.indexOf(word[1]!) : null;
+  if (n === null || n <= 0) return listed;
+  if (n > listed) return null;
+  return /\b(all|every|each)\b/i.test(clean) ? listed : n;
+}
+
+/**
+ * After ticking `itemId`, the trophies that this tick has just completed but which are not
+ * earned yet ("That should unlock X. Tick the trophy?"). Counts come from the trophy text
+ * when `trophyText` is given ("five", "20%"), else every linked collectible must be done.
+ * Never for a trophy whose guide list is marked incomplete.
+ */
+export function trophiesCompletedBy(guide: Guide, itemId: string, lookup: Lookup, trophyText?: (trophyId: number) => string | undefined): number[] {
   const located = findItem(guide, itemId);
   if (!located) return [];
   return (located.item.trophyIds ?? []).filter((t) => {
     if (lookup.trophy(t) !== 'missing') return false;
+    if (guide.trophyTips?.find((x) => x.trophyId === t)?.incompleteList) return false;
     const linked = itemsForTrophy(guide, t).filter((l) => l.item.kind === 'collectible');
-    return linked.length > 1 && linked.every((l) => isDone(itemStatus(l.item, lookup)));
+    const need = itemsNeeded(trophyText?.(t) ?? '', linked.length);
+    if (need === null) return false;
+    // Exactly at the count: asked once when the tick reaches it, not again on every later tick.
+    return linked.filter((l) => isDone(itemStatus(l.item, lookup))).length === need;
   });
 }
 

@@ -87,10 +87,38 @@ export function Cover({ game, size = 56 }: { game: TrackedGame; size?: 56 | 40 }
   );
 }
 
+/** The platinum trophy mark: a dark cup on a platinum disc, like the one PlayStation shows. */
+export function PlatinumBadge({ size = 22, label }: { size?: number; label?: string }) {
+  return (
+    <span
+      class="plat-badge"
+      style={{ width: `${size}px`, height: `${size}px` }}
+      role={label ? 'img' : undefined}
+      aria-label={label}
+      aria-hidden={label ? undefined : 'true'}
+    >
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M7 3.5h10v4a5 5 0 0 1-10 0z" />
+        <path d="M7 5.2H4.6v1.3A3.4 3.4 0 0 0 7.8 10M17 5.2h2.4v1.3A3.4 3.4 0 0 1 16.2 10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+        <path d="M10.9 12.2h2.2v3.6h-2.2z" />
+        <path d="M8.2 16.4h7.6a1 1 0 0 1 1 1v2.6H7.2v-2.6a1 1 0 0 1 1-1z" />
+      </svg>
+    </span>
+  );
+}
+
 export function Ring({ game }: { game: TrackedGame }) {
   const p = Math.max(0, Math.min(100, Math.round(game.progress ?? 0)));
+  if (hasPlatinum(game)) {
+    return (
+      <div class="ring platinum" role="img" aria-label={`Platinum earned, ${p} percent`}>
+        <PlatinumBadge size={38} />
+        {p < 100 ? <span class="ring-small">{p}%</span> : null}
+      </div>
+    );
+  }
   return (
-    <div class={`ring${hasPlatinum(game) ? ' platinum' : ''}`} style={{ '--p': p }} role="img" aria-label={`${p} percent`}>
+    <div class="ring" style={{ '--p': p }} role="img" aria-label={`${p} percent`}>
       <span>{p}%</span>
     </div>
   );

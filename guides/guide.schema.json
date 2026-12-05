@@ -220,6 +220,9 @@
           "missable": {
             "type": "boolean"
           },
+          "incompleteList": {
+            "type": "boolean"
+          },
           "itemIds": {
             "type": "array",
             "items": {

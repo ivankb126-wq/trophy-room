@@ -433,7 +433,10 @@
           "category": "Lost Artifact",
           "heading": "Lost Artifacts (5)",
           "name": "Lost Artifact: Bronze Mirror",
-          "where": "Tower of Nicholas V: break the wall behind the sleeping Blackshirt by the sewer bridge; the mirror is in a pool in the middle of the room."
+          "where": "Tower of Nicholas V: break the wall behind the sleeping Blackshirt by the sewer bridge; the mirror is in a pool in the middle of the room.",
+          "trophyIds": [
+            10
+          ]
         },
         {
           "id": "v-a-others",
@@ -441,7 +444,10 @@
           "category": "Lost Artifact",
           "name": "Lost Artifacts: the other 4",
           "where": "Location not confirmed in this guide. Ernesto sells a Vatican Artifacts book that marks them, and the PowerPyx Vatican page lists them.",
-          "locationConfirmed": false
+          "locationConfirmed": false,
+          "trophyIds": [
+            10
+          ]
         },
         {
           "id": "v-boxing",
@@ -585,7 +591,10 @@
           "name": "Stelae (all 10)",
           "where": "Location not confirmed in this guide: the PowerPyx pages do not describe each spot. Recover all 10 and hand them to the delivery boy (he gives an Ancient Relic).",
           "locationConfirmed": false,
-          "heading": "Stelae (10)"
+          "heading": "Stelae (10)",
+          "trophyIds": [
+            17
+          ]
         },
         {
           "id": "g-museum",
@@ -795,14 +804,20 @@
           "category": "Lost Artifact",
           "heading": "Lost Artifacts (5)",
           "name": "Lost Artifact: Ivory Mask",
-          "where": "East of the Sphinx road, across from the crashed bulldozer: crawl through the gap in the stones."
+          "where": "East of the Sphinx road, across from the crashed bulldozer: crawl through the gap in the stones.",
+          "trophyIds": [
+            10
+          ]
         },
         {
           "id": "g-a-baal",
           "kind": "collectible",
           "category": "Lost Artifact",
           "name": "Lost Artifact: Ba'al Statuette",
-          "where": "Gizeh Village: a lockbox in a foot locker under a banana crate in the back of the truck by the parked car."
+          "where": "Gizeh Village: a lockbox in a foot locker under a banana crate in the back of the truck by the parked car.",
+          "trophyIds": [
+            10
+          ]
         },
         {
           "id": "g-a-others",
@@ -810,7 +825,10 @@
           "category": "Lost Artifact",
           "name": "Lost Artifacts: the other 3",
           "where": "Location not confirmed in this guide. Asmaa's stand in Gizeh Village sells a Gizeh Artifacts book that marks them.",
-          "locationConfirmed": false
+          "locationConfirmed": false,
+          "trophyIds": [
+            10
+          ]
         },
         {
           "id": "g-boxing",
@@ -1297,7 +1315,10 @@
           "category": "Lost Artifact",
           "heading": "Lost Artifacts (5)",
           "name": "Lost Artifact: Ganesha Statue",
-          "where": "Behind crates and acetylene tanks, swim through a flooded tunnel and head north towards a lit area; it is next to you after you climb up."
+          "where": "Behind crates and acetylene tanks, swim through a flooded tunnel and head north towards a lit area; it is next to you after you climb up.",
+          "trophyIds": [
+            10
+          ]
         },
         {
           "id": "su-a-others",
@@ -1305,7 +1326,10 @@
           "category": "Lost Artifact",
           "name": "Lost Artifacts: the other 4",
           "where": "Location not confirmed in this guide. Tongdang sells a Sukhothai Artifacts book (after the pyramid) that marks them.",
-          "locationConfirmed": false
+          "locationConfirmed": false,
+          "trophyIds": [
+            10
+          ]
         },
         {
           "id": "su-boxing",
@@ -1595,7 +1619,8 @@
     },
     {
       "trophyId": 10,
-      "tip": "15 Lost Artifacts, 5 per big region. The regional Artifacts books from the shop keepers mark them."
+      "tip": "15 Lost Artifacts, 5 per big region. The regional Artifacts books from the shop keepers mark them.",
+      "incompleteList": true
     },
     {
       "trophyId": 17,

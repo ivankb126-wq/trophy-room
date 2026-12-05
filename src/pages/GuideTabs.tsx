@@ -34,7 +34,7 @@ function useCompletePrompt(ctx: GameContext) {
     t && gameId ? (
       <div class="toast" role="status">
         <p>
-          That was the last one for <b>{t.name}</b>. Tick the trophy too?
+          You now have everything for <b>{t.name}</b>. Tick the trophy too?
         </p>
         <div class="toast-buttons">
           <button

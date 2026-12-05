@@ -79,6 +79,8 @@ export interface TrophyTip {
   missable?: boolean;
   /** Items that complete this trophy. */
   itemIds?: string[];
+  /** The guide does not list every item this trophy needs, so the app never asks "tick the trophy?" for it. */
+  incompleteList?: boolean;
 }
 
 export interface GuideSource {

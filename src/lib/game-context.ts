@@ -74,5 +74,8 @@ export function toggleItem(ctx: GameContext, item: GuideItem, next: boolean): nu
   }
   if (!next || item.kind !== 'collectible') return [];
   const fresh = makeLookup(ctx.slug, gameId, ctx.trophyById, ctx.guide);
-  return trophiesCompletedBy(ctx.guide, item.id, fresh);
+  return trophiesCompletedBy(ctx.guide, item.id, fresh, (id) => {
+    const t = ctx.trophyById.get(id);
+    return t?.detail;
+  });
 }

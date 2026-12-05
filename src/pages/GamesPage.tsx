@@ -1,6 +1,6 @@
 ﻿import { useState } from 'preact/hooks';
 import type { Grade, TitlesFile, TrackedGame } from '../shared/psn-types.ts';
-import { Chip, Cover, Ring, SlidersIcon, SyncBanner } from '../components/ui.tsx';
+import { Chip, Cover, PlatinumBadge, Ring, SlidersIcon, SyncBanner } from '../components/ui.tsx';
 import { formatDay, formatEstimate, formatSyncTime, hasData, hasPlatinum, isFinishedGame, sortGames, total, type GamesSort } from '../lib/games.ts';
 import { guideFor } from '../lib/guides.ts';
 import { matches, normalizeText } from '../lib/search.ts';
@@ -145,7 +145,10 @@ export function GamesPage({ data }: { data: TitlesFile }) {
       <section class="summary" aria-label="Summary">
         <div>
           <p class="summary-label">Platinums so far</p>
-          <p class="summary-number">{data.profile.earned?.platinum ?? '?'}</p>
+          <p class="summary-number">
+            <PlatinumBadge size={30} />
+            {data.profile.earned?.platinum ?? '?'}
+          </p>
         </div>
         <div class="summary-side">
           <p>{data.games.length} games on the list</p>
