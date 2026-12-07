@@ -110,12 +110,23 @@ async function main(): Promise<void> {
       g.guide.sections.flatMap((s) => s.items.flatMap((i) => (i.images ?? []).map((img) => ({ slug: g.slug, item: i.id, url: img.url })))),
     );
     // Report per site: one blocked site would otherwise flood the log with one line per picture.
+    // Each address once, a few at a time: big guides have well over a thousand pictures.
+    const unique = [...new Set(urls.map((u) => u.url))];
+    const problems = new Map<string, string | null>();
+    let next = 0;
+    const worker = async () => {
+      while (next < unique.length) {
+        const url = unique[next++]!;
+        problems.set(url, await checkImage(url));
+      }
+    };
+    await Promise.all(Array.from({ length: 6 }, worker));
     const bySite = new Map<string, { total: number; broken: { item: string; url: string; problem: string }[] }>();
     for (const u of urls) {
       const site = new URL(u.url).hostname;
       const entry = bySite.get(site) ?? { total: 0, broken: [] };
       entry.total++;
-      const problem = await checkImage(u.url);
+      const problem = problems.get(u.url);
       if (problem) entry.broken.push({ item: `${u.slug}/${u.item}`, url: u.url, problem });
       bySite.set(site, entry);
     }
