@@ -13,7 +13,7 @@
     "onlineTrophies": "None",
     "glitchyTrophies": "None listed; readers say Archivist can be fussy about notes",
     "difficultyTrophies": "None: play on the easiest difficulty if you like",
-    "notes": "The Vatican, Gizeh and Sukhothai are split into parts in the order you walk them (V1, V2 and so on), with every collectible, mystery and fieldwork mission in the part where you meet it. Nothing is missable: whatever you skip can be picked up in free roam. Not listed one by one: the 10 stelae, and the Rome DLC notes.",
+    "notes": "The Vatican, Gizeh, Sukhothai and The Order of Giants are split into parts in the order you walk them (V1, G1, S1, R1 and so on), with every collectible, mystery and fieldwork mission in the part where you meet it. Nothing is missable: whatever you skip can be picked up in free roam.",
     "platinumEstimate": {
       "difficulty": 3,
       "hoursMin": 40,
@@ -60,7 +60,7 @@
       "steps": [
         {
           "id": "s3-dlc",
-          "text": "Villa Pia in the Vatican, then Rome: story, cat, Mithraic Artifacts, mysteries, books and notes."
+          "text": "After the Vatican chapter, go back to the Fountain of Confession for A Mystery Begins. Follow parts R1 to R11: story, notes, Mithraic Artifacts, mysteries, books and the cat."
         }
       ]
     }
@@ -4111,9 +4111,23 @@
           "id": "v-boxing",
           "kind": "step",
           "name": "Vatican boxing ring",
-          "where": "Get in with the Blackshirt disguise and beat the 3 champions.",
+          "where": "Blackshirt disguise: after you meet Gina in the Apostolic Palace, take the zip line, turn round, go through the hole in the fence and drop down. Ring: wearing it, go south from the Blackshirt Barracks on the road toward the Sistine Chapel. A passage with stairs on the right leads down to the door. Beat the 3 champions.",
           "trophyIds": [
             21
+          ],
+          "images": [
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2024/12/indy-boxing-map-1024x576.jpg",
+              "caption": "map",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/522337/article/indiana-jones-and-the-great-circle-how-to-enter-the-underground-vatican-city-boxing-ring/"
+            },
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2024/12/indy-boxing-door-1024x576.jpg",
+              "caption": "door",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/522337/article/indiana-jones-and-the-great-circle-how-to-enter-the-underground-vatican-city-boxing-ring/"
+            }
           ]
         },
         {
@@ -6756,6 +6770,30 @@
           ]
         },
         {
+          "id": "g-st-death",
+          "kind": "collectible",
+          "category": "Stele",
+          "name": "Stele: Death Stele",
+          "where": "Ruins north of the Gizeh Workers' Area: take the way down into the temple. At the bottom of the stairs burn the hay and crawl through. Swing across the big pit on the two poles: the stele is on the platform at the far end.",
+          "images": [
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-death-map-1024x576.jpg",
+              "caption": "map",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            },
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-death-1024x576.jpg",
+              "caption": "stele",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            }
+          ],
+          "trophyIds": [
+            17
+          ]
+        },
+        {
           "id": "g-a-nok",
           "kind": "collectible",
           "category": "Lost Artifact",
@@ -7410,6 +7448,30 @@
           ]
         },
         {
+          "id": "g-st-giant",
+          "kind": "collectible",
+          "category": "Stele",
+          "name": "Stele: Giant Stele",
+          "where": "The hole in the ground south of Gizeh Village: lower yourself in with the whip, burn the hay and crawl through to the room with the stele.",
+          "images": [
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-stele4-map-1024x576.jpg",
+              "caption": "map",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            },
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-stele4-1-1024x576.jpg",
+              "caption": "stele",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            }
+          ],
+          "trophyIds": [
+            17
+          ]
+        },
+        {
           "id": "g-bread",
           "kind": "trophy",
           "name": "Bread is Life",
@@ -7584,6 +7646,30 @@
           ]
         },
         {
+          "id": "g-st-harvest",
+          "kind": "collectible",
+          "category": "Stele",
+          "name": "Stele: Harvest Stele",
+          "where": "Nazi Vehicle Garage: the Code Letter gives the code 0805. Climb into the back of the truck at the entrance of the big garage at the north end and open the chest.",
+          "images": [
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-stele2-map-1024x576.jpg",
+              "caption": "map",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            },
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-stele2-1024x576.jpg",
+              "caption": "stele",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            }
+          ],
+          "trophyIds": [
+            17
+          ]
+        },
+        {
           "id": "g-mb2",
           "kind": "collectible",
           "category": "Medicine Bottle",
@@ -7602,6 +7688,30 @@
               "credit": "PowerPyx",
               "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-gizeh-collectible-locations/"
             }
+          ]
+        },
+        {
+          "id": "g-st-victory",
+          "kind": "collectible",
+          "category": "Stele",
+          "name": "Stele: Victory Stele",
+          "where": "Tomb south-east of the Khafre Excavation Site, full of scorpions. Light a torch, clear a path to the back wall, burn the hay in the low gap and crawl through.",
+          "images": [
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-stele3-map-1024x576.jpg",
+              "caption": "map",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            },
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-stele3-1024x576.jpg",
+              "caption": "stele",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            }
+          ],
+          "trophyIds": [
+            17
           ]
         },
         {
@@ -8487,6 +8597,30 @@
           ]
         },
         {
+          "id": "g-st-ra",
+          "kind": "collectible",
+          "category": "Stele",
+          "name": "Stele: Ra Stele",
+          "where": "Khafre Excavation Site, west end of Gizeh: an unmarked tomb. Break the weak wall at the end of the hall with the shovel nearby, burn the hay and pull the chain to open a gate. Swing across the big gap: the stele is behind the open gate.",
+          "images": [
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-ra-map-1024x576.jpg",
+              "caption": "map",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            },
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-ra-1024x576.jpg",
+              "caption": "stele",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            }
+          ],
+          "trophyIds": [
+            17
+          ]
+        },
+        {
           "id": "g-dn49",
           "kind": "collectible",
           "category": "Discovery Note",
@@ -8562,6 +8696,30 @@
             23,
             24,
             45
+          ]
+        },
+        {
+          "id": "g-st-construction",
+          "kind": "collectible",
+          "category": "Stele",
+          "name": "Stele: Construction Stele",
+          "where": "Reward for A Savage Predicament: Professor Savage gives it to you in the cutscene back in Gizeh Village.",
+          "images": [
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-savage-map-1-1024x576.jpg",
+              "caption": "map",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            },
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-savage-stele-1024x576.jpg",
+              "caption": "stele",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            }
+          ],
+          "trophyIds": [
+            17
           ]
         },
         {
@@ -8696,6 +8854,30 @@
               "credit": "PowerPyx",
               "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-gizeh-collectible-locations/"
             }
+          ]
+        },
+        {
+          "id": "g-st-amon",
+          "kind": "collectible",
+          "category": "Stele",
+          "name": "Stele: Amon Stele",
+          "where": "Nazi Headquarters, the floor under Voss's office: the Wehrmacht door east of the war room. Open it in the Wehrmacht disguise: the stele is in the storage room.",
+          "images": [
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-amon-map-1024x576.jpg",
+              "caption": "map",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            },
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-amon-1024x576.jpg",
+              "caption": "stele",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            }
+          ],
+          "trophyIds": [
+            17
           ]
         },
         {
@@ -9095,9 +9277,23 @@
           "id": "g-boxing",
           "kind": "step",
           "name": "Gizeh boxing ring",
-          "where": "Get in with the Wehrmacht disguise and beat the 3 champions.",
+          "where": "Wehrmacht disguise: in the tower at the Temple Excavation Site north of Gizeh Village. Whip up, shimmy round to the open window, drop to the first floor. Ring: enter Gizeh Village from the south and walk straight in to a blue building with an open door. Go down the stairs and knock in the disguise. Beat the 3 champions.",
           "trophyIds": [
             21
+          ],
+          "images": [
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-gizeh-boxing-map-1-1024x576.jpg",
+              "caption": "map",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523817/article/indiana-jones-and-the-great-circle-how-to-enter-the-gizeh-boxing-ring/"
+            },
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-gizeh-boxing-door-1-1024x576.jpg",
+              "caption": "door",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523817/article/indiana-jones-and-the-great-circle-how-to-enter-the-gizeh-boxing-ring/"
+            }
           ]
         }
       ]
@@ -9187,6 +9383,30 @@
             23,
             24,
             45
+          ]
+        },
+        {
+          "id": "g-st-sebek",
+          "kind": "collectible",
+          "category": "Stele",
+          "name": "Stele: Sebek Stele",
+          "where": "Underground tomb north of the Nazi Recreational Area. Break the wall at the bottom of the stairs with a sledgehammer and burn the wooden door. At the spike pit, swing down to the lower platform, pull the lever, then whip across to the room behind the open gate.",
+          "images": [
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-stele-map-1-1024x576.jpg",
+              "caption": "map",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            },
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-stele-1024x576.jpg",
+              "caption": "stele",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            }
+          ],
+          "trophyIds": [
+            17
           ]
         },
         {
@@ -10190,6 +10410,30 @@
           ]
         },
         {
+          "id": "g-st-light",
+          "kind": "collectible",
+          "category": "Stele",
+          "name": "Stele: Light Stele",
+          "where": "End of Secret of the Queen Mother, at the bottom of the Khentkawes dig: knock down the weak wall. The stele is in the room behind it.",
+          "images": [
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-queen-puzzle-hidden-map-1024x576.jpg",
+              "caption": "map",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            },
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-queen-puzzle-stele-1024x576.jpg",
+              "caption": "stele",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            }
+          ],
+          "trophyIds": [
+            17
+          ]
+        },
+        {
           "id": "g-queen",
           "kind": "trophy",
           "name": "Fieldwork: Secret of the Queen Mother",
@@ -10797,6 +11041,30 @@
           ]
         },
         {
+          "id": "g-st-protector",
+          "kind": "collectible",
+          "category": "Stele",
+          "name": "Stele: Protector Stele",
+          "where": "End of Sanctuary of the Guardians, under the Sphinx: on some stones.",
+          "images": [
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-sanctuary-stele-map-1024x576.jpg",
+              "caption": "map",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            },
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-sanctuary-stele-1024x576.jpg",
+              "caption": "stele",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            }
+          ],
+          "trophyIds": [
+            17
+          ]
+        },
+        {
           "id": "g-sanctuary",
           "kind": "trophy",
           "name": "Fieldwork: Sanctuary of the Guardians",
@@ -10853,13 +11121,22 @@
         },
         {
           "id": "g-stelae",
-          "kind": "collectible",
-          "category": "Stele",
-          "name": "Stelae (all 10)",
-          "where": "Location not confirmed in this guide: the PowerPyx pages do not describe each spot. Recover all 10 and hand them to the delivery boy (he gives an Ancient Relic).",
-          "locationConfirmed": false,
-          "trophyIds": [
-            17
+          "kind": "step",
+          "name": "Hand in the stelae",
+          "where": "Take all 10 stelae to the delivery boy in the Gizeh Workers' Area. He gives you the Ancient Relic below.",
+          "images": [
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-relic10-map-1-1024x576.jpg",
+              "caption": "map",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            },
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/01/indy-relic10-1-1024x576.jpg",
+              "caption": "delivery boy",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/"
+            }
           ]
         },
         {
@@ -14578,9 +14855,23 @@
           "id": "su-boxing",
           "kind": "step",
           "name": "Sukhothai boxing ring",
-          "where": "Get in with the Royal Army disguise and beat the 3 champions.",
+          "where": "Royal Army disguise: Voss's Camp in the far north, on a table just south of the big two-floor barracks. Ring: the dock north-east of Tongdang's Hunt at the east end of the map. Knock on the door in the disguise. Beat the 3 champions.",
           "trophyIds": [
             21
+          ],
+          "images": [
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/02/indy-arena-map-1-1024x576.jpg",
+              "caption": "map",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/527467/article/indiana-jones-and-the-great-circle-how-to-enter-the-sukhothai-boxing-ring/"
+            },
+            {
+              "url": "https://gameranx.com/wp-content/uploads/2025/02/indy-arena-door-1024x576.jpg",
+              "caption": "door",
+              "credit": "GameRanx",
+              "sourcePage": "https://gameranx.com/features/id/527467/article/indiana-jones-and-the-great-circle-how-to-enter-the-sukhothai-boxing-ring/"
+            }
           ]
         },
         {
@@ -18399,53 +18690,700 @@
     },
     {
       "id": "rome",
-      "short": "R",
-      "title": "The Order of Giants (DLC, Rome)",
+      "short": "R1",
+      "title": "Order of Giants 1: A Mystery Begins, Ricci's office",
       "items": [
+        {
+          "id": "r-start",
+          "kind": "step",
+          "name": "A Mystery Begins",
+          "where": "Talk to Father Ricci by the Fountain of Confession. Then go east to the Security Barracks and climb the scaffolding on the south wall. Pio flies ahead to show you the way.",
+          "heading": "Where you are",
+          "headingNote": "DLC start (shown in the Vatican as A Mystery Begins). Go back to the Vatican: Father Ricci and his parrot Pio wait just outside the Fountain of Confession. He sends you to his office for the key to the Casina."
+        },
+        {
+          "id": "r-an1",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Casina Pio IV",
+          "where": "On the climb, after you whip up to the first bar: look north toward the Casina and take a photo. Then whip up to the next bar to the east and go in through the window: this is Ricci's office.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-028.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-027.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an2",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Pasquinata",
+          "where": "Ricci's office: turn left, on the pile of books under the window.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-009.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-008.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an3",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Father Borgnino’s Letter",
+          "where": "Ricci's office: on the desk in the middle of the room.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-010.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-011.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an4",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: A Letter of Warning",
+          "where": "Same desk in the middle of the office.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-014.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-013.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an5",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Research Note",
+          "where": "On the chest by the north window, the one with the zip line.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-016.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-017.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-key",
+          "kind": "optional",
+          "name": "Ricci's Casina Key",
+          "where": "Under the Research Note on the chest. Then take the zip line out of the window down to the Casina grounds."
+        }
+      ]
+    },
+    {
+      "id": "rome-2",
+      "short": "R2",
+      "title": "Order of Giants 2: Inside the Casina (Villa Pia) and A Collegial Mystery",
+      "items": [
+        {
+          "id": "r-barracks-key",
+          "kind": "optional",
+          "name": "Barracks Key",
+          "where": "Where the zip line lands, turn round: the key hangs on a post. Open the door to the east now, it saves a long way back later.",
+          "heading": "Where you are",
+          "headingNote": "The Casina Pio IV, which the trophy calls Villa Pia. Put on the Blackshirt disguise and watch for the captain walking the courtyard."
+        },
         {
           "id": "r-villa",
           "kind": "trophy",
           "name": "Locked Doors Hide Secrets",
-          "where": "Vatican: in Father Ricci's office, take the zip line from the north window and pick up the key under a note on a chest. Zip line down to the grounds and open Villa Pia (the Castila).",
+          "where": "Open the Casina door with Ricci's key (or go round through the side window to the portico if the captain is close). The trophy pops as you step inside.",
           "trophyIds": [
             46
           ]
         },
         {
-          "id": "r-out",
-          "kind": "trophy",
-          "name": "Out of the Vatican",
-          "where": "Story: leave the sewers after Junia's Tomb and reach Rome. After the DLC story, travel to Rome by fast travel.",
+          "id": "r-dn1",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Death Card",
+          "where": "Inside, along the south wall: on the bench opposite the small writing desk.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-042.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-043.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
           "trophyIds": [
-            47
+            49,
+            50
           ]
         },
         {
-          "id": "r-giants",
-          "kind": "trophy",
-          "name": "The Order of Giants",
-          "where": "Story: defeat Abgal.",
+          "id": "r-an6",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Mediterranean Map Mural",
+          "where": "Go west into the room with the big map of the Mediterranean on the wall: take a photo as you walk in.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-033.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-031.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
           "trophyIds": [
-            48
+            49,
+            50
           ]
         },
         {
-          "id": "r-cat",
-          "kind": "trophy",
-          "name": "Pet the Cat",
-          "where": "Via Giulia, before Palazzo Ricci: pet the cat in the room with the Vitamins Adventure book.",
+          "id": "r-an7",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: The Holy Expeditions",
+          "where": "Close to the map: take a photo of the Sacrae Expeditiones scroll.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-034.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-035.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
           "trophyIds": [
-            55
+            49,
+            50
           ]
         },
         {
-          "id": "r-mithraic",
+          "id": "r-an8",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: The City of Antioch",
+          "where": "After the scroll photo, take a photo of Antioch on the map (written Antiochenum).",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-037.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-036.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-mural",
+          "kind": "step",
+          "name": "Map mural puzzle",
+          "where": "Go up to the Sacrae Expeditiones scroll and use it: a panel opens with two figures. Put the Pope on Sancta Sedes (Rome) and the Crusader on Antiochenum. A secret door opens in the mural. Do the rest of the Casina before you go down."
+        },
+        {
+          "id": "r-an9",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Blackshirt Orders",
+          "where": "Map room: on the desk.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-038.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-039.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-mn1",
+          "kind": "collectible",
+          "category": "Mystery Note",
+          "name": "Mystery Note: Federico’s Letter",
+          "where": "Up the north stairwell to the council chamber: on the desk on the south side. Picking it up starts the mystery A Collegial Mystery.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-044-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-collegial-mystery-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-045.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-collegial-mystery-walkthrough/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-mn2",
+          "kind": "collectible",
+          "category": "Mystery Note",
+          "name": "Mystery Note: Allesandro’s Letter",
+          "where": "Council chamber: on Federico's desk, the left one in the front row on the right side when you stand at the pulpit.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-047.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-collegial-mystery-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-048.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-collegial-mystery-walkthrough/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-ab1",
+          "kind": "collectible",
+          "category": "Adventure Book",
+          "name": "Adventure Book: Hard Crust",
+          "where": "In the safe in the north-west corner of the council chamber. Code 1222 (the paintings: 12 apostles, 2 cherubs, 2 animals). Learning it costs 1000 AP.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-054.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-collegial-mystery-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-055.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-collegial-mystery-walkthrough/"
+            }
+          ],
+          "trophyIds": [
+            53
+          ]
+        },
+        {
+          "id": "r-mn3",
+          "kind": "collectible",
+          "category": "Mystery Note",
+          "name": "Mystery Note: Allesandro’s Note",
+          "where": "In the same safe, code 1222.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-054.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-collegial-mystery-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-060.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-collegial-mystery-walkthrough/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-mn4",
+          "kind": "collectible",
+          "category": "Mystery Note",
+          "name": "Mystery Note: Discretionary Assessment",
+          "where": "In the same safe, code 1222.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-054.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-collegial-mystery-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-061.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-collegial-mystery-walkthrough/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-m-collegial",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: A Collegial Mystery",
+          "where": "Solved when you open the safe in the council chamber (code 1222).",
+          "trophyIds": [
+            54
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rome-3",
+      "short": "R3",
+      "title": "Order of Giants 3: The Pope's secret chamber and the Serpent puzzle",
+      "items": [
+        {
+          "id": "r-an10",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Crusader Armor",
+          "where": "As soon as you enter the Secret Study: take a photo of the crusader armor.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-077.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-078.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ],
+          "heading": "Where you are",
+          "headingNote": "Back to the map room and through the mural door. Follow the dark stairs, lower yourself on the chandelier with the whip, and go down to the Secret Study."
+        },
+        {
+          "id": "r-an11",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Thodorus’ Confession",
+          "where": "Secret Study: on one of the two side tables.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-079.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-080.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an12",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Giants Arriving in Rome",
+          "where": "Secret Study: on the other side table.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-085.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-086.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an13",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Crusader’s Diary",
+          "where": "Next to the crusader's helmet.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-083.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-082.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an14",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Nephilim Orders",
+          "where": "Pick up the crusader's helmet: the note and the Crusader Helmet Key are inside.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-089.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-091.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an15",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Peculiar Wall",
+          "where": "Take a photo of the odd wall on the south side. Then put the Crusader Helmet Key in the key-shaped hole to open a secret door.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-092.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-093.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn2",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Herbal Cure",
+          "where": "Next room, with the knight statues round the spiral stairs: behind the cape of the tallest knight, right next to the stairs.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-097.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-096.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an16",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Water Serpent Fountain",
+          "where": "Down the stairs to the Serpent room: take a photo right inside the door.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-098.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-099.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an17",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Water Serpent Blueprints",
+          "where": "Serpent room: on the south side.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-125.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-126.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-serpent",
+          "kind": "step",
+          "name": "Water Serpent puzzle",
+          "where": "Turn the floor rings with a Serpent Wrench so the water runs under each metal platform. The snake drawn on top of each platform shows the way the water must flow. PowerPyx has a picture for each platform. The third platform jams: get the artifact below first, then free it."
+        },
+        {
+          "id": "r-ma1",
           "kind": "collectible",
           "category": "Mithraic Artifact",
-          "name": "Mithraic Artifacts (all 7)",
-          "where": "Location not confirmed in this guide; the PowerPyx Order of Giants walkthrough lists them.",
-          "locationConfirmed": false,
+          "name": "Mithraic Artifact: Heliodromus Artifact",
+          "where": "When the third platform jams: from the raised walkway on the south side jump to the first platform, then the second, then across the broken snake body to the south. Go through the arches and down the tunnel west, past two arches, then west to a tomb: open sarcophagus on the west wall. Then walk along the snake statue's back to its head, jump north and follow the snake west to a ledge: whip-yank the stuck wrench out of the gears.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-134.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-133.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
           "trophyIds": [
+            49,
+            50,
             52
           ]
         },
@@ -18453,45 +19391,2539 @@
           "id": "r-symbol",
           "kind": "trophy",
           "name": "Symbol of Initiation",
-          "where": "Pick up your first Mithraic Artifact.",
+          "where": "Comes with your first Mithraic Artifact, the Heliodromus Artifact just above.",
           "trophyIds": [
             51
           ]
         },
         {
-          "id": "r-books",
-          "kind": "trophy",
-          "name": "Books of Power",
-          "where": "Learn the abilities from both Adventure books in Rome.",
+          "id": "r-an18",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: The Water Serpent Solution",
+          "where": "Added when all five drains fill and the snake door opens.",
           "trophyIds": [
-            53
-          ]
-        },
-        {
-          "id": "r-mysteries",
-          "kind": "trophy",
-          "name": "Depths of the City",
-          "where": "Solve the 3 Rome mysteries.",
-          "trophyIds": [
-            54
+            49,
+            50
           ]
         },
         {
           "id": "r-chronicler",
           "kind": "trophy",
           "name": "Chronicler",
-          "where": "25 journal notes in Rome.",
+          "where": "Your 25th Rome note comes around here.",
           "trophyIds": [
             49
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rome-4",
+      "short": "R4",
+      "title": "Order of Giants 4: Junia's Tomb and the way out",
+      "items": [
+        {
+          "id": "r-an19",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Junia’s Statue",
+          "where": "Take a photo of the statue as soon as you come into the cavern.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-142.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-143.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ],
+          "heading": "Where you are",
+          "headingNote": "Through the snake door, east down the passage, through the jagged hole to the north and down into Junia's Tomb, the big cavern with the angel statue on a far rock."
+        },
+        {
+          "id": "r-an20",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Building Instructions",
+          "where": "On the small platform alone in the middle of the cavern. After the zip line, climb to the ledge with the chain that winches the tower. Do not ride the tower: take a running jump from this ledge to the middle platform and aim for its corner. Then whip the tower to cross.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-153.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-154.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an21",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Protection Instructions",
+          "where": "Near the top of the climb, in the room with the gate and chain to Junia's statue: on the rubble. Open the shortcut door further round first.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-275.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-276.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-cylinder-1",
+          "kind": "step",
+          "name": "First cylinder piece",
+          "where": "In the stone chest at the statue's feet. Raise the gate with the chain and run onto the bridge before it shuts. On the way back the chain snaps and a giant attacks: just let the story play."
+        },
+        {
+          "id": "r-dn3",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Castel Sant’Angelo",
+          "where": "Story: after the underground and the sewers, take a photo at the door out to the river.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-181.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-182.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-out",
+          "kind": "trophy",
+          "name": "Out of the Vatican",
+          "where": "Comes as you step out of the sewers. After the story, Rome is reached by fast travel only.",
+          "trophyIds": [
+            47
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rome-5",
+      "short": "R5",
+      "title": "Order of Giants 5: The Tiber, by boat to the Cloaca Maxima",
+      "items": [
+        {
+          "id": "r-an22",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: DiMaggio’s Note",
+          "where": "North along the docks: in the third shack. It has the code for the safe in the first shack (dynamite inside, not needed).",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-185.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-186.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ],
+          "heading": "Where you are",
+          "headingNote": "You come out on the river bank by a bridge. Note the tin-roofed shelter across the river. The Blackshirt disguise helps on the docks."
+        },
+        {
+          "id": "r-an23",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Boat Request",
+          "where": "End of the docks, just before the boat: on an empty cable spool next to a boat up on a table.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-189.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-190.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn4",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Titans of the Arena",
+          "where": "Take the boat across to the little tin-roofed shelter opposite where you came out: comic on the bench.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-224.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-223.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn5",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Leonardo’s Letter",
+          "where": "Up the river to the bridge where the way east is blocked. Docks on the south side: inside the hut on stilts.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-191.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-192.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn6",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Fascist Propaganda",
+          "where": "Same docks, the part north of the hut: flyer on a crate at the west edge.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-194.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-193.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn7",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Sewer Entrance",
+          "where": "Back in the boat: take a photo just before you drive into the tunnel in the north wall.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-226.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-227.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn8",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Sewer Tours",
+          "where": "Big sewer room: whip up the pipes to the upper level on the south side, go through the west doorway and down the stairs: on a barrel by the locked gate. Unlock the gate: it gives you stairs back up if you fall later.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-204.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-203.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn9",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Sewer Cat",
+          "where": "Hard jump. From the far west end of the upper level, run and jump at the very last moment, then whip the lone bar at once. Swing to the lit door high in the far wall and take a photo of the sleeping cat.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-200.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-201.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn10",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Cult of the Eternal Serpent",
+          "where": "East end of the upper level: jump from the planks to the pipe in the middle, go east to the end, then use the two pipes on the east wall to get behind the grate. In the south tunnel: comic next to two bodies.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-212.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-213.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn11",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Disappearances Article",
+          "where": "Follow the tunnel south to where it splits (north, and east behind a grate). Go north a little, take the dark passage east, jump the low grate and follow it round the corner.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-219.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-220.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn12",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Message in a Bottle",
+          "where": "Back to the slope north, to the end with the lantern, two grated pipes and the ladder up: bottle near the lantern. Throw it at the wall to break it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-229.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-231.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rome-6",
+      "short": "R6",
+      "title": "Order of Giants 6: Via Giulia and Palazzo Ricci",
+      "items": [
+        {
+          "id": "r-dn13",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Book Presentation Leaflet",
+          "where": "Go east down the street: on the south side, on an easel on a table.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-277.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-278.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ],
+          "heading": "Where you are",
+          "headingNote": "Up the ladder: you are in Rome near Palazzo Ricci. Pick these up before you go into the palazzo."
+        },
+        {
+          "id": "r-dn14",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Trattoria Ad",
+          "where": "Go west past where you came up, then north up the alley: by the notice board on the west side.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-280.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-279.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn15",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Colosseum Tours",
+          "where": "West to the Libreria degli Artisti sign, then north to a small alcove: climb the boxes over the wall. Go west: behind the grate with a cloth over it, on a bench.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-258.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-257.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn16",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Oenogarum Recipe",
+          "where": "Run north along the scaffolding and climb the ladder, up one more level, then jump to the balcony: on the table inside.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-256.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-255.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an24",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Blackshirt Note",
+          "where": "Back on the scaffolding, whip up to the top level, jump the gap to the south and cross the planks into the building: on the table.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-250.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-249.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-ab2",
+          "kind": "collectible",
+          "category": "Adventure Book",
+          "name": "Adventure Book: Vitamins",
+          "where": "Same room as the Blackshirt Note. Learning it costs 1000 AP.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-251.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-252.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            53
+          ]
+        },
+        {
+          "id": "r-cat",
+          "kind": "trophy",
+          "name": "Pet the Cat",
+          "where": "The cat is in the same room as the Vitamins book: pet it.",
+          "trophyIds": [
+            55
+          ]
+        },
+        {
+          "id": "r-books",
+          "kind": "trophy",
+          "name": "Books of Power",
+          "where": "Learn both Rome books: Hard Crust (Casina safe) and Vitamins (here).",
+          "trophyIds": [
+            53
+          ]
+        },
+        {
+          "id": "r-dn17",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Palazzo Ricci Back Door",
+          "where": "From that balcony, look down at the back door of Palazzo Ricci and take a photo.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-604.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-605.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn18",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Vadstena Postcard",
+          "where": "Back where you came up, head north toward Palazzo Ricci: on a cafe table on the east side.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-284.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-283.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn19",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Palazzo Ricci",
+          "where": "Take a photo as you reach the palazzo entrance.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-281.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-282.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an25",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Magician Card",
+          "where": "Courtyard, north-west corner: on a marble bench. Captains watch the hall and the entrance, so stay out of sight.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-264.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-263.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn20",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Palazzo Ricci Courtyard",
+          "where": "Just east of the card, facing east: take a photo.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-261.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-262.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn21",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Father Ricci’s Library",
+          "where": "Whip up the arch trellis, shimmy to the open window, go through and down the stairs: take a photo as you enter the library.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-259.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-260.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an26",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Blackshirt Search Order",
+          "where": "Library: on the table.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-289.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-291.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an27",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Battle of La Forbie",
+          "where": "Library: in the drawer of the same table.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-293.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-292.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an28",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Dr. Barbieri’s Research",
+          "where": "Library: tucked in the cushion of the wingback chair by the window.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-294.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-295.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an29",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Nero Bust",
+          "where": "Library, south-east corner: take a photo of the bust.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-296.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-297.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an30",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Nero’s Favorite",
+          "where": "Library, south-west corner: on the floor among the books.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-298.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-299.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an31",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Burned Paper",
+          "where": "Small room south of the library: in the upturned bucket in the lit closet.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-300.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-301.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-bookcase",
+          "kind": "step",
+          "name": "Bookcase puzzle",
+          "where": "On the west bookcase pull the three books in this order: Wheel, Crown, Pyramid. Open the hidden door with the Clerical Key."
+        }
+      ]
+    },
+    {
+      "id": "rome-7",
+      "short": "R7",
+      "title": "Order of Giants 7: Cloaca Maxima and A Tale of Wine Making",
+      "items": [
+        {
+          "id": "r-dn22",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Pio the Parrot",
+          "where": "In Ricci's room, before you leave: take a photo of Pio.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-307.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-306.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ],
+          "heading": "Where you are",
+          "headingNote": "Ricci sends you into the Cloaca Maxima sewers for the last two cylinder pieces. You use the boat a lot from here on."
+        },
+        {
+          "id": "r-dn23",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Garum Recipe",
+          "where": "Out the west door and down into the sewer: on the shelf straight across from you.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-308.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-309.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn24",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Bull Painting",
+          "where": "Pass the safe on the north wall, then go west at the split. Light the brazier by the west wall and take a photo of the painting.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-311.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-310.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-ma2",
+          "kind": "collectible",
+          "category": "Mithraic Artifact",
+          "name": "Mithraic Artifact: Leo Artifact",
+          "where": "In the safe on a shelf on the north wall, just before the split. For the code: go north at the split and smash the bottles on a shelf: the one box with four numbers on it is the code.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-267.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-268.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50,
+            52
+          ]
+        },
+        {
+          "id": "r-dn25",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Love Letter Draft",
+          "where": "At the water go west and whip open the grate. Dive, swim north, move the beam under water (rebreather) and follow the tunnel to the end.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-318.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-317.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-mn5",
+          "kind": "collectible",
+          "category": "Mystery Note",
+          "name": "Mystery Note: Allesandro’s Letter",
+          "where": "Boat east past the first side tunnel (grated), then at the next split take the south-east tunnel to the lit dock. Take a sledgehammer from the crates and break the wall. Inside, after two Blackshirts: next to the mural on the west wall. Starts A Tale of Wine Making.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-326.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-tale-of-wine-making-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-325.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-tale-of-wine-making-walkthrough/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-ma3",
+          "kind": "collectible",
+          "category": "Mithraic Artifact",
+          "name": "Mithraic Artifact: Perses Artifact",
+          "where": "Find the four tiles: Grow (shelves by where you came in), Ferment (east wall by the pallets), Harvest (bricks by the mural), Process (box on the floor by the north wall). Follow each vine from its root and fill the slots left to right: Plant, Grow, Harvest, Process, Ferment, Drink. A slot opens with the artifact.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-337.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-tale-of-wine-making-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-336.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-tale-of-wine-making-walkthrough/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50,
+            52
+          ]
+        },
+        {
+          "id": "r-m-wine",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: A Tale of Wine Making",
+          "where": "Solved when you take the Perses Artifact.",
+          "trophyIds": [
+            54
+          ]
+        },
+        {
+          "id": "r-dn26",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Ancient Flame Graffiti",
+          "where": "Back on the boat, east to the next split: where the tunnel goes north-east, take a photo of the graffiti lit by a brazier.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-272.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-271.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn27",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Dangerous Hole",
+          "where": "Follow that tunnel north to a big grate, dock, go east up to the Pump House and whip up. Take a photo of the hole in the room with a captain.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-340.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-341.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an32",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Pump Room Request",
+          "where": "Room to the north: on the desk.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-338.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-339.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-map",
+          "kind": "optional",
+          "name": "Map guide",
+          "where": "Through the other east door of the room with the hole: take the map guide. It shows what is left to find."
+        },
+        {
+          "id": "r-dn28",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Miles’ Letter",
+          "where": "Slide down the pipe back to the sewer and play the story (your first meeting with the cult). Then go north in the Cloaca Maxima, dock, burn the barrier and go east to a locked gate with a note behind it. Crawl through the hole on the north side to reach it, then unlock the gate.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-347.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-348.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn29",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Intriguing Architecture",
+          "where": "North-east fork to the big eight-sided room. Climb the pipe on the south-east wall, then go round the room along the south wall: whip swings and jumps between platforms. On the last one, swing from the beam to your right to the door high in the wall. Turn back and take a photo of the room.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-358.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-357.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-croissant",
+          "kind": "optional",
+          "name": "Cloaca Maxima map (the Nasty Croissant)",
+          "where": "Up the stairs behind that high door. It shows up as a Nasty Croissant but gives you the sewer map."
+        },
+        {
+          "id": "r-dn30",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Bull Graffiti",
+          "where": "Drop into the water of the eight-sided room: take a photo of the graffiti on the north wall.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-361.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-362.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rome-8",
+      "short": "R8",
+      "title": "Order of Giants 8: Shrine of the Gladiator",
+      "items": [
+        {
+          "id": "r-an33",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Boar Gladiator",
+          "where": "Go left along the top of the broken colonnade to the lit balcony: take a photo.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-376.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-368.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ],
+          "heading": "Where you are",
+          "headingNote": "North door of the eight-sided room, down the stairs, through the small hole and along the canal. At the end, hook the whip to the ring under the bowl and lower yourself into the Shrine."
+        },
+        {
+          "id": "r-an34",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Lion Gladiator",
+          "where": "Same balcony: take a photo of the second picture.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-377.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-375.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an35",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Tiger Gladiator",
+          "where": "Drop to the floor, go south and whip up to the other balcony: take a photo.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-399.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-380.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an36",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Bear Gladiator",
+          "where": "Same balcony: take a photo of the second picture. The sword blade lies on the floor right in front of it: take it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-400.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-381.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an37",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Headless Gladiator",
+          "where": "Take a photo of the headless statue in the middle.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-402.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-401.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-shrine",
+          "kind": "step",
+          "name": "Gladiator puzzle",
+          "where": "Put the sword blade into the headless statue's hilt and whip-yank its arm: a fire ball rolls out. Move the three pipe pieces so it reaches the statues in order: Lion, Boar, Tiger, Bear. Tip: an elbow pipe can close a loop and park the ball while you rearrange. PowerPyx has a 16-step picture guide."
+        },
+        {
+          "id": "r-an38",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Emperor Nero",
+          "where": "When all four statues are lit, Nero's statue comes down: take a photo.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-409.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-408.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an39",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: The Gladiator Shrine Solution",
+          "where": "Added when you take the second cylinder piece from Nero's hand.",
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-ma4",
+          "kind": "collectible",
+          "category": "Mithraic Artifact",
+          "name": "Mithraic Artifact: Miles Artifact",
+          "where": "Out of the shrine (cultists come in), on the upper level above the canal: before the bridge, go south to the end of the walkway and break the wall with a club.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-413.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-414.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50,
+            52
+          ]
+        },
+        {
+          "id": "r-an40",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Dead Blackshirt’s Letter",
+          "where": "Down the stairs to the west: next to a dead Blackshirt.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-416.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-417.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an41",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Fountain Statue",
+          "where": "From the bridge over the canal: take a photo of the fountain.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-419.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-418.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn31",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Mystery Graffiti",
+          "where": "Back up to the eight-sided room, then boat south to a gate. Dock: take a photo of the graffiti on the south-east side of the tunnel.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-488.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-489.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn32",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: A Tree",
+          "where": "Open the grate and follow the tunnel north-west, down the stairs to the west, and on through the water as it turns east. Crawl under the pipes and unlock the gate there. Go east and up the stairs to the upper level of the eight-sided room, unlock that gate, then take the tunnel west and turn north into a cave. Swing across the chasm: take a photo of the tree.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-273.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-274.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rome-9",
+      "short": "R9",
+      "title": "Order of Giants 9: Tomb of Gibborim",
+      "items": [
+        {
+          "id": "r-an42",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: The Nameless Crusader",
+          "where": "Take a photo of the giant statue to the west.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-442.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-606.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ],
+          "heading": "Where you are",
+          "headingNote": "Past the tree, squeeze through the narrow gap. You come in high up: go left to the tall statue and lower yourself from the bar."
+        },
+        {
+          "id": "r-an43",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Crusader Cross Mural",
+          "where": "Pick up the Cross Scepter in the south-east corner and put it in the hole by the cross mural: take a photo of the inscription.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-440.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-439.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-gibborim",
+          "kind": "step",
+          "name": "Tomb of Gibborim puzzle",
+          "where": "North on the floor map points to the big statue, not real north. Turn each circle so its symbol faces: Cross: Halygast east, Aethopolis west. Shield: Nakla Pagus south, Hori Castrum east. Trinity: Malum north, Custodis Fastigium east, Sancti Luciani Ecclesia south. Sword: Al-Mansur Castra west, Rudera east, Pugna north."
+        },
+        {
+          "id": "r-an44",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Hands of Faith",
+          "where": "Through the gate that opens to the south: take a photo by the lever.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-447.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-446.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an45",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Shield Mural",
+          "where": "Pull the lever, follow the fire round the cross and turn the three shield handles to free the Shield Scepter. Put it in the hole by the shield mural: take a photo.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-453.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-452.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an46",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Ring of Sigils",
+          "where": "Crawl under the half-open gate to the north: take a photo by the lever.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-457.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-458.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an47",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Skeleton’s Note",
+          "where": "South-west side of that room: by a skeleton, next to the Sword Scepter on the floor.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-461.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-460.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an48",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Trinity Mural",
+          "where": "Pull the lever and turn the ring handles in order: Key, Shield, Apple, Snake. Take the Trinity Scepter to the trinity mural (three-loop knot): take a photo.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-478.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-479.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an49",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Sword Mural",
+          "where": "Take the Sword Scepter to the sword mural: take a photo.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-466.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-467.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an50",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: The Tomb of Gibborim Solution",
+          "where": "Added when you stab the statue's heart with the Sword of Gibborim and take the third cylinder piece.",
+          "trophyIds": [
+            49,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rome-10",
+      "short": "R10",
+      "title": "Order of Giants 10: Ricci's basement and the Mithraeum",
+      "items": [
+        {
+          "id": "r-an51",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Safe Invoice",
+          "where": "Ricci's basement: one of the new notes after the cutscene (see the map picture).",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-491.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-490.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ],
+          "heading": "Where you are",
+          "headingNote": "Go back the way you came and take the boat to Ricci's hideout (cutscene). New notes wait in his basement."
+        },
+        {
+          "id": "r-an52",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Costume Shop Receipt",
+          "where": "Basement bedroom: on the boxes at the foot of the bed.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-492.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-493.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an53",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Code to Safe",
+          "where": "Move the bronze bust by the doorway: between the books on the shelf behind it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-500.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-499.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn33",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Nero’s Letter",
+          "where": "In Ricci's new safe, code 4768, with Ricci's Basement Key.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-502.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-501.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn34",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Mithras Slaying the Bull",
+          "where": "Back down to the Cloaca Maxima and west to the end: the south gate is now open. Follow it to the Mithraeum and take a photo of the relief at the back.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-504.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-505.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn35",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: October Feast",
+          "where": "Through the hole behind the relief: just north, past a pillar, inside wooden crates.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-507.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-506.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an54",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Mithras Born from a Rock",
+          "where": "Next room: on a barrel on the north side.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-508.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-509.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn36",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Mithras Born from a Rock",
+          "where": "Same room: take a photo of the Mithras statue in the middle. It has the same title as the Adventure Note, but both count.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-521.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-522.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-ma5",
+          "kind": "collectible",
+          "category": "Mithraic Artifact",
+          "name": "Mithraic Artifact: Pater Artifact",
+          "where": "West passage on the north side of that room: a cultist prays there. Light Mithras's torch to open a panel in the statue.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-520.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-519.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50,
+            52
+          ]
+        },
+        {
+          "id": "r-dn37",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Digger’s Letter",
+          "where": "Next room east: on a barrel.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-514.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-517.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn38",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Mithraic Degrees",
+          "where": "Mess hall further east: on one of the tables.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-525.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-526.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an55",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Note About Relief",
+          "where": "Room north of the mess hall.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-527.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-528.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an56",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: On the Tauroctony",
+          "where": "Same room north of the mess hall.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-529.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-530.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-an57",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Ventura’s Letter",
+          "where": "Same room: in the top drawer of the desk, with the Mithraeum Key.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-532.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-531.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn39",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Claudius’ Diary",
+          "where": "Open the east door of the mess hall with the Mithraeum Key and go south down the hall to the carved face. Put your hand in its mouth to open the secret room (A Bull in the Sky). Note in the room to the north.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-537.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-bull-in-the-sky-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-538.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-bull-in-the-sky-walkthrough/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-mn6",
+          "kind": "collectible",
+          "category": "Mystery Note",
+          "name": "Mystery Note: On Astrological Symbolism",
+          "where": "Secret room: on the bench on the south-west wall.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-535.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-bull-in-the-sky-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-536.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-bull-in-the-sky-walkthrough/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-ma6",
+          "kind": "collectible",
+          "category": "Mithraic Artifact",
+          "name": "Mithraic Artifact: Nymphus Artifact",
+          "where": "Put the five weights (dots = weight) on the seven plates, left to right: 2, empty, 3, 2, empty, 1, 1. A panel opens with the artifact.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-542.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-bull-in-the-sky-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-541.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-bull-in-the-sky-walkthrough/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50,
+            52
+          ]
+        },
+        {
+          "id": "r-m-bull",
+          "kind": "collectible",
+          "category": "Mystery",
+          "name": "Mystery: A Bull in the Sky",
+          "where": "Solved when you take the Nymphus Artifact.",
+          "trophyIds": [
+            54
+          ]
+        },
+        {
+          "id": "r-mysteries",
+          "kind": "trophy",
+          "name": "Depths of the City",
+          "where": "Comes with the third mystery, A Bull in the Sky.",
+          "trophyIds": [
+            54
+          ]
+        },
+        {
+          "id": "r-ma7",
+          "kind": "collectible",
+          "category": "Mithraic Artifact",
+          "name": "Mithraic Artifact: Corax Artifact",
+          "where": "Back in the hall go south to the big room on the west full of cultists. Take a sledgehammer, then lower yourself down the chain into the hole. At the bottom go west, break the wall and drop down the dark hole.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-545.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-546.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50,
+            52
+          ]
+        },
+        {
+          "id": "r-mithraic",
+          "kind": "trophy",
+          "name": "The Seven Grades",
+          "where": "Comes with the seventh artifact, the Corax Artifact just above.",
+          "trophyIds": [
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rome-11",
+      "short": "R11",
+      "title": "Order of Giants 11: Monster's Gate and Abgal",
+      "items": [
+        {
+          "id": "r-an58",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Monster’s Gate",
+          "where": "Take a photo of the Monster's Gate.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-548.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-549.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ],
+          "heading": "Where you are",
+          "headingNote": "East down the tunnel to the room of chanting cultists. Fight them off and take back the cylinder."
+        },
+        {
+          "id": "r-an59",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Notes on Mural",
+          "where": "On the ground by the gate, with the loose tiles.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-551.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-552.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-gate",
+          "kind": "step",
+          "name": "Monster's Gate puzzle",
+          "where": "Put the tiles in: Lion I, Snake II, Horse III, Crow V, Scorpion VI. Put the gear that appears into the console. Then set the four pillars: Scorpion Uranus, Crow Venus, Horse Mercury, Snake Saturn. Put the cylinder in the middle of the gate and turn it."
+        },
+        {
+          "id": "r-an60",
+          "kind": "collectible",
+          "category": "Adventure Note",
+          "name": "Adventure Note: Monster’s Gate Solution",
+          "where": "Added when the gate opens.",
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn40",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Gladiator Earnings",
+          "where": "Just through the gate: on the ground ahead of you.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-580.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-579.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn41",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Mithras Guard Rotation",
+          "where": "East to the Secret Chamber gate, then north: in an alcove on the east side.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-582.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-583.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn42",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Ode to Nero",
+          "where": "Crawl under the half-raised grate and squeeze through the gap into the cell: on one of the skeletons.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-586.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-587.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn43",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Gladiator Puls Recipe",
+          "where": "Climb the beam, follow the path, whip-yank the cell door off and jump across. Go left: on a stone platform.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-593.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-594.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn44",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Gladiator Medical Status",
+          "where": "In the rubble next to the Gladiator Puls Recipe.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-600.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-601.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
+          ]
+        },
+        {
+          "id": "r-dn45",
+          "kind": "collectible",
+          "category": "Discovery Note",
+          "name": "Discovery Note: Food for Beasts",
+          "where": "Next room: drop through the hole, pull the lever to lower the lift, then jump south across the gap. In the half-open cage on the west side, by a skeleton.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-591.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-oog-592.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/"
+            }
+          ],
+          "trophyIds": [
+            49,
+            50
           ]
         },
         {
           "id": "r-scholar",
           "kind": "trophy",
           "name": "Roman Scholar",
-          "where": "All 118 journal notes in Rome (including the Mithraic Artifacts).",
+          "where": "All 118 Rome notes: everything in parts R1 to R11, the Mithraic Artifacts included.",
           "trophyIds": [
             50
+          ]
+        },
+        {
+          "id": "r-giants",
+          "kind": "trophy",
+          "name": "The Order of Giants",
+          "where": "Story: beat Abgal. Throw spears at his helmet to stun him, then whip-yank a piece of armor. After three pieces his chest plate comes off: now spear him in the body.",
+          "trophyIds": [
+            48
           ]
         }
       ]
@@ -18513,7 +21945,7 @@
     },
     {
       "trophyId": 17,
-      "tip": "10 stelae in Gizeh, handed to the delivery boy."
+      "tip": "10 stelae in Gizeh. Each one is listed in the Gizeh part where you find it. Hand them to the delivery boy in the Gizeh Workers' Area."
     },
     {
       "trophyId": 19,
@@ -18521,7 +21953,7 @@
     },
     {
       "trophyId": 21,
-      "tip": "9 boxing champions: 3 each in the Vatican (Blackshirt disguise), Gizeh (Wehrmacht disguise) and Sukhothai (Royal Army disguise)."
+      "tip": "9 boxing champions: 3 each in the Vatican (Blackshirt disguise), Gizeh (Wehrmacht disguise) and Sukhothai (Royal Army disguise). Each ring has its door and disguise spot listed."
     },
     {
       "trophyId": 22,
@@ -18538,6 +21970,27 @@
     {
       "trophyId": 45,
       "tip": "Any 50 photos that count as journal notes. The notes that say \"take a photo\" are the ones."
+    },
+    {
+      "trophyId": 49,
+      "tip": "Any 25 of the 118 Rome notes."
+    },
+    {
+      "trophyId": 50,
+      "tip": "118 Rome notes: 60 Adventure, 45 Discovery, 6 Mystery and the 7 Mithraic Artifacts. All are listed in parts R1 to R11."
+    },
+    {
+      "trophyId": 52,
+      "tip": "7 Mithraic Artifacts, in parts R3, R7, R8 and R10."
+    },
+    {
+      "trophyId": 53,
+      "tip": "Two books: Hard Crust (Casina safe, code 1222) and Vitamins (Via Giulia). Finding them is not enough: spend 1000 AP to learn each.",
+      "incompleteList": true
+    },
+    {
+      "trophyId": 54,
+      "tip": "3 mysteries: A Collegial Mystery (R2), A Tale of Wine Making (R7), A Bull in the Sky (R10)."
     }
   ],
   "sources": [
@@ -18604,6 +22057,46 @@
     {
       "title": "GameRanx: Lost Artifacts of Asia",
       "url": "https://gameranx.com/features/id/527847/article/indiana-jones-and-the-great-circle-all-artifacts-of-asia-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: The Order of Giants 100% walkthrough",
+      "url": "https://www.powerpyx.com/indiana-jones-the-order-of-giants-100-walkthrough-all-collectibles/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: A Collegial Mystery",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-collegial-mystery-walkthrough/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: A Tale of Wine Making",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-tale-of-wine-making-walkthrough/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: A Bull in the Sky",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-bull-in-the-sky-walkthrough/",
+      "kind": "guide"
+    },
+    {
+      "title": "GameRanx: all stele locations",
+      "url": "https://gameranx.com/features/id/523425/article/indiana-jones-and-the-great-circle-all-stele-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "GameRanx: Vatican boxing ring",
+      "url": "https://gameranx.com/features/id/522337/article/indiana-jones-and-the-great-circle-how-to-enter-the-underground-vatican-city-boxing-ring/",
+      "kind": "guide"
+    },
+    {
+      "title": "GameRanx: Gizeh boxing ring",
+      "url": "https://gameranx.com/features/id/523817/article/indiana-jones-and-the-great-circle-how-to-enter-the-gizeh-boxing-ring/",
+      "kind": "guide"
+    },
+    {
+      "title": "GameRanx: Sukhothai boxing ring",
+      "url": "https://gameranx.com/features/id/527467/article/indiana-jones-and-the-great-circle-how-to-enter-the-sukhothai-boxing-ring/",
       "kind": "guide"
     }
   ]
