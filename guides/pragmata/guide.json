@@ -1,0 +1,3759 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Pragmata",
+  "platform": "PS5",
+  "sectionLabel": "Areas",
+  "overview": {
+    "difficulty": "6 of 10 (PowerPyx)",
+    "time": "About 30 hours: 12 to 15 for the first run, 2 to 3 for Unknown Signal, about 10 for Lunatic",
+    "playthroughs": "2: any difficulty first, then a New Game on Lunatic (New Game+ does not offer Lunatic)",
+    "missableTrophies": "Only You're Not Getting Away That Easy: Sweeper bots spawn at random, so hack the first one you see. Every collectible can still be picked up after the story in Unknown Signal mode.",
+    "onlineTrophies": "None",
+    "glitchyTrophies": "None listed by PowerPyx",
+    "difficultyTrophies": "Lunar Supremacy: finish the game on Lunatic",
+    "notes": "Parts follow the sectors in the order you play them, with every collectible where you reach it. Each part is named after the game's own area numbers: M1 covers MPA 01 and 02, M3 covers MPA 03 and 04, M5 is MPA 05, and so on for Terra Dome (T), Lunum Mines (L) and Central Port (C). Some spots need the Lim Eraser (you get it in part M5) or Cleansing (part C1); those two parts have a step listing what to go back for. Red Zones need a Red Gate Key. Mini Cabins do not count toward a sector's 100%. Advanced Pragmatics, between Lunum Mines and Central Port, has no collectibles.",
+    "platinumEstimate": {
+      "difficulty": 6,
+      "hoursMin": 30,
+      "source": "https://www.powerpyx.com/pragmata-trophy-guide-roadmap/"
+    }
+  },
+  "roadmap": [
+    {
+      "id": "p-stage-1",
+      "title": "Run 1 and collectibles (12 to 15 hours)",
+      "steps": [
+        {
+          "id": "p-s1-1",
+          "text": "Play on any difficulty, the easiest or Standard. Lunatic is not offered yet."
+        },
+        {
+          "id": "p-s1-2",
+          "text": "Go part by part and tick what you find. Skip anything marked Lim Eraser or Cleansing until you have that skill."
+        },
+        {
+          "id": "p-s1-3",
+          "text": "Hack the first Sweeper bot you see: it is the only missable trophy."
+        },
+        {
+          "id": "p-s1-4",
+          "text": "Every time you are in the Shelter, talk to Diana and give her your REMs."
+        }
+      ]
+    },
+    {
+      "id": "p-stage-2",
+      "title": "Unknown Signal (2 to 3 hours)",
+      "steps": [
+        {
+          "id": "p-s2-1",
+          "text": "Start it from the Shelter after the credits and finish the first challenge."
+        },
+        {
+          "id": "p-s2-2",
+          "text": "Clean up every sector to 100% and beat the boss rematches to open the other challenges."
+        },
+        {
+          "id": "p-s2-3",
+          "text": "Finish all 10 challenges, equip the Black Box mod and beat the final boss again."
+        }
+      ]
+    },
+    {
+      "id": "p-stage-3",
+      "title": "Lunatic run (about 10 hours)",
+      "steps": [
+        {
+          "id": "p-s3-1",
+          "text": "Start a New Game on Lunatic (not New Game+) and play the story through."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "story",
+      "short": "Sty",
+      "title": "Story trophies (they pop on their own)",
+      "items": [
+        {
+          "id": "p-rendezvous",
+          "kind": "trophy",
+          "name": "Rendezvous",
+          "heading": "Story trophies",
+          "headingNote": "Where you are: a checklist for the whole first run. These come with the story on any difficulty and cannot be missed. Tick them as they pop.",
+          "where": "Reach the Shelter at the end of the prologue.",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "p-power-trip",
+          "kind": "trophy",
+          "name": "Power Trip",
+          "where": "Restore power. A story step, it cannot be missed.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "p-purrfect",
+          "kind": "trophy",
+          "name": "The Purr-fect Guide",
+          "where": "Reach the Comms Tower at the end of Mass Production Array (part M5).",
+          "trophyIds": [
+            3
+          ]
+        },
+        {
+          "id": "p-another",
+          "kind": "trophy",
+          "name": "Another Pragmata",
+          "where": "Meet the trapped girl. A story step, it cannot be missed.",
+          "trophyIds": [
+            4
+          ]
+        },
+        {
+          "id": "p-entrusted",
+          "kind": "trophy",
+          "name": "Entrusted Memory",
+          "where": "Get the stop code. A story step, it cannot be missed.",
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "p-unveiled",
+          "kind": "trophy",
+          "name": "Mission Unveiled",
+          "where": "Reach the Nexus Tower at the end of Lunum Mines (part L4).",
+          "trophyIds": [
+            6
+          ]
+        },
+        {
+          "id": "p-awakening",
+          "kind": "trophy",
+          "name": "Awakening",
+          "where": "Fix up Diana. This happens in Advanced Pragmatics, the story area just before Central Port, where you also learn Cleansing.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "p-sentinel",
+          "kind": "trophy",
+          "name": "Sentinel Breach",
+          "where": "Beat the Sentinel in Central Port 04 (part C4).",
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "p-promise",
+          "kind": "trophy",
+          "name": "Our Promise",
+          "where": "Finish the story on any difficulty. The easiest one is fine.",
+          "trophyIds": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "short": "Shl",
+      "title": "Shelter and any-time trophies",
+      "anyTime": true,
+      "items": [
+        {
+          "id": "p-small-talk",
+          "kind": "trophy",
+          "name": "Small Talk",
+          "heading": "Shelter and any-time trophies",
+          "headingNote": "Where you are: the Shelter is your safe room between sectors. Everything here can be done whenever you are there or along the way.",
+          "where": "In the Shelter after the prologue, walk up to Diana and keep talking to her until it pops.",
+          "trophyIds": [
+            12
+          ]
+        },
+        {
+          "id": "p-for-me",
+          "kind": "trophy",
+          "name": "For Me?",
+          "where": "Give Diana an REM in the Shelter. The first one (REM Globe in the Solar Power Plant) is picked up on its own.",
+          "trophyIds": [
+            15
+          ]
+        },
+        {
+          "id": "p-thanks",
+          "kind": "trophy",
+          "name": "Thanks for Everything!",
+          "where": "Keep talking to Diana and giving her REMs. Sooner or later she gives you a picture (there are 4 in all).",
+          "trophyIds": [
+            13
+          ]
+        },
+        {
+          "id": "p-peekaboo",
+          "kind": "trophy",
+          "name": "Peekaboo",
+          "where": "Talking to Diana eventually unlocks hide-and-seek. Play it and find her; the Shelter is small, so there are few hiding spots.",
+          "trophyIds": [
+            14
+          ]
+        },
+        {
+          "id": "p-replicating",
+          "kind": "trophy",
+          "name": "Replicating Extraordinaire!",
+          "where": "Complete one REM series. The REMs are listed in every part of this guide (category REM).",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "p-blackout",
+          "kind": "trophy",
+          "name": "Blackout!",
+          "where": "The robot Cabin in the Shelter has 4 stamp boards that need 9, 16, 16 and 16 Cabin Coins. Coins come from Safe Boxes, from Diana as thanks for REMs, and from the Training Sim. Fill one board.",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "p-mister-sim",
+          "kind": "trophy",
+          "name": "Mister Simulator",
+          "where": "Finish the main objective of any Training Sim in the Shelter.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "p-master-sim",
+          "kind": "trophy",
+          "name": "Master of the Simulator",
+          "where": "Finish the main objective of all 30 Training Sims. The 2 side objectives are not needed. New sims unlock as you upgrade the Shelter after bosses and from the 6 Training Data items (parts T1, T3, L3, L4, C1 and C4).",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "p-over-6000",
+          "kind": "trophy",
+          "name": "IT'S OVER 6000!",
+          "where": "Training Sim 07 (Project Pierce): fully charge the Charge Piercer and shoot through 3 or more bots at once.",
+          "trophyIds": [
+            34
+          ]
+        },
+        {
+          "id": "p-no-guns",
+          "kind": "trophy",
+          "name": "Who Needs Guns!?",
+          "where": "Equip Diana's Offense Mode chip. Open an enemy with one hack, then on the second hack run through as many attack nodes as you can while you keep shooting. If it never happens, the final story fight has a scripted hack worth over 30,000.",
+          "trophyIds": [
+            35
+          ]
+        },
+        {
+          "id": "p-red-zoned",
+          "kind": "trophy",
+          "name": "Red-Zoned and Loving It",
+          "where": "Clear any Red Zone. The first one is in Mass Production Array 02 (part M1). You need them all for 100% anyway.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "p-holo-wall",
+          "kind": "trophy",
+          "name": "Wall? What Wall?",
+          "where": "Open any Holo-Wall. The first one hides REM Crayons in the Solar Power Plant.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "p-well-spotted",
+          "kind": "trophy",
+          "name": "Well Spotted!",
+          "where": "Shoot any Mini Cabin. The first one is in the Solar Power Plant.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "p-top-shelf",
+          "kind": "trophy",
+          "name": "Top-Shelf Item",
+          "where": "Once a weapon reaches the higher levels, its upgrade asks for Pure Lunum as well as money. Do one such upgrade.",
+          "trophyIds": [
+            25
+          ]
+        },
+        {
+          "id": "p-cant-stop",
+          "kind": "trophy",
+          "name": "Can't Stop, Won't Stop",
+          "where": "Print every weapon, hacking node and ability once during the story. You do not have to max them. They unlock on their own or from Cabin's stamp boards.",
+          "trophyIds": [
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar",
+      "short": "SP",
+      "title": "Solar Power Plant",
+      "items": [
+        {
+          "id": "sp-se1",
+          "kind": "collectible",
+          "name": "Storage Expander 1",
+          "category": "Storage Expander",
+          "heading": "Solar Power Plant: Generator Entrance",
+          "headingNote": "Where you are: the first sector, right after the prologue. It has three small areas. Some spots need the Lim Eraser, which you get in MPA 05 (part M5); that part reminds you to come back.",
+          "where": "Needs the Lim Eraser (part M5). Erase the blockade in the doorway; it is inside.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Solar-Power-Plant-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-solar-power-plant-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "sp-eh1",
+          "kind": "collectible",
+          "name": "Escape Hatch 1",
+          "category": "Escape Hatch",
+          "heading": "Solar Power Plant: Power Distribution Center",
+          "headingNote": "Where you are: the area with the big door that has 5 locks.",
+          "where": "On the story path, you cannot miss it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Solar-Power-Plant-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-solar-power-plant-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "sp-sb1",
+          "kind": "collectible",
+          "name": "Safe Box 1",
+          "category": "Safe Box",
+          "where": "From the 5-lock door, drop down on the left and ride the elevator up. At the top go to the right corner and drop to the area with the dark floor. The box is behind some movable platforms.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Solar-Power-Plant-3.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-solar-power-plant-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "sp-mc1",
+          "kind": "collectible",
+          "name": "Mini Cabin 1",
+          "category": "Mini Cabin",
+          "where": "Same way up (drop left of the 5-lock door, elevator up), but take the left corner. Go into the tunnel next to one of the door locks; it seals until you beat a big and a small enemy. Leave by the far end and it is on your right. Shoot it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Solar-Power-Plant-4-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-solar-power-plant-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "sp-pl1",
+          "kind": "collectible",
+          "name": "Pure Lunum 1",
+          "category": "Pure Lunum",
+          "where": "Needs the Lim Eraser (part M5). In this same area, erase the blockade, follow the path into a fight arena, win, and open the crates.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Solar-Power-Plant-5.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-solar-power-plant-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "sp-sb2",
+          "kind": "collectible",
+          "name": "Safe Box 2",
+          "category": "Safe Box",
+          "where": "In the same arena as Pure Lunum 1, so it also needs the Lim Eraser.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Solar-Power-Plant-5.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-solar-power-plant-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "sp-sb3",
+          "kind": "collectible",
+          "name": "Safe Box 3",
+          "category": "Safe Box",
+          "where": "Drop left of the 5-lock door, elevator up, then go straight ahead and drop to the lower floor (to the right of the 5-lock door). Beat the enemies, climb the stairs and follow the path to the dead end.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Solar-Power-Plant-6.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-solar-power-plant-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "sp-rem1",
+          "kind": "collectible",
+          "name": "REM: Globe",
+          "category": "REM",
+          "heading": "Solar Power Plant: The Concourse",
+          "headingNote": "Where you are: the room where Diana has a cutscene with a globe.",
+          "where": "You get it on its own after the globe cutscene with Diana.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Solar-Power-Plant-7.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-solar-power-plant-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "sp-mc2",
+          "kind": "collectible",
+          "name": "Mini Cabin 2",
+          "category": "Mini Cabin",
+          "where": "Same room as the globe, in the empty bunk with a net across the front.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Solar-Power-Plant-8.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-solar-power-plant-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "sp-eh2",
+          "kind": "collectible",
+          "name": "Escape Hatch 2",
+          "category": "Escape Hatch",
+          "where": "Right on your path a little later.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Solar-Power-Plant-9.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-solar-power-plant-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "sp-mod1",
+          "kind": "collectible",
+          "name": "Mod: Hardened Suit",
+          "category": "Mod",
+          "where": "In the box next to Escape Hatch 2.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Solar-Power-Plant-10.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-solar-power-plant-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "sp-ch1",
+          "kind": "collectible",
+          "name": "Cartridge Holder 1",
+          "category": "Cartridge Holder",
+          "where": "In the room to the left of Escape Hatch 2.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Solar-Power-Plant-11.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-solar-power-plant-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "sp-mc3",
+          "kind": "collectible",
+          "name": "Mini Cabin 3",
+          "category": "Mini Cabin",
+          "where": "After your first decode and the fight after it, ride the zipline up. It sits on a wall vent about halfway up the zipline.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Solar-Power-Plant-12.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-solar-power-plant-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "sp-rem2",
+          "kind": "collectible",
+          "name": "REM: Crayons",
+          "category": "REM",
+          "where": "At the top of that zipline is a Holo-Wall. Stand in front of it and interact; the REM is behind it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Solar-Power-Plant-13.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-solar-power-plant-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "sp-eh3",
+          "kind": "collectible",
+          "name": "Escape Hatch 3",
+          "category": "Escape Hatch",
+          "where": "At the top of the elevator in the first boss arena. It only appears after the boss, and the game sends you to the Shelter straight after, so come back for it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Solar-Power-Plant-14.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-solar-power-plant-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mpa",
+      "short": "M1",
+      "title": "Mass Production Array 01 and 02: Test Site, Shopping District",
+      "items": [
+        {
+          "id": "mpa-sb1",
+          "kind": "collectible",
+          "name": "Safe Box 1",
+          "category": "Safe Box",
+          "heading": "MPA 01: Test Site Entrance",
+          "headingNote": "Where you are: the start of the second sector. Two boxes here need the Lim Eraser from MPA 05 (part M5).",
+          "where": "Needs the Lim Eraser (part M5). Inside the diner on the left.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-sb2",
+          "kind": "collectible",
+          "name": "Safe Box 2",
+          "category": "Safe Box",
+          "where": "Needs the Lim Eraser (part M5). Inside the Nouvelle shop on the right.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-3.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-sb3",
+          "kind": "collectible",
+          "name": "Safe Box 3",
+          "category": "Safe Box",
+          "where": "Wait until you print the second bridge further on. Then jump and dash across to the right; the box is on a roof.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-6.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-eh1",
+          "kind": "collectible",
+          "name": "Escape Hatch 1",
+          "category": "Escape Hatch",
+          "heading": "MPA 02: Shopping District",
+          "headingNote": "Where you are: just after Diana shuts a door to save you from the bots.",
+          "where": "Straight ahead once Diana closes the door behind you.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "mpa-rz1",
+          "kind": "step",
+          "name": "Red Zone 1",
+          "where": "You walk right into it. A Red Zone needs a Red Gate Key (found in the world or from Cabin's stamp boards). Clearing it gives Pure Lunum 1.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-5.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-pl1",
+          "kind": "collectible",
+          "name": "Pure Lunum 1",
+          "category": "Pure Lunum",
+          "where": "Reward for clearing Red Zone 1.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-5.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-key1",
+          "kind": "optional",
+          "name": "Red Gate Key",
+          "where": "Inside the \"Orbit Our World\" shop, just past the Red Zone.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-6.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-mod1",
+          "kind": "collectible",
+          "name": "Mod: Extended Breach",
+          "category": "Mod",
+          "where": "In the room with the mannequins, climb the ledge to a corridor with lasers. You see the mod behind glass. Ride the zipline up and drop down onto it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-7.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-mc1",
+          "kind": "collectible",
+          "name": "Mini Cabin 1",
+          "category": "Mini Cabin",
+          "where": "After the story zipline takes you up, turn around: it is on the roof next to the \"Dead Hunter\" film poster.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-8.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "mpa-sb4",
+          "kind": "collectible",
+          "name": "Safe Box 4",
+          "category": "Safe Box",
+          "where": "Once you pick up your first Multihack, follow the path behind it, beat the enemies, and the box is at the end.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-9.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-sb5",
+          "kind": "collectible",
+          "name": "Safe Box 5",
+          "category": "Safe Box",
+          "where": "Needs the Lim Eraser (part M5). After the zipline to the rooftops, thrust to a ledge on the left and erase the blockade.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-10.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-pl2",
+          "kind": "collectible",
+          "name": "Pure Lunum 2",
+          "category": "Pure Lunum",
+          "where": "In the shop called \"Diana's\", which you enter after turning on the second beacon.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-11.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-sb6",
+          "kind": "collectible",
+          "name": "Safe Box 6",
+          "category": "Safe Box",
+          "where": "Also in the \"Diana's\" shop, with Pure Lunum 2.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-11.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-sb7",
+          "kind": "collectible",
+          "name": "Safe Box 7",
+          "category": "Safe Box",
+          "where": "On a ledge near the next locked door you must open there is a Holo-Wall. The box is at the end of the path behind it. Enemies ambush you there.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-12.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-sb8",
+          "kind": "collectible",
+          "name": "Safe Box 8",
+          "category": "Safe Box",
+          "where": "In the short maze you see it behind lasers. After the next enemy, climb the ledge on your right and hack the lasers off, then go back for it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-13.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-rem1",
+          "kind": "collectible",
+          "name": "REM: Basketball",
+          "category": "REM",
+          "where": "Just after, behind some crates. You saw it through the gate on the way in.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-14.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-mod2",
+          "kind": "collectible",
+          "name": "Mod: Close Quarters",
+          "category": "Mod",
+          "where": "In the room after the next enemy, in the blue chest on the left.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-15.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mpa-2",
+      "short": "M3",
+      "title": "Mass Production Array 03 and 04: Side Alley, Business District",
+      "items": [
+        {
+          "id": "mpa-eh2",
+          "kind": "collectible",
+          "name": "Escape Hatch 2",
+          "category": "Escape Hatch",
+          "heading": "MPA 03: Side Alley",
+          "headingNote": "Where you are: across the printed bridge after the Shopping District.",
+          "where": "On your right just after crossing the printed bridge.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-16.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "mpa-mod3",
+          "kind": "collectible",
+          "name": "Mod: Relay Amplifier",
+          "category": "Mod",
+          "where": "While hopping up the blue platforms, the chest is in front of a chain-link fence.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-17.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-mod4",
+          "kind": "collectible",
+          "name": "Mod: Long-range Targeting",
+          "category": "Mod",
+          "where": "Before you go up to turn on the beacon, drop down instead. Beat the enemies there and open the chest.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-18.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-sweeper",
+          "kind": "trophy",
+          "name": "You're Not Getting Away That Easy",
+          "where": "A Sweeper bot (small flying bot that runs away) may appear around the corner where a zipline leads to the next item. Aim at it and finish the hack before it flees. Its spawns are random, so take the first one you see. Other known spots: MPA 04 (the tall room with the Cartridge Holder), Lunum Mines 02 and Lunum Mines 03. A Stasis Net or Overdrive Protocol makes it easier.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-19.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ],
+          "missable": true,
+          "missableNote": "Spawns are random. Reloading a save sometimes brings it back.",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "mpa-rem2",
+          "kind": "collectible",
+          "name": "REM: Slide",
+          "category": "REM",
+          "where": "Around the same corner, take the zipline up behind the chain-link fence where you saw the REM earlier.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-20.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-mc2",
+          "kind": "collectible",
+          "name": "Mini Cabin 2",
+          "category": "Mini Cabin",
+          "where": "After the next zipline, before the room with the food conversation: on a vehicle sticking out of the side of a building.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-21.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "mpa-sb9",
+          "kind": "collectible",
+          "name": "Safe Box 9",
+          "category": "Safe Box",
+          "where": "Drop straight down below Mini Cabin 2.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-22.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-eh3",
+          "kind": "collectible",
+          "name": "Escape Hatch 3",
+          "category": "Escape Hatch",
+          "heading": "MPA 04: Business District",
+          "headingNote": "Where you are: past the next beacon.",
+          "where": "In the room right after the next beacon.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-23.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "mpa-pl3",
+          "kind": "collectible",
+          "name": "Pure Lunum 3",
+          "category": "Pure Lunum",
+          "where": "In a chest right next to Escape Hatch 3.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-24.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-sb10",
+          "kind": "collectible",
+          "name": "Safe Box 10",
+          "category": "Safe Box",
+          "where": "Before you zipline up, go right and drop down to street level.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-rz2",
+          "kind": "step",
+          "name": "Red Zone 2",
+          "where": "In the same area. Clearing it gives two reward boxes: Mod Pocket Refinery and Pure Lunum 4.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-mod5",
+          "kind": "collectible",
+          "name": "Mod: Pocket Refinery",
+          "category": "Mod",
+          "where": "Reward from Red Zone 2.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-pl4",
+          "kind": "collectible",
+          "name": "Pure Lunum 4",
+          "category": "Pure Lunum",
+          "where": "Reward from Red Zone 2.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-sb11",
+          "kind": "collectible",
+          "name": "Safe Box 11",
+          "category": "Safe Box",
+          "where": "Needs Cleansing (part C1). A zipline in this area leads to a spot with two boxes; come back once you can cleanse.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-3.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-sb12",
+          "kind": "collectible",
+          "name": "Safe Box 12",
+          "category": "Safe Box",
+          "where": "Next to Safe Box 11, so it also needs Cleansing (part C1).",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-3.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-sb13",
+          "kind": "collectible",
+          "name": "Safe Box 13",
+          "category": "Safe Box",
+          "where": "The door across from the Red Zone opens into a room with a taxi stuck on spikes. The box is behind the taxi.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-4.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-ch1",
+          "kind": "collectible",
+          "name": "Cartridge Holder 1",
+          "category": "Cartridge Holder",
+          "where": "On your path; you walk right past it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-5.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-sb14",
+          "kind": "collectible",
+          "name": "Safe Box 14",
+          "category": "Safe Box",
+          "where": "Needs the Lim Eraser (part M5). Back in the Escape Hatch 3 room, go outside, head right and erase the blockade. Take the elevator down, then climb platform to platform until you see the box on a side platform.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-19.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-rem3",
+          "kind": "collectible",
+          "name": "REM: Skateboard",
+          "category": "REM",
+          "where": "Near the top of this area it looks just out of reach. Stand on the platform to its left, look down at the wall panel and hack it to move the blocks.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-20.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mpa-3",
+      "short": "M5",
+      "title": "Mass Production Array 05: Lim Recycling Facility",
+      "items": [
+        {
+          "id": "mpa-sb15",
+          "kind": "collectible",
+          "name": "Safe Box 15",
+          "category": "Safe Box",
+          "heading": "MPA 05: Lim Recycling Facility",
+          "headingNote": "Where you are: across the second printed bridge, past a room with an incinerator. You get the Lim Eraser in this part; a step below lists every earlier spot it opens.",
+          "where": "You reach a round room with lasers. Do not go in yet: walk to the end of the hallway and open the Holo-Wall.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-9.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-rem4",
+          "kind": "collectible",
+          "name": "REM: CRT TV",
+          "category": "REM",
+          "where": "Now go into the round laser room and take it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-10.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-eh4",
+          "kind": "collectible",
+          "name": "Escape Hatch 4",
+          "category": "Escape Hatch",
+          "where": "After you drop down and beat the big puppet-like enemy, in the next room.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-11.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "mpa-mc3",
+          "kind": "collectible",
+          "name": "Mini Cabin 3",
+          "category": "Mini Cabin",
+          "where": "Same room as Escape Hatch 4, inside an open container.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-12.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "mpa-sb16",
+          "kind": "collectible",
+          "name": "Safe Box 16",
+          "category": "Safe Box",
+          "where": "Climb the crate with the Mini Cabin to reach the pipes and follow them to the box above the incinerator.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-13.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-sb17",
+          "kind": "collectible",
+          "name": "Safe Box 17",
+          "category": "Safe Box",
+          "where": "On a ledge on the right above the laser slope. Switch the lasers off at the bottom of the slope first.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-16.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "mpa-eraser",
+          "kind": "step",
+          "name": "Lim Eraser: go back for these",
+          "where": "You get the Lim Eraser in a side room right after. It opens: Solar Power Plant Storage Expander 1, Pure Lunum 1 and Safe Box 2; MPA Safe Boxes 1, 2, 5 and 14. Go now through the Escape Hatches, or leave them for after the story."
+        },
+        {
+          "id": "mpa-roundup",
+          "kind": "trophy",
+          "name": "Round 'Em Up",
+          "where": "A room with 6 yellow plates on the floor: a group of enemies walks in. When three or more stand on the plates, hack the device on the left to burn them together. A Decoy helps pull them in. Training Sim 10 (Mouse Trap) is an easy backup.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-17.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "mpa-eh5",
+          "kind": "collectible",
+          "name": "Escape Hatch 5",
+          "category": "Escape Hatch",
+          "where": "At the Comms Tower, behind the gate the 6 beacons open. Reaching the tower also gives The Purr-fect Guide.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-22.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terra",
+      "short": "T1",
+      "title": "Terra Dome 01: Entrance",
+      "items": [
+        {
+          "id": "td-sb1",
+          "kind": "collectible",
+          "name": "Safe Box 1",
+          "category": "Safe Box",
+          "heading": "Terra Dome 01: Terra Dome Entrance",
+          "headingNote": "Where you are: outside the main Terra Dome building. Mod Precision Shot, REM Flowers and Safe Box 5 come from an elevator you only use after Terra Dome 02, so they are last here.",
+          "where": "Before you go into the main building, jump to the hanging crate in front of the entrance and on to a grassy ledge.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-eh1",
+          "kind": "collectible",
+          "name": "Escape Hatch 1",
+          "category": "Escape Hatch",
+          "where": "In the room where a cutscene shrinks the branches, just before IDUS cuts in.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-3.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "td-sb2",
+          "kind": "collectible",
+          "name": "Safe Box 2",
+          "category": "Safe Box",
+          "where": "From the main elevator you can go left or right: go left first. You then pick path A or B, and later A or B again. A box waits at the end of each path, so play this bit twice to get both.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-5.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-sb3",
+          "kind": "collectible",
+          "name": "Safe Box 3",
+          "category": "Safe Box",
+          "where": "At the end of the other A or B path (see Safe Box 2).",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-5.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-sb4",
+          "kind": "collectible",
+          "name": "Safe Box 4",
+          "category": "Safe Box",
+          "where": "Between the exits of the A and B paths, so you get it either way.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-5.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-rz1",
+          "kind": "step",
+          "name": "Red Zone 1",
+          "where": "After the A and B paths you choose again; one choice is the Red Zone. It gives Pure Lunum 1.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-6.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-pl1",
+          "kind": "collectible",
+          "name": "Pure Lunum 1",
+          "category": "Pure Lunum",
+          "where": "Reward for Red Zone 1.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-6.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-mod1",
+          "kind": "collectible",
+          "name": "Mod: Cheap Shot",
+          "category": "Mod",
+          "where": "Shortly after, a small room on the left with a broken Cabin robot. In the chest.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-7.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-data1",
+          "kind": "collectible",
+          "name": "Training Data 1",
+          "category": "Training Data",
+          "where": "Same small room with the broken Cabin robot. Unlocks more Training Sims.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-7.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-mod2",
+          "kind": "collectible",
+          "name": "Mod: Precision Shot",
+          "category": "Mod",
+          "where": "On a ledge you reach from the elevator. You go on to Terra Dome 02 first and use this elevator after, so grab this and the next two then.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-28.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-rem1",
+          "kind": "collectible",
+          "name": "REM: Flowers",
+          "category": "REM",
+          "where": "You see it while riding the elevator up. Drop down to it from the top floor; it is right below Mod Precision Shot.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-29.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-sb5",
+          "kind": "collectible",
+          "name": "Safe Box 5",
+          "category": "Safe Box",
+          "where": "Ride the elevator up and drop down again, this time to the left of the Soil Research entrance.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-30.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terra-2",
+      "short": "T2",
+      "title": "Terra Dome 02: Eco Modeling Lab",
+      "items": [
+        {
+          "id": "td-mc1",
+          "kind": "collectible",
+          "name": "Mini Cabin 1",
+          "category": "Mini Cabin",
+          "heading": "Terra Dome 02: Eco Modeling Lab",
+          "headingNote": "Where you are: the right-hand route from the main elevator, with a terminal that grows a tree into a platform. Some items here need Cleansing (part C1).",
+          "where": "In the room with the tree-growing terminal, on a branch above that terminal.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-9.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "td-sb6",
+          "kind": "collectible",
+          "name": "Safe Box 6",
+          "category": "Safe Box",
+          "where": "Once the tree platform has grown, go right instead of through the left door. Open the Holo-Wall; the box is behind it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-12.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-eh2",
+          "kind": "collectible",
+          "name": "Escape Hatch 2",
+          "category": "Escape Hatch",
+          "where": "In the room where you grow several branches to cross.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-13.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "td-rz2",
+          "kind": "step",
+          "name": "Red Zone 2",
+          "where": "Its entrance is right next to Escape Hatch 2. It gives Mod Collateral Damage and Pure Lunum 2.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-14.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-mod3",
+          "kind": "collectible",
+          "name": "Mod: Collateral Damage",
+          "category": "Mod",
+          "where": "Reward for Red Zone 2.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-14.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-pl2",
+          "kind": "collectible",
+          "name": "Pure Lunum 2",
+          "category": "Pure Lunum",
+          "where": "Reward for Red Zone 2.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-14.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-rem2",
+          "kind": "collectible",
+          "name": "REM: Balloons",
+          "category": "REM",
+          "where": "From Escape Hatch 2, go down the stairs into the forest. It is in the corner on the right.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-15.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-mod4",
+          "kind": "collectible",
+          "name": "Mod: Recursive Learning",
+          "category": "Mod",
+          "where": "Keep to the right until a small tunnel splits two ways. In the right tunnel a ledge leads to some stairs. At the bottom, open the Holo-Wall; an enemy and the mod are behind it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-16.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-sb7",
+          "kind": "collectible",
+          "name": "Safe Box 7",
+          "category": "Safe Box",
+          "where": "From the ledge before those stairs, climb right instead. You reach a white bridge with Lims to erase; the box is there.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-17.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-sb8",
+          "kind": "collectible",
+          "name": "Safe Box 8",
+          "category": "Safe Box",
+          "where": "After beating an orange bot, jump over the railing on the left down to a greenish area with a container; the box is in the container. PowerPyx lists it with the Cleansing spots, so if you cannot reach it, come back after part C1.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-18.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-sb9",
+          "kind": "collectible",
+          "name": "Safe Box 9",
+          "category": "Safe Box",
+          "where": "Needs Cleansing (part C1). In the passage next to Safe Box 8's container.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-18.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-pl3",
+          "kind": "collectible",
+          "name": "Pure Lunum 3",
+          "category": "Pure Lunum",
+          "where": "Needs Cleansing (part C1). In the room with Safe Box 9, lower a platform to reach a ladder; the Pure Lunum is up there.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040913234552.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-rem3",
+          "kind": "collectible",
+          "name": "REM: RC Car",
+          "category": "REM",
+          "where": "On the way back, jump from the container to the cave next to it. Beat the enemy and follow the cave. This is the REM Diana noticed on the stairs earlier.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-19.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-key1",
+          "kind": "optional",
+          "name": "Red Gate Key",
+          "where": "From where you fought the orange bot, carry on into the next building. On the desk to your right.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-20.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-eh3",
+          "kind": "collectible",
+          "name": "Escape Hatch 3",
+          "category": "Escape Hatch",
+          "where": "In the next room, where Diana and Hugh chat about the weather.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-21.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "td-mod5",
+          "kind": "collectible",
+          "name": "Mod: Aggressive Defense",
+          "category": "Mod",
+          "where": "In a crate in the Escape Hatch 3 room.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-22.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-pl4",
+          "kind": "collectible",
+          "name": "Pure Lunum 4",
+          "category": "Pure Lunum",
+          "where": "In a crate right after the next mini boss.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-23.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-sb10",
+          "kind": "collectible",
+          "name": "Safe Box 10",
+          "category": "Safe Box",
+          "where": "From that crate go right and open the Holo-Wall at the end of the hallway.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-25.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-suit",
+          "kind": "optional",
+          "name": "Suit upgrade (not a collectible)",
+          "where": "Use the computer here to carry two red and two green weapons at once.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-26.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terra-3",
+      "short": "T3",
+      "title": "Terra Dome 03 to 05: Upper Floor, Soil Research, Terrarium",
+      "items": [
+        {
+          "id": "td-eh4",
+          "kind": "collectible",
+          "name": "Escape Hatch 4",
+          "category": "Escape Hatch",
+          "heading": "Terra Dome 03: Center Hall Upper Floor",
+          "headingNote": "Where you are: at the top of the elevator, in front of a locked door.",
+          "where": "At the top of the elevator, in front of the locked door.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-27.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "td-sb11",
+          "kind": "collectible",
+          "name": "Safe Box 11",
+          "category": "Safe Box",
+          "heading": "Terra Dome 04: Soil Research",
+          "headingNote": "Where you are: inside Soil Research, where the path splits.",
+          "where": "Where the path splits inside Soil Research, go right to the end.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-31.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-data2",
+          "kind": "collectible",
+          "name": "Training Data 2",
+          "category": "Training Data",
+          "where": "On the beach, turn right from where you face after the cutscene. Erase the blockade and go down the hatch; it is on a broken Cabin robot.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-32.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-mc2",
+          "kind": "collectible",
+          "name": "Mini Cabin 2",
+          "category": "Mini Cabin",
+          "where": "After the invisible enemy, ride the elevator up to a balcony. Aim at the trees on your left.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-33.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "td-sb12",
+          "kind": "collectible",
+          "name": "Safe Box 12",
+          "category": "Safe Box",
+          "where": "In the next room, on the right. An invisible enemy guards it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-34.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-sb13",
+          "kind": "collectible",
+          "name": "Safe Box 13",
+          "category": "Safe Box",
+          "where": "From the high lookout, drop down the far side toward the door you opened. The box is on a ledge on the way down.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-35.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-eh5",
+          "kind": "collectible",
+          "name": "Escape Hatch 5",
+          "category": "Escape Hatch",
+          "where": "Behind the 4-lock door you just opened.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-36.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "td-sb14",
+          "kind": "collectible",
+          "name": "Safe Box 14",
+          "category": "Safe Box",
+          "where": "After the elevator down, behind a Holo-Wall.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-37.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-sb15",
+          "kind": "collectible",
+          "name": "Safe Box 15",
+          "category": "Safe Box",
+          "where": "Switch off the jammer; the box is at the end of that room.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-38.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-sb16",
+          "kind": "collectible",
+          "name": "Safe Box 16",
+          "category": "Safe Box",
+          "where": "Right on your path.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-39.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-sb17",
+          "kind": "collectible",
+          "name": "Safe Box 17",
+          "category": "Safe Box",
+          "where": "In the bunk bedroom.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-40.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-rem4",
+          "kind": "collectible",
+          "name": "REM: Swing",
+          "category": "REM",
+          "where": "From the bunk room you see it through a window. Go through the door by the weapon rack, round the left corner, erase the blockade and climb up into that locked room.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-41.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-mc3",
+          "kind": "collectible",
+          "name": "Mini Cabin 3",
+          "category": "Mini Cabin",
+          "where": "In the REM Swing room, inside a container.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-42.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "td-sb18",
+          "kind": "collectible",
+          "name": "Safe Box 18",
+          "category": "Safe Box",
+          "where": "Through the yellow holo gate, turn right.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-43.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-sb19",
+          "kind": "collectible",
+          "name": "Safe Box 19",
+          "category": "Safe Box",
+          "where": "After the next fight, on a ledge in that room. Raise a platform to get up.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-44.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-pl5",
+          "kind": "collectible",
+          "name": "Pure Lunum 5",
+          "category": "Pure Lunum",
+          "where": "The crate straight ahead in the next dark room.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-45.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-sb20",
+          "kind": "collectible",
+          "name": "Safe Box 20",
+          "category": "Safe Box",
+          "where": "In the dark room, climb the container on the left to a ledge that leads into the next room. Erase the blockade to reach the box.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-46.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-eh6",
+          "kind": "collectible",
+          "name": "Escape Hatch 6",
+          "category": "Escape Hatch",
+          "heading": "Terra Dome 05: Terrarium",
+          "headingNote": "Where you are: at the bottom of the elevator, by the big WARNING door.",
+          "where": "In front of the WARNING door after the elevator down.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-47.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "td-rz3",
+          "kind": "step",
+          "name": "Red Zone 3",
+          "where": "To the left of the big WARNING door. It gives Pure Lunum 6 and Storage Expander 1.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-48.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-pl6",
+          "kind": "collectible",
+          "name": "Pure Lunum 6",
+          "category": "Pure Lunum",
+          "where": "Reward for Red Zone 3.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-48.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "td-se1",
+          "kind": "collectible",
+          "name": "Storage Expander 1",
+          "category": "Storage Expander",
+          "where": "Reward for Red Zone 3.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-Terra-Dome-48.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lunum",
+      "short": "L1",
+      "title": "Lunum Mines 01 and 02: Mine Entrance, Crane Yard",
+      "items": [
+        {
+          "id": "lm-mod1",
+          "kind": "collectible",
+          "name": "Mod: Equilibrium",
+          "category": "Mod",
+          "heading": "Lunum Mines 01: Mine Entrance",
+          "headingNote": "Where you are: the start of the mines, where you thrust between platforms. Some items here need Cleansing (part C1).",
+          "where": "Where you thrust between platforms, drop to the floor: it is on the right behind crystals you erase.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040817543128.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-sb1",
+          "kind": "collectible",
+          "name": "Safe Box 1",
+          "category": "Safe Box",
+          "where": "In the area of the first fight here, jump up the platforms at the back.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040817571253.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-courage",
+          "kind": "trophy",
+          "name": "Courage in Desperation",
+          "where": "Parts of the mines have a LunaDigger roaming. Drop to the ground to draw it out and keep fighting until it runs away. Keep clear of the sparkles in the ground so it cannot hit you straight away. It shows up again in Lunum Mines 02 if you want another try.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040817595256.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            31
+          ]
+        },
+        {
+          "id": "lm-se1",
+          "kind": "collectible",
+          "name": "Storage Expander 1",
+          "category": "Storage Expander",
+          "where": "Needs Cleansing (part C1). On the right of the LunaDigger area, cleanse to open a way down into a pit. One of the three items here is at the bottom; activate the panel down there and climb back up for the other two.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040818001338.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-sb2",
+          "kind": "collectible",
+          "name": "Safe Box 2",
+          "category": "Safe Box",
+          "where": "Needs Cleansing (part C1). Same pit as Storage Expander 1.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040818001338.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-sb3",
+          "kind": "collectible",
+          "name": "Safe Box 3",
+          "category": "Safe Box",
+          "where": "Needs Cleansing (part C1). Same pit as Storage Expander 1.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040818001338.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-rem1",
+          "kind": "collectible",
+          "name": "REM: Campfire",
+          "category": "REM",
+          "where": "After meeting the LunaDigger you go through a building. Outside again, thrust across and go up the broken stairs; it sits in the gap between them.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040818022389.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-eh1",
+          "kind": "collectible",
+          "name": "Escape Hatch 1",
+          "category": "Escape Hatch",
+          "heading": "Lunum Mines 02: Crane Operation Yard",
+          "headingNote": "Where you are: the next building after the mine entrance.",
+          "where": "In the next building.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040818030195.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "lm-mod2",
+          "kind": "collectible",
+          "name": "Mod: Analog Aggression",
+          "category": "Mod",
+          "where": "In the next outdoor area (LunaDigger again), a construction lift goes up and down on the right. Ride it up to the mod.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040818102031.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-sb4",
+          "kind": "collectible",
+          "name": "Safe Box 4",
+          "category": "Safe Box",
+          "where": "Follow the right-hand fence to its end at a building. Jump to its door and beat the enemies on the first floor; the box is on the second floor.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040818232898.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-mc1",
+          "kind": "collectible",
+          "name": "Mini Cabin 1",
+          "category": "Mini Cabin",
+          "where": "Leave that building by the second-floor door and turn right; it is around the corner.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040818244459.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "lm-sb5",
+          "kind": "collectible",
+          "name": "Safe Box 5",
+          "category": "Safe Box",
+          "where": "From that second-floor exit, use the crane control to drop a crate, then use the crate to reach the box outside.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040818245647.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-sb6",
+          "kind": "collectible",
+          "name": "Safe Box 6",
+          "category": "Safe Box",
+          "where": "Back inside the same building, but go in through the Holo-Wall on the side opposite where you first entered.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040818253323.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-mod3",
+          "kind": "collectible",
+          "name": "Mod: Digital Dominance",
+          "category": "Mod",
+          "where": "On the left side of the yard, climb the crates to the top of a crane.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040818274430.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lunum-2",
+      "short": "L3",
+      "title": "Lunum Mines 03: Warehouse",
+      "items": [
+        {
+          "id": "lm-eh2",
+          "kind": "collectible",
+          "name": "Escape Hatch 2",
+          "category": "Escape Hatch",
+          "heading": "Lunum Mines 03: Warehouse",
+          "headingNote": "Where you are: inside the warehouse building after the crane yard.",
+          "where": "Right in front of you as you enter the building.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040818290221.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "lm-rz1",
+          "kind": "step",
+          "name": "Red Zone 1",
+          "where": "In the same area. It gives Storage Expander 2 and Pure Lunum 1.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040818291384.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-se2",
+          "kind": "collectible",
+          "name": "Storage Expander 2",
+          "category": "Storage Expander",
+          "where": "Reward for Red Zone 1.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040818291384.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-pl1",
+          "kind": "collectible",
+          "name": "Pure Lunum 1",
+          "category": "Pure Lunum",
+          "where": "Reward for Red Zone 1.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040818291384.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-rem2",
+          "kind": "collectible",
+          "name": "REM: Bug Net",
+          "category": "REM",
+          "where": "Behind the window next to Escape Hatch 2. Push the containers aside and work through the small container maze.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040818291016.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-sb7",
+          "kind": "collectible",
+          "name": "Safe Box 7",
+          "category": "Safe Box",
+          "where": "In the same maze, but you push those containers from the back, from the next room.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821010662.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-borrow",
+          "kind": "trophy",
+          "name": "Can I Borrow That?",
+          "where": "Your first Defender bot (a big bot with 4 shields) is here. Hack it and steer the hack through a Confuse node to take its shield.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821041824.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            32
+          ]
+        },
+        {
+          "id": "lm-mod4",
+          "kind": "collectible",
+          "name": "Mod: Nice Nodes",
+          "category": "Mod",
+          "where": "In the room where you fought the Defender. Move the crates at the top to reach it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821065816.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-sb8",
+          "kind": "collectible",
+          "name": "Safe Box 8",
+          "category": "Safe Box",
+          "where": "Just above Mod Nice Nodes.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821070778.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-pl2",
+          "kind": "collectible",
+          "name": "Pure Lunum 2",
+          "category": "Pure Lunum",
+          "where": "In a chest on the main path.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821074902.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-sb9",
+          "kind": "collectible",
+          "name": "Safe Box 9",
+          "category": "Safe Box",
+          "where": "In the next room, move the movable crate so you can climb to the higher ledge.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821082771.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-sb10",
+          "kind": "collectible",
+          "name": "Safe Box 10",
+          "category": "Safe Box",
+          "where": "Push the same crate to the other side to reach the high containers in the next room.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821085567.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-sb11",
+          "kind": "collectible",
+          "name": "Safe Box 11",
+          "category": "Safe Box",
+          "where": "In the room with the next panel-box puzzle.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821132394.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-mc2",
+          "kind": "collectible",
+          "name": "Mini Cabin 2",
+          "category": "Mini Cabin",
+          "where": "Same room, on a pipe near the ceiling, right above the door you came in by.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821144864.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "lm-data1",
+          "kind": "collectible",
+          "name": "Training Data 1",
+          "category": "Training Data",
+          "where": "Same room, to the right of the zipline.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821145725.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-eh3",
+          "kind": "collectible",
+          "name": "Escape Hatch 3",
+          "category": "Escape Hatch",
+          "where": "At the top of the zipline.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821151486.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lunum-3",
+      "short": "L4",
+      "title": "Lunum Mines 04 and 05: Excavation Site, Nexus Tower",
+      "items": [
+        {
+          "id": "lm-eh4",
+          "kind": "collectible",
+          "name": "Escape Hatch 4",
+          "category": "Escape Hatch",
+          "heading": "Lunum Mines 04: Main Excavation Site",
+          "headingNote": "Where you are: right after the mining rig section.",
+          "where": "You walk right into it after the mining rig section.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821295141.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "lm-mod5",
+          "kind": "collectible",
+          "name": "Mod: Eagle Eye",
+          "category": "Mod",
+          "where": "Back outside you see it behind glass. Move the panel boxes, jump up the container and enter the room from above.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821320945.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-sb12",
+          "kind": "collectible",
+          "name": "Safe Box 12",
+          "category": "Safe Box",
+          "where": "In the same room as Mod Eagle Eye.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821320945.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-rem3",
+          "kind": "collectible",
+          "name": "REM: Tent",
+          "category": "REM",
+          "where": "Before the next door, jump up the orange fuel canister to get past the broken wall.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821332060.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-sb13",
+          "kind": "collectible",
+          "name": "Safe Box 13",
+          "category": "Safe Box",
+          "where": "Needs Cleansing (part C1). Just before the exit to the next LunaDigger area, behind crystals you must cleanse.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821353941.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-eh5",
+          "kind": "collectible",
+          "name": "Escape Hatch 5",
+          "category": "Escape Hatch",
+          "where": "Right on your path.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821360752.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "lm-key1",
+          "kind": "optional",
+          "name": "Red Gate Key",
+          "where": "In the same room as Escape Hatch 5.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821360093.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-sb14",
+          "kind": "collectible",
+          "name": "Safe Box 14",
+          "category": "Safe Box",
+          "where": "Outside again: drop a container with the wall panel and jump across on it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821365567.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-sb15",
+          "kind": "collectible",
+          "name": "Safe Box 15",
+          "category": "Safe Box",
+          "where": "At ground level where the LunaDigger roams there are several crystals to erase; one of them hides the box.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821423544.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-rz2",
+          "kind": "step",
+          "name": "Red Zone 2",
+          "where": "In the same area. It is here in area 04, but its rewards (Pure Lunum 4 and Mod Economize) count for area 05.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821425198.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-mod6",
+          "kind": "collectible",
+          "name": "Mod: Synaptic Response",
+          "category": "Mod",
+          "where": "Climb the cubes and cross the moving platforms where the missile-firing bot is.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821432420.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-pl3",
+          "kind": "collectible",
+          "name": "Pure Lunum 3",
+          "category": "Pure Lunum",
+          "where": "In a chest on your path after the next fight.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821495910.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-pl4",
+          "kind": "collectible",
+          "name": "Pure Lunum 4",
+          "category": "Pure Lunum",
+          "heading": "Lunum Mines 05: Nexus Tower",
+          "headingNote": "Where you are: at the Nexus Tower. Reaching it gives Mission Unveiled.",
+          "where": "Reward from Red Zone 2 back in area 04, but it counts for this area.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821425198-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-mod7",
+          "kind": "collectible",
+          "name": "Mod: Economize",
+          "category": "Mod",
+          "where": "Also a Red Zone 2 reward that counts for this area.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821425198-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-data2",
+          "kind": "collectible",
+          "name": "Training Data 2",
+          "category": "Training Data",
+          "where": "Go into the building straight ahead. On the broken Cabin robot by the railing.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821521884.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-eh6",
+          "kind": "collectible",
+          "name": "Escape Hatch 6",
+          "category": "Escape Hatch",
+          "where": "In the same room as Training Data 2.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821522820.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "lm-sb16",
+          "kind": "collectible",
+          "name": "Safe Box 16",
+          "category": "Safe Box",
+          "where": "Inside the tower, across the gap, still on the top floor.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821525168.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-mc3",
+          "kind": "collectible",
+          "name": "Mini Cabin 3",
+          "category": "Mini Cabin",
+          "where": "Inside the tower just past Escape Hatch 6, on top of a wire box above one of the gaps.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821524558.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "lm-sb17",
+          "kind": "collectible",
+          "name": "Safe Box 17",
+          "category": "Safe Box",
+          "where": "Drop to the next floor; it is behind a Holo-Wall.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821560296.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "lm-eh7",
+          "kind": "collectible",
+          "name": "Escape Hatch 7",
+          "category": "Escape Hatch",
+          "where": "In front of a chain-link fence with orange stairs behind it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040821590037.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "id": "port",
+      "short": "C1",
+      "title": "Central Port 01 and 02: Port Entrance, Research Sector",
+      "items": [
+        {
+          "id": "cp-cleanse",
+          "kind": "step",
+          "name": "Cleansing: go back for these",
+          "heading": "Central Port 01: Port Entrance",
+          "headingNote": "Where you are: off the train into Central Port, after Advanced Pragmatics (that area has no collectibles). You can now cleanse; a step below lists every earlier spot it opens.",
+          "where": "You learn Cleansing after fixing up Diana. It opens: MPA Safe Boxes 11 and 12 (part M3); Terra Dome Safe Boxes 8 and 9 and Pure Lunum 3 (part T2); Lunum Mines Storage Expander 1 and Safe Boxes 2 and 3 (part L1) and Safe Box 13 (part L4). Go now through the Escape Hatches, or leave them for after the story."
+        },
+        {
+          "id": "cp-eh1",
+          "kind": "collectible",
+          "name": "Escape Hatch 1",
+          "category": "Escape Hatch",
+          "where": "Right after the train ride.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040822434055.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "cp-rem1",
+          "kind": "collectible",
+          "name": "REM: Parasol",
+          "category": "REM",
+          "where": "Before the stairs down, jump onto the cargo boxes at the top of the stairs and thrust left. You reach the REM you saw behind the window, from behind.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040822453620.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-mod1",
+          "kind": "collectible",
+          "name": "Mod: Untapped Potential",
+          "category": "Mod",
+          "where": "In the bigger room where you first have to cleanse enemies, behind the shutter door. An invisible enemy guards it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040822470683.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-cleanup",
+          "kind": "trophy",
+          "name": "Clean Up on Aisle Three",
+          "where": "The next area is ideal. It must be corrupted enemies: let three of them bunch up, hold the cleanse button and let go when they are close together.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040822511784.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            33
+          ]
+        },
+        {
+          "id": "cp-mc1",
+          "kind": "collectible",
+          "name": "Mini Cabin 1",
+          "category": "Mini Cabin",
+          "where": "After the fight in the yellow caution zone, turn around before the next door; it is in the distance.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040822553648.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "cp-eh2",
+          "kind": "collectible",
+          "name": "Escape Hatch 2",
+          "category": "Escape Hatch",
+          "heading": "Central Port 02: Research Sector",
+          "headingNote": "Where you are: after the elevator ride with the view of the Orbital Elevator.",
+          "where": "In the room you enter after the elevator ride.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040822574709.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "cp-key1",
+          "kind": "optional",
+          "name": "Red Gate Key",
+          "where": "In the same room as Escape Hatch 2.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040822574709.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-data1",
+          "kind": "collectible",
+          "name": "Training Data 1",
+          "category": "Training Data",
+          "where": "In the same room as Escape Hatch 2.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040822574709.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-sb1",
+          "kind": "collectible",
+          "name": "Safe Box 1",
+          "category": "Safe Box",
+          "where": "In the next outdoor area, after Diana says she cannot cleanse that.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040822595842.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-sb2",
+          "kind": "collectible",
+          "name": "Safe Box 2",
+          "category": "Safe Box",
+          "where": "Down a set of broken stairs. Scan if you cannot see it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823003313.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "port-2",
+      "short": "C3",
+      "title": "Central Port 03: Regolith Lab",
+      "items": [
+        {
+          "id": "cp-eh3",
+          "kind": "collectible",
+          "name": "Escape Hatch 3",
+          "category": "Escape Hatch",
+          "heading": "Central Port 03: Regolith Lab",
+          "headingNote": "Where you are: after your first fight with the enemy with stretchy arms.",
+          "where": "In the next room, on the left, after the stretchy-armed enemy.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823135163.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "cp-mod2",
+          "kind": "collectible",
+          "name": "Mod: Heat Transfer",
+          "category": "Mod",
+          "where": "Up the stairs to the left of Escape Hatch 3.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823194471.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-sb3",
+          "kind": "collectible",
+          "name": "Safe Box 3",
+          "category": "Safe Box",
+          "where": "On the same stairs as Mod Heat Transfer.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823194471.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-mc2",
+          "kind": "collectible",
+          "name": "Mini Cabin 2",
+          "category": "Mini Cabin",
+          "where": "From Safe Box 3, turn right around and look up to your right; it is on yellow pipes.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823203622.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "cp-rz1",
+          "kind": "step",
+          "name": "Red Zone 1",
+          "where": "Go up the stairs on the right to its door. It gives Pure Lunum 1 and Pure Lunum 2.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823213048.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-pl1",
+          "kind": "collectible",
+          "name": "Pure Lunum 1",
+          "category": "Pure Lunum",
+          "where": "Reward for Red Zone 1.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823213048.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-pl2",
+          "kind": "collectible",
+          "name": "Pure Lunum 2",
+          "category": "Pure Lunum",
+          "where": "Reward for Red Zone 1.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823213048.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-rem2",
+          "kind": "collectible",
+          "name": "REM: Water Gun",
+          "category": "REM",
+          "where": "In the room after the Red Zone (with enemies), behind a Holo-Wall.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823231584.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-mod3",
+          "kind": "collectible",
+          "name": "Mod: Cursed",
+          "category": "Mod",
+          "where": "Same area: cleanse a crystal and go down the dark stairwell to a room with enemies and the mod.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823252967.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-sb4",
+          "kind": "collectible",
+          "name": "Safe Box 4",
+          "category": "Safe Box",
+          "where": "Right on your path soon after.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823260607.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-pl3",
+          "kind": "collectible",
+          "name": "Pure Lunum 3",
+          "category": "Pure Lunum",
+          "where": "After the next big fight, downstairs next to a large crystal.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823310041.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "port-3",
+      "short": "C4",
+      "title": "Central Port 04: Lunafilement Lab",
+      "items": [
+        {
+          "id": "cp-eh4",
+          "kind": "collectible",
+          "name": "Escape Hatch 4",
+          "category": "Escape Hatch",
+          "heading": "Central Port 04: Lunafilement Lab",
+          "headingNote": "Where you are: the room with taxis sticking out of the wall. The Sentinel fight (Sentinel Breach) is in this part.",
+          "where": "In the room with taxis sticking out of the wall.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823333986.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "cp-rz2",
+          "kind": "step",
+          "name": "Red Zone 2",
+          "where": "Turn around from Escape Hatch 4 and go through the door. It gives Storage Expander 1 and Pure Lunum 4.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823334725-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-se1",
+          "kind": "collectible",
+          "name": "Storage Expander 1",
+          "category": "Storage Expander",
+          "where": "Reward for Red Zone 2.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823334725-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-pl4",
+          "kind": "collectible",
+          "name": "Pure Lunum 4",
+          "category": "Pure Lunum",
+          "where": "Reward for Red Zone 2.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823334725-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-sb5",
+          "kind": "collectible",
+          "name": "Safe Box 5",
+          "category": "Safe Box",
+          "where": "Through the door to the right of Escape Hatch 4 is a door with 5 locks. On the ground floor there, cleanse the dead Lunafilement to find the box.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823343573.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-rem3",
+          "kind": "collectible",
+          "name": "REM: Sandcastle",
+          "category": "REM",
+          "where": "In the room behind the 5-lock door.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823380933.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-pl5",
+          "kind": "collectible",
+          "name": "Pure Lunum 5",
+          "category": "Pure Lunum",
+          "where": "In the room with the next big fight, where you open lock number 2.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823415166.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-data2",
+          "kind": "collectible",
+          "name": "Training Data 2",
+          "category": "Training Data",
+          "where": "Leave that room by the other door; it is next to the railing.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823420893.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-sb6",
+          "kind": "collectible",
+          "name": "Safe Box 6",
+          "category": "Safe Box",
+          "where": "Now the left side of Escape Hatch 4. After Hugh asks Diana whether she can cleanse people, go upstairs, cleanse the dead Lunafilement in the next room and drop down.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823455963.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-sb7",
+          "kind": "collectible",
+          "name": "Safe Box 7",
+          "category": "Safe Box",
+          "where": "Down there with Safe Box 6.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823455963.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-pl6",
+          "kind": "collectible",
+          "name": "Pure Lunum 6",
+          "category": "Pure Lunum",
+          "where": "In the room after the Sentinel fight.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823575387.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-sb8",
+          "kind": "collectible",
+          "name": "Safe Box 8",
+          "category": "Safe Box",
+          "where": "After the hologram of Higgins dying, check the room on the left.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823585883.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "port-4",
+      "short": "C5",
+      "title": "Central Port 05: Orbital Elevator",
+      "items": [
+        {
+          "id": "cp-eh5",
+          "kind": "collectible",
+          "name": "Escape Hatch 5",
+          "category": "Escape Hatch",
+          "heading": "Central Port 05: Orbital Elevator",
+          "headingNote": "Where you are: the last stretch, heading for the Orbital Elevator tower.",
+          "where": "On your path, hard to miss.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040823592441.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "cp-sb9",
+          "kind": "collectible",
+          "name": "Safe Box 9",
+          "category": "Safe Box",
+          "where": "Through the right-hand door.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040900005445.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-mc3",
+          "kind": "collectible",
+          "name": "Mini Cabin 3",
+          "category": "Mini Cabin",
+          "where": "From Escape Hatch 5 go right and down the stairs until the path ends. It is a few meters up, straight ahead.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040900012021.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "cp-sb10",
+          "kind": "collectible",
+          "name": "Safe Box 10",
+          "category": "Safe Box",
+          "where": "Where missiles fire at you, the platform with the Multihack pickup has a Holo-Wall that leads to two boxes.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040900035927.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-sb11",
+          "kind": "collectible",
+          "name": "Safe Box 11",
+          "category": "Safe Box",
+          "where": "Behind the same Holo-Wall as Safe Box 10.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040900035927.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-mod4",
+          "kind": "collectible",
+          "name": "Mod: Adrenaline Flood",
+          "category": "Mod",
+          "where": "After the next fight in the caution zone, take the lower door first and follow it to the ledge you saw from below.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040900354224.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-sb12",
+          "kind": "collectible",
+          "name": "Safe Box 12",
+          "category": "Safe Box",
+          "where": "On your path.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040900360549.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "cp-eh6",
+          "kind": "collectible",
+          "name": "Escape Hatch 6",
+          "category": "Escape Hatch",
+          "where": "Just in front of the tower.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040900363192.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ],
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "cp-sb13",
+          "kind": "collectible",
+          "name": "Safe Box 13",
+          "category": "Safe Box",
+          "where": "Turn around from Escape Hatch 6; it is right there.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/2026040900363721.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "short": "End",
+      "title": "After the story: Unknown Signal and Lunatic",
+      "items": [
+        {
+          "id": "p-us-start",
+          "kind": "step",
+          "name": "Start Unknown Signal",
+          "heading": "Unknown Signal",
+          "headingNote": "Where you are: back in the Shelter after the credits. Unknown Signal is the clean-up mode; Lunatic is a second full run.",
+          "where": "It unlocks after your first finish. Start it from the Shelter and take the tram to the new Special Sector, which has 10 pods with a challenge each."
+        },
+        {
+          "id": "p-lunar-challenge",
+          "kind": "trophy",
+          "name": "A Lunar Challenge",
+          "where": "Finish the first pod challenge in the Special Sector.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "p-us-cleanup",
+          "kind": "step",
+          "name": "Clean up every sector",
+          "where": "After the first challenge the tram goes to every sector again. Pick up anything you missed: the other challenges need 100% in each sector (everything except Mini Cabins) and stronger rematches of the first four bosses. Use each part's ticks to see what is left."
+        },
+        {
+          "id": "p-cradle",
+          "kind": "trophy",
+          "name": "Cradle Surveyor",
+          "where": "Reach 100% in any one sector: every collectible there except the Mini Cabins, plus its Red Zones.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "p-right-man",
+          "kind": "trophy",
+          "name": "The Right Man for the Job",
+          "where": "Finish all 10 challenges to get the Black Box mod. Equip it, beat the stronger final boss and finish the game; the short extra scene after the ending is part of it.",
+          "trophyIds": [
+            10
+          ]
+        },
+        {
+          "id": "p-lunatic",
+          "kind": "trophy",
+          "name": "Lunar Supremacy",
+          "where": "Start a New Game (not New Game+, which does not offer Lunatic) on Lunatic. You can print more weapons from the start. Upgrade health, damage and Diana's hack damage first. For the final boss PowerPyx suggests starting with a full Deletion Protocol bar, then holding the Photon Laser on its back without letting go, with the Jackhammer to finish. Use the 10 manual save slots.",
+          "trophyIds": [
+            11
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 24,
+      "tip": "15 Mini Cabins, 3 in each sector. They make a sound when you are close; shoot them. They do not count toward a sector's 100%."
+    },
+    {
+      "trophyId": 28,
+      "tip": "27 Escape Hatches: Solar Power Plant 3, Mass Production Array 5, Terra Dome 6, Lunum Mines 7, Central Port 6. Most are right on the story path."
+    },
+    {
+      "trophyId": 16,
+      "tip": "16 REMs: Solar Power Plant 2, Mass Production Array 4, Terra Dome 4, Lunum Mines 3, Central Port 3."
+    },
+    {
+      "trophyId": 21,
+      "tip": "Sweeper bot spots: MPA 03 (part M3), MPA 04, Lunum Mines 02 and Lunum Mines 03. Spawns are random.",
+      "missable": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Pragmata trophy guide and roadmap",
+      "url": "https://www.powerpyx.com/pragmata-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Pragmata collectibles guide",
+      "url": "https://www.powerpyx.com/pragmata-collectibles-guide-100-completion/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Solar Power Plant",
+      "url": "https://www.powerpyx.com/pragmata-solar-power-plant-collectible-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Mass Production Array",
+      "url": "https://www.powerpyx.com/pragmata-mass-production-array-collectible-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Terra Dome",
+      "url": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Lunum Mines",
+      "url": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Central Port",
+      "url": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all Mini Cabin locations",
+      "url": "https://www.powerpyx.com/pragmata-all-mini-cabin-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "Exophase: Pragmata trophy list",
+      "url": "https://www.exophase.com/game/pragmata-psn/trophies/",
+      "kind": "other"
+    }
+  ]
+}

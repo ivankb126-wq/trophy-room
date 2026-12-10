@@ -36,6 +36,9 @@ export function validateGuide(data: unknown, ctx: GuideContext): GuideReport {
 
   if (ctx.pinnedId === undefined) {
     errors.push(`"${ctx.slug}" is not a game in config/games.json (the folder name must be the game's slug).`);
+  } else if (!guide.npCommunicationId) {
+    if (ctx.pinnedId) errors.push(`npCommunicationId is missing; config/games.json pins ${ctx.pinnedId}.`);
+    else warnings.push(`"${ctx.slug}" is not pinned in config/games.json yet. Add the id from the sync's "pin:" line to both files once the game is on PSN.`);
   } else if (ctx.pinnedId !== guide.npCommunicationId) {
     errors.push(`npCommunicationId ${guide.npCommunicationId} does not match ${ctx.pinnedId} in config/games.json.`);
   }
@@ -98,7 +101,7 @@ export function indexEntry(slug: string, guide: Guide): GuideIndexEntry {
   return {
     slug,
     title: guide.title,
-    npCommunicationId: guide.npCommunicationId,
+    ...(guide.npCommunicationId ? { npCommunicationId: guide.npCommunicationId } : {}),
     sectionLabel: guide.sectionLabel ?? 'Chapters',
     missableItemCount: items.filter((i) => i.missable).length,
     missableTrophyIds: [...missableTrophyIds].sort((a, b) => a - b),

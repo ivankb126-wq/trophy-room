@@ -8,7 +8,6 @@
   "required": [
     "schemaVersion",
     "title",
-    "npCommunicationId",
     "platform",
     "overview",
     "roadmap",
@@ -27,6 +26,7 @@
       "minLength": 1
     },
     "npCommunicationId": {
+      "description": "The PSN trophy list, as pinned in config/games.json. Leave it out only while the game is not pinned yet (not started on PSN).",
       "type": "string",
       "pattern": "^NPWR\\d{5}_00$"
     },

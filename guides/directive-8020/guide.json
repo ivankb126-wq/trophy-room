@@ -1,0 +1,2075 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "The Dark Pictures Anthology: Directive 8020",
+  "platform": "PS5",
+  "sectionLabel": "Episodes",
+  "overview": {
+    "difficulty": "Easy. The difficulty setting does not matter (Forgiving is fine); the hard part is not missing QTEs and choices.",
+    "time": "10 to 15 hours (Space4Games)",
+    "playthroughs": "1 full run on the Survival playstyle, then Turning Points to replay single chapters",
+    "missableTrophies": "Most of them depend on choices, but after your first finish Turning Points let you replay any chapter, so nothing is lost for good.",
+    "onlineTrophies": "None",
+    "glitchyTrophies": "None known",
+    "difficultyTrophies": "None. Only the playstyle matters: Survival for Live with the Consequences.",
+    "notes": "One part per episode (E1 to E8) in the order you play, with every secret, Simms recording and choice where it happens. Run (first) has the whole-game trophies; OD (last) has the Curator's secrets that only appear after the coin in Episode 8. In the pause menu, Turning Points shows how many secrets each chapter has, which helps on replays.",
+    "platinumEstimate": {
+      "hoursMin": 10,
+      "hoursMax": 15,
+      "source": "https://space4games.com/en/games-en/directive-8020-trophy-guide-the-fastest-path-to-platinum/"
+    }
+  },
+  "roadmap": [
+    {
+      "id": "d-stage-1",
+      "title": "Run 1: Survival, save everyone",
+      "steps": [
+        {
+          "id": "d-s1-1",
+          "text": "Pick the Survival playstyle at the start."
+        },
+        {
+          "id": "d-s1-2",
+          "text": "Follow the choice steps in each episode part and hit every QTE."
+        },
+        {
+          "id": "d-s1-3",
+          "text": "Pick up the secrets and Simms recordings as you go."
+        }
+      ]
+    },
+    {
+      "id": "d-stage-2",
+      "title": "Turning Points clean-up",
+      "steps": [
+        {
+          "id": "d-s2-1",
+          "text": "If you allowed the Oracle reboot, replay Episode 1 with Reject for the Medical items."
+        },
+        {
+          "id": "d-s2-2",
+          "text": "Replay for the opposite outcomes: Total Party Kill, the other Young message, We Have Reserves and Paint The Walls."
+        },
+        {
+          "id": "d-s2-3",
+          "text": "Check the Turning Points menu for destinies with a blue icon you still miss, and for chapters with secrets left."
+        }
+      ]
+    },
+    {
+      "id": "d-stage-3",
+      "title": "Curator's secrets",
+      "steps": [
+        {
+          "id": "d-s3-1",
+          "text": "Pick up the coin in Episode 8, The Way Back, then get the four in the OD part."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "run",
+      "short": "Run",
+      "title": "Whole-game trophies",
+      "items": [
+        {
+          "id": "d-survival",
+          "kind": "trophy",
+          "name": "Live with the Consequences",
+          "heading": "Whole-game trophies",
+          "headingNote": "Where you are: before you start. These cover the whole game; the episode parts tell you when each choice comes up.",
+          "where": "Choose the \"Survival\" playstyle when you start and finish the story on it. Turning Points (going back to earlier moments) only unlock after that first finish.",
+          "trophyIds": [
+            3
+          ]
+        },
+        {
+          "id": "d-cycle",
+          "kind": "trophy",
+          "name": "Cycle Complete",
+          "where": "Finish all 8 episodes. Comes with the first run.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "d-humanitarian",
+          "kind": "trophy",
+          "name": "Humanitarian",
+          "where": "Everyone you can save is alive at the end. Carter and Simms always die; that is scripted. Follow the choice steps in each episode and hit every QTE. One guide says it pops after the credits, back at the main menu.",
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "d-destiny",
+          "kind": "trophy",
+          "name": "Personality Manifest",
+          "where": "Unlock one character destiny. Comes on its own as you play.",
+          "trophyIds": [
+            10
+          ]
+        },
+        {
+          "id": "d-all-destinies",
+          "kind": "trophy",
+          "name": "All Possible Futures",
+          "where": "Unlock all 12 character destinies. Each character has two locked traits that your dialogue choices and chats push open. The Turning Points menu marks the 12 with a blue icon, so check there for the ones you are missing after run 1. For run 1 Space4Games suggests: Cernan philosophical, Eisele compassionate, Stafford understanding, Cooper rebellious and playful.",
+          "trophyIds": [
+            11
+          ]
+        },
+        {
+          "id": "d-thumb",
+          "kind": "trophy",
+          "name": "Thumb on the Last Page",
+          "where": "Use a Turning Point once, after your first finish.",
+          "trophyIds": [
+            6
+          ]
+        },
+        {
+          "id": "d-social",
+          "kind": "trophy",
+          "name": "Social Butterfly",
+          "where": "Trophy text: messaged every crew member. None of the guides I checked explain it step by step; it seems to come from the chats on the PDA, so answer every chat you get.",
+          "locationConfirmed": false,
+          "trophyIds": [
+            12
+          ]
+        },
+        {
+          "id": "d-stealth",
+          "kind": "trophy",
+          "name": "Stealth 100",
+          "where": "Trophy text: every crew member made it back to Bridge Ops safely. Space4Games only says to keep everyone alive, so it should come on the everyone-survives run. Which episode it pops in is not confirmed.",
+          "locationConfirmed": false,
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "d-paint",
+          "kind": "trophy",
+          "name": "Paint The Walls",
+          "where": "Kill the whole crew. Do it with Turning Points after run 1: fail QTEs on purpose and make the deadly choices.",
+          "trophyIds": [
+            4
+          ]
+        },
+        {
+          "id": "d-home-free",
+          "kind": "trophy",
+          "name": "Home Free",
+          "where": "Trophy text: set a course for Earth with no intruders on board. The guides I checked do not give the exact choices. It is an ending trophy, so check it after your first finish and use Turning Points in Episode 8 if it did not pop.",
+          "locationConfirmed": false,
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "d-nda",
+          "kind": "trophy",
+          "name": "NDA Breaker",
+          "where": "Trophy text: published the truth about the clone program. One guide says it comes in the scene after the credits together with Humanitarian. Not confirmed by a second guide.",
+          "locationConfirmed": false,
+          "trophyIds": [
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep1",
+      "short": "E1",
+      "title": "Episode 1: Little Star",
+      "items": [
+        {
+          "id": "d1-stalemate",
+          "kind": "collectible",
+          "name": "Stalemate",
+          "category": "Secret",
+          "heading": "Episode 1: Crew Quarters",
+          "headingNote": "Where you are: the very start, playing Carter in the crew quarters. 8 secrets and 1 Simms recording here.",
+          "where": "As soon as you can move, look left: the chessboard on the table.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_07-15-56-47-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-3.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d1-countdown",
+          "kind": "collectible",
+          "name": "Count Down",
+          "category": "Secret",
+          "where": "A little forward and to the right, the calendar on the wall.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_07-16-01-30-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-2.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d1-night-shift",
+          "kind": "collectible",
+          "name": "Night Shift",
+          "category": "Secret",
+          "where": "Turn back: an open door on your right leads into sleeping quarters. On the desk on the right.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_07-16-02-46-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-1.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d1-green-tea",
+          "kind": "collectible",
+          "name": "Green Tea",
+          "category": "Simms recording",
+          "where": "In that same room (Simms' room), the screen on the wall to the left of the door you came in by.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_12-03-28-41-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            }
+          ],
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "d1-balance",
+          "kind": "collectible",
+          "name": "Balance",
+          "category": "Secret",
+          "where": "Cross the hall to the room opposite. On your left, the bonsai tree.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_12-03-26-04-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-4.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d1-daddy",
+          "kind": "collectible",
+          "name": "Daddy in Space",
+          "category": "Secret",
+          "where": "Same room, the datapad on the bed at the back.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_07-16-05-27-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-5.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d1-mission-summary",
+          "kind": "collectible",
+          "name": "Mission Summary",
+          "category": "Secret",
+          "where": "Go into the next room and up the stairs. Turn left at the top; the panel at the end of the hall.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_07-16-07-29-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-8.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d1-pioneers",
+          "kind": "collectible",
+          "name": "Pioneers",
+          "category": "Secret",
+          "where": "Turn around and keep left to a screen on the wall. Play the video on it.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_07-16-09-00-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-7.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d1-myths",
+          "kind": "collectible",
+          "name": "Myths Retold",
+          "category": "Secret",
+          "where": "Go across to the washroom on the right of the main objective. On the counter with the sinks to your left, pick up the book and turn it.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_07-16-10-54-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-6.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d1-oracle",
+          "kind": "step",
+          "name": "The Oracle's reboot",
+          "where": "You are asked to allow or reject the Oracle's system reboot. Gamer Social Club says Medical (next heading, 2 secrets and 1 recording) is only visited if you reject it. Space4Games suggests allowing it for the safest run. If you allow it, get the Medical items later with a Turning Point."
+        },
+        {
+          "id": "d1-brave",
+          "kind": "collectible",
+          "name": "Brave New World",
+          "category": "Secret",
+          "heading": "Episode 1: Medical",
+          "headingNote": "Where you are: in the Medical bay as Carter, before the spacewalk. Only on the \"reject the reboot\" path.",
+          "where": "Keep to the left wall. Near the end on the left, the panel on the wall.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_07-16-18-14-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-9.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d1-goldilocks",
+          "kind": "collectible",
+          "name": "The Goldilocks Planet",
+          "category": "Secret",
+          "where": "After lifting the lockdown, walk toward Medical Reception. The window to the right of its door opens: look through it and unlock that room's door. Go in; the datapad is on the desk.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_07-16-32-23-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-10.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d1-patches",
+          "kind": "collectible",
+          "name": "Patches",
+          "category": "Simms recording",
+          "where": "Leave that room: there are stairs on the other side. The screen is at the top of the stairs.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_07-16-22-53-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            }
+          ],
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "d1-eva",
+          "kind": "step",
+          "name": "Save Simms, then Carter's warning",
+          "heading": "Episode 1: Spacewalk and escape",
+          "headingNote": "Where you are: the spacewalk and the escape from Simms at the end of the episode.",
+          "where": "Pass the spacewalk QTEs to save Simms in time. In the escape from Simms that follows, pass the QTEs so Carter can send a warning to the crew. That warning helps later (Right to Bear Arms in Episode 4)."
+        },
+        {
+          "id": "d1-wake",
+          "kind": "trophy",
+          "name": "Wake-Up Crew",
+          "where": "Finish Episode 1.",
+          "trophyIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep2",
+      "short": "E2",
+      "title": "Episode 2: Best Laid Plans",
+      "items": [
+        {
+          "id": "d2-perfect-replica",
+          "kind": "collectible",
+          "name": "Perfect Replica",
+          "category": "Secret",
+          "heading": "Episode 2: Simple Pleasures",
+          "headingNote": "Where you are: playing Young, after the crew wakes up. 1 secret.",
+          "where": "When you take control, find Stafford (your objective) and follow the wall to his left to the far end of the room. The screen on the wall.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_08-16-39-41-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-11.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d2-trust",
+          "kind": "step",
+          "name": "Stafford and Mitchell: trust",
+          "where": "In the talk between Stafford and Mitchell, choose to trust. If you doubt, Anders is watched later and cannot step in, which leads to Williams' death (and no Is This Decaf? or Password1)."
+        },
+        {
+          "id": "d2-cooper",
+          "kind": "step",
+          "name": "Cooper: be playful",
+          "where": "Play Cooper rebellious and playful, and joke when you can. Space4Games says this unlocks her \"The Rebel\" destiny, which she needs to help sedate Williams in Episode 5 (Is This Decaf?)."
+        },
+        {
+          "id": "d2-print",
+          "kind": "collectible",
+          "name": "Print As Needed",
+          "category": "Secret",
+          "heading": "Episode 2: Ship Shape",
+          "headingNote": "Where you are: playing Young on the catwalks, on the way to power up the reactor. 2 secrets and 1 recording.",
+          "where": "As soon as you take control, look left and slightly behind you: the poster on the wall.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_08-16-51-02-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-13.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d2-denial",
+          "kind": "collectible",
+          "name": "In Denial",
+          "category": "Secret",
+          "where": "Walk to the other end of the same catwalk. Still on the left wall, another poster.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_08-16-52-34-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-12.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d2-red-alert",
+          "kind": "collectible",
+          "name": "Red Alert",
+          "category": "Simms recording",
+          "where": "At the reactor (your objective), do not use it yet: go just past it and up the stairs on the right. The screen on the wall.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_08-16-54-46-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            }
+          ],
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "d2-power",
+          "kind": "step",
+          "name": "Power: cut the Landing Computer",
+          "where": "Young has to take power from the Landing Computer or from Fire Control. Cut the Landing Computer. This is needed for This Steak's Raw, and Space4Games calls it the safer path. It means you must keep Stafford seated in Episode 3 and turn Fire Control back on in Sleuth (below)."
+        },
+        {
+          "id": "d2-carter",
+          "kind": "collectible",
+          "name": "Carter",
+          "category": "Secret",
+          "heading": "Episode 2: Sleuth",
+          "headingNote": "Where you are: playing Eisele, sneaking around the crew areas against Stafford's orders. 11 secrets and 1 recording, plus a locker code.",
+          "where": "As soon as you take control, turn left: the screen on the wall.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_09-02-22-47-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-14.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d2-bad-press",
+          "kind": "collectible",
+          "name": "Bad Press",
+          "category": "Secret",
+          "where": "Go to the giant head statue in the middle. The datapad is on one of the benches in front of it.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_12-04-19-04-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-15.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d2-frosted",
+          "kind": "collectible",
+          "name": "Frosted",
+          "category": "Secret",
+          "where": "Go upstairs in the Atrium. Use the window to lift the lockdown, unlock the door through it and go in. The cake on the coffee table in the middle.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_09-02-26-14-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-16.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d2-no-object",
+          "kind": "collectible",
+          "name": "No Object",
+          "category": "Secret",
+          "where": "Same room, the datapad on the next coffee table.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_09-02-32-50-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-17.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d2-weak-spots",
+          "kind": "collectible",
+          "name": "Weak Spots",
+          "category": "Secret",
+          "where": "Finish the Atrium objective and head down toward the Locker Room. A little way into the Crew Complex there is a big blank screen ahead on the right, next to the first locked Main Hall door. The datapad is on the benches in front of it.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_12-04-28-46-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-18.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d2-wish",
+          "kind": "collectible",
+          "name": "Wish You Were Here",
+          "category": "Secret",
+          "where": "Turn back and climb the stairs you passed. Just past the Crew Lounge doors (do not go in yet), the datapad on some chairs.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_09-02-44-18-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-19.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d2-chemistry",
+          "kind": "collectible",
+          "name": "Professional Chemistry",
+          "category": "Secret",
+          "where": "Now go into the Crew Lounge. On the wall opposite the entrance, next to the screen where Carter and Simms talk.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_09-02-40-56-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-20.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d2-footsteps",
+          "kind": "collectible",
+          "name": "Father's Footsteps",
+          "category": "Secret",
+          "where": "Leave the lounge by the far door, turn left and go downstairs. At the bottom on the left, by the second locked Main Hall door, a picture frame on the floor. Pick it up and turn it.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_09-02-36-21-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-21.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d2-paving",
+          "kind": "collectible",
+          "name": "Paving the Way",
+          "category": "Secret",
+          "where": "A few steps further, near some crates across from the Locker Room: the book on the floor. Pick it up and turn it.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_09-02-39-32-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-22.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d2-sweet-dreams",
+          "kind": "collectible",
+          "name": "Sweet Dreams",
+          "category": "Simms recording",
+          "where": "Gamer Social Club: the screen on the wall right as you walk into the Locker Room. TheGamer instead puts it on a hallway wall after the upper stairs. Check both.",
+          "locationConfirmed": false,
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "d2-any-cost",
+          "kind": "collectible",
+          "name": "At Any Cost",
+          "category": "Secret",
+          "where": "At the Locker Room screen, enter the locker override code 13576. Before moving on, look up and right and use the switch there to drop the locker security. Book inside a locker below the speaker.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_09-02-58-57-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-23.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d2-promises",
+          "kind": "collectible",
+          "name": "Promises",
+          "category": "Secret",
+          "where": "Go in behind the code screen. In the back left corner, look up for a second security switch. The datapad is in one of the lockers it opens.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_09-03-16-00-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-24.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d2-fire",
+          "kind": "step",
+          "name": "Turn Fire Control back on",
+          "where": "Because you cut the Landing Computer, Simms switches Fire Control off while Eisele follows her. Stay out of Simms' sight, reach the console and turn Fire Control back on. This keeps Mitchell safe in the Episode 5 fire."
+        }
+      ]
+    },
+    {
+      "id": "ep3",
+      "short": "E3",
+      "title": "Episode 3: The Sample",
+      "items": [
+        {
+          "id": "d3-boss",
+          "kind": "trophy",
+          "name": "Not Today, Boss",
+          "heading": "Episode 3: Start of the episode",
+          "headingNote": "Where you are: the chase at the very start of Episode 3.",
+          "where": "At the start, Cernan is chased by Williams. Get him away: pass the QTEs and do not get caught.",
+          "trophyIds": [
+            13
+          ]
+        },
+        {
+          "id": "d3-slingshot",
+          "kind": "collectible",
+          "name": "Slingshot",
+          "category": "Simms recording",
+          "heading": "Episode 3: Gear Up",
+          "headingNote": "Where you are: Cooper and Cernan look for the tool that overrides locked doors. 1 recording.",
+          "where": "In the Tool Storage room, turn left as you walk in: the screen on the wall. The tool itself is on the right. You can still get it in the next scene if you miss it.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_10-01-23-51-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            }
+          ],
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "d3-seatbelt",
+          "kind": "trophy",
+          "name": "Always Wear a Seatbelt",
+          "heading": "Episode 3: The crash",
+          "headingNote": "Where you are: the crash landing of the Cassiopeia.",
+          "where": "When Stafford gets up to reboot the landing gear, choose Sit Down. Because you cut the Landing Computer in Episode 2, letting him reboot it kills him.",
+          "trophyIds": [
+            14
+          ]
+        },
+        {
+          "id": "d3-williams",
+          "kind": "step",
+          "name": "Williams wakes up",
+          "where": "React fast when Williams wakes: pass the injection QTE so he stays stable."
+        },
+        {
+          "id": "d3-affirmation",
+          "kind": "collectible",
+          "name": "Words of Affirmation",
+          "category": "Secret",
+          "heading": "Episode 3: Search",
+          "headingNote": "Where you are: playing Cooper, searching the Mess Hall area. 6 secrets, 1 recording and Carter's Utility Strap.",
+          "where": "As soon as you take control of Cooper, look right: the book on the table.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_10-02-11-41-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-25.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d3-simms",
+          "kind": "collectible",
+          "name": "Simms",
+          "category": "Secret",
+          "where": "Open the window to the next area and climb through. Turn left: in the back corner behind some shelves, an audio log screen.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_10-02-13-25-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-26.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d3-nutrimito",
+          "kind": "collectible",
+          "name": "Nutrimito",
+          "category": "Secret",
+          "where": "Jump over the fallen shelf. The food storage has a red button on the left wall: enter 0402 and the leaflet is inside. Game Rant says the code is written just inside the door at the top right of the Mess Hall, if you want to find it yourself.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_12-05-03-32-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-30.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d3-game-changer",
+          "kind": "collectible",
+          "name": "Game Changer",
+          "category": "Secret",
+          "where": "Put the battery in the door to open it. In the next room (the Mess Hall), turn left: the datapad on the counter.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_10-02-16-20-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-27.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d3-fit",
+          "kind": "collectible",
+          "name": "Fit to Fly",
+          "category": "Secret",
+          "where": "From there turn right: open that door with your utility tool. At the back of the bathroom, a datapad.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_12-04-52-08-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-29.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d3-friend",
+          "kind": "collectible",
+          "name": "A Friend Indeed",
+          "category": "Secret",
+          "where": "Go to the far end of the room, where a window opens with the controls. From that window look right: the datapad on the table with chairs.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_10-02-23-55-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-28.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d3-special",
+          "kind": "collectible",
+          "name": "Special Permission",
+          "category": "Simms recording",
+          "where": "In the next room, go down the first stairs toward the big Cassiopeia sign and turn left, back under the stairs you came down. The screen on the wall.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_10-02-42-18-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            }
+          ],
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "d3-strap",
+          "kind": "trophy",
+          "name": "Lost and Found",
+          "where": "Carter's Utility Strap: in the Mess Lobby, squeeze through the gap under the Cassiopeia sign. It is needed for Right to Bear Arms in Episode 4.",
+          "trophyIds": [
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep4",
+      "short": "E4",
+      "title": "Episode 4: Dragnet",
+      "items": [
+        {
+          "id": "d4-gun",
+          "kind": "trophy",
+          "name": "Right to Bear Arms",
+          "heading": "Episode 4: Dragnet",
+          "headingNote": "Where you are: Episode 4. No secrets or recordings here, just one choice and lots of QTEs.",
+          "where": "Authorize the gun with Eisele. It is only offered if Carter's warning went out at the end of Episode 1 and you found Carter's Utility Strap in Episode 3.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "d4-qte",
+          "kind": "step",
+          "name": "Pass every QTE",
+          "where": "No big choices here, but miss nothing. If Young is hurt at the end, she still lives."
+        }
+      ]
+    },
+    {
+      "id": "ep5",
+      "short": "E5",
+      "title": "Episode 5: Mr. Williams",
+      "items": [
+        {
+          "id": "d5-charybdis",
+          "kind": "collectible",
+          "name": "Charybdis",
+          "category": "Secret",
+          "heading": "Episode 5: Drugs",
+          "headingNote": "Where you are: playing Cooper, on the way to Anders. 2 secrets.",
+          "where": "As soon as you take control of Cooper, turn left and go through the door there (not the objective). The screen on the right-hand wall.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_10-04-27-20-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-31.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d5-terraformation",
+          "kind": "collectible",
+          "name": "Terraformation",
+          "category": "Secret",
+          "where": "Go to the next room for a scene with Anders. Afterwards walk behind Anders; in the small area at the back right, turn on the screen.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_10-04-39-36-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-32.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d5-decaf",
+          "kind": "trophy",
+          "name": "Is This Decaf?",
+          "where": "Cooper helps Anders sedate Williams. She only agrees if her rebellious side is strong enough (see Episode 2). Otherwise Williams dies soon after.",
+          "trophyIds": [
+            18
+          ]
+        },
+        {
+          "id": "d5-fire",
+          "kind": "step",
+          "name": "The fire: who to save",
+          "where": "With Fire Control on (Episode 2), save Anders first and the sprinklers save Mitchell. If Fire Control is off, save Mitchell; Anders lives but is hurt."
+        },
+        {
+          "id": "d5-steak",
+          "kind": "trophy",
+          "name": "This Steak's Raw",
+          "where": "Mitchell and Anders both survive the experiment. Comes from cutting the Landing Computer in Episode 2 and saving Anders in the fire.",
+          "trophyIds": [
+            19
+          ]
+        },
+        {
+          "id": "d5-password",
+          "kind": "trophy",
+          "name": "Password1",
+          "where": "Anders hacks Williams' computer. Follows on its own when Williams was sedated and Anders is alive.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "d5-oddities",
+          "kind": "collectible",
+          "name": "Orbital Oddities",
+          "category": "Secret",
+          "heading": "Episode 5: Radio Silence",
+          "headingNote": "Where you are: playing Cernan, near the cockpit. 3 secrets and 1 recording.",
+          "where": "When you take control of Cernan, turn around and go up the stairs to the locked screen. The code is 3196 (a note saying CAIF by the cockpit chair gives it: C=3, A=1, I=9, F=6). Unlock it and scroll through the screens.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_12-05-51-48-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-34.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d5-todo",
+          "kind": "collectible",
+          "name": "To Do List",
+          "category": "Secret",
+          "where": "Follow the long hall all the way to the cockpit. Inside on your right, the datapad.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_10-05-03-31-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-33.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d5-hostile",
+          "kind": "collectible",
+          "name": "Hostile Fire",
+          "category": "Simms recording",
+          "where": "Go back and on to the next area. Where the path splits, go left and jump over the box. Use the power panel on the wall to send power to the storage room, then go in: the screen is at the back.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_10-05-08-01-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            }
+          ],
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "d5-love-lost",
+          "kind": "collectible",
+          "name": "Love Lost",
+          "category": "Secret",
+          "where": "Take the elevator and carry on until Cooper walks into a room. Do not follow her: go down the stairs on the right and turn left. By the big picture of a field are some seats; pick up the photo frame and turn it.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_10-05-19-28-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-35.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d5-waste",
+          "kind": "trophy",
+          "name": "Organic Waste Disposal",
+          "where": "Escape with Eisele and activate all 3 switches to burn the Duplicate in Waste Management.",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "d5-backup",
+          "kind": "step",
+          "name": "End of episode: who goes as backup",
+          "where": "If Cernan or Eisele got hurt in their flash-forward, send the other one as backup. A character hurt twice dies in Episode 6 with no QTE to save them."
+        }
+      ]
+    },
+    {
+      "id": "ep6",
+      "short": "E6",
+      "title": "Episode 6: Hostile Takeover",
+      "items": [
+        {
+          "id": "d6-field-agent",
+          "kind": "collectible",
+          "name": "Field Agent",
+          "category": "Simms recording",
+          "heading": "Episode 6: Detour",
+          "headingNote": "Where you are: playing Stafford (or whoever is alive), finding a way to Hydroponics. 6 secrets and 1 recording.",
+          "where": "Gamer Social Club: as soon as you take control, turn around and go into the Exec Office; the screen at the back. TheGamer instead says the Geoscience lab, opened with an override. Check both.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-00-15-28-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            }
+          ],
+          "locationConfirmed": false,
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "d6-cernan",
+          "kind": "collectible",
+          "name": "Cernan",
+          "category": "Secret",
+          "where": "Back in the previous room, go left through the next door. On the right is a vent: crawl in and take the first left into another room. Turn left; the audio log screen is in the back corner.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-00-18-42-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-36.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d6-mcnamara",
+          "kind": "collectible",
+          "name": "McNamara's Secret",
+          "category": "Secret",
+          "where": "In the next room (a storage room), on the right wall just before another vent.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-00-20-23-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-37.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d6-call",
+          "kind": "collectible",
+          "name": "Making the Call",
+          "category": "Secret",
+          "where": "Carry on until you use the cameras to find the battery. The objective door right of the camera controls is locked: take the stairs on the left down and squeeze through the gap. The Science Storage door is locked too. Follow the power line with your pulse and send power to that door. Go in, all the way to the office at the back, and climb through the broken window. The datapad is on a crate.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-00-27-47-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-38.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d6-tardigrades",
+          "kind": "collectible",
+          "name": "Meet the Tardigrades",
+          "category": "Secret",
+          "where": "Grab the power cell and carry on. In the hall where you see Cernan again, the Astroscience room is on your right: open it with the utility tool. The screen on the left wall.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-00-38-39-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-39.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d6-faster",
+          "kind": "collectible",
+          "name": "Faster Than Fiction",
+          "category": "Secret",
+          "where": "Same room, the datapad on the desk in front of the solar system hologram in the middle.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_13-03-42-22-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-40.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d6-stafford",
+          "kind": "collectible",
+          "name": "Stafford",
+          "category": "Secret",
+          "where": "Meet Cernan and put the power cell in the door. Go through the short corridor and turn left: the audio log screen on the right, before the Hydroponics door.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-00-44-54-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-41.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d6-williams",
+          "kind": "trophy",
+          "name": "Suspect Acquitted",
+          "heading": "Episode 6: The scanner",
+          "headingNote": "Where you are: the crew sends people through the scanner.",
+          "where": "When you aim at Williams, do not shoot. Lower the gun and let the scanner show he is human.",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "d6-eiseles",
+          "kind": "step",
+          "name": "Two Eiseles: test, then the newcomer is real",
+          "where": "Choose Test, not sending both through the scanner. Then shoot the Eisele who was already there; the newcomer is the real one."
+        },
+        {
+          "id": "d6-human",
+          "kind": "trophy",
+          "name": "Human After All",
+          "where": "Every crew member goes through the scanner unharmed. Comes from the two steps above with everyone alive.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "d6-tpk",
+          "kind": "trophy",
+          "name": "Total Party Kill",
+          "where": "The scanner standoff ends in a bloodbath. Do this later with a Turning Point: take the confrontational choices in the scanner scene.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "d6-warn",
+          "kind": "trophy",
+          "name": "This is Not a Place of Honor",
+          "heading": "Episode 6: End of the episode",
+          "headingNote": "Where you are: Young's message at the end of Episode 6.",
+          "where": "Young sends a warning: choose \"Warn\". Do the other choice on a Turning Point replay.",
+          "trophyIds": [
+            24
+          ]
+        },
+        {
+          "id": "d6-sos",
+          "kind": "trophy",
+          "name": "Message in a Bottle",
+          "where": "Young sends an SOS: choose \"Have Hope\". Do the other choice on a Turning Point replay.",
+          "trophyIds": [
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep7",
+      "short": "E7",
+      "title": "Episode 7: Revelation",
+      "items": [
+        {
+          "id": "d7-truth",
+          "kind": "trophy",
+          "name": "Cat's Out the Bag",
+          "heading": "Episode 7: Search Party",
+          "headingNote": "Where you are: out on Tau Ceti f, following the trail. 1 secret.",
+          "where": "Williams tells the truth about the mission. Needs Williams and Anders alive coming into this episode.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "d7-cracks",
+          "kind": "collectible",
+          "name": "Cracks Appear",
+          "category": "Secret",
+          "where": "Past the waterfall and the short scene after it, Anders messages you a second time and the path splits. Before taking the main path down to the right, go left up a small side path to a broken helmet. If rocks fall and nearly crush you, you went too far.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-02-15-36-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-42.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d7-anders",
+          "kind": "step",
+          "name": "Find the real Anders",
+          "where": "Trust the Anders contact you already have on your PDA, not a new contact. Space4Games: take the right-hand path to the cave with the stalactites. The other way leads to a fake."
+        },
+        {
+          "id": "d7-confession",
+          "kind": "collectible",
+          "name": "McNamara's Confession",
+          "category": "Secret",
+          "heading": "Episode 7: Pod Room",
+          "headingNote": "Where you are: back in the infected Cassiopeia, the big room full of fans and pods. 2 secrets.",
+          "where": "In the big pod room, go left, left again up a few steps, and left once more to a button that drops a ladder. Climb it; the screen is at the end of the catwalk.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-02-47-32-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-43.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d7-mitchell",
+          "kind": "collectible",
+          "name": "Mitchell",
+          "category": "Secret",
+          "where": "Carry on to the elevator that ends this chapter. Before using it, walk just past it: the audio log on the wall.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-02-53-29-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-44.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d7-young",
+          "kind": "step",
+          "name": "Keep Young alive",
+          "where": "Young is cut off in the Pod Room. Avoid the lifeform and pass every QTE. If whoever goes through Geoscience or to the elevator next is caught, every crew member from the Charybdis mission dies, so do not miss a QTE."
+        },
+        {
+          "id": "d7-duplication",
+          "kind": "collectible",
+          "name": "Duplication Analysis",
+          "category": "Secret",
+          "heading": "Episode 7: Geoscience",
+          "headingNote": "Where you are: playing Cernan in Geoscience. 1 secret.",
+          "where": "When you take control of Cernan, turn around and go to the power panel at the back; send power to the door. Go a little forward and through the door on the right. Through its window, unlock the far door lock. Back in the hall, carry on and climb through the now open window on the right. The datapad is on the right side of that room.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_13-04-06-29-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-45.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep8",
+      "short": "E8",
+      "title": "Episode 8: Come True",
+      "items": [
+        {
+          "id": "d8-attachment",
+          "kind": "collectible",
+          "name": "See Attachment",
+          "category": "Secret",
+          "heading": "Episode 8: Redirect",
+          "headingNote": "Where you are: playing Stafford, hiding from the fake Eisele. 1 secret and 1 recording.",
+          "where": "As soon as you take control of Stafford, look right: a datapad on the floor, tucked in the corner just ahead.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-03-56-23-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-46.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d8-rabbit",
+          "kind": "collectible",
+          "name": "Rabbit Hole",
+          "category": "Simms recording",
+          "where": "In the stealth section, go downstairs. At the power panel just outside the bathrooms, send power to the Locker Room door. Go in (watch the creature); the screen is on the wall, in the same spot as Sweet Dreams in Episode 2.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-03-59-53-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            }
+          ],
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "d8-worth",
+          "kind": "collectible",
+          "name": "Worth Fighting For",
+          "category": "Secret",
+          "heading": "Episode 8: Atrium",
+          "headingNote": "Where you are: sneaking through the Atrium. 1 secret.",
+          "where": "Sneak through the first section and go upstairs (after you have the power cell). At the top turn left: the datapad on a bench in the corner.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-05-10-37-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-47.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d8-tabs",
+          "kind": "collectible",
+          "name": "Keeping Tabs",
+          "category": "Secret",
+          "heading": "Episode 8: Mess Hall",
+          "headingNote": "Where you are: playing Stafford near Colony Control and the Mess Hall. 3 secrets.",
+          "where": "Do not turn right to the Mess Hall: go straight into Colony Control. Through the halls, the last room on the right has the screen.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-04-12-24-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-48.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d8-williams2",
+          "kind": "collectible",
+          "name": "Williams 2.0",
+          "category": "Secret",
+          "where": "Sneak past the lifeform in the Mess Hall and go into Maintenance (where you purge the elevator shaft). The datapad is on a small box at the back of the second row of servers.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-04-21-02-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-49.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d8-orders",
+          "kind": "collectible",
+          "name": "Classified Orders",
+          "category": "Secret",
+          "where": "At the very back of Maintenance, the screen on the back wall.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-04-22-50-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            },
+            {
+              "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/05/all-secrets-in-directive-8020-50.jpg?q=49&fit=crop&w=825&dpr=2",
+              "caption": "second view",
+              "credit": "Game Rant",
+              "sourcePage": "https://gamerant.com/directive-8020-all-secrets-locations/"
+            }
+          ],
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "d8-at-peace",
+          "kind": "collectible",
+          "name": "At Peace",
+          "category": "Simms recording",
+          "heading": "Episode 8: The Way Back",
+          "headingNote": "Where you are: the hall with an empty power cell slot, near the end of the game. 1 recording and the Curator's coin.",
+          "where": "Note the empty power cell slot in the hall. Walk on, take the power cell for the next door, come back and put it in the slot to open the vent. Crawl through, then work across the room by lowering the big server racks like a maze. The screen is at the end, just before the door out.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-04-34-08-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            }
+          ],
+          "trophyIds": [
+            8
+          ]
+        },
+        {
+          "id": "d8-coin",
+          "kind": "collectible",
+          "name": "This Doesn't Belong Here",
+          "category": "Curator's secret",
+          "where": "On the floor next to the At Peace screen: an odd coin (the Obol). Picking it up is the first Curator's secret and makes the other four appear in earlier episodes (see the last part).",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-04-38-26-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            }
+          ],
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "d8-mitchell",
+          "kind": "step",
+          "name": "Let Mitchell in",
+          "heading": "Episode 8: Getting out",
+          "headingNote": "Where you are: the escape from the Cassiopeia.",
+          "where": "When Mitchell is locked out and asks to be let in, open the door. He is not a fake."
+        },
+        {
+          "id": "d8-beam",
+          "kind": "step",
+          "name": "Hit the ceiling beam QTE",
+          "where": "While refueling, a lifeform pulls down a beam. Hit the QTE, or Mitchell pushes you clear and dies."
+        },
+        {
+          "id": "d8-help",
+          "kind": "step",
+          "name": "Help, do not run",
+          "where": "When a crewmate is attacked by the big lifeform, choose to help, then pass the QTE."
+        },
+        {
+          "id": "d8-take-williams",
+          "kind": "step",
+          "name": "Take Williams with you",
+          "where": "When you can take Williams on the shuttle or leave him, take him."
+        },
+        {
+          "id": "d8-tank",
+          "kind": "step",
+          "name": "The oxygen tank QTE",
+          "where": "In the SEV, the giant lifeform grabs the ship. Hit the single QTE when Cooper throws the oxygen tank out the door."
+        },
+        {
+          "id": "d8-reserves",
+          "kind": "trophy",
+          "name": "We Have Reserves",
+          "where": "Trophy text: a second team was sent to redirect the fuel. One guide says it pops in the Back Up part of this episode during the refueling. Another says it needs crew to die first, so do it on a Turning Point replay, never on your everyone-lives run.",
+          "locationConfirmed": false,
+          "trophyIds": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "id": "curator",
+      "short": "OD",
+      "title": "Curator's secrets (after the coin)",
+      "items": [
+        {
+          "id": "d-od-bowler",
+          "kind": "collectible",
+          "name": "The Man in the Bowler Hat",
+          "category": "Curator's secret",
+          "heading": "Curator's secrets",
+          "headingNote": "Where you are: after you pick up the coin in Episode 8 (The Way Back). The other four now exist in earlier chapters. Load each chapter from Turning Points; you do not need a full replay.",
+          "where": "Episode 1, Medical (the \"reject the reboot\" path). After lifting the lockdown, before the spacewalk: the datapad on the floor inside the round control station.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_12-03-59-53-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            }
+          ],
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "d-od-paranoia",
+          "kind": "collectible",
+          "name": "Paranoia",
+          "category": "Curator's secret",
+          "where": "Episode 3, Search. In the Mess Hall, a new screen on the wall to the left of the two vending machines (past the food menu signs).",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_12-04-55-10-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            }
+          ],
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "d-od-dth",
+          "kind": "collectible",
+          "name": "0_DTH",
+          "category": "Curator's secret",
+          "where": "Episode 5, Radio Silence. Go up the stairs and along the long corridor to the cockpit; the screen is on the left, about three quarters of the way down.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_12-05-29-06-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            }
+          ],
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "d-od-bloodlines",
+          "kind": "collectible",
+          "name": "Bloodlines",
+          "category": "Curator's secret",
+          "where": "Episode 5, Radio Silence. Take the elevators up. Near the objective door, go down the stairs instead, turn left, go to the end of the hall and up the stairs on the left toward the Crew Lounge. The datapad is on a bench at the top. The Curator scene plays after it.",
+          "images": [
+            {
+              "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_12-06-08-49-1024x576.webp",
+              "caption": "location",
+              "credit": "Gamer Social Club",
+              "sourcePage": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/"
+            }
+          ],
+          "trophyIds": [
+            7
+          ]
+        }
+      ]
+    }
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 9,
+      "tip": "50 secrets: Episode 1 has 10, Episode 2 has 14, Episode 3 has 6, Episode 5 has 5, Episode 6 has 6, Episode 7 has 4 and Episode 8 has 5. Episode 4 has none."
+    },
+    {
+      "trophyId": 8,
+      "tip": "10 Simms recordings, in Episodes 1, 2, 3, 5, 6 and 8. They play on wall screens."
+    },
+    {
+      "trophyId": 7,
+      "tip": "5 Curator's secrets. The first is the coin in Episode 8 (The Way Back); the other four only appear after it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gamer Social Club: all secrets guide",
+      "url": "https://gamersocialclub.ca/2026/05/12/directive-8020-all-secrets-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Game Rant: all secrets",
+      "url": "https://gamerant.com/directive-8020-all-secrets-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "TheGamer: Simms recordings",
+      "url": "https://www.thegamer.com/directive-8020-simms-recordings-all-recording-locations-episodes/",
+      "kind": "guide"
+    },
+    {
+      "title": "Space4Games: trophy guide",
+      "url": "https://space4games.com/en/games-en/directive-8020-trophy-guide-the-fastest-path-to-platinum/",
+      "kind": "guide"
+    },
+    {
+      "title": "Space4Games: how to save the crew",
+      "url": "https://space4games.com/en/games-en/directive-8020-survival-guide-how-to-save-the-crew/",
+      "kind": "guide"
+    },
+    {
+      "title": "GamesRadar: can you save everyone",
+      "url": "https://www.gamesradar.com/games/horror/directive-8020-save-everyone/",
+      "kind": "guide"
+    },
+    {
+      "title": "GamingBolt: all 5 O Death secrets",
+      "url": "https://gamingbolt.com/directive-8020-guide-all-5-o-death-secrets-and-how-to-view-the-teaser-trailer",
+      "kind": "guide"
+    },
+    {
+      "title": "Selphie1999 Gaming: O Death secrets",
+      "url": "https://selphie1999gaming.com/game-guides/directive-8020/directive-8020-o-death-secrets-how-to-find-all-curator-secrets/",
+      "kind": "guide"
+    },
+    {
+      "title": "Exophase: Directive 8020 trophy list",
+      "url": "https://www.exophase.com/game/directive-8020-psn/trophies/",
+      "kind": "other"
+    }
+  ]
+}

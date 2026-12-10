@@ -13,7 +13,7 @@ import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import type { Guide, GuideIndexFile } from '../../src/shared/guide-types.ts';
-import type { GameTrophiesFile } from '../../src/shared/psn-types.ts';
+import type { GameTrophiesFile, TitlesFile } from '../../src/shared/psn-types.ts';
 import type { GamesConfig } from '../sync/match.ts';
 import { indexEntry, validateGuide } from './validate.ts';
 
@@ -48,6 +48,13 @@ async function checkImage(url: string): Promise<string | null> {
 async function main(): Promise<void> {
   const config = JSON.parse(await readFile(args.config!, 'utf8')) as GamesConfig;
   const pinned = new Map(config.games.map((g) => [g.slug, g.npCommunicationId ?? '']));
+  // A game that is not pinned yet may still have been matched by name in the last sync.
+  const titlesFile = join(args.data!, 'titles.json');
+  const synced = new Map<string, string>();
+  if (existsSync(titlesFile)) {
+    const titles = JSON.parse(await readFile(titlesFile, 'utf8')) as TitlesFile;
+    for (const g of titles.games) if (g.npCommunicationId) synced.set(g.slug, g.npCommunicationId);
+  }
 
   const folders = existsSync(args.dir!)
     ? (await readdir(args.dir!, { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name)
@@ -69,7 +76,7 @@ async function main(): Promise<void> {
       continue;
     }
 
-    const npId = (data as Partial<Guide>).npCommunicationId ?? '';
+    const npId = (data as Partial<Guide>).npCommunicationId || synced.get(slug) || '';
     const dataFile = join(args.data!, `${npId}.json`);
     let trophyIds: Set<number> | undefined;
     if (existsSync(dataFile)) {
@@ -77,7 +84,7 @@ async function main(): Promise<void> {
       trophyIds = new Set(trophies.trophies.map((t) => t.id));
     } else if (args.strict) {
       // A new guide can arrive before the game's first sync. Publish it anyway; the ids are checked once the list is here.
-      console.log(`::warning file=${path}::No synced trophy list for ${npId} yet, so trophy ids are not checked until the game syncs.`);
+      console.log(`::warning file=${path}::No synced trophy list for ${npId || slug} yet, so trophy ids are not checked until the game syncs.`);
     } else {
       console.log(`  ${slug}: no synced trophy list here, trophy ids not checked.`);
     }

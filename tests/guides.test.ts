@@ -61,6 +61,12 @@ describe('guide validation', () => {
   it('rejects a guide for the wrong trophy list or an unknown game', () => {
     expect(validateGuide(demo, { ...ctx, pinnedId: 'NPWR00001_00' }).errors.join()).toContain('does not match');
     expect(validateGuide(demo, { ...ctx, pinnedId: undefined }).errors.join()).toContain('not a game');
+    const unpinned: Partial<Guide> = { ...demo };
+    delete unpinned.npCommunicationId;
+    const early = validateGuide(unpinned, { ...ctx, pinnedId: '' });
+    expect(early.errors).toEqual([]);
+    expect(early.warnings.join()).toContain('not pinned');
+    expect(validateGuide(unpinned, ctx).errors.join()).toContain('is missing');
   });
 
   it('builds the index entry', () => {
