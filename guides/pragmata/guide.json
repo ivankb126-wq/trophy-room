@@ -2,6 +2,7 @@
   "$schema": "../guide.schema.json",
   "schemaVersion": 1,
   "title": "Pragmata",
+  "npCommunicationId": "NPWR53259_00",
   "platform": "PS5",
   "sectionLabel": "Areas",
   "overview": {
