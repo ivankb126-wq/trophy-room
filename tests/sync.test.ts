@@ -8,10 +8,12 @@ const config = JSON.parse(readFileSync('fixtures/psn/games.json', 'utf8')) as Ga
 
 describe('config/games.json', () => {
   const real = JSON.parse(readFileSync('config/games.json', 'utf8')) as GamesConfig;
-  it('has unique slugs and ids, all pinned', () => {
+  it('has unique slugs and ids; pinned ids are well formed', () => {
+    // A new game may be left unpinned until the sync finds it and prints its "pin:" line.
+    const pinned = real.games.flatMap((g) => (g.npCommunicationId ? [g.npCommunicationId] : []));
     expect(new Set(real.games.map((g) => g.slug)).size).toBe(real.games.length);
-    expect(new Set(real.games.map((g) => g.npCommunicationId)).size).toBe(real.games.length);
-    expect(real.games.every((g) => /^NPWR\d{5}_00$/.test(g.npCommunicationId ?? ''))).toBe(true);
+    expect(new Set(pinned).size).toBe(pinned.length);
+    expect(pinned.every((id) => /^NPWR\d{5}_00$/.test(id))).toBe(true);
   });
 });
 
