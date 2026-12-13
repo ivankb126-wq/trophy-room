@@ -4,11 +4,12 @@ import { itemStatus, isDone } from '../lib/guide-progress.ts';
 import { screenshotsFor } from '../lib/store.ts';
 import { AddScreenshotButton, photosFor, Polaroids, VideoButton, type Photo } from './guide-ui.tsx';
 import { TickBox, WarningIcon } from './ui.tsx';
+import { CERTAINTY_TEXT, FlagChips } from './ChoiceMap.tsx';
 
 export function itemTag(item: GuideItem): { text: string; cls: string } {
   if (item.kind === 'trophy') return { text: 'trophy', cls: 'tag-trophy' };
   if (item.kind === 'optional') return { text: 'optional', cls: 'tag-optional' };
-  if (item.kind === 'step') return { text: 'step', cls: 'tag-optional' };
+  if (item.kind === 'step') return item.choice ? { text: 'choice', cls: 'tag-choice' } : { text: 'step', cls: 'tag-optional' };
   return { text: (item.category ?? 'collectible').toLowerCase(), cls: 'tag-collectible' };
 }
 
@@ -45,6 +46,12 @@ export function ItemCard(props: {
               {props.section.title}
             </a>
           ) : null}
+          {item.choice && !done ? (
+            <p class="item-pick">
+              Pick: <b>{item.choice.pick}</b>
+            </p>
+          ) : null}
+          {item.choice && !done ? <FlagChips flags={item.choice.flags} /> : null}
           {!props.expanded && item.missable && !done ? <p class="item-missable-tag">missable</p> : null}
         </div>
         <span class={`item-tag ${tag.cls}`}>{!props.expanded && photos.length && !done ? `${photos.length} ${photos.length === 1 ? 'photo' : 'photos'}` : tag.text}</span>
@@ -56,6 +63,21 @@ export function ItemCard(props: {
             <p class={`item-where${unconfirmed ? ' unconfirmed' : ''}`}>{unconfirmed ? `Location not confirmed. ${item.where}` : item.where}</p>
           ) : unconfirmed ? (
             <p class="item-where unconfirmed">Location not confirmed.</p>
+          ) : null}
+          {item.choice && (item.choice.effect || item.choice.why || item.choice.certainty) ? (
+            <div class="choice-box">
+              {item.choice.effect ? (
+                <p>
+                  <b>Changes:</b> {item.choice.effect}
+                </p>
+              ) : null}
+              {item.choice.why ? (
+                <p>
+                  <b>Why it matters:</b> {item.choice.why}
+                </p>
+              ) : null}
+              {item.choice.certainty ? <p class={`certainty certainty-${item.choice.certainty}`}>{CERTAINTY_TEXT[item.choice.certainty]}</p> : null}
+            </div>
           ) : null}
           {item.missable && item.missableNote ? (
             <p class="item-missable">

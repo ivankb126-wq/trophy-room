@@ -1,7 +1,7 @@
 // Pure guide logic: which items count as done, chapter progress, collectible sets.
 // Ticks are looked up by id, so they survive guide updates (reordering, new items).
 
-import type { Guide, GuideItem, GuideSection } from '../shared/guide-types.ts';
+import type { Guide, GuideItem, GuideRun, GuideSection } from '../shared/guide-types.ts';
 import type { TrophyState } from './trophies.ts';
 
 export interface Lookup {
@@ -80,6 +80,22 @@ export function guideProgress(guide: Guide, lookup: Lookup): Progress {
 }
 
 export const isFinished = (p: Progress) => p.total > 0 && p.done === p.total;
+
+/** The run (playthrough) a section belongs to, when the guide has runs. */
+export function runOf(guide: Guide, section: GuideSection): GuideRun | undefined {
+  return section.run ? guide.runs?.find((r) => r.id === section.run) : undefined;
+}
+
+/** The sections shown under one run (all sections when the guide has no runs). */
+export function sectionsInRun(guide: Guide, runId: string | undefined): GuideSection[] {
+  return guide.runs && runId ? guide.sections.filter((s) => s.run === runId) : guide.sections;
+}
+
+/** "Run 2 · Episode 5: Mr. Williams" when the guide has runs, else just the title. */
+export function sectionName(guide: Guide, section: GuideSection): string {
+  const run = runOf(guide, section);
+  return run ? `${run.short} · ${section.title}` : section.title;
+}
 
 /** The first chapter with something left to do (or the last one when all are done). */
 export function firstUnfinishedSection(guide: Guide, lookup: Lookup): GuideSection {

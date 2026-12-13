@@ -27,6 +27,31 @@ export interface GuideVideo {
  */
 export type ItemKind = 'trophy' | 'step' | 'collectible' | 'optional';
 
+/**
+ * Warning labels on a choice, shown in the same words in every guide:
+ * critical-dialogue: a dialogue line that moves a trait or relationship that matters later.
+ * ending: needed for a destiny, an ending or a survival outcome.
+ * missable: the other option locks a trophy out for the rest of this run.
+ * irreversible: cannot be fixed without replaying an earlier part.
+ * run-only: pick this only on the run it is listed in (the other run picks the opposite).
+ */
+export type ChoiceFlag = 'critical-dialogue' | 'ending' | 'missable' | 'irreversible' | 'run-only';
+
+/** How sure the guides are: confirmed (two or more agree), one-source, or unverified (guides disagree or only hint). */
+export type Certainty = 'confirmed' | 'one-source' | 'unverified';
+
+/** A decision that matters: what to pick, what it changes and why. Lives on a "step" item. */
+export interface ItemChoice {
+  /** The option to pick, in the game's words: "Joke", "Refuse". */
+  pick: string;
+  /** What it changes right away: "Young: Loyal goes up". */
+  effect?: string;
+  /** Why it matters, especially when the payoff comes much later. */
+  why?: string;
+  flags?: ChoiceFlag[];
+  certainty?: Certainty;
+}
+
 export interface GuideItem {
   id: string;
   kind: ItemKind;
@@ -45,6 +70,8 @@ export interface GuideItem {
   video?: GuideVideo;
   missable?: boolean;
   missableNote?: string;
+  /** A decision: the option to pick, what it changes, why it matters. */
+  choice?: ItemChoice;
   /** Trophies this item counts toward. */
   trophyIds?: number[];
 }
@@ -59,7 +86,65 @@ export interface GuideSection {
   anyTime?: boolean;
   /** Warning shown at the top of the chapter. */
   missableNote?: string;
+  /** The run (playthrough) this chapter belongs to, when the guide has runs. */
+  run?: string;
   items: GuideItem[];
+}
+
+/**
+ * One playthrough, for games whose trophies need opposite choices.
+ * The run picker sits above the chapter pills; each run lists its own chapters.
+ */
+export interface GuideRun {
+  id: string;
+  /** "Run 1: Best ending". */
+  title: string;
+  /** Label on the run picker: "Run 1". */
+  short: string;
+  /** What this run is for and what it gets, shown above its chapters. */
+  goal: string;
+}
+
+/** One step in a choice chain. */
+export interface ChainStep {
+  /** "Episode 2, O Death". */
+  when: string;
+  /** "Joke with Mitchell: Loyal goes up". */
+  text: string;
+  /** must: required; helps: one of several pushes toward it; optional: no trophy effect; unverified: guides disagree. */
+  role: 'must' | 'helps' | 'optional' | 'unverified';
+  /** The walkthrough item for this step, so the map links to where it happens. */
+  itemId?: string;
+}
+
+/**
+ * How early decisions lead to a later destiny, ending or trophy:
+ * decision, then trait, then a later check, then the result. Shown before the walkthrough.
+ */
+export interface ChoiceChain {
+  id: string;
+  /** "Young: the Hero destiny". */
+  title: string;
+  /** The run that needs this chain. */
+  run?: string;
+  steps: ChainStep[];
+  /** What the right path gives: "Home Free". */
+  result: string;
+  /** What the wrong path costs, and when you can still fix it. */
+  wrong: string;
+}
+
+/** Trophies that cannot come in the same run, and how the guide splits them. */
+export interface TrophyConflict {
+  title: string;
+  text: string;
+}
+
+export interface ChoiceMap {
+  /** Short explanation of the game's choice system (traits, destinies, when they lock). */
+  intro?: string;
+  conflicts?: TrophyConflict[];
+  chains: ChoiceChain[];
 }
 
 export interface RoadmapStep {
@@ -122,6 +207,10 @@ export interface Guide {
   /** One video with every collectible, with chapter timestamps. */
   playlist?: GuideVideo;
   roadmap: RoadmapStage[];
+  /** Playthroughs, for games that need more than one run. Every section then names its run. */
+  runs?: GuideRun[];
+  /** Choice dependency map, for games where choices and dialogue decide trophies. */
+  choiceMap?: ChoiceMap;
   sections: GuideSection[];
   /** Trophies that need online play (multiplayer, online co-op, a game server). */
   onlineTrophyIds?: number[];

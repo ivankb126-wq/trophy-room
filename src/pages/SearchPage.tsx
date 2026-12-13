@@ -4,6 +4,7 @@ import type { GameTrophiesFile, TitlesFile } from '../shared/psn-types.ts';
 import { loadGameTrophies } from '../lib/data.ts';
 import { allGuideEntries, loadGuide } from '../lib/guides.ts';
 import { matches, normalizeText } from '../lib/search.ts';
+import { sectionName } from '../lib/guide-progress.ts';
 import { getSetting, manualTicksFor, useStore } from '../lib/store.ts';
 
 
@@ -53,10 +54,11 @@ export function SearchPage({ data }: { data: TitlesFile }) {
     for (const { slug, guide } of guides) {
       const game = names.get(slug) ?? guide.title;
       for (const s of guide.sections) {
-        if (matches(s.title, q)) out.chapters.push({ key: `${slug}/${s.id}`, title: s.title, detail: game, href: `#/game/${slug}/chapters/${s.id}` });
+        const title = sectionName(guide, s);
+        if (matches(title, q)) out.chapters.push({ key: `${slug}/${s.id}`, title, detail: game, href: `#/game/${slug}/chapters/${s.id}` });
         for (const i of s.items) {
-          if (matches(`${i.name} ${i.category ?? ''} ${i.where ?? ''}`, q)) {
-            out.items.push({ key: `${slug}/${i.id}`, title: i.name, detail: `${game} · ${s.title}`, href: `#/game/${slug}/chapters/${s.id}/${i.id}` });
+          if (matches(`${i.name} ${i.category ?? ''} ${i.where ?? ''} ${i.choice?.pick ?? ''}`, q)) {
+            out.items.push({ key: `${slug}/${i.id}`, title: i.name, detail: `${game} · ${title}`, href: `#/game/${slug}/chapters/${s.id}/${i.id}` });
           }
         }
       }

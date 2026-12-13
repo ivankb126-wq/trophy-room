@@ -2,35 +2,44 @@
   "$schema": "../guide.schema.json",
   "schemaVersion": 1,
   "title": "The Dark Pictures Anthology: Directive 8020",
+  "npCommunicationId": "NPWR38611_00",
   "platform": "PS5",
   "sectionLabel": "Episodes",
   "overview": {
-    "difficulty": "Easy. The difficulty setting does not matter (Forgiving is fine); the hard part is not missing QTEs and choices.",
-    "time": "10 to 15 hours (Space4Games)",
-    "playthroughs": "1 full run on the Survival playstyle, then Turning Points to replay single chapters",
-    "missableTrophies": "Most of them depend on choices, but after your first finish Turning Points let you replay any chapter, so nothing is lost for good.",
+    "difficulty": "Easy. The difficulty setting does not matter (the easiest is fine); the hard part is the dialogue picks and not missing QTEs.",
+    "time": "15 to 20 hours over several passes (Selphie1999 Gaming)",
+    "playthroughs": "3 runs: Run 1 the full story on Survival (best ending), Run 2 two short death replays, Run 3 a second pass from Episode 1 with the opposite dialogue.",
+    "missableTrophies": "Everything depends on choices. In Run 1 on Survival nothing can be undone until the credits; after that, Turning Points let you replay any part.",
     "onlineTrophies": "None",
-    "glitchyTrophies": "None known",
+    "glitchyTrophies": "All Possible Futures sometimes does not pop; see its card in Run 3.",
     "difficultyTrophies": "None. Only the playstyle matters: Survival for Live with the Consequences.",
-    "notes": "One part per episode (E1 to E8) in the order you play, with every secret, Simms recording and choice where it happens. Run (first) has the whole-game trophies; OD (last) has the Curator's secrets that only appear after the coin in Episode 8. In the pause menu, Turning Points shows how many secrets each chapter has, which helps on replays.",
+    "notes": "Before you start, open \"Choices that decide trophies\" below: it shows which early lines lead to which ending. In the Episodes tab, pick the run at the top, then the episode. Pink \"Pick\" lines are the option to choose, and the labels under them say why it matters.",
     "platinumEstimate": {
-      "hoursMin": 10,
-      "hoursMax": 15,
-      "source": "https://space4games.com/en/games-en/directive-8020-trophy-guide-the-fastest-path-to-platinum/"
+      "hoursMin": 15,
+      "hoursMax": 20,
+      "source": "https://selphie1999gaming.com/game-guides/directive-8020/directive-8020-trophies-how-to-get-100-completion/"
     }
   },
   "roadmap": [
     {
       "id": "d-stage-1",
-      "title": "Run 1: Survival, save everyone",
+      "title": "Run 1: Best ending (Survival)",
       "steps": [
         {
           "id": "d-s1-1",
           "text": "Pick the Survival playstyle at the start."
         },
         {
+          "id": "d-s1-4",
+          "text": "Read \"Choices that decide trophies\" above, at least the Young, Eisele and Cooper chains."
+        },
+        {
           "id": "d-s1-2",
-          "text": "Follow the choice steps in each episode part and hit every QTE."
+          "text": "Follow the pink Pick line on every card and hit every QTE."
+        },
+        {
+          "id": "d-s1-5",
+          "text": "Open the Crew page before each lock point: Episode 5 (Cooper), end of Episode 6 (Stafford), start of Episode 8 (Young, Cernan)."
         },
         {
           "id": "d-s1-3",
@@ -40,46 +49,374 @@
     },
     {
       "id": "d-stage-2",
-      "title": "Turning Points clean-up",
+      "title": "Run 2: Death replays",
       "steps": [
         {
-          "id": "d-s2-1",
-          "text": "If you allowed the Oracle reboot, replay Episode 1 with Reject for the Medical items."
+          "id": "d-s2-4",
+          "text": "Straight after Run 1: Episode 8 from Second Chances, kill everyone."
         },
         {
-          "id": "d-s2-2",
-          "text": "Replay for the opposite outcomes: Total Party Kill, the other Young message, We Have Reserves and Paint The Walls."
-        },
-        {
-          "id": "d-s2-3",
-          "text": "Check the Turning Points menu for destinies with a blue icon you still miss, and for chapters with secrets left."
+          "id": "d-s2-5",
+          "text": "Episodes 2 to 6 for Total Party Kill."
         }
       ]
     },
     {
       "id": "d-stage-3",
-      "title": "Curator's secrets",
+      "title": "Run 3: Opposite destinies",
       "steps": [
         {
+          "id": "d-s3-2",
+          "text": "Load Episode 1 at the Oracle's reboot and play to the end with the cold lines."
+        },
+        {
           "id": "d-s3-1",
-          "text": "Pick up the coin in Episode 8, The Way Back, then get the four in the OD part."
+          "text": "Pick up the four Curator's secrets on the way (Episodes 1, 3 and 5)."
+        },
+        {
+          "id": "d-s2-3",
+          "text": "Check the Turning Points menu for destinies and secrets you still miss."
         }
       ]
     }
   ],
+  "runs": [
+    {
+      "id": "r1",
+      "title": "Run 1: Best ending",
+      "short": "Run 1",
+      "goal": "The full story on the Survival playstyle with everyone alive. Gets Humanitarian, Home Free, NDA Breaker, Live with the Consequences, most of the list, and every secret and recording. Destinies this run: Carter Cautious, Stafford Father, Cooper Rogue, Young Hero, Cernan Philosopher, Eisele Humanitarian. Follow each pink Pick line."
+    },
+    {
+      "id": "r2",
+      "title": "Run 2: Death replays",
+      "short": "Run 2",
+      "goal": "Two short Turning Point replays straight after Run 1: kill the crew in Episode 8 (Paint The Walls, We Have Reserves), then the scanner bloodbath from Episode 2 (Total Party Kill). Do the Episode 8 one first, while your last play still has everyone alive."
+    },
+    {
+      "id": "r3",
+      "title": "Run 3: Opposite destinies",
+      "short": "Run 3",
+      "goal": "One more pass from Episode 1 with the opposite trait for every character: the other six destinies (All Possible Futures), Right to Bear Arms and This is Not a Place of Honor, plus the Curator's secrets on the way."
+    }
+  ],
+  "choiceMap": {
+    "intro": "In this game dialogue decides as much as the big choices. Small lines raise traits; the higher of each character's two destiny traits at their lock point becomes their destiny, and three trophies need a certain destiny (Home Free, NDA Breaker, and Humanitarian through Cooper). Lock points: Carter Episode 1, Cooper Episode 5, Stafford Episode 6, Young and Cernan start of Episode 8, Eisele after the credits. \"must\" steps are required, \"helps\" steps are one of several pushes, \"not confirmed\" means the guides disagree.",
+    "conflicts": [
+      {
+        "title": "Destinies:",
+        "text": "each character gets one of two per pass. Run 1 takes the six warm ones (needed for the best ending), Run 3 the six cold ones. All Possible Futures needs both."
+      },
+      {
+        "title": "Message in a Bottle vs This is Not a Place of Honor:",
+        "text": "one message per pass. Run 1 sends the SOS (Home Free needs it), Run 3 the warning."
+      },
+      {
+        "title": "Right to Bear Arms vs Eisele's Humanitarian destiny:",
+        "text": "authorizing the gun is a Rational pick and the save-everyone guides refuse it. Run 1 refuses, Run 3 authorizes."
+      },
+      {
+        "title": "Humanitarian vs the death trophies:",
+        "text": "Paint The Walls, We Have Reserves and Total Party Kill need deaths. They are Run 2 replays, only after Run 1."
+      },
+      {
+        "title": "Live with the Consequences:",
+        "text": "Run 1 on the Survival playstyle. Turning Points stay locked until you finish, so a wrong pick in Run 1 can only be fixed after the credits."
+      }
+    ],
+    "chains": [
+      {
+        "id": "ch-young",
+        "title": "Young: the Hero destiny and Home Free",
+        "run": "r1",
+        "result": "Hero destiny, then Home Free",
+        "steps": [
+          {
+            "when": "Episode 2, Eyes Open",
+            "text": "Joke: Loyal up",
+            "role": "helps",
+            "itemId": "d2-eyes-open"
+          },
+          {
+            "when": "Episode 2, O Death",
+            "text": "Joke: Loyal up",
+            "role": "helps",
+            "itemId": "d2-odeath"
+          },
+          {
+            "when": "Episode 6, The Crown Falls",
+            "text": "Plead with Stafford: Loyal up",
+            "role": "helps",
+            "itemId": "d6-crown"
+          },
+          {
+            "when": "Episode 6, end",
+            "text": "Save Our Souls: the SOS Home Free needs",
+            "role": "must",
+            "itemId": "d6-message"
+          },
+          {
+            "when": "Episode 7, Holdout",
+            "text": "Empathize: Loyal up (not Lament)",
+            "role": "helps",
+            "itemId": "d7-holdout"
+          },
+          {
+            "when": "Episode 7, Search Party",
+            "text": "The real Anders, nobody caught: no intruders",
+            "role": "must",
+            "itemId": "d7-anders"
+          },
+          {
+            "when": "Episode 8, start",
+            "text": "Crew page: Loyal higher than Serious",
+            "role": "must",
+            "itemId": "d8-check"
+          },
+          {
+            "when": "Episode 8, Why You Started",
+            "text": "Question: Young locks as the Hero",
+            "role": "must",
+            "itemId": "d8-question"
+          },
+          {
+            "when": "Episode 8, the candles",
+            "text": "Our humanity is more important",
+            "role": "must",
+            "itemId": "d8-wish"
+          }
+        ],
+        "wrong": "Serious ends up higher: Young becomes the Pragmatist, there is no wish and no Home Free on this pass. Fix: Turning Points back to Episode 6 (The Crown Falls) and take the Loyal lines from there; if the Crew page still shows Serious ahead before Episode 8, go back to Episode 2 (Eyes Open)."
+      },
+      {
+        "id": "ch-eisele",
+        "title": "Eisele: the Humanitarian destiny and NDA Breaker",
+        "run": "r1",
+        "result": "Humanitarian destiny, then NDA Breaker",
+        "steps": [
+          {
+            "when": "Episode 2",
+            "text": "Accuse, then Contemplate: Sympathetic up",
+            "role": "helps",
+            "itemId": "d2-eisele-accuse"
+          },
+          {
+            "when": "Episode 2, Decompression",
+            "text": "Plead with Simms",
+            "role": "helps",
+            "itemId": "d2-plead"
+          },
+          {
+            "when": "Episode 4, Loaded Question",
+            "text": "Refuse the gun: Sympathetic up",
+            "role": "helps",
+            "itemId": "d4-refuse"
+          },
+          {
+            "when": "Episode 5, Backup",
+            "text": "Send Eisele: Sympathetic up",
+            "role": "helps",
+            "itemId": "d5-backup"
+          },
+          {
+            "when": "Episode 8, Snap Decision",
+            "text": "Help: Sympathetic up",
+            "role": "helps",
+            "itemId": "d8-help"
+          },
+          {
+            "when": "After the credits",
+            "text": "Sympathetic higher than Rational: Eisele ends the clone program",
+            "role": "must",
+            "itemId": "d-nda"
+          }
+        ],
+        "wrong": "Rational ends up higher: Eisele becomes the Scientist and keeps the program running, so no NDA Breaker. She locks at the very end, so a late fix works: Turning Points back to Episode 8 or earlier and take the caring lines."
+      },
+      {
+        "id": "ch-cooper",
+        "title": "Cooper: the Rogue destiny keeps Williams alive",
+        "run": "r1",
+        "result": "Is This Decaf?, Password1, Suspect Acquitted, Cat's Out the Bag, Humanitarian",
+        "steps": [
+          {
+            "when": "Episode 2, Little Faith",
+            "text": "Stafford trusts Anders",
+            "role": "must",
+            "itemId": "d2-trust"
+          },
+          {
+            "when": "Episode 3, Regroup",
+            "text": "Joke with Anders and Williams: Playful up",
+            "role": "helps",
+            "itemId": "d3-regroup"
+          },
+          {
+            "when": "Episode 3, Search",
+            "text": "Joke with Williams and Anders: Playful up",
+            "role": "helps",
+            "itemId": "d3-search-jokes"
+          },
+          {
+            "when": "Episode 5, Drugs",
+            "text": "Joke with Stafford: Playful up",
+            "role": "helps",
+            "itemId": "d5-msg-nolan"
+          },
+          {
+            "when": "Episode 5, Suspicions",
+            "text": "Consider, Approve, Question: Cooper locks as the Rogue and helps drug Williams",
+            "role": "must",
+            "itemId": "d5-suspicions"
+          },
+          {
+            "when": "Episode 5, Under Pressure",
+            "text": "Save Anders unharmed: she hacks his computer",
+            "role": "must",
+            "itemId": "d5-fire"
+          },
+          {
+            "when": "Episode 6, Point Blank",
+            "text": "Do not shoot Williams",
+            "role": "must",
+            "itemId": "d6-williams"
+          },
+          {
+            "when": "Episode 7, Search Party",
+            "text": "The real Anders: Williams tells the truth",
+            "role": "must",
+            "itemId": "d7-anders"
+          }
+        ],
+        "wrong": "Professional ends up higher: Cooper refuses, Williams dies in Episode 5, and the four Williams trophies plus Humanitarian are gone on this pass. Cooper locks in Episode 5, so the fix is Turning Points back to Episode 3."
+      },
+      {
+        "id": "ch-power",
+        "title": "The power choice: Stafford and Mitchell live",
+        "run": "r1",
+        "result": "Always Wear a Seatbelt, This Steak's Raw",
+        "steps": [
+          {
+            "when": "Episode 2, Power Games",
+            "text": "Cut the Landing Computer",
+            "role": "must",
+            "itemId": "d2-power"
+          },
+          {
+            "when": "Episode 2, Pursuit",
+            "text": "Eisele unseen, Fire Control back on",
+            "role": "must",
+            "itemId": "d2-fire"
+          },
+          {
+            "when": "Episode 3, the crash",
+            "text": "Sit Down: Stafford lives",
+            "role": "must",
+            "itemId": "d3-seatbelt"
+          },
+          {
+            "when": "Episode 5, Under Pressure",
+            "text": "Save Anders; the sprinklers save Mitchell",
+            "role": "must",
+            "itemId": "d5-fire"
+          }
+        ],
+        "wrong": "Letting Stafford reboot the landing gear kills him in Episode 3. With Fire Control left off you must save Mitchell, and Anders gets hurt: no This Steak's Raw."
+      },
+      {
+        "id": "ch-gun",
+        "title": "Carter's escape and the strap: the gun choice",
+        "run": "r3",
+        "result": "Right to Bear Arms (Run 3)",
+        "steps": [
+          {
+            "when": "Episode 1, the escape",
+            "text": "Carter gets away from Simms",
+            "role": "must",
+            "itemId": "r3-escape"
+          },
+          {
+            "when": "Episode 3, Search",
+            "text": "Find Carter's Utility Strap",
+            "role": "must",
+            "itemId": "r3-strap"
+          },
+          {
+            "when": "Episode 4, Loaded Question",
+            "text": "Authorize the gun",
+            "role": "must",
+            "itemId": "r3-gun"
+          }
+        ],
+        "wrong": "Caught as Carter, or the strap missed on that same pass: the gun choice never shows. In Run 1 you get there too but refuse on purpose, for Eisele."
+      },
+      {
+        "id": "ch-destinies",
+        "title": "All 12 destinies",
+        "run": "r3",
+        "result": "All Possible Futures (Run 1 plus Run 3)",
+        "steps": [
+          {
+            "when": "Episode 1, spacewalk",
+            "text": "Carter: Cautious in Run 1, Decisive in Run 3",
+            "role": "must",
+            "itemId": "r3-carter"
+          },
+          {
+            "when": "Episode 5, Suspicions",
+            "text": "Cooper: Rogue in Run 1, Medic in Run 2 or 3",
+            "role": "must",
+            "itemId": "r3-suspicions"
+          },
+          {
+            "when": "Episode 6, The Crown Falls",
+            "text": "Stafford: Father in Run 1, Commander in Run 3 (one guide says he locks in Episode 3)",
+            "role": "unverified",
+            "itemId": "r3-crown"
+          },
+          {
+            "when": "Episode 8, Why You Started",
+            "text": "Young: Hero in Run 1, Pragmatist in Run 3",
+            "role": "must",
+            "itemId": "r3-why"
+          },
+          {
+            "when": "Episode 8, Explanations",
+            "text": "Cernan: Philosopher in Run 1, Focused in Run 3",
+            "role": "must",
+            "itemId": "r3-cernan"
+          },
+          {
+            "when": "After the credits",
+            "text": "Eisele: Humanitarian in Run 1, Scientist in Run 3",
+            "role": "must",
+            "itemId": "r3-snap"
+          }
+        ],
+        "wrong": "A character who dies before their lock point gets no destiny on that pass, and a mixed-up trait gives the same destiny twice. Load that character's lock scene in Turning Points with the right trait higher."
+      }
+    ]
+  },
   "sections": [
     {
       "id": "run",
-      "short": "Run",
-      "title": "Whole-game trophies",
+      "title": "Before you start and whole-run trophies",
+      "short": "All",
+      "run": "r1",
       "items": [
+        {
+          "id": "d-crew-page",
+          "kind": "step",
+          "name": "How choices work in this game",
+          "where": "Almost every dialogue line moves a character trait. A \"Traits altered\" note shows at the top left, and the Crew page in the pause menu puts an arrow on the trait that moved. Each character has two destiny traits. Whichever is higher at their lock point becomes their destiny for good, and some trophies need a certain destiny. Lock points: Carter on the Episode 1 spacewalk, Cooper in Episode 5 (Suspicions), Stafford in Episode 6 (The Crown Falls), Young and Cernan at the start of Episode 8, Eisele after the credits. Open the Crew page before each one. The pink \"Pick\" line on a card is the option to choose.",
+          "heading": "Before you start",
+          "headingNote": "Where you are: before Episode 1. Read this once. Then open \"Choices that decide trophies\" on the Roadmap tab."
+        },
         {
           "id": "d-survival",
           "kind": "trophy",
           "name": "Live with the Consequences",
-          "heading": "Whole-game trophies",
-          "headingNote": "Where you are: before you start. These cover the whole game; the episode parts tell you when each choice comes up.",
-          "where": "Choose the \"Survival\" playstyle when you start and finish the story on it. Turning Points (going back to earlier moments) only unlock after that first finish.",
+          "where": "Choose the \"Survival\" playstyle when you start Run 1 and finish the story on it. On Survival, Turning Points (going back to earlier moments) stay locked until you finish, so in Run 1 every pick is final until the credits. Read each pink Pick line before you choose.",
           "trophyIds": [
             3
           ]
@@ -94,15 +431,6 @@
           ]
         },
         {
-          "id": "d-humanitarian",
-          "kind": "trophy",
-          "name": "Humanitarian",
-          "where": "Everyone you can save is alive at the end. Carter and Simms always die; that is scripted. Follow the choice steps in each episode and hit every QTE. One guide says it pops after the credits, back at the main menu.",
-          "trophyIds": [
-            5
-          ]
-        },
-        {
           "id": "d-destiny",
           "kind": "trophy",
           "name": "Personality Manifest",
@@ -112,58 +440,20 @@
           ]
         },
         {
-          "id": "d-all-destinies",
+          "id": "d-humanitarian",
           "kind": "trophy",
-          "name": "All Possible Futures",
-          "where": "Unlock all 12 character destinies. Each character has two locked traits that your dialogue choices and chats push open. The Turning Points menu marks the 12 with a blue icon, so check there for the ones you are missing after run 1. For run 1 Space4Games suggests: Cernan philosophical, Eisele compassionate, Stafford understanding, Cooper rebellious and playful.",
+          "name": "Humanitarian",
+          "where": "Everyone you can save is alive at the end. Carter and Simms always die; that is scripted. It needs Cooper's Rogue destiny (so Williams lives), the survival picks in each episode and every QTE. It pops after the credits, back at the main menu.",
           "trophyIds": [
-            11
-          ]
-        },
-        {
-          "id": "d-thumb",
-          "kind": "trophy",
-          "name": "Thumb on the Last Page",
-          "where": "Use a Turning Point once, after your first finish.",
-          "trophyIds": [
-            6
-          ]
-        },
-        {
-          "id": "d-social",
-          "kind": "trophy",
-          "name": "Social Butterfly",
-          "where": "Trophy text: messaged every crew member. None of the guides I checked explain it step by step; it seems to come from the chats on the PDA, so answer every chat you get.",
-          "locationConfirmed": false,
-          "trophyIds": [
-            12
-          ]
-        },
-        {
-          "id": "d-stealth",
-          "kind": "trophy",
-          "name": "Stealth 100",
-          "where": "Trophy text: every crew member made it back to Bridge Ops safely. Space4Games only says to keep everyone alive, so it should come on the everyone-survives run. Which episode it pops in is not confirmed.",
-          "locationConfirmed": false,
-          "trophyIds": [
-            26
-          ]
-        },
-        {
-          "id": "d-paint",
-          "kind": "trophy",
-          "name": "Paint The Walls",
-          "where": "Kill the whole crew. Do it with Turning Points after run 1: fail QTEs on purpose and make the deadly choices.",
-          "trophyIds": [
-            4
+            5
           ]
         },
         {
           "id": "d-home-free",
           "kind": "trophy",
           "name": "Home Free",
-          "where": "Trophy text: set a course for Earth with no intruders on board. The guides I checked do not give the exact choices. It is an ending trophy, so check it after your first finish and use Turning Points in Episode 8 if it did not pop.",
-          "locationConfirmed": false,
+          "where": "Set a course for Earth with no intruders on board. Three things together: send the SOS at the end of Episode 6, have Young's Hero destiny lock at the start of Episode 8, then wish for humanity first. \"No intruders\" means nobody gets caught in stealth and you bring back the real Anders in Episode 7. See the \"Young: the Hero destiny\" chain on the Roadmap.",
+          "locationConfirmed": true,
           "trophyIds": [
             29
           ]
@@ -172,26 +462,45 @@
           "id": "d-nda",
           "kind": "trophy",
           "name": "NDA Breaker",
-          "where": "Trophy text: published the truth about the clone program. One guide says it comes in the scene after the credits together with Humanitarian. Not confirmed by a second guide.",
+          "where": "Expose the truth about the clone program. It comes in the ending when Eisele's Humanitarian destiny locks (Sympathetic higher than Rational at the end). One guide also says Young's Hero destiny and the humanity wish lead to it; Run 1 does both anyway. See the \"Eisele\" chain on the Roadmap.",
           "locationConfirmed": false,
           "trophyIds": [
             30
+          ]
+        },
+        {
+          "id": "d-social",
+          "kind": "trophy",
+          "name": "Social Butterfly",
+          "where": "Message every crew member with the messages app (Triangle) during exploring. Not everyone is reachable at once, so message whoever is online whenever the app has someone new. Carter is only reachable until the end of Episode 2 (there is a step for it there). The earliest it can pop is Episode 6.",
+          "locationConfirmed": true,
+          "trophyIds": [
+            12
+          ]
+        },
+        {
+          "id": "d-stealth",
+          "kind": "trophy",
+          "name": "Stealth 100",
+          "where": "Every crew member gets back to Bridge Ops safely in Episode 7: nobody is caught in Young's stealth part or in Cernan's stealth and chase. It pops when you reach Bridge Ops.",
+          "locationConfirmed": true,
+          "trophyIds": [
+            26
           ]
         }
       ]
     },
     {
       "id": "ep1",
-      "short": "E1",
       "title": "Episode 1: Little Star",
+      "short": "E1",
+      "run": "r1",
       "items": [
         {
           "id": "d1-stalemate",
           "kind": "collectible",
           "name": "Stalemate",
           "category": "Secret",
-          "heading": "Episode 1: Crew Quarters",
-          "headingNote": "Where you are: the very start, playing Carter in the crew quarters. 8 secrets and 1 Simms recording here.",
           "where": "As soon as you can move, look left: the chessboard on the table.",
           "images": [
             {
@@ -209,7 +518,9 @@
           ],
           "trophyIds": [
             9
-          ]
+          ],
+          "heading": "Episode 1: Crew Quarters",
+          "headingNote": "Where you are: the very start, playing Carter in the crew quarters. 8 secrets and 1 Simms recording here."
         },
         {
           "id": "d1-countdown",
@@ -408,8 +719,6 @@
           "kind": "collectible",
           "name": "Brave New World",
           "category": "Secret",
-          "heading": "Episode 1: Medical",
-          "headingNote": "Where you are: in the Medical bay as Carter, before the spacewalk. Only on the \"reject the reboot\" path.",
           "where": "Keep to the left wall. Near the end on the left, the panel on the wall.",
           "images": [
             {
@@ -427,7 +736,9 @@
           ],
           "trophyIds": [
             9
-          ]
+          ],
+          "heading": "Episode 1: Medical",
+          "headingNote": "Where you are: in the Medical bay as Carter, before the spacewalk. Only on the \"reject the reboot\" path. If you allowed the reboot, Run 3 comes back here."
         },
         {
           "id": "d1-goldilocks",
@@ -472,12 +783,28 @@
           ]
         },
         {
+          "id": "d1-carter",
+          "kind": "step",
+          "name": "Carter's talk on the spacewalk",
+          "where": "During the spacewalk Carter talks with Simms (the Heart-to-Heart). His destiny locks right here and gives Personality Manifest.",
+          "choice": {
+            "pick": "Wish, then Compliment",
+            "effect": "Carter: Cautious goes up, so he gets his Cautious destiny.",
+            "why": "Run 3 comes back and picks Worry, then Confide for his other destiny. You need both for All Possible Futures.",
+            "flags": [
+              "critical-dialogue",
+              "irreversible"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Episode 1: Spacewalk and escape",
+          "headingNote": "Where you are: the spacewalk and the escape from Simms at the end of the episode."
+        },
+        {
           "id": "d1-eva",
           "kind": "step",
           "name": "Save Simms, then Carter's warning",
-          "heading": "Episode 1: Spacewalk and escape",
-          "headingNote": "Where you are: the spacewalk and the escape from Simms at the end of the episode.",
-          "where": "Pass the spacewalk QTEs to save Simms in time. In the escape from Simms that follows, pass the QTEs so Carter can send a warning to the crew. That warning helps later (Right to Bear Arms in Episode 4)."
+          "where": "Pass the spacewalk QTEs to save Simms in time. In the escape from Simms that follows, pass the QTEs so Carter gets away and sends his warning. Getting caught here removes the gun choice in Episode 4 for good on this pass."
         },
         {
           "id": "d1-wake",
@@ -492,16 +819,15 @@
     },
     {
       "id": "ep2",
-      "short": "E2",
       "title": "Episode 2: Best Laid Plans",
+      "short": "E2",
+      "run": "r1",
       "items": [
         {
           "id": "d2-perfect-replica",
           "kind": "collectible",
           "name": "Perfect Replica",
           "category": "Secret",
-          "heading": "Episode 2: Simple Pleasures",
-          "headingNote": "Where you are: playing Young, after the crew wakes up. 1 secret.",
           "where": "When you take control, find Stafford (your objective) and follow the wall to his left to the far end of the room. The screen on the wall.",
           "images": [
             {
@@ -519,27 +845,63 @@
           ],
           "trophyIds": [
             9
-          ]
+          ],
+          "heading": "Episode 2: Simple Pleasures",
+          "headingNote": "Where you are: playing Young, after the crew wakes up. 1 secret and the first dialogue that counts for the ending."
+        },
+        {
+          "id": "d2-eyes-open",
+          "kind": "step",
+          "name": "Young wakes up and talks to the crew",
+          "where": "In this first scene as Young (Eyes Open), she reacts to the Oracle waking her early.",
+          "choice": {
+            "pick": "Joke",
+            "effect": "Young: Loyal goes up (Inquire would raise Serious).",
+            "why": "Young needs Loyal higher than Serious at the start of Episode 8 for her Hero destiny, and Home Free needs the Hero destiny.",
+            "flags": [
+              "critical-dialogue",
+              "ending"
+            ],
+            "certainty": "one-source"
+          }
         },
         {
           "id": "d2-trust",
           "kind": "step",
           "name": "Stafford and Mitchell: trust",
-          "where": "In the talk between Stafford and Mitchell, choose to trust. If you doubt, Anders is watched later and cannot step in, which leads to Williams' death (and no Is This Decaf? or Password1)."
+          "where": "Little Faith: Mitchell asks Stafford what he thinks of Anders.",
+          "choice": {
+            "pick": "Trust",
+            "effect": "Stafford trusts Anders (some guides call this dismissing Mitchell's worry). Also helps Stafford's Supportive trait.",
+            "why": "If you doubt, Stafford watches Anders later and she cannot sedate Williams in Episode 5. Williams then dies: no Is This Decaf?, Password1, Suspect Acquitted, Cat's Out the Bag or Humanitarian.",
+            "flags": [
+              "ending",
+              "missable"
+            ],
+            "certainty": "confirmed"
+          }
         },
         {
           "id": "d2-cooper",
           "kind": "step",
-          "name": "Cooper: be playful",
-          "where": "Play Cooper rebellious and playful, and joke when you can. Space4Games says this unlocks her \"The Rebel\" destiny, which she needs to help sedate Williams in Episode 5 (Is This Decaf?)."
+          "name": "Cooper: joke whenever you can",
+          "where": "All game long, whenever Cooper has a joking or playful line, take it. The exact moments are listed in Episodes 3 and 5.",
+          "choice": {
+            "pick": "Joke",
+            "effect": "Cooper: Playful goes up.",
+            "why": "Cooper's destiny locks in Episode 5. With Playful higher she becomes the Rogue and helps Anders sedate Williams; with Professional higher she refuses and Williams dies.",
+            "flags": [
+              "critical-dialogue",
+              "ending"
+            ],
+            "certainty": "confirmed"
+          }
         },
         {
           "id": "d2-print",
           "kind": "collectible",
           "name": "Print As Needed",
           "category": "Secret",
-          "heading": "Episode 2: Ship Shape",
-          "headingNote": "Where you are: playing Young on the catwalks, on the way to power up the reactor. 2 secrets and 1 recording.",
           "where": "As soon as you take control, look left and slightly behind you: the poster on the wall.",
           "images": [
             {
@@ -557,7 +919,9 @@
           ],
           "trophyIds": [
             9
-          ]
+          ],
+          "heading": "Episode 2: Ship Shape",
+          "headingNote": "Where you are: playing Young on the catwalks, on the way to power up the reactor. 2 secrets and 1 recording. The messages app starts here."
         },
         {
           "id": "d2-denial",
@@ -584,6 +948,23 @@
           ]
         },
         {
+          "id": "d2-carter-msg",
+          "kind": "step",
+          "name": "Message Carter now",
+          "where": "The messages app opens in this part (Triangle). Carter is only reachable until the end of Episode 2.",
+          "missable": true,
+          "missableNote": "Carter is only reachable until the end of Episode 2. Needed for Social Butterfly.",
+          "choice": {
+            "pick": "Message Carter",
+            "effect": "One of the crew members Social Butterfly needs.",
+            "why": "Miss him and Social Butterfly is gone for this pass (Run 3 is another chance).",
+            "flags": [
+              "missable"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
           "id": "d2-red-alert",
           "kind": "collectible",
           "name": "Red Alert",
@@ -605,15 +986,70 @@
           "id": "d2-power",
           "kind": "step",
           "name": "Power: cut the Landing Computer",
-          "where": "Young has to take power from the Landing Computer or from Fire Control. Cut the Landing Computer. This is needed for This Steak's Raw, and Space4Games calls it the safer path. It means you must keep Stafford seated in Episode 3 and turn Fire Control back on in Sleuth (below)."
+          "where": "Young has to take power from the Landing Computer or from Fire Control.",
+          "choice": {
+            "pick": "Landing Computer",
+            "effect": "Fire Control stays on.",
+            "why": "Needed for This Steak's Raw, and the safer path to Humanitarian. It means Stafford must stay seated in the Episode 3 crash, and Eisele must turn Fire Control back on later in this episode.",
+            "flags": [
+              "ending",
+              "missable"
+            ],
+            "certainty": "confirmed"
+          }
+        },
+        {
+          "id": "d2-stafford-talk",
+          "kind": "step",
+          "name": "Stafford and Eisele talk about Simms",
+          "where": "Eisele raises her worries about Carter and Simms with Stafford.",
+          "choice": {
+            "pick": "Support her (Simms may have had an episode out there)",
+            "effect": "Stafford: Supportive goes up.",
+            "why": "Helps Stafford's Father destiny (Episode 6). Not needed for any trophy except All Possible Futures, and Run 3 picks the opposite.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "d2-odeath",
+          "kind": "step",
+          "name": "Young and Mitchell: what happens to their bodies",
+          "where": "O Death: Mitchell jokes about being pushed out of the airlock if he dies.",
+          "choice": {
+            "pick": "Joke",
+            "effect": "Young: Loyal goes up (Disapprove would raise Serious).",
+            "why": "Another push toward Young's Hero destiny for Home Free.",
+            "flags": [
+              "critical-dialogue",
+              "ending"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "d2-eisele-accuse",
+          "kind": "step",
+          "name": "Eisele confronts Stafford",
+          "where": "Eisele speaks with Stafford about the crew.",
+          "choice": {
+            "pick": "Accuse, then Contemplate",
+            "effect": "Eisele: Sympathetic goes up (Contemplate is the line that changes her trait).",
+            "why": "Eisele needs Sympathetic higher than Rational at the very end for her Humanitarian destiny and NDA Breaker. Later, Stafford's advice from this talk helps you spot the real Eisele in Episode 6.",
+            "flags": [
+              "critical-dialogue",
+              "ending"
+            ],
+            "certainty": "confirmed"
+          }
         },
         {
           "id": "d2-carter",
           "kind": "collectible",
           "name": "Carter",
           "category": "Secret",
-          "heading": "Episode 2: Sleuth",
-          "headingNote": "Where you are: playing Eisele, sneaking around the crew areas against Stafford's orders. 11 secrets and 1 recording, plus a locker code.",
           "where": "As soon as you take control, turn left: the screen on the wall.",
           "images": [
             {
@@ -631,7 +1067,9 @@
           ],
           "trophyIds": [
             9
-          ]
+          ],
+          "heading": "Episode 2: Sleuth",
+          "headingNote": "Where you are: playing Eisele, sneaking around the crew areas against Stafford's orders. 11 secrets and 1 recording, plus a locker code."
         },
         {
           "id": "d2-bad-press",
@@ -888,33 +1326,57 @@
           "id": "d2-fire",
           "kind": "step",
           "name": "Turn Fire Control back on",
-          "where": "Because you cut the Landing Computer, Simms switches Fire Control off while Eisele follows her. Stay out of Simms' sight, reach the console and turn Fire Control back on. This keeps Mitchell safe in the Episode 5 fire."
+          "where": "Pursuit: because you cut the Landing Computer, Simms switches Fire Control off while Eisele follows her. Stay out of Simms' sight, reach the console and turn it back on.",
+          "choice": {
+            "pick": "Reactivate Fire Control",
+            "effect": "The sprinklers work in the Episode 5 fire.",
+            "why": "Mitchell survives the fire on his own, so you can save Anders unharmed: This Steak's Raw and Password1.",
+            "flags": [
+              "ending",
+              "missable"
+            ],
+            "certainty": "confirmed"
+          }
+        },
+        {
+          "id": "d2-plead",
+          "kind": "step",
+          "name": "Decompression: Simms locks Eisele in",
+          "where": "Simms locks the door and opens the airlock on Eisele.",
+          "choice": {
+            "pick": "Plead",
+            "effect": "Eisele: likely Sympathetic.",
+            "why": "The save-everyone guides plead here, and it fits Eisele's Humanitarian destiny.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          }
         }
       ]
     },
     {
       "id": "ep3",
-      "short": "E3",
       "title": "Episode 3: The Sample",
+      "short": "E3",
+      "run": "r1",
       "items": [
         {
           "id": "d3-boss",
           "kind": "trophy",
           "name": "Not Today, Boss",
-          "heading": "Episode 3: Start of the episode",
-          "headingNote": "Where you are: the chase at the very start of Episode 3.",
           "where": "At the start, Cernan is chased by Williams. Get him away: pass the QTEs and do not get caught.",
           "trophyIds": [
             13
-          ]
+          ],
+          "heading": "Episode 3: Start of the episode",
+          "headingNote": "Where you are: the chase at the very start of Episode 3."
         },
         {
           "id": "d3-slingshot",
           "kind": "collectible",
           "name": "Slingshot",
           "category": "Simms recording",
-          "heading": "Episode 3: Gear Up",
-          "headingNote": "Where you are: Cooper and Cernan look for the tool that overrides locked doors. 1 recording.",
           "where": "In the Tool Storage room, turn left as you walk in: the screen on the wall. The tool itself is on the right. You can still get it in the next scene if you miss it.",
           "images": [
             {
@@ -926,18 +1388,51 @@
           ],
           "trophyIds": [
             8
-          ]
+          ],
+          "heading": "Episode 3: Gear Up",
+          "headingNote": "Where you are: Cooper and Cernan look for the tool that overrides locked doors. 1 recording."
+        },
+        {
+          "id": "d3-cernan",
+          "kind": "step",
+          "name": "Cernan opens up to Cooper",
+          "where": "Cooper asks Cernan about himself. This is the first chance to build his Philosophical side.",
+          "choice": {
+            "pick": "Share his concerns (talk about his husband when offered)",
+            "effect": "Cernan: Philosophical goes up.",
+            "why": "Cernan's destiny locks at the start of Episode 8: Philosopher this run. Run 3 keeps him closed for the Focused one. Whenever he can talk about meaning or his past, take it.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "confirmed"
+          }
         },
         {
           "id": "d3-seatbelt",
           "kind": "trophy",
           "name": "Always Wear a Seatbelt",
-          "heading": "Episode 3: The crash",
-          "headingNote": "Where you are: the crash landing of the Cassiopeia.",
           "where": "When Stafford gets up to reboot the landing gear, choose Sit Down. Because you cut the Landing Computer in Episode 2, letting him reboot it kills him.",
           "trophyIds": [
             14
-          ]
+          ],
+          "heading": "Episode 3: The crash",
+          "headingNote": "Where you are: the crash landing of the Cassiopeia, then back in the Pod Room."
+        },
+        {
+          "id": "d3-regroup",
+          "kind": "step",
+          "name": "Back in the Pod Room: talk to Anders and Williams",
+          "where": "Regroup: after the crash, Cooper talks with Anders and with Williams.",
+          "choice": {
+            "pick": "Joke (both talks)",
+            "effect": "Cooper: Playful goes up.",
+            "why": "Builds Cooper's Rogue destiny for Episode 5, which keeps Williams alive.",
+            "flags": [
+              "critical-dialogue",
+              "ending"
+            ],
+            "certainty": "one-source"
+          }
         },
         {
           "id": "d3-williams",
@@ -950,8 +1445,6 @@
           "kind": "collectible",
           "name": "Words of Affirmation",
           "category": "Secret",
-          "heading": "Episode 3: Search",
-          "headingNote": "Where you are: playing Cooper, searching the Mess Hall area. 6 secrets, 1 recording and Carter's Utility Strap.",
           "where": "As soon as you take control of Cooper, look right: the book on the table.",
           "images": [
             {
@@ -969,7 +1462,9 @@
           ],
           "trophyIds": [
             9
-          ]
+          ],
+          "heading": "Episode 3: Search",
+          "headingNote": "Where you are: playing Cooper, searching the Mess Hall area. 6 secrets, 1 recording and Carter's Utility Strap."
         },
         {
           "id": "d3-simms",
@@ -1110,10 +1605,26 @@
           ]
         },
         {
+          "id": "d3-search-jokes",
+          "kind": "step",
+          "name": "Cooper jokes with Williams and Anders",
+          "where": "Open the messages app (Triangle) and message Williams. Later, after a power cell opens the big room with the huge screen, wait for Anders to walk to the screen and talk to her.",
+          "choice": {
+            "pick": "Joke with Williams; Joke, then Dismiss with Anders",
+            "effect": "Cooper: Playful goes up.",
+            "why": "More Rogue for Episode 5.",
+            "flags": [
+              "critical-dialogue",
+              "ending"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
           "id": "d3-strap",
           "kind": "trophy",
           "name": "Lost and Found",
-          "where": "Carter's Utility Strap: in the Mess Lobby, squeeze through the gap under the Cassiopeia sign. It is needed for Right to Bear Arms in Episode 4.",
+          "where": "Carter's Utility Strap: in the Mess Lobby, squeeze through the gap under the Cassiopeia sign (listen for the beeping, after the second battery door). Do not go through the elevator's locked door first or you miss it. It is needed for the gun choice in Episode 4.",
           "trophyIds": [
             15
           ]
@@ -1122,19 +1633,41 @@
     },
     {
       "id": "ep4",
-      "short": "E4",
       "title": "Episode 4: Dragnet",
+      "short": "E4",
+      "run": "r1",
       "items": [
         {
-          "id": "d4-gun",
-          "kind": "trophy",
-          "name": "Right to Bear Arms",
+          "id": "d4-overwatch",
+          "kind": "step",
+          "name": "Cooper sneaks past while Anders watches the cameras",
+          "where": "At the start, Anders guides Cooper past several lifeforms. Some of them cannot be parried. If one hits Cooper she is injured, and that injury can kill her later.",
+          "choice": {
+            "pick": "Do not get hit",
+            "why": "Cooper must live for Humanitarian.",
+            "flags": [
+              "ending"
+            ],
+            "certainty": "one-source"
+          },
           "heading": "Episode 4: Dragnet",
-          "headingNote": "Where you are: Episode 4. No secrets or recordings here, just one choice and lots of QTEs.",
-          "where": "Authorize the gun with Eisele. It is only offered if Carter's warning went out at the end of Episode 1 and you found Carter's Utility Strap in Episode 3.",
-          "trophyIds": [
-            16
-          ]
+          "headingNote": "Where you are: Episode 4. No secrets or recordings here, one choice and lots of QTEs."
+        },
+        {
+          "id": "d4-refuse",
+          "kind": "step",
+          "name": "Loaded Question: the gun",
+          "where": "Stafford asks Eisele to authorize the gun. The choice only shows if Carter got away in Episode 1 and Cooper found his Utility Strap in Episode 3.",
+          "choice": {
+            "pick": "Refuse",
+            "effect": "Eisele: Sympathetic goes up.",
+            "why": "Keeps Eisele on the Humanitarian path (NDA Breaker) and is what the save-everyone guides pick. Right to Bear Arms (authorize) comes in Run 3.",
+            "flags": [
+              "ending",
+              "run-only"
+            ],
+            "certainty": "confirmed"
+          }
         },
         {
           "id": "d4-qte",
@@ -1146,16 +1679,15 @@
     },
     {
       "id": "ep5",
-      "short": "E5",
       "title": "Episode 5: Mr. Williams",
+      "short": "E5",
+      "run": "r1",
       "items": [
         {
           "id": "d5-charybdis",
           "kind": "collectible",
           "name": "Charybdis",
           "category": "Secret",
-          "heading": "Episode 5: Drugs",
-          "headingNote": "Where you are: playing Cooper, on the way to Anders. 2 secrets.",
           "where": "As soon as you take control of Cooper, turn left and go through the door there (not the objective). The screen on the right-hand wall.",
           "images": [
             {
@@ -1173,7 +1705,9 @@
           ],
           "trophyIds": [
             9
-          ]
+          ],
+          "heading": "Episode 5: Drugs",
+          "headingNote": "Where you are: playing Cooper, on the way to Anders. 2 secrets, then the choice that decides Cooper's destiny."
         },
         {
           "id": "d5-terraformation",
@@ -1200,6 +1734,40 @@
           ]
         },
         {
+          "id": "d5-msg-nolan",
+          "kind": "step",
+          "name": "Cooper messages Stafford",
+          "where": "Before you make the sedative, open the messages app and message Nolan (Stafford).",
+          "choice": {
+            "pick": "Joke",
+            "effect": "Cooper: Playful goes up.",
+            "why": "A last safety push before her destiny locks a few minutes later.",
+            "flags": [
+              "critical-dialogue",
+              "ending"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "d5-suspicions",
+          "kind": "step",
+          "name": "Suspicions: drug Williams?",
+          "where": "Make the sedative first: the cabinet code is 168. Then Anders asks Cooper to help drug Williams so she can get into his computer. Open the Crew page before you answer: Playful should be higher than Professional.",
+          "choice": {
+            "pick": "Consider, then Approve, then Question",
+            "effect": "Cooper's destiny locks: the Rogue. She helps, and Anders sedates Williams.",
+            "why": "Is This Decaf? now, then Password1, Suspect Acquitted (Episode 6) and Cat's Out the Bag (Episode 7) follow, and Williams lives for Humanitarian. If Professional is higher she refuses and Williams dies soon after.",
+            "flags": [
+              "critical-dialogue",
+              "ending",
+              "irreversible",
+              "missable"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
           "id": "d5-decaf",
           "kind": "trophy",
           "name": "Is This Decaf?",
@@ -1211,8 +1779,18 @@
         {
           "id": "d5-fire",
           "kind": "step",
-          "name": "The fire: who to save",
-          "where": "With Fire Control on (Episode 2), save Anders first and the sprinklers save Mitchell. If Fire Control is off, save Mitchell; Anders lives but is hurt."
+          "name": "Under Pressure: who to save",
+          "where": "Young can reach Anders or Mitchell in the fire.",
+          "choice": {
+            "pick": "Save Anders (then pass the door)",
+            "effect": "Anders is unharmed; the sprinklers you turned back on save Mitchell.",
+            "why": "This Steak's Raw and Password1. If Fire Control was left off, save Mitchell instead (Anders lives but hurt, no This Steak's Raw).",
+            "flags": [
+              "ending",
+              "missable"
+            ],
+            "certainty": "confirmed"
+          }
         },
         {
           "id": "d5-steak",
@@ -1237,8 +1815,6 @@
           "kind": "collectible",
           "name": "Orbital Oddities",
           "category": "Secret",
-          "heading": "Episode 5: Radio Silence",
-          "headingNote": "Where you are: playing Cernan, near the cockpit. 3 secrets and 1 recording.",
           "where": "When you take control of Cernan, turn around and go up the stairs to the locked screen. The code is 3196 (a note saying CAIF by the cockpit chair gives it: C=3, A=1, I=9, F=6). Unlock it and scroll through the screens.",
           "images": [
             {
@@ -1256,7 +1832,9 @@
           ],
           "trophyIds": [
             9
-          ]
+          ],
+          "heading": "Episode 5: Radio Silence",
+          "headingNote": "Where you are: playing Cernan, near the cockpit. 3 secrets and 1 recording."
         },
         {
           "id": "d5-todo",
@@ -1337,22 +1915,31 @@
           "id": "d5-backup",
           "kind": "step",
           "name": "End of episode: who goes as backup",
-          "where": "If Cernan or Eisele got hurt in their flash-forward, send the other one as backup. A character hurt twice dies in Episode 6 with no QTE to save them."
+          "where": "Stafford asks for backup to go to Hydroponics.",
+          "choice": {
+            "pick": "Send Eisele",
+            "effect": "Eisele: Sympathetic goes up.",
+            "why": "Fits her Humanitarian destiny. Exception: if Eisele was hurt (caught in Waste Management or her flash-forward), send Cernan instead. A character hurt twice dies in Episode 6 with no QTE to save them.",
+            "flags": [
+              "critical-dialogue",
+              "ending"
+            ],
+            "certainty": "confirmed"
+          }
         }
       ]
     },
     {
       "id": "ep6",
-      "short": "E6",
       "title": "Episode 6: Hostile Takeover",
+      "short": "E6",
+      "run": "r1",
       "items": [
         {
           "id": "d6-field-agent",
           "kind": "collectible",
           "name": "Field Agent",
           "category": "Simms recording",
-          "heading": "Episode 6: Detour",
-          "headingNote": "Where you are: playing Stafford (or whoever is alive), finding a way to Hydroponics. 6 secrets and 1 recording.",
           "where": "Gamer Social Club: as soon as you take control, turn around and go into the Exec Office; the screen at the back. TheGamer instead says the Geoscience lab, opened with an override. Check both.",
           "images": [
             {
@@ -1365,7 +1952,9 @@
           "locationConfirmed": false,
           "trophyIds": [
             8
-          ]
+          ],
+          "heading": "Episode 6: Detour",
+          "headingNote": "Where you are: playing Stafford (or whoever is alive), finding a way to Hydroponics. 6 secrets and 1 recording."
         },
         {
           "id": "d6-cernan",
@@ -1515,18 +2104,28 @@
           "id": "d6-williams",
           "kind": "trophy",
           "name": "Suspect Acquitted",
-          "heading": "Episode 6: The scanner",
-          "headingNote": "Where you are: the crew sends people through the scanner.",
           "where": "When you aim at Williams, do not shoot. Lower the gun and let the scanner show he is human.",
           "trophyIds": [
             21
-          ]
+          ],
+          "heading": "Episode 6: The scanner",
+          "headingNote": "Where you are: the crew sends people through the scanner."
         },
         {
           "id": "d6-eiseles",
           "kind": "step",
           "name": "Two Eiseles: test, then the newcomer is real",
-          "where": "Choose Test, not sending both through the scanner. Then shoot the Eisele who was already there; the newcomer is the real one."
+          "where": "A second Eisele walks in after everyone went through the scanner.",
+          "choice": {
+            "pick": "Test, then shoot the Eisele who was already there",
+            "effect": "The real one is the newcomer; she repeats the advice Stafford gave her in Episode 2.",
+            "why": "Human After All and Humanitarian. Sending both through the scanner is the Total Party Kill route (Run 2).",
+            "flags": [
+              "ending",
+              "missable"
+            ],
+            "certainty": "confirmed"
+          }
         },
         {
           "id": "d6-human",
@@ -1538,30 +2137,44 @@
           ]
         },
         {
-          "id": "d6-tpk",
-          "kind": "trophy",
-          "name": "Total Party Kill",
-          "where": "The scanner standoff ends in a bloodbath. Do this later with a Turning Point: take the confrontational choices in the scanner scene.",
-          "trophyIds": [
-            22
-          ]
+          "id": "d6-crown",
+          "kind": "step",
+          "name": "The Crown Falls: Young and Stafford on the bridge",
+          "where": "Young goes to Stafford on the bridge. Stafford's destiny locks in this scene (Father if Supportive is higher, Commander if Resolute is).",
+          "choice": {
+            "pick": "Plead with Stafford",
+            "effect": "Young: Loyal goes up. With Supportive higher, Stafford locks as the Father.",
+            "why": "Another push toward Young's Hero destiny for Home Free. Whenever Young can sympathize with the crew in other scenes, do that too.",
+            "flags": [
+              "critical-dialogue",
+              "ending"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Episode 6: End of the episode",
+          "headingNote": "Where you are: on the bridge at the end of Episode 6. Two choices here decide the ending."
         },
         {
-          "id": "d6-warn",
-          "kind": "trophy",
-          "name": "This is Not a Place of Honor",
-          "heading": "Episode 6: End of the episode",
-          "headingNote": "Where you are: Young's message at the end of Episode 6.",
-          "where": "Young sends a warning: choose \"Warn\". Do the other choice on a Turning Point replay.",
-          "trophyIds": [
-            24
-          ]
+          "id": "d6-message",
+          "kind": "step",
+          "name": "The message to the Andromeda",
+          "where": "The crew decides what to send back to the Andromeda. Young sends it in Episode 7.",
+          "choice": {
+            "pick": "Save Our Souls (the SOS)",
+            "effect": "Young will send an SOS: Message in a Bottle pops in Episode 7.",
+            "why": "Home Free needs the SOS. The warning (This is Not a Place of Honor) is for Run 3.",
+            "flags": [
+              "ending",
+              "run-only"
+            ],
+            "certainty": "confirmed"
+          }
         },
         {
           "id": "d6-sos",
           "kind": "trophy",
           "name": "Message in a Bottle",
-          "where": "Young sends an SOS: choose \"Have Hope\". Do the other choice on a Turning Point replay.",
+          "where": "Pops during Episode 7, after you chose Save Our Souls at the end of Episode 6.",
           "trophyIds": [
             25
           ]
@@ -1570,19 +2183,38 @@
     },
     {
       "id": "ep7",
-      "short": "E7",
       "title": "Episode 7: Revelation",
+      "short": "E7",
+      "run": "r1",
       "items": [
+        {
+          "id": "d7-holdout",
+          "kind": "step",
+          "name": "Holdout: Young's flashback",
+          "where": "In the Holdout flashback Young talks about the mission.",
+          "choice": {
+            "pick": "Empathize",
+            "effect": "Young: Loyal goes up.",
+            "why": "The last push before her destiny locks at the start of Episode 8. Do not pick Lament here: one guide lists it for this flashback, but it raises Serious.",
+            "flags": [
+              "critical-dialogue",
+              "ending"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Episode 7: Holdout",
+          "headingNote": "Where you are: a flashback with Young before the launch. Guides do not say exactly when in Episode 7 it plays; pick this whenever it comes up."
+        },
         {
           "id": "d7-truth",
           "kind": "trophy",
           "name": "Cat's Out the Bag",
-          "heading": "Episode 7: Search Party",
-          "headingNote": "Where you are: out on Tau Ceti f, following the trail. 1 secret.",
           "where": "Williams tells the truth about the mission. Needs Williams and Anders alive coming into this episode.",
           "trophyIds": [
             27
-          ]
+          ],
+          "heading": "Episode 7: Search Party",
+          "headingNote": "Where you are: out on Tau Ceti f, following the trail. 1 secret."
         },
         {
           "id": "d7-cracks",
@@ -1612,15 +2244,23 @@
           "id": "d7-anders",
           "kind": "step",
           "name": "Find the real Anders",
-          "where": "Trust the Anders contact you already have on your PDA, not a new contact. Space4Games: take the right-hand path to the cave with the stalactites. The other way leads to a fake."
+          "where": "Anders gets separated. Trust the Anders contact you already have in the messages app and ignore the unknown contact. The scanner shows her going both ways at the fork.",
+          "choice": {
+            "pick": "The right-hand path (to the cave with stalactites, across a rock bridge)",
+            "effect": "You bring back the real Anders.",
+            "why": "Cat's Out the Bag, Humanitarian and Home Free (no intruders). The left path leads to a fake.",
+            "flags": [
+              "ending",
+              "missable"
+            ],
+            "certainty": "confirmed"
+          }
         },
         {
           "id": "d7-confession",
           "kind": "collectible",
           "name": "McNamara's Confession",
           "category": "Secret",
-          "heading": "Episode 7: Pod Room",
-          "headingNote": "Where you are: back in the infected Cassiopeia, the big room full of fans and pods. 2 secrets.",
           "where": "In the big pod room, go left, left again up a few steps, and left once more to a button that drops a ladder. Climb it; the screen is at the end of the catwalk.",
           "images": [
             {
@@ -1638,7 +2278,9 @@
           ],
           "trophyIds": [
             9
-          ]
+          ],
+          "heading": "Episode 7: Pod Room",
+          "headingNote": "Where you are: back in the infected Cassiopeia, the big room full of fans and pods. 2 secrets."
         },
         {
           "id": "d7-mitchell",
@@ -1668,15 +2310,13 @@
           "id": "d7-young",
           "kind": "step",
           "name": "Keep Young alive",
-          "where": "Young is cut off in the Pod Room. Avoid the lifeform and pass every QTE. If whoever goes through Geoscience or to the elevator next is caught, every crew member from the Charybdis mission dies, so do not miss a QTE."
+          "where": "Young is cut off in the Pod Room. Stay hidden from the lifeform and pass every QTE. Then Cernan has a stealth part and a chase: if he is caught, everyone from the Charybdis mission dies. Get everyone to Bridge Ops for Stealth 100."
         },
         {
           "id": "d7-duplication",
           "kind": "collectible",
           "name": "Duplication Analysis",
           "category": "Secret",
-          "heading": "Episode 7: Geoscience",
-          "headingNote": "Where you are: playing Cernan in Geoscience. 1 secret.",
           "where": "When you take control of Cernan, turn around and go to the power panel at the back; send power to the door. Go a little forward and through the door on the right. Through its window, unlock the far door lock. Back in the hall, carry on and climb through the now open window on the right. The datapad is on the right side of that room.",
           "images": [
             {
@@ -1694,22 +2334,89 @@
           ],
           "trophyIds": [
             9
-          ]
+          ],
+          "heading": "Episode 7: Geoscience",
+          "headingNote": "Where you are: playing Cernan in Geoscience. 1 secret."
         }
       ]
     },
     {
       "id": "ep8",
-      "short": "E8",
       "title": "Episode 8: Come True",
+      "short": "E8",
+      "run": "r1",
       "items": [
+        {
+          "id": "d8-check",
+          "kind": "step",
+          "name": "Check the Crew page first",
+          "where": "Pause and open the Crew page. Young: Loyal must be higher than Serious (one guide says over halfway). Cernan locks a moment later in Explanations, on whichever trait is higher.",
+          "choice": {
+            "pick": "Loyal higher than Serious for Young",
+            "why": "If Serious is higher, Young becomes the Pragmatist and there is no wish, so no Home Free this run. The fix is on the \"Young\" chain on the Roadmap.",
+            "flags": [
+              "ending",
+              "irreversible"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Episode 8: Why You Started",
+          "headingNote": "Where you are: the very start of Episode 8. Young's and Cernan's destinies lock here. Open the Crew page before the first answer."
+        },
+        {
+          "id": "d8-question",
+          "kind": "step",
+          "name": "Why You Started: Young and Stafford",
+          "where": "Young talks with Stafford about why she joined the mission.",
+          "choice": {
+            "pick": "Question",
+            "effect": "Young: Loyal goes up, then her destiny locks: the Hero (conflicted about the mission).",
+            "why": "Only the Hero gets the wish that leads to Home Free. Lament here raises Serious.",
+            "flags": [
+              "critical-dialogue",
+              "ending",
+              "irreversible"
+            ],
+            "certainty": "confirmed"
+          }
+        },
+        {
+          "id": "d8-wish",
+          "kind": "step",
+          "name": "The birthday candles: Young's wish",
+          "where": "As the Hero, Young blows out the candles and makes a wish.",
+          "choice": {
+            "pick": "Our humanity is more important (Humanity First)",
+            "effect": "Young reveals a working Cassiopeia in orbit to fly home in.",
+            "why": "Home Free, together with the SOS from Episode 6. Survival First leads to a different ending.",
+            "flags": [
+              "ending",
+              "missable"
+            ],
+            "certainty": "confirmed"
+          }
+        },
+        {
+          "id": "d8-take-williams",
+          "kind": "step",
+          "name": "Second Chances: take Williams with you",
+          "where": "Before leaving, Williams objects to the plan.",
+          "choice": {
+            "pick": "Order (make him come)",
+            "effect": "Williams comes along.",
+            "why": "Leaving him behind kills him: no Humanitarian.",
+            "flags": [
+              "ending",
+              "missable"
+            ],
+            "certainty": "confirmed"
+          }
+        },
         {
           "id": "d8-attachment",
           "kind": "collectible",
           "name": "See Attachment",
           "category": "Secret",
-          "heading": "Episode 8: Redirect",
-          "headingNote": "Where you are: playing Stafford, hiding from the fake Eisele. 1 secret and 1 recording.",
           "where": "As soon as you take control of Stafford, look right: a datapad on the floor, tucked in the corner just ahead.",
           "images": [
             {
@@ -1727,7 +2434,9 @@
           ],
           "trophyIds": [
             9
-          ]
+          ],
+          "heading": "Episode 8: Redirect",
+          "headingNote": "Where you are: playing Stafford, hiding from the fake Eisele. 1 secret and 1 recording."
         },
         {
           "id": "d8-rabbit",
@@ -1752,8 +2461,6 @@
           "kind": "collectible",
           "name": "Worth Fighting For",
           "category": "Secret",
-          "heading": "Episode 8: Atrium",
-          "headingNote": "Where you are: sneaking through the Atrium. 1 secret.",
           "where": "Sneak through the first section and go upstairs (after you have the power cell). At the top turn left: the datapad on a bench in the corner.",
           "images": [
             {
@@ -1771,15 +2478,29 @@
           ],
           "trophyIds": [
             9
-          ]
+          ],
+          "heading": "Episode 8: Atrium",
+          "headingNote": "Where you are: sneaking through the Atrium. 1 secret."
+        },
+        {
+          "id": "d8-atrium",
+          "kind": "step",
+          "name": "Do not go to the crying Mitchell",
+          "where": "In the Atrium you can hear Mitchell crying. It is a trap.",
+          "choice": {
+            "pick": "Stay away and keep sneaking",
+            "why": "Getting caught here kills Eisele.",
+            "flags": [
+              "ending"
+            ],
+            "certainty": "one-source"
+          }
         },
         {
           "id": "d8-tabs",
           "kind": "collectible",
           "name": "Keeping Tabs",
           "category": "Secret",
-          "heading": "Episode 8: Mess Hall",
-          "headingNote": "Where you are: playing Stafford near Colony Control and the Mess Hall. 3 secrets.",
           "where": "Do not turn right to the Mess Hall: go straight into Colony Control. Through the halls, the last room on the right has the screen.",
           "images": [
             {
@@ -1797,7 +2518,9 @@
           ],
           "trophyIds": [
             9
-          ]
+          ],
+          "heading": "Episode 8: Mess Hall",
+          "headingNote": "Where you are: playing Stafford near Colony Control and the Mess Hall. 3 secrets."
         },
         {
           "id": "d8-williams2",
@@ -1852,8 +2575,6 @@
           "kind": "collectible",
           "name": "At Peace",
           "category": "Simms recording",
-          "heading": "Episode 8: The Way Back",
-          "headingNote": "Where you are: the hall with an empty power cell slot, near the end of the game. 1 recording and the Curator's coin.",
           "where": "Note the empty power cell slot in the hall. Walk on, take the power cell for the next door, come back and put it in the slot to open the vent. Crawl through, then work across the room by lowering the big server racks like a maze. The screen is at the end, just before the door out.",
           "images": [
             {
@@ -1865,7 +2586,9 @@
           ],
           "trophyIds": [
             8
-          ]
+          ],
+          "heading": "Episode 8: The Way Back",
+          "headingNote": "Where you are: the hall with an empty power cell slot, near the end of the game. 1 recording and the Curator's coin."
         },
         {
           "id": "d8-coin",
@@ -1886,12 +2609,21 @@
           ]
         },
         {
-          "id": "d8-mitchell",
+          "id": "d8-help",
           "kind": "step",
-          "name": "Let Mitchell in",
+          "name": "Snap Decision: help, do not run",
+          "where": "A crewmate is grabbed by the big lifeform.",
+          "choice": {
+            "pick": "Help, then pass the QTE",
+            "effect": "Both live. Also Sympathetic for Eisele.",
+            "why": "Running leaves Stafford to die; helping and failing the QTE kills both.",
+            "flags": [
+              "ending"
+            ],
+            "certainty": "confirmed"
+          },
           "heading": "Episode 8: Getting out",
-          "headingNote": "Where you are: the escape from the Cassiopeia.",
-          "where": "When Mitchell is locked out and asks to be let in, open the door. He is not a fake."
+          "headingNote": "Where you are: the escape from the Cassiopeia."
         },
         {
           "id": "d8-beam",
@@ -1900,48 +2632,267 @@
           "where": "While refueling, a lifeform pulls down a beam. Hit the QTE, or Mitchell pushes you clear and dies."
         },
         {
-          "id": "d8-help",
+          "id": "d8-mitchell",
           "kind": "step",
-          "name": "Help, do not run",
-          "where": "When a crewmate is attacked by the big lifeform, choose to help, then pass the QTE."
-        },
-        {
-          "id": "d8-take-williams",
-          "kind": "step",
-          "name": "Take Williams with you",
-          "where": "When you can take Williams on the shuttle or leave him, take him."
+          "name": "Knock Knock: let Mitchell in",
+          "where": "Mitchell is locked out and asks to be let in.",
+          "choice": {
+            "pick": "Let him in (Save)",
+            "effect": "He is the real Mitchell.",
+            "why": "Humanitarian.",
+            "flags": [
+              "ending",
+              "missable"
+            ],
+            "certainty": "confirmed"
+          }
         },
         {
           "id": "d8-tank",
           "kind": "step",
           "name": "The oxygen tank QTE",
           "where": "In the SEV, the giant lifeform grabs the ship. Hit the single QTE when Cooper throws the oxygen tank out the door."
+        }
+      ]
+    },
+    {
+      "id": "r2-ep8",
+      "title": "Episode 8 replay: kill the crew",
+      "short": "E8",
+      "run": "r2",
+      "items": [
+        {
+          "id": "d-thumb",
+          "kind": "trophy",
+          "name": "Thumb on the Last Page",
+          "where": "Pops the first time you load a Turning Point and change your path, so it comes right here.",
+          "trophyIds": [
+            6
+          ],
+          "heading": "Episode 8 replay",
+          "headingNote": "Where you are: Run 1 is finished. Pause, Turning Points, load Episode 8 at Second Chances. Do this before Run 3, while the last thing you played still has everyone alive."
+        },
+        {
+          "id": "r2-paint-route",
+          "kind": "step",
+          "name": "Kill everyone, in this order",
+          "where": "Second Chances: leave Williams behind. Redirect: get caught as Stafford. Atrium: get caught as Eisele. Shoggoth: get caught as Young. Tentacle Flail: fail the QTEs as Cooper. Knock Knock: abandon Mitchell. Return of the Beast: fail the QTEs as Cernan. Grappled: the monster blows up the SEV and Anders dies.",
+          "choice": {
+            "pick": "Leave Williams, then get caught and fail every QTE",
+            "effect": "The whole crew dies.",
+            "why": "Paint The Walls, and the first team dying in Redirect makes the game send a second team: We Have Reserves.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "one-source"
+          }
         },
         {
           "id": "d8-reserves",
           "kind": "trophy",
           "name": "We Have Reserves",
-          "where": "Trophy text: a second team was sent to redirect the fuel. One guide says it pops in the Back Up part of this episode during the refueling. Another says it needs crew to die first, so do it on a Turning Point replay, never on your everyone-lives run.",
-          "locationConfirmed": false,
+          "where": "Pops on the route above: when the first team (Stafford in Redirect) dies, the game sends a second team to redirect the fuel. You need enough playable characters alive at that point, so do this from the everyone-alive Run 1 save.",
+          "locationConfirmed": true,
           "trophyIds": [
             28
+          ]
+        },
+        {
+          "id": "d-paint",
+          "kind": "trophy",
+          "name": "Paint The Walls",
+          "where": "Pops at the end of the route above, when the last of the crew dies.",
+          "trophyIds": [
+            4
           ]
         }
       ]
     },
     {
-      "id": "curator",
-      "short": "OD",
-      "title": "Curator's secrets (after the coin)",
+      "id": "r2-tpk",
+      "title": "Episodes 2 to 6 replay: the scanner bloodbath",
+      "short": "2-6",
+      "run": "r2",
       "items": [
+        {
+          "id": "r2-tpk-power",
+          "kind": "step",
+          "name": "Episode 2, Power Games",
+          "where": "Young picks what loses power.",
+          "choice": {
+            "pick": "Fire Control",
+            "effect": "The sprinklers will not work in the Episode 5 fire.",
+            "why": "Part of the route.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Total Party Kill route",
+          "headingNote": "Where you are: Turning Points, load Episode 2 at Power Games. The trophy needs fewer than three playable characters alive when you order the two copies into the scanner in Episode 6. This route kills Stafford, Mitchell, Williams and one of Cernan or Eisele on the way."
+        },
+        {
+          "id": "r2-tpk-simms",
+          "kind": "step",
+          "name": "Episode 2, Pursuit",
+          "where": "Eisele follows Simms.",
+          "choice": {
+            "pick": "Get caught by Simms, or ignore the screen she uses",
+            "effect": "Fire Control stays off.",
+            "why": "Part of the route.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "r2-tpk-crash",
+          "kind": "step",
+          "name": "Episode 3, the crash",
+          "where": "Stafford gets up during the landing.",
+          "choice": {
+            "pick": "Let him die: fail the QTEs and do not get back to the chair",
+            "effect": "Stafford dies.",
+            "why": "Fewer playable characters for the scanner.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "r2-tpk-cooper",
+          "kind": "step",
+          "name": "Cooper: serious, never joke",
+          "where": "Through Episodes 3 to 5, pick Cooper's serious, professional lines, and refuse to drug Williams in Suspicions.",
+          "choice": {
+            "pick": "Professional lines",
+            "effect": "Cooper locks as the Medic, and Williams dies in Episode 5.",
+            "why": "Part of the route, and Cooper's Medic destiny counts toward All Possible Futures.",
+            "flags": [
+              "run-only",
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "r2-tpk-stealth",
+          "kind": "step",
+          "name": "Fail one stealth part",
+          "where": "Either Cernan in Episode 3 (No Games, at the start) or Eisele in Episode 5 (Waste Management). Remember which one.",
+          "choice": {
+            "pick": "Get caught once",
+            "effect": "That character is hurt.",
+            "why": "A second hit in Episode 6 kills them.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "r2-tpk-fire",
+          "kind": "step",
+          "name": "Episode 5, Under Pressure",
+          "where": "The fire, with the sprinklers off.",
+          "choice": {
+            "pick": "Save Anders, let Mitchell die",
+            "effect": "Mitchell dies.",
+            "why": "Part of the route.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "r2-tpk-backup",
+          "kind": "step",
+          "name": "Episode 5, Backup, then Episode 6, Close Encounter",
+          "where": "Send the character you got hurt to Hydroponics. At the start of Episode 6 (Close Encounter), get caught with them. They die after the Split Up scene.",
+          "choice": {
+            "pick": "Send the hurt one, then get caught",
+            "effect": "Cernan or Eisele dies; a copy of them comes back later.",
+            "why": "Part of the route.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "r2-tpk-scanner",
+          "kind": "step",
+          "name": "Episode 6, the scanner",
+          "where": "A second Cernan or Eisele shows up.",
+          "choice": {
+            "pick": "Order both through the scanner",
+            "effect": "The copy kills the real one, then the rest of the crew there (Cooper, Young and Anders).",
+            "why": "Total Party Kill.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "d6-tpk",
+          "kind": "trophy",
+          "name": "Total Party Kill",
+          "where": "Pops at the end of the route above.",
+          "trophyIds": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3-ep1",
+      "title": "Episode 1: Little Star",
+      "short": "E1",
+      "run": "r3",
+      "items": [
+        {
+          "id": "r3-cold",
+          "kind": "step",
+          "name": "How to play everyone this run",
+          "where": "Keep every survival pick from Run 1 (Landing Computer, Fire Control back on, sit down in the crash, test the Eiseles, the right-hand path, help, let Mitchell in) unless a card here says otherwise. Only the dialogue changes. People may still die; that is fine as long as each character with a destiny lives to their lock point. Pick these traits: Stafford Resolute (make calls for the whole crew), Cooper Professional (serious, sincere), Young Serious (the mission first), Cernan Focused (keep his past to himself), Eisele Rational (obey orders, mission first).",
+          "choice": {
+            "pick": "The cold, mission-first line every time",
+            "effect": "Stafford Commander, Cooper Medic, Young Pragmatist, Cernan Focused, Eisele Scientist.",
+            "why": "With Run 1's six destinies these make all 12 for All Possible Futures. Traits start from where they were at this point, so Run 1's choices do not carry over.",
+            "flags": [
+              "critical-dialogue",
+              "run-only"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Run 3: how to start",
+          "headingNote": "Where you are: Runs 1 and 2 are done. Pause, Turning Points, load Episode 1 at the Oracle's reboot. You now play the whole story once more, picking the opposite trait for every character."
+        },
+        {
+          "id": "r3-oracle",
+          "kind": "step",
+          "name": "The Oracle's reboot",
+          "where": "You are asked to allow or reject the reboot again.",
+          "choice": {
+            "pick": "Reject",
+            "effect": "Carter goes through Medical.",
+            "why": "Medical has the first Curator's secret (it exists now, after the coin), plus 2 secrets and 1 recording if you missed them.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "confirmed"
+          }
+        },
         {
           "id": "d-od-bowler",
           "kind": "collectible",
           "name": "The Man in the Bowler Hat",
           "category": "Curator's secret",
-          "heading": "Curator's secrets",
-          "headingNote": "Where you are: after you pick up the coin in Episode 8 (The Way Back). The other four now exist in earlier chapters. Load each chapter from Turning Points; you do not need a full replay.",
-          "where": "Episode 1, Medical (the \"reject the reboot\" path). After lifting the lockdown, before the spacewalk: the datapad on the floor inside the round control station.",
+          "where": "Medical, after lifting the lockdown, before the spacewalk: the datapad on the floor inside the round control station.",
           "images": [
             {
               "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_12-03-59-53-1024x576.webp",
@@ -1952,14 +2903,174 @@
           ],
           "trophyIds": [
             7
-          ]
+          ],
+          "heading": "Episode 1: Medical",
+          "headingNote": "Where you are: in the Medical bay as Carter, before the spacewalk."
+        },
+        {
+          "id": "r3-carter",
+          "kind": "step",
+          "name": "Carter's talk on the spacewalk",
+          "where": "The same Heart-to-Heart as Run 1.",
+          "choice": {
+            "pick": "Worry, then Confide",
+            "effect": "Carter: Decisive, so he gets his other destiny.",
+            "why": "All Possible Futures.",
+            "flags": [
+              "critical-dialogue",
+              "run-only",
+              "irreversible"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Episode 1: Spacewalk and escape",
+          "headingNote": "Where you are: the spacewalk and the escape from Simms."
+        },
+        {
+          "id": "r3-escape",
+          "kind": "step",
+          "name": "Escape Simms again",
+          "where": "Pass the spacewalk QTEs, then get Carter away from Simms.",
+          "choice": {
+            "pick": "Do not get caught",
+            "why": "The gun choice in Episode 4 (Right to Bear Arms) only shows if Carter got away on this pass.",
+            "flags": [
+              "missable"
+            ],
+            "certainty": "confirmed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r3-ep2",
+      "title": "Episode 2: Best Laid Plans",
+      "short": "E2",
+      "run": "r3",
+      "items": [
+        {
+          "id": "r3-young-e2",
+          "kind": "step",
+          "name": "Young: Eyes Open and O Death",
+          "where": "The same two scenes as Run 1.",
+          "choice": {
+            "pick": "Inquire (Eyes Open), then Disapprove (O Death)",
+            "effect": "Young: Serious goes up.",
+            "why": "Young's Pragmatist destiny at the start of Episode 8.",
+            "flags": [
+              "critical-dialogue",
+              "run-only"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Episode 2: the cold picks",
+          "headingNote": "Where you are: Episode 2. Young, Stafford and Eisele each get their first trait picks here."
+        },
+        {
+          "id": "r3-stafford-e2",
+          "kind": "step",
+          "name": "Stafford: the cold replies",
+          "where": "In Little Faith and in his talk with Eisele about Simms.",
+          "choice": {
+            "pick": "Doubt (Little Faith), then Dismiss her worry and focus on repairs",
+            "effect": "Stafford: likely Resolute.",
+            "why": "Stafford's Commander destiny in Episode 6. Doubting means Anders cannot sedate Williams later; Williams dies in Episode 5 this run anyway.",
+            "flags": [
+              "critical-dialogue",
+              "run-only"
+            ],
+            "certainty": "unverified"
+          }
+        },
+        {
+          "id": "r3-eisele-e2",
+          "kind": "step",
+          "name": "Eisele: Question, not Accuse",
+          "where": "Eisele's talk with Stafford about the crew.",
+          "choice": {
+            "pick": "Question",
+            "effect": "Eisele: no Sympathetic from Contemplate.",
+            "why": "Eisele's Scientist destiny at the very end.",
+            "flags": [
+              "critical-dialogue",
+              "run-only"
+            ],
+            "certainty": "unverified"
+          }
+        },
+        {
+          "id": "r3-carter-msg",
+          "kind": "step",
+          "name": "Message Carter, if you missed him in Run 1",
+          "where": "Carter is reachable in the messages app until the end of Episode 2.",
+          "choice": {
+            "pick": "Message Carter",
+            "why": "Only needed if Social Butterfly has not popped yet.",
+            "certainty": "one-source"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r3-ep3",
+      "title": "Episode 3: The Sample",
+      "short": "E3",
+      "run": "r3",
+      "items": [
+        {
+          "id": "r3-cernan",
+          "kind": "step",
+          "name": "Cernan keeps to himself",
+          "where": "In Gear Up, Cooper asks Cernan about himself. Do the same in every later scene where someone asks about his past.",
+          "choice": {
+            "pick": "Deflect: do not share his concerns or talk about his husband",
+            "effect": "Cernan: Focused goes up.",
+            "why": "Cernan's Focused destiny at the start of Episode 8.",
+            "flags": [
+              "critical-dialogue",
+              "run-only"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Episode 3: the cold picks",
+          "headingNote": "Where you are: Episode 3. Cernan and Cooper get their trait picks, and the strap comes back."
+        },
+        {
+          "id": "r3-cooper",
+          "kind": "step",
+          "name": "Cooper: serious, never joke",
+          "where": "In Regroup, Search and the messages, pick Cooper's serious, sincere lines.",
+          "choice": {
+            "pick": "Serious, sincere lines",
+            "effect": "Cooper: Professional goes up.",
+            "why": "Cooper's Medic destiny in Episode 5 (skip this if Run 2's Total Party Kill route already gave you the Medic).",
+            "flags": [
+              "critical-dialogue",
+              "run-only"
+            ],
+            "certainty": "confirmed"
+          }
+        },
+        {
+          "id": "r3-strap",
+          "kind": "step",
+          "name": "Find Carter's Utility Strap again",
+          "where": "Search: the same spot as Run 1, under the Cassiopeia sign in the Mess Lobby (follow the beeping).",
+          "choice": {
+            "pick": "Pick up the strap",
+            "why": "The gun choice in Episode 4 needs the strap on this pass too.",
+            "flags": [
+              "missable"
+            ],
+            "certainty": "confirmed"
+          }
         },
         {
           "id": "d-od-paranoia",
           "kind": "collectible",
           "name": "Paranoia",
           "category": "Curator's secret",
-          "where": "Episode 3, Search. In the Mess Hall, a new screen on the wall to the left of the two vending machines (past the food menu signs).",
+          "where": "Search. In the Mess Hall, a new screen on the wall to the left of the two vending machines (past the food menu signs).",
           "images": [
             {
               "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_12-04-55-10-1024x576.webp",
@@ -1971,13 +3082,90 @@
           "trophyIds": [
             7
           ]
+        }
+      ]
+    },
+    {
+      "id": "r3-ep4",
+      "title": "Episode 4: Dragnet",
+      "short": "E4",
+      "run": "r3",
+      "items": [
+        {
+          "id": "r3-gun",
+          "kind": "step",
+          "name": "Loaded Question: the gun",
+          "where": "Stafford asks Eisele to authorize the gun.",
+          "choice": {
+            "pick": "Authorize",
+            "effect": "Eisele: Rational goes up.",
+            "why": "Right to Bear Arms, and a push toward Eisele's Scientist destiny.",
+            "flags": [
+              "run-only",
+              "missable"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Episode 4: the gun",
+          "headingNote": "Where you are: Episode 4, Loaded Question."
+        },
+        {
+          "id": "d4-gun",
+          "kind": "trophy",
+          "name": "Right to Bear Arms",
+          "where": "Pops when Eisele authorizes the gun in Loaded Question. The choice only shows if Carter got away in Episode 1 and Cooper found his strap in Episode 3 on this same pass.",
+          "trophyIds": [
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3-ep5",
+      "title": "Episode 5: Mr. Williams",
+      "short": "E5",
+      "run": "r3",
+      "items": [
+        {
+          "id": "r3-suspicions",
+          "kind": "step",
+          "name": "Suspicions: drug Williams?",
+          "where": "Check the Crew page first: Professional should be higher than Playful.",
+          "choice": {
+            "pick": "Refuse (the serious, sincere answers)",
+            "effect": "Cooper locks as the Medic. Williams dies soon after.",
+            "why": "All Possible Futures.",
+            "flags": [
+              "critical-dialogue",
+              "run-only",
+              "irreversible"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Episode 5: the cold picks",
+          "headingNote": "Where you are: Episode 5. Cooper's destiny locks here; Williams dies this run, which is expected."
+        },
+        {
+          "id": "r3-backup",
+          "kind": "step",
+          "name": "Backup: send Cernan",
+          "where": "Stafford asks for backup.",
+          "choice": {
+            "pick": "Send Cernan",
+            "effect": "Eisele does not gain Sympathetic.",
+            "why": "A push toward Eisele's Scientist destiny. Only if Cernan is not hurt.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "one-source"
+          }
         },
         {
           "id": "d-od-dth",
           "kind": "collectible",
           "name": "0_DTH",
           "category": "Curator's secret",
-          "where": "Episode 5, Radio Silence. Go up the stairs and along the long corridor to the cockpit; the screen is on the left, about three quarters of the way down.",
+          "where": "Go up the stairs and along the long corridor to the cockpit; the screen is on the left, about three quarters of the way down.",
           "images": [
             {
               "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_12-05-29-06-1024x576.webp",
@@ -1988,14 +3176,16 @@
           ],
           "trophyIds": [
             7
-          ]
+          ],
+          "heading": "Episode 5: Radio Silence",
+          "headingNote": "Where you are: playing Cernan, near the cockpit. Two Curator's secrets now exist here."
         },
         {
           "id": "d-od-bloodlines",
           "kind": "collectible",
           "name": "Bloodlines",
           "category": "Curator's secret",
-          "where": "Episode 5, Radio Silence. Take the elevators up. Near the objective door, go down the stairs instead, turn left, go to the end of the hall and up the stairs on the left toward the Crew Lounge. The datapad is on a bench at the top. The Curator scene plays after it.",
+          "where": "Take the elevators up. Near the objective door, go down the stairs instead, turn left, go to the end of the hall and up the stairs on the left toward the Crew Lounge. The datapad is on a bench at the top. The Curator scene plays after it.",
           "images": [
             {
               "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_12-06-08-49-1024x576.webp",
@@ -2006,6 +3196,134 @@
           ],
           "trophyIds": [
             7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3-ep6",
+      "title": "Episode 6: Hostile Takeover",
+      "short": "E6",
+      "run": "r3",
+      "items": [
+        {
+          "id": "r3-crown",
+          "kind": "step",
+          "name": "The Crown Falls",
+          "where": "Open the Crew page first: Stafford's Resolute should be higher than Supportive. Then Young goes to Stafford on the bridge.",
+          "choice": {
+            "pick": "Do not plead (take Young's other line)",
+            "effect": "Stafford locks as the Commander.",
+            "why": "All Possible Futures.",
+            "flags": [
+              "critical-dialogue",
+              "run-only",
+              "irreversible"
+            ],
+            "certainty": "unverified"
+          },
+          "heading": "Episode 6: the bridge",
+          "headingNote": "Where you are: the end of Episode 6. Stafford's destiny locks, then the message."
+        },
+        {
+          "id": "r3-warn",
+          "kind": "step",
+          "name": "The message to the Andromeda",
+          "where": "The same choice as Run 1.",
+          "choice": {
+            "pick": "Warn",
+            "effect": "Young will send a warning in Episode 7.",
+            "why": "This is Not a Place of Honor.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "confirmed"
+          }
+        },
+        {
+          "id": "d6-warn",
+          "kind": "trophy",
+          "name": "This is Not a Place of Honor",
+          "where": "Pops during Episode 7, after you chose Warn at the end of Episode 6.",
+          "trophyIds": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3-ep7",
+      "title": "Episode 7: Revelation",
+      "short": "E7",
+      "run": "r3",
+      "items": [
+        {
+          "id": "r3-holdout",
+          "kind": "step",
+          "name": "Holdout: Young's flashback",
+          "where": "The same flashback as Run 1.",
+          "choice": {
+            "pick": "Lament",
+            "effect": "Young: Serious goes up.",
+            "why": "Young's Pragmatist destiny at the start of Episode 8.",
+            "flags": [
+              "critical-dialogue",
+              "run-only"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Episode 7: Holdout",
+          "headingNote": "Where you are: Young's flashback before the launch, whenever it plays in Episode 7."
+        }
+      ]
+    },
+    {
+      "id": "r3-ep8",
+      "title": "Episode 8: Come True",
+      "short": "E8",
+      "run": "r3",
+      "items": [
+        {
+          "id": "r3-why",
+          "kind": "step",
+          "name": "Why You Started",
+          "where": "Check the Crew page: Young's Serious must be higher than Loyal, and Cernan's Focused higher than Philosophical (he locks right after, in Explanations).",
+          "choice": {
+            "pick": "Lament",
+            "effect": "Young locks as the Pragmatist; then Cernan locks as Focused.",
+            "why": "All Possible Futures.",
+            "flags": [
+              "critical-dialogue",
+              "run-only",
+              "irreversible"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Episode 8: the last locks",
+          "headingNote": "Where you are: the start of Episode 8, then the end. Open the Crew page before Why You Started."
+        },
+        {
+          "id": "r3-snap",
+          "kind": "step",
+          "name": "Snap Decision",
+          "where": "A crewmate is grabbed by the big lifeform near the end.",
+          "choice": {
+            "pick": "Run",
+            "effect": "Stafford dies (his destiny is already locked). Eisele leans Rational.",
+            "why": "A last push toward Eisele's Scientist destiny, which locks after the credits.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "d-all-destinies",
+          "kind": "trophy",
+          "name": "All Possible Futures",
+          "where": "Pops after Eisele's destiny shows after the credits, once Run 1 and Run 3 together unlocked all 12 (the Turning Points menu marks each one). Some players only got it after letting each destiny scene play until the next scene starts; if it does not pop, load the lock scenes of the destinies still missing and play each one past its end.",
+          "trophyIds": [
+            11
           ]
         }
       ]
@@ -2022,7 +3340,7 @@
     },
     {
       "trophyId": 7,
-      "tip": "5 Curator's secrets. The first is the coin in Episode 8 (The Way Back); the other four only appear after it."
+      "tip": "5 Curator's secrets. The first is the coin in Episode 8 (The Way Back) in Run 1; the other four only appear after it, and Run 3 picks them up in Episodes 1, 3 and 5."
     }
   ],
   "sources": [
@@ -2070,6 +3388,66 @@
       "title": "Exophase: Directive 8020 trophy list",
       "url": "https://www.exophase.com/game/directive-8020-psn/trophies/",
       "kind": "other"
+    },
+    {
+      "title": "ThePugHybrid (Steam): 100% achievement guide",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3724720832",
+      "kind": "guide"
+    },
+    {
+      "title": "Mejoress: complete guide",
+      "url": "https://www.mejoress.com/directive-8020-complete-guide-100-achievements-and-all-puzzles/",
+      "kind": "guide"
+    },
+    {
+      "title": "games.gg: character destinies",
+      "url": "https://games.gg/directive-8020/guides/directive-8020-character-destinies/",
+      "kind": "guide"
+    },
+    {
+      "title": "games.gg: save everyone",
+      "url": "https://games.gg/directive-8020/guides/directive-8020-how-to-save-every-character/",
+      "kind": "guide"
+    },
+    {
+      "title": "100% Guides: everyone lives",
+      "url": "https://www.100pguides.com/guides/directive-8020-everyone-lives",
+      "kind": "guide"
+    },
+    {
+      "title": "TheGamer: Episode 2 choices",
+      "url": "https://www.thegamer.com/directive-8020-episode-2-best-laid-plans-guide-secrets-sleuth-decisions/",
+      "kind": "guide"
+    },
+    {
+      "title": "TheGamer: Episode 8 choices",
+      "url": "https://www.thegamer.com/directive-8020-episode-8-come-true-end-deaths-destinies-ending/",
+      "kind": "guide"
+    },
+    {
+      "title": "VGTimes: save everyone and the best ending",
+      "url": "https://vgtimes.com/guides/156212-how-to-save-everyone-in-directive-8020-and-get-the-best-ending-all-correct-choices.html",
+      "kind": "guide"
+    },
+    {
+      "title": "Selphie1999 Gaming: Humanitarian",
+      "url": "https://selphie1999gaming.com/game-guides/directive-8020/directive-8020-humanitarian-how-to-save-everyone/",
+      "kind": "guide"
+    },
+    {
+      "title": "Selphie1999 Gaming: trophies",
+      "url": "https://selphie1999gaming.com/game-guides/directive-8020/directive-8020-trophies-how-to-get-100-completion/",
+      "kind": "guide"
+    },
+    {
+      "title": "Neoseeker: personality destinies guide",
+      "url": "https://www.neoseeker.com/directive-8020/Personality_Guide",
+      "kind": "guide"
+    },
+    {
+      "title": "ShowGamer: all character destinies",
+      "url": "https://showgamer.com/en/guides/4292-kak-otkryt-vse-sud-by-personazhey-v-directive-8020",
+      "kind": "guide"
     }
   ]
 }

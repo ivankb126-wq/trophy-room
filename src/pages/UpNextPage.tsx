@@ -4,7 +4,7 @@ import type { GameTrophiesFile, TitlesFile, TrackedGame, TrophyInfo } from '../s
 import { Cover } from '../components/ui.tsx';
 import { loadGameTrophies } from '../lib/data.ts';
 import { makeLookup } from '../lib/game-context.ts';
-import { collectibleGroups, firstUnfinishedSection, guideProgress, isDone, itemStatus, openMissables } from '../lib/guide-progress.ts';
+import { collectibleGroups, firstUnfinishedSection, guideProgress, isDone, itemStatus, openMissables, sectionName } from '../lib/guide-progress.ts';
 import { hasData, hasPlatinum } from '../lib/games.ts';
 import { allGuideEntries, loadGuide } from '../lib/guides.ts';
 import { getCurrentSection, getSetting, isStepTicked, manualTicksFor, setCurrentSection, useStore } from '../lib/store.ts';
@@ -114,7 +114,7 @@ export function UpNextPage({ data }: { data: TitlesFile }) {
                 <select value={section.id} onChange={(e) => setCurrentSection(entry.slug, e.currentTarget.value)}>
                   {guide.sections.map((s) => (
                     <option key={s.id} value={s.id}>
-                      {s.title}
+                      {sectionName(guide, s)}
                     </option>
                   ))}
                 </select>
@@ -130,7 +130,7 @@ export function UpNextPage({ data }: { data: TitlesFile }) {
                   {soon.map((item) => (
                     <li key={item.id}>
                       <a href={`#/game/${entry.slug}/chapters/${next!.id}/${item.id}`}>{item.name}</a>
-                      <span class="small"> · next: {next!.title}</span>
+                      <span class="small"> · next: {sectionName(guide, next!)}</span>
                     </li>
                   ))}
                 </ul>

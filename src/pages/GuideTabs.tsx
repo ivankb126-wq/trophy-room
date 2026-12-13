@@ -13,8 +13,12 @@ import {
   itemBlocks,
   itemStatus,
   openMissables,
+  runOf,
+  sectionName,
   sectionProgress,
+  sectionsInRun,
 } from '../lib/guide-progress.ts';
+import { ChoiceMapView } from '../components/ChoiceMap.tsx';
 import { formatEstimate } from '../lib/games.ts';
 import { getCurrentSection, getSetting, isStepTicked, setCurrentSection, setManualTick, setSetting, setStepTicked } from '../lib/store.ts';
 
@@ -115,6 +119,8 @@ export function RoadmapTab({ ctx }: { ctx: GameContext }) {
         ) : null}
       </div>
 
+      <ChoiceMapView guide={guide} slug={slug} />
+
       {guide.roadmap.map((stage) => {
         const done = stage.steps.filter((s) => isStepTicked(slug, s.id)).length;
         return (
@@ -174,6 +180,8 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
     guide.sections.find((s) => s.id === current) ??
     firstUnfinishedSection(guide, lookup);
   const index = guide.sections.indexOf(selected);
+  const run = runOf(guide, selected);
+  const runSections = sectionsInRun(guide, run?.id);
 
   // One item open at a time: the one from the link, else the first open item.
   const firstOpen = selected.items.find((i) => !isDone(itemStatus(i, lookup)));
@@ -201,7 +209,14 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
   const label = guide.sectionLabel ?? 'Chapters';
   const one = label.toLowerCase().replace(/s$/, '');
   const href = (s: GuideSection) => `#/game/${slug}/chapters/${s.id}`;
+  // Where a run tab leads: the chapter you are on in that run, else its first unfinished one.
+  const runEntry = (runId: string) => {
+    const list = sectionsInRun(guide, runId);
+    return list.find((s) => s.id === current) ?? list.find((s) => !isFinished(sectionProgress(s, lookup))) ?? list[0]!;
+  };
   const next = guide.sections[index + 1];
+  const prev = guide.sections[index - 1];
+  const navName = (s: GuideSection, i: number) => (runOf(guide, s) !== run ? sectionName(guide, s) : chipLabel(s, i));
   const nextMissables = next ? openMissables(next, lookup) : [];
   // Collectible types still open here, so the video search looks only for what is left.
   const openTypes = [
@@ -211,8 +226,26 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
 
   return (
     <section aria-label={label}>
+      {guide.runs && run ? (
+        <>
+          <nav class="run-picker" aria-label="Pick a run">
+            {guide.runs.map((r) => (
+              <a key={r.id} href={href(runEntry(r.id))} class={`run-tab${r === run ? ' selected' : ''}`} aria-current={r === run ? 'page' : undefined}>
+                {r.short}
+              </a>
+            ))}
+          </nav>
+          <details key={run.id} class="run-goal">
+            <summary>
+              <b>{run.title}.</b>
+            </summary>
+            <p>{run.goal}</p>
+          </details>
+        </>
+      ) : null}
+
       <nav ref={picker} class="chapter-picker" aria-label={`Pick a ${one}`}>
-        {guide.sections.map((s, i) => {
+        {runSections.map((s, i) => {
           const finished = isFinished(sectionProgress(s, lookup));
           const cls = s === selected ? ' selected' : finished ? ' finished' : '';
           return (
@@ -330,16 +363,16 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
           ) : null}
           {nextMissables.length ? (
             <p class="small">
-              {next.title} has {nextMissables.length === 1 ? '1 missable' : `${nextMissables.length} missables`}.
+              {sectionName(guide, next)} has {nextMissables.length === 1 ? '1 missable' : `${nextMissables.length} missables`}.
             </p>
           ) : null}
         </div>
       ) : null}
 
       <div class="chapter-nav">
-        {index > 0 ? (
-          <a class="button-outline" href={href(guide.sections[index - 1]!)}>
-            ‹ {chipLabel(guide.sections[index - 1]!, index - 1)}
+        {prev ? (
+          <a class="button-outline" href={href(prev)}>
+            ‹ {navName(prev, runSections.indexOf(prev))}
           </a>
         ) : (
           <span />
@@ -360,7 +393,7 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
               if (!next.anyTime && (!current || current === selected.id)) setCurrentSection(slug, next.id);
             }}
           >
-            Next: {next.title} ›
+            Next: {runOf(guide, next) !== run ? sectionName(guide, next) : next.title} ›
           </a>
         ) : null}
       </div>

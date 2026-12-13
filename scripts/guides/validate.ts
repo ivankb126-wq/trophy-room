@@ -67,6 +67,38 @@ export function validateGuide(data: unknown, ctx: GuideContext): GuideReport {
     }
   }
 
+  // Runs: every section names a run that exists, and a run's sections sit together, in run order.
+  if (guide.runs) {
+    const runIds = guide.runs.map((r) => r.id);
+    for (const run of guide.runs) claim(run.id, `run "${run.title}"`);
+    let at = 0;
+    for (const section of guide.sections) {
+      const i = section.run ? runIds.indexOf(section.run) : -1;
+      if (i < 0) errors.push(`section "${section.id}" needs "run" set to one of: ${runIds.join(', ')}.`);
+      else if (i < at) errors.push(`section "${section.id}" (${section.run}) comes after a later run's sections; keep each run's sections together.`);
+      else at = i;
+    }
+    for (const run of guide.runs) {
+      if (!guide.sections.some((s) => s.run === run.id)) errors.push(`run "${run.id}" has no sections.`);
+    }
+  } else {
+    for (const section of guide.sections) if (section.run) errors.push(`section "${section.id}" names run "${section.run}", but the guide has no "runs".`);
+  }
+
+  // Choice map: links to items and runs must exist.
+  for (const chain of guide.choiceMap?.chains ?? []) {
+    claim(chain.id, `choice chain "${chain.title}"`);
+    if (chain.run && !guide.runs?.some((r) => r.id === chain.run)) errors.push(`choice chain "${chain.id}" names run "${chain.run}", which does not exist.`);
+    for (const step of chain.steps) {
+      if (step.itemId && !itemIds.has(step.itemId)) errors.push(`choice chain "${chain.id}" links to item "${step.itemId}", which does not exist.`);
+    }
+  }
+  for (const section of guide.sections) {
+    for (const item of section.items) {
+      if (item.choice && item.kind !== 'step') warnings.push(`item "${item.id}" has a choice but is a ${item.kind}; choices belong on steps.`);
+    }
+  }
+
   const referenced: { id: number; where: string }[] = [];
   for (const section of guide.sections) {
     for (const item of section.items) for (const t of item.trophyIds ?? []) referenced.push({ id: t, where: `item "${item.id}"` });

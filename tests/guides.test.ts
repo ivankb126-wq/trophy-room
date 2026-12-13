@@ -11,7 +11,10 @@ import {
   itemStatus,
   itemsForTrophy,
   itemsNeeded,
+  runOf,
+  sectionName,
   sectionProgress,
+  sectionsInRun,
   trophiesCompletedBy,
   videoLink,
   type Lookup,
@@ -83,6 +86,60 @@ describe('guide validation', () => {
 
   it('rejects an online trophy id that is not in the trophy list', () => {
     expect(validateGuide({ ...demo, onlineTrophyIds: [9999] }, ctx).errors.join()).toContain('onlineTrophyIds');
+  });
+});
+
+describe('runs and choice maps', () => {
+  const withRuns = (): Guide => {
+    const g = clone();
+    g.runs = [
+      { id: 'r1', title: 'Run 1: Best ending', short: 'Run 1', goal: 'Everyone lives.' },
+      { id: 'r2', title: 'Run 2: Opposite choices', short: 'Run 2', goal: 'The other destinies.' },
+    ];
+    g.sections.forEach((s, i) => (s.run = i < 2 ? 'r1' : 'r2'));
+    const step = g.sections[0]!.items[0]!;
+    g.choiceMap = {
+      chains: [{ id: 'chain-a', title: 'A chain', run: 'r1', result: 'A trophy', wrong: 'Locked out', steps: [{ when: 'Chapter 1', text: 'Pick A', role: 'must', itemId: step.id }] }],
+    };
+    return g;
+  };
+
+  it('accepts runs, choices and a choice map that link up', () => {
+    const g = withRuns();
+    const s = g.sections[0]!.items.find((i) => i.kind === 'step') ?? g.sections[0]!.items[0]!;
+    s.kind = 'step';
+    s.choice = { pick: 'Joke', effect: 'Loyal goes up', why: 'Hero destiny later', flags: ['critical-dialogue', 'ending'], certainty: 'confirmed' };
+    expect(validateGuide(g, ctx).errors).toEqual([]);
+  });
+
+  it('rejects a section without a run, a run out of order, and broken chain links', () => {
+    const g = withRuns();
+    delete g.sections[0]!.run;
+    g.sections[1]!.run = 'r2';
+    g.sections[2]!.run = 'r1';
+    g.choiceMap!.chains[0]!.steps[0]!.itemId = 'nope';
+    g.choiceMap!.chains[0]!.run = 'r9';
+    const errors = validateGuide(g, ctx).errors.join('\n');
+    expect(errors).toContain('needs "run"');
+    expect(errors).toContain('keep each run');
+    expect(errors).toContain('links to item "nope"');
+    expect(errors).toContain('run "r9"');
+  });
+
+  it('rejects an unknown warning label', () => {
+    const g = clone();
+    g.sections[0]!.items[0]!.choice = { pick: 'A', flags: ['scary' as never] };
+    expect(validateGuide(g, ctx).errors.join()).toContain('schema');
+  });
+
+  it('names and groups sections by run', () => {
+    const g = withRuns();
+    const last = g.sections[g.sections.length - 1]!;
+    expect(runOf(g, last)?.short).toBe('Run 2');
+    expect(sectionName(g, last)).toBe(`Run 2 · ${last.title}`);
+    expect(sectionsInRun(g, 'r1').map((s) => s.id)).toEqual(g.sections.slice(0, 2).map((s) => s.id));
+    expect(sectionName(demo, demo.sections[0]!)).toBe(demo.sections[0]!.title);
+    expect(sectionsInRun(demo, undefined)).toHaveLength(demo.sections.length);
   });
 });
 
