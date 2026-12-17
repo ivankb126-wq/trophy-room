@@ -10,7 +10,7 @@
     "playthroughs": "None: free roam after the story",
     "missableTrophies": "None (PowerPyx)",
     "onlineTrophies": "None",
-    "notes": "Nix treasures have PowerPyx screenshots. Reputation tip: do the clan trophies (lowest reputation) after anything that needs good standing, such as ramming in Punching up.",
+    "notes": "Each planet part has its Nix treasures, its cantina pickpocket and its orbit's capital ships. Drop a clan to Terrible last, after Punching up.",
     "platinumEstimate": {
       "difficulty": 3,
       "hoursMin": 30,
@@ -29,11 +29,11 @@
         },
         {
           "id": "s1-space",
-          "text": "Space: the four syndicate capital ships without hull damage, and a loop manoeuvre kill."
+          "text": "Space: the four syndicate capital ships (in the Toshara, Kijimi and Tatooine parts) and a loop manoeuvre kill."
         },
         {
           "id": "s1-misc",
-          "text": "Wanted level 5 bribe, 40 contracts, a cantina pickpocket on each planet, an arcade high score, Nix blinds and Fast-Talk kills, a 30-second drift."
+          "text": "Wanted level 5 bribe, 40 contracts, a cantina pickpocket on each planet (in each planet part), an arcade high score, Nix blinds and Fast-Talk kills, a 30-second drift."
         },
         {
           "id": "s1-rep",
@@ -52,7 +52,109 @@
       ]
     }
   ],
+  "trophyTips": [
+    {
+      "trophyId": 5,
+      "tip": "15 Nix treasures: 6 Toshara, 4 Tatooine, 1 Kijimi, 4 Akiva. The last one needs the Hydrorepulser."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Star Wars Outlaws trophy guide (includes both DLCs)",
+      "url": "https://www.powerpyx.com/star-wars-outlaws-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all Nix treasure locations",
+      "url": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/",
+      "kind": "guide"
+    }
+  ],
   "sections": [
+    {
+      "id": "anytime",
+      "short": "AT",
+      "title": "Any time",
+      "anyTime": true,
+      "items": [
+        {
+          "id": "g-contracts",
+          "kind": "trophy",
+          "name": "Honest work",
+          "where": "Complete 40 contracts. The terminal on the Trailblazer is the easiest source.",
+          "trophyIds": [
+            12
+          ],
+          "heading": "Anywhere",
+          "headingNote": "Where you are: any planet. None of these are tied to one place."
+        },
+        {
+          "id": "g-bribe",
+          "kind": "trophy",
+          "name": "It wasn't me",
+          "where": "Get to wanted level 5 (five of six sections; six brings Death Troopers and no bribe), go to Mirogana, Kijimi, Mos Eisley or Myrra, find an Imperial officer and pay the 220-credit bribe.",
+          "trophyIds": [
+            1
+          ]
+        },
+        {
+          "id": "g-arcade",
+          "kind": "trophy",
+          "name": "There is no try",
+          "where": "Arcade machines stand in shops, cantinas and settlements on every planet. Raven 6 is the easier one: beat 27,800, save the L1+R1 bomb for when the screen fills, and restart at once if an asteroid hits you.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "g-blind",
+          "kind": "trophy",
+          "name": "How rude!",
+          "where": "Blind 30 enemies with Nix attacks (hold L1, aim, X) and let the animation finish.",
+          "trophyIds": [
+            25
+          ]
+        },
+        {
+          "id": "g-fasttalk",
+          "kind": "trophy",
+          "name": "I'll bet you have",
+          "where": "Unlock Fast-Talk from the Bram expert (three distracted takedowns with Nix and five melee wins), then use it (R3) on 20 enemies who spot you.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "g-drift",
+          "kind": "trophy",
+          "name": "Galaxy drift",
+          "where": "On the speeder in an open area, hold L2 and R2 while turning in a circle for 30 seconds.",
+          "trophyIds": [
+            34
+          ]
+        },
+        {
+          "id": "sp-loop",
+          "kind": "trophy",
+          "name": "Sometimes I amaze even myself",
+          "where": "Unlock the Manoeuvre (Mercenary tree, Rooster Trace: 6 TIE Interceptors, 12 ships, a Space Smuggler contract), then damage a ship, loop behind it (L1+R1) and shoot it down.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "In space",
+          "headingNote": "Where you are: any orbit."
+        },
+        {
+          "id": "sp-capital",
+          "kind": "trophy",
+          "name": "Punching up",
+          "where": "Four capital ships, one item in each planet part (Toshara, Kijimi, Tatooine). Pops after the fourth.",
+          "trophyIds": [
+            26
+          ]
+        }
+      ]
+    },
     {
       "id": "toshara",
       "short": "TO",
@@ -87,8 +189,8 @@
           "trophyIds": [
             5
           ],
-          "heading": "Nix treasures (6)",
-          "headingNote": "Nix points at treasures; treasures stay collectible after the story."
+          "heading": "Nix treasures",
+          "headingNote": "Where you are: Toshara, around Mirogana and the open plains. Nix points the way to each treasure."
         },
         {
           "id": "nix-2",
@@ -242,12 +344,126 @@
         },
         {
           "id": "to-pick",
-          "kind": "trophy",
-          "name": "Easy pickings (Toshara)",
-          "where": "Pickpocket a customer in a cantina on each planet with Nix: hold L1 to scan, find the blue Steal prompt, press Triangle, then L1. If nobody is there, fast travel away and back.",
+          "kind": "step",
+          "name": "Pickpocket in a Toshara cantina",
+          "where": "Hold L1 for Nix vision and look over the customers until one shows a blue outline and a Steal prompt; press Triangle, then L1 again (Accessibility can finish it for you). Nobody to rob? Fast travel back in and look again.",
           "trophyIds": [
             20
-          ]
+          ],
+          "heading": "Cantina",
+          "headingNote": "Where you are: any cantina on Toshara."
+        },
+        {
+          "id": "sp-toshara",
+          "kind": "step",
+          "name": "Capital ship: Crimson Dawn",
+          "where": "The Crimson Dawn SRX-T Manta in Toshara orbit. Fly in with full shields; if it does not appear, fly about 5 away and come back. Ramming it is the safe way: it will not shoot back while your standing with its syndicate is Good or better. If your shield breaks, a fresh ship is needed.",
+          "trophyIds": [
+            26
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-punching-up-8.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-trophy-guide-roadmap/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-punching-up-9.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-trophy-guide-roadmap/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-punching-up-10.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-trophy-guide-roadmap/"
+            }
+          ],
+          "heading": "Toshara orbit",
+          "headingNote": "Where you are: space above Toshara."
+        }
+      ]
+    },
+    {
+      "id": "kijimi",
+      "short": "KI",
+      "title": "Kijimi",
+      "items": [
+        {
+          "id": "nix-11",
+          "kind": "collectible",
+          "category": "Nix treasure",
+          "name": "Nix treasure: Picture Card",
+          "where": "South side of Kijimi City: up the stairs, crawl under walls, climb containers and balconies onto the roofs and follow Nix through an archway.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-11-picture-card-1.jpg",
+              "caption": "photo 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-11-picture-card-6.jpg",
+              "caption": "photo 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-11-picture-card-11.jpg",
+              "caption": "photo 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+            }
+          ],
+          "trophyIds": [
+            5
+          ],
+          "heading": "Nix treasure",
+          "headingNote": "Where you are: Kijimi City, the snowy town."
+        },
+        {
+          "id": "pick-kijimi",
+          "kind": "step",
+          "name": "Pickpocket in a Kijimi cantina",
+          "where": "Hold L1 for Nix vision and look over the customers until one shows a blue outline and a Steal prompt; press Triangle, then L1 again (Accessibility can finish it for you). Nobody to rob? Fast travel back in and look again.",
+          "trophyIds": [
+            20
+          ],
+          "heading": "Cantina",
+          "headingNote": "Where you are: any cantina on Kijimi."
+        },
+        {
+          "id": "sp-kijimi",
+          "kind": "step",
+          "name": "Capital ship: Ashiga Clan",
+          "where": "The Ashiga B84-Viper near the middle of the fog in Kijimi orbit. Fly in with full shields; if it does not appear, fly about 5 away and come back. Ramming it is the safe way: it will not shoot back while your standing with its syndicate is Good or better. If your shield breaks, a fresh ship is needed.",
+          "trophyIds": [
+            26
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-punching-up-5.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-trophy-guide-roadmap/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-punching-up-6.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-trophy-guide-roadmap/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-punching-up-7.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-trophy-guide-roadmap/"
+            }
+          ],
+          "heading": "Kijimi orbit",
+          "headingNote": "Where you are: space above Kijimi."
         }
       ]
     },
@@ -285,7 +501,8 @@
           "trophyIds": [
             5
           ],
-          "heading": "Nix treasures (4)"
+          "heading": "Nix treasures",
+          "headingNote": "Where you are: Mos Eisley and the desert around it."
         },
         {
           "id": "nix-8",
@@ -376,44 +593,54 @@
           "trophyIds": [
             5
           ]
-        }
-      ]
-    },
-    {
-      "id": "kijimi",
-      "short": "KI",
-      "title": "Kijimi",
-      "items": [
+        },
         {
-          "id": "nix-11",
-          "kind": "collectible",
-          "category": "Nix treasure",
-          "name": "Nix treasure: Picture Card",
-          "where": "South side of Kijimi City: up the stairs, crawl under walls, climb containers and balconies onto the roofs and follow Nix through an archway.",
+          "id": "pick-tatooine",
+          "kind": "step",
+          "name": "Pickpocket in a Tatooine cantina",
+          "where": "Hold L1 for Nix vision and look over the customers until one shows a blue outline and a Steal prompt; press Triangle, then L1 again (Accessibility can finish it for you). Nobody to rob? Fast travel back in and look again.",
+          "trophyIds": [
+            20
+          ],
+          "heading": "Cantina",
+          "headingNote": "Where you are: any cantina on Tatooine."
+        },
+        {
+          "id": "sp-tatooine",
+          "kind": "step",
+          "name": "Capital ships: Hutt Cartel and Pyke Syndicate",
+          "where": "Both are in the Battle Aftermath area of Tatooine orbit: the Hutt SRX-T Manta to the left, the Pyke B84-Viper to the right. Do them one at a time. Fly in with full shields; if it does not appear, fly about 5 away and come back. Ramming it is the safe way: it will not shoot back while your standing with its syndicate is Good or better. If your shield breaks, a fresh ship is needed.",
+          "trophyIds": [
+            26
+          ],
           "images": [
             {
-              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-11-picture-card-1.jpg",
-              "caption": "photo 1",
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-punching-up-1.jpg",
+              "caption": "map",
               "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-trophy-guide-roadmap/"
             },
             {
-              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-11-picture-card-6.jpg",
-              "caption": "photo 2",
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-punching-up-2-bearbeitet.jpg",
+              "caption": "map",
               "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-trophy-guide-roadmap/"
             },
             {
-              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-nix-treasure-11-picture-card-11.jpg",
-              "caption": "photo 3",
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-punching-up-3.jpg",
+              "caption": "map",
               "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/"
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-trophy-guide-roadmap/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/star-wars-outlaws-punching-up-4.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/star-wars-outlaws-trophy-guide-roadmap/"
             }
           ],
-          "trophyIds": [
-            5
-          ],
-          "heading": "Nix treasure (1)"
+          "heading": "Tatooine orbit",
+          "headingNote": "Where you are: space above Tatooine."
         }
       ]
     },
@@ -451,7 +678,8 @@
           "trophyIds": [
             5
           ],
-          "heading": "Nix treasures (4)"
+          "heading": "Nix treasures",
+          "headingNote": "Where you are: the Akiva jungle and Myrra."
         },
         {
           "id": "nix-13",
@@ -542,101 +770,53 @@
           "trophyIds": [
             5
           ]
+        },
+        {
+          "id": "nix-all",
+          "kind": "trophy",
+          "name": "Got you something",
+          "where": "Pops with the 15th Nix treasure, wherever that is for you.",
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "pick-akiva",
+          "kind": "step",
+          "name": "Pickpocket in an Akiva cantina",
+          "where": "Hold L1 for Nix vision and look over the customers until one shows a blue outline and a Steal prompt; press Triangle, then L1 again (Accessibility can finish it for you). Nobody to rob? Fast travel back in and look again.",
+          "trophyIds": [
+            20
+          ],
+          "heading": "Cantina",
+          "headingNote": "Where you are: any cantina on Akiva."
+        },
+        {
+          "id": "pick-all",
+          "kind": "trophy",
+          "name": "Easy pickings",
+          "where": "Pops after the fourth planet.",
+          "trophyIds": [
+            20
+          ]
         }
       ]
     },
     {
-      "id": "ground",
-      "short": "G",
-      "title": "On the ground",
+      "id": "last",
+      "short": "LA",
+      "title": "Last: drop one clan",
       "items": [
-        {
-          "id": "g-bribe",
-          "kind": "trophy",
-          "name": "It wasn't me",
-          "where": "Get to wanted level 5 (five of six sections; six brings Death Troopers and no bribe), go to Mirogana, Kijimi, Mos Eisley or Myrra, find an Imperial officer and pay the 220-credit bribe.",
-          "trophyIds": [
-            1
-          ]
-        },
-        {
-          "id": "g-contracts",
-          "kind": "trophy",
-          "name": "Honest work",
-          "where": "Complete 40 contracts. The terminal on the Trailblazer is the easiest source.",
-          "trophyIds": [
-            12
-          ]
-        },
-        {
-          "id": "g-arcade",
-          "kind": "trophy",
-          "name": "There is no try",
-          "where": "Get a high score in an arcade game. Raven 6 is recommended: beat 27,800 (use the L1+R1 bomb after building a combo).",
-          "trophyIds": [
-            23
-          ]
-        },
-        {
-          "id": "g-blind",
-          "kind": "trophy",
-          "name": "How rude!",
-          "where": "Blind 30 enemies with Nix attacks (hold L1, aim, X) and let the animation finish.",
-          "trophyIds": [
-            25
-          ]
-        },
-        {
-          "id": "g-fasttalk",
-          "kind": "trophy",
-          "name": "I'll bet you have",
-          "where": "Unlock Fast-Talk from the Bram expert (three distracted takedowns with Nix and five melee wins), then use it (R3) on 20 enemies who spot you.",
-          "trophyIds": [
-            28
-          ]
-        },
-        {
-          "id": "g-drift",
-          "kind": "trophy",
-          "name": "Galaxy drift",
-          "where": "On the speeder in an open area, hold L2 and R2 while turning in a circle for 30 seconds.",
-          "trophyIds": [
-            34
-          ]
-        },
         {
           "id": "g-rep",
           "kind": "trophy",
           "name": "Think I had a choice?",
-          "where": "Drop one clan to the lowest reputation (Terrible) by attacking and stealing in its areas. Do it last.",
+          "where": "Only after Punching up, which needs Good standing for the ramming trick. Pick one clan, go into a city area or territory it controls and attack and steal until its standing reads Terrible.",
           "trophyIds": [
             17
-          ]
-        }
-      ]
-    },
-    {
-      "id": "space",
-      "short": "SP",
-      "title": "In space",
-      "items": [
-        {
-          "id": "sp-capital",
-          "kind": "trophy",
-          "name": "Punching up",
-          "where": "Destroy each syndicate capital ship without hull damage: two in Tatooine orbit, one in Kijimi orbit (in the fog), one in Toshara orbit. Upgrade the Trailblazer first. Ramming needs Good standing with that syndicate.",
-          "trophyIds": [
-            26
-          ]
-        },
-        {
-          "id": "sp-loop",
-          "kind": "trophy",
-          "name": "Sometimes I amaze even myself",
-          "where": "Unlock the Manoeuvre (Mercenary tree, Rooster Trace: 6 TIE Interceptors, 12 ships, a Space Smuggler contract), then damage a ship, loop behind it (L1+R1) and shoot it down.",
-          "trophyIds": [
-            30
-          ]
+          ],
+          "heading": "Last of all",
+          "headingNote": "Where you are: any city or territory of the clan you pick. Do this after everything else in the main game."
         }
       ]
     },
@@ -652,7 +832,9 @@
           "where": "DLC quest 1, \"Wild Card\": find the Morenia.",
           "trophyIds": [
             50
-          ]
+          ],
+          "heading": "Wild Card",
+          "headingNote": "Where you are: the Wild Card story missions, in order."
         },
         {
           "id": "wc-2",
@@ -695,7 +877,9 @@
           "where": "DLC quest 2, \"Brave the Unknown\": escape the Khepi tomb.",
           "trophyIds": [
             54
-          ]
+          ],
+          "heading": "Story",
+          "headingNote": "Where you are: A Pirate's Fortune story missions, in order."
         },
         {
           "id": "pf-4",
@@ -731,7 +915,9 @@
           "where": "Take a contract from broker Gend Chuka in Hauler's Keep (Khepi system) and complete it while flying the Refractor.",
           "trophyIds": [
             58
-          ]
+          ],
+          "heading": "Hauler's Keep",
+          "headingNote": "Where you are: Hauler's Keep in the Khepi system, where both side trophies are."
         },
         {
           "id": "pf-poem",
@@ -743,24 +929,6 @@
           ]
         }
       ]
-    }
-  ],
-  "trophyTips": [
-    {
-      "trophyId": 5,
-      "tip": "15 Nix treasures: 6 Toshara, 4 Tatooine, 1 Kijimi, 4 Akiva. The last one needs the Hydrorepulser."
-    }
-  ],
-  "sources": [
-    {
-      "title": "PowerPyx: Star Wars Outlaws trophy guide (includes both DLCs)",
-      "url": "https://www.powerpyx.com/star-wars-outlaws-trophy-guide-roadmap/",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: all Nix treasure locations",
-      "url": "https://www.powerpyx.com/star-wars-outlaws-all-nix-treasure-locations/",
-      "kind": "guide"
     }
   ]
 }

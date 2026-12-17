@@ -11,7 +11,7 @@
     "missableTrophies": "Cryptographer (20 Remnant puzzles in one run)",
     "onlineTrophies": "APEX needs the multiplayer tutorial. Multiplayer servers were not officially shut down as of late 2026, but players report connection errors",
     "difficultyTrophies": "Unwavering: Insanity campaign (difficulty can be changed in options, but play the whole run on Insanity to be safe)",
-    "notes": "Everything except APEX has a single-player route. Lower the difficulty while farming the combat tricks, then switch back.",
+    "notes": "Parts follow the planets in story order, with all 22 Remnant puzzles where you meet them (20 needed). Combat tricks and squad tasks are in the any-time part. Everything except APEX has a single-player route.",
     "platinumEstimate": {
       "difficulty": 4,
       "hoursMin": 50,
@@ -61,12 +61,185 @@
       ]
     }
   ],
+  "onlineTrophyIds": [
+    22
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 55,
+      "tip": "22 Remnant puzzles exist (PowerPyx); you need 20 in one run. Each planet part lists them with location and solution pictures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Mass Effect Andromeda trophy guide",
+      "url": "https://www.powerpyx.com/mass-effect-andromeda-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "EA forums: Andromeda connection reports",
+      "url": "https://forums.ea.com/discussions/mass-effect-franchise-discussion-en/mass-effect-andromeda-connectivity-issues/12133759",
+      "kind": "other"
+    },
+    {
+      "title": "PowerPyx: glyph puzzle solutions and locations",
+      "url": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: romance guide",
+      "url": "https://www.powerpyx.com/mass-effect-andromeda-romance-guide-all-romances/",
+      "kind": "guide"
+    }
+  ],
+  "choiceMap": {
+    "intro": "Romance picks for Matchmaker, and the puzzles you cannot go back for.",
+    "conflicts": [
+      {
+        "title": "Peebee commitment against the other romances",
+        "text": "Pick the fling, not \"I'd want strings\". Keri can be romanced even next to a relationship."
+      },
+      {
+        "title": "Vault puzzles against finishing the vault",
+        "text": "Five puzzles sit inside vaults that close for good. Do them on the way through."
+      }
+    ],
+    "chains": [
+      {
+        "id": "ch-romance",
+        "title": "Three romances in one run",
+        "steps": [
+          {
+            "when": "Nexus",
+            "text": "Keri: Path of a Hero",
+            "role": "must",
+            "itemId": "k-email"
+          },
+          {
+            "when": "Tempest",
+            "text": "Peebee: flirt",
+            "role": "must",
+            "itemId": "p-flirt"
+          },
+          {
+            "when": "After Voeld",
+            "text": "Peebee: Secret Project",
+            "role": "must",
+            "itemId": "p-secret"
+          },
+          {
+            "when": "After A Trail of Hope",
+            "text": "Peebee: the fling",
+            "role": "unverified",
+            "itemId": "p-fling"
+          },
+          {
+            "when": "Aya",
+            "text": "Avela: Recovering the Past",
+            "role": "must",
+            "itemId": "a-meet"
+          },
+          {
+            "when": "Voeld, Kadara, Elaaden",
+            "text": "Avela: Forgotten History relics",
+            "role": "must",
+            "itemId": "a-forgotten"
+          },
+          {
+            "when": "After Khi Tasira",
+            "text": "Avela: kiss",
+            "role": "must",
+            "itemId": "a-kiss"
+          },
+          {
+            "when": "After Khi Tasira",
+            "text": "Keri: date",
+            "role": "must",
+            "itemId": "k-date"
+          }
+        ],
+        "result": "Matchmaker.",
+        "wrong": "You commit to Peebee or upset someone. Fix: reload the last autosave before that talk."
+      },
+      {
+        "id": "ch-vaults",
+        "title": "Puzzles that close for good",
+        "steps": [
+          {
+            "when": "Eos vault",
+            "text": "Hidden chest, 2nd floor",
+            "role": "must",
+            "itemId": "gp2"
+          },
+          {
+            "when": "Voeld vault",
+            "text": "Side room console",
+            "role": "must",
+            "itemId": "gp9"
+          },
+          {
+            "when": "Havarl vault",
+            "text": "Back console",
+            "role": "must",
+            "itemId": "gp12"
+          },
+          {
+            "when": "Kadara vault",
+            "text": "Hidden side room",
+            "role": "must",
+            "itemId": "gp15"
+          },
+          {
+            "when": "Elaaden vault",
+            "text": "Top right corner",
+            "role": "must",
+            "itemId": "gp17"
+          },
+          {
+            "when": "Khi Tasira",
+            "text": "Locked door off the bridge",
+            "role": "must",
+            "itemId": "gp22"
+          }
+        ],
+        "result": "Cryptographer stays reachable.",
+        "wrong": "Miss more than two and Cryptographer is gone for this run. Fix: reload an autosave from before you left the vault."
+      }
+    ]
+  },
   "sections": [
     {
-      "id": "combat",
-      "short": "C",
-      "title": "Combat tricks (single-player)",
+      "id": "anytime",
+      "short": "AT",
+      "title": "Any time in this run",
+      "anyTime": true,
       "items": [
+        {
+          "id": "r-start",
+          "kind": "step",
+          "name": "New Game+ on Insanity",
+          "where": "Start New Game+ from your finished save (you keep your level and gear) and pick Insanity. Lower it only while farming a combat trick if you must, then put it back. Count your puzzles: you need 20 of the 22 in this one run.",
+          "choice": {
+            "pick": "Insanity, the whole run",
+            "effect": "Unwavering at the end",
+            "why": "The safest reading of the trophy is a full run on Insanity.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "This run",
+          "headingNote": "Where you are: a New Game+ run, any time. Combat tricks and squad tasks are not tied to a planet."
+        },
+        {
+          "id": "c-medic",
+          "kind": "trophy",
+          "name": "Medic!",
+          "where": "25 revives on squadmates. Easiest on Insanity, where they go down more often.",
+          "trophyIds": [
+            7
+          ]
+        },
         {
           "id": "c-hover",
           "kind": "trophy",
@@ -74,7 +247,9 @@
           "where": "100 kills while hovering (jump, then aim). An assault rifle and a lower difficulty make it quick.",
           "trophyIds": [
             3
-          ]
+          ],
+          "heading": "Combat tricks",
+          "headingNote": "Where you are: any fight. Switch profiles and powers as each one needs."
         },
         {
           "id": "c-icebreaker",
@@ -83,15 +258,6 @@
           "where": "Freeze an enemy with Cryo Beam, then finish it with a jump melee. Use Normal or higher so it survives the freeze.",
           "trophyIds": [
             9
-          ]
-        },
-        {
-          "id": "c-fastball",
-          "kind": "trophy",
-          "name": "Fastball",
-          "where": "Pull an enemy, then Throw it into another enemy, 25 times. Keep the target close. Readers suggest the caves on Havarl with kett dogs.",
-          "trophyIds": [
-            10
           ]
         },
         {
@@ -140,74 +306,15 @@
           ]
         },
         {
-          "id": "c-medic",
-          "kind": "trophy",
-          "name": "Medic!",
-          "where": "25 revives on squadmates. Easiest on Insanity, where they go down more often.",
-          "trophyIds": [
-            7
-          ]
-        }
-      ]
-    },
-    {
-      "id": "exploration",
-      "short": "E",
-      "title": "Exploration and the Nomad",
-      "items": [
-        {
-          "id": "e-jump",
-          "kind": "trophy",
-          "name": "Long-Distance Jump",
-          "where": "On Eos, run off a high ledge, jump and dash mid-air while holding jump: 30 metres in one jump.",
-          "trophyIds": [
-            16
-          ]
-        },
-        {
-          "id": "e-hang",
-          "kind": "trophy",
-          "name": "Hang Time",
-          "where": "On the low-gravity moon H-047C (Remav system), drive the Nomad off a ledge and alternate boost and jump to stay in the air for 35 seconds. Nomad boost and thrust upgrades help.",
-          "trophyIds": [
-            19
-          ]
-        },
-        {
-          "id": "e-crypto",
-          "kind": "trophy",
-          "name": "Cryptographer",
-          "where": "20 Remnant glyph puzzles in one run. Scan the glyphs, then fill lines missing one glyph first. Decryption keys solve one instantly. Vault puzzles cannot be redone.",
-          "trophyIds": [
-            55
-          ],
-          "missable": true,
-          "missableNote": "Counts per playthrough only."
-        }
-      ]
-    },
-    {
-      "id": "squad",
-      "short": "S",
-      "title": "Romances, profiles, strike teams",
-      "items": [
-        {
-          "id": "s-matchmaker",
-          "kind": "trophy",
-          "name": "Matchmaker",
-          "where": "Complete three romances (they count across playthroughs). One-run combo from PowerPyx: Peebee (choose the non-exclusive fling), Avela and Keri.",
-          "trophyIds": [
-            17
-          ]
-        },
-        {
           "id": "s-jack",
           "kind": "trophy",
           "name": "Jack Of All Trades",
           "where": "Equip three different profiles in the pause menu (each needs points in its skill lines, for example Soldier: 6 Combat, Adept: 6 Biotics, Explorer: 2 of each).",
           "trophyIds": [
             50
-          ]
+          ],
+          "heading": "Profiles and strike teams",
+          "headingNote": "Where you are: the pause menu and the Tempest."
         },
         {
           "id": "s-rank6",
@@ -228,46 +335,784 @@
           ]
         },
         {
-          "id": "s-insanity",
-          "kind": "trophy",
-          "name": "Unwavering",
-          "where": "Finish the campaign on Insanity (or 5 Gold multiplayer extractions).",
-          "trophyIds": [
-            20
-          ]
-        },
-        {
           "id": "s-apex",
           "kind": "trophy",
           "name": "APEX",
           "where": "Main menu > Multiplayer > Tutorials > Play Tutorial Mission, clear 3 waves. Needs EA servers; players report connection errors in 2026, so try it soon.",
           "trophyIds": [
             22
+          ],
+          "heading": "Multiplayer",
+          "headingNote": "Where you are: the main menu. Nothing to do with this run."
+        }
+      ]
+    },
+    {
+      "id": "eos",
+      "short": "E1",
+      "title": "Eos and the Nexus",
+      "items": [
+        {
+          "id": "gp1",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 1: Eos towers",
+          "where": "Main mission A Better Beginning: the glyphs are on top of the towers. Cannot be missed.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-solution-1.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ],
+          "heading": "Eos",
+          "headingNote": "Where you are: A Better Beginning, the first planet."
+        },
+        {
+          "id": "gp2",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 2: Eos vault, hidden chest",
+          "where": "After the three monoliths, inside the Eos vault, 2nd floor: use the hidden terminal to make a path across, then scan the two glyphs on the walls by the chest.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-5.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-solution-7.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ],
+          "missable": true,
+          "missableNote": "Vault puzzles are gone once the vault is finished: you cannot go back in."
+        },
+        {
+          "id": "gp3",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 3: Data Trail chest",
+          "where": "Task Data Trail (or free roam): a chest in a Remnant vault, sealed by 4 glyphs you scan in that vault.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-11.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-12.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-10.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ]
+        },
+        {
+          "id": "gp4",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 4: Ghost of Promise chest",
+          "where": "Task The Ghost of Promise (or free roam): a chest in a vault room with a Destroyer. One of the easiest.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-13.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-11.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ]
+        },
+        {
+          "id": "e-jump",
+          "kind": "trophy",
+          "name": "Long-Distance Jump",
+          "where": "On Eos, run off a high ledge, jump and dash mid-air while holding jump: 30 metres in one jump.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "k-email",
+          "kind": "step",
+          "name": "Keri: Path of a Hero",
+          "where": "After the first Eos outpost, read Keri's email on the Tempest. Back on the Nexus, talk to her in the docking area and do \"Path of a Hero\". Always pick the heart option. Talk to her again after each main mission.",
+          "choice": {
+            "pick": "The heart option every time",
+            "effect": "Keri's romance moves on",
+            "why": "Keri counts for Matchmaker even next to another relationship.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "The Nexus",
+          "headingNote": "Where you are: the station, between A Better Beginning and A Trail of Hope."
+        }
+      ]
+    },
+    {
+      "id": "voeld",
+      "short": "V1",
+      "title": "Voeld",
+      "items": [
+        {
+          "id": "p-flirt",
+          "kind": "step",
+          "name": "Peebee: flirt on the Tempest",
+          "where": "Once Peebee joins, talk to her by the escape pods: \"You crave excitement, huh?\", then talk again and choose Flirting.",
+          "choice": {
+            "pick": "\"You crave excitement, huh?\", then Flirting",
+            "effect": "Peebee's romance starts",
+            "why": "Matchmaker needs three.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Voeld",
+          "headingNote": "Where you are: A Trail of Hope. Peebee's Secret Project starts during this mission."
+        },
+        {
+          "id": "gp5",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 5: Peebee: Secret Project",
+          "where": "Relationship quest. The glyph is behind the wall a few metres from the console, on the ground.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-solution-2.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ]
+        },
+        {
+          "id": "gp6",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 6: Restoring a World 1",
+          "where": "Two glyphs on the monoliths above the console, one on a snowy hill a little east.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-solution-4.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ]
+        },
+        {
+          "id": "gp7",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 7: Restoring a World 2",
+          "where": "In the frozen cave: two glyphs on top of a monolith, one in a crevice nearby.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-solution-5.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ]
+        },
+        {
+          "id": "gp8",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 8: Restoring a World 3",
+          "where": "Another frozen cave. Two glyphs outside, straight above the console, on a tall triangle stone; the third inside, near the console. Readers say the scanner is fiddly here: aim just off the stone.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-3.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-7.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ]
+        },
+        {
+          "id": "gp9",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 9: Voeld vault side room",
+          "where": "Inside the Voeld vault from Restoring a World: an optional side room with a console. No glyphs to scan. 2 skill points.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-4.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-solution-6.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ],
+          "missable": true,
+          "missableNote": "Vault puzzles are gone once the vault is finished: you cannot go back in."
+        },
+        {
+          "id": "gp10",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 10: Subjugation vault",
+          "where": "Task Subjugation (or free roam): at the end of a Remnant vault you can enter any time.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-19.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-20.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-solution-12.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ]
+        },
+        {
+          "id": "p-secret",
+          "kind": "step",
+          "name": "Peebee: finish Secret Project",
+          "where": "After the tech from Voeld, talk to her on the Tempest: \"It's true.\" In her Nexus apartment: \"I Care About You.\"",
+          "choice": {
+            "pick": "\"It's true\", then \"I Care About You\"",
+            "effect": "Romance continues",
+            "why": "Needed before the last step.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "p-fling",
+          "kind": "step",
+          "name": "Peebee: the fling, not the commitment",
+          "where": "After A Trail of Hope and the whole Secret Project, talk to her on the Tempest and choose \"Heck, yeah\" for the fling in the zero gravity pod.",
+          "choice": {
+            "pick": "\"Heck, yeah\"",
+            "effect": "Peebee's romance counts; you stay free",
+            "why": "\"I'd want strings\" makes it exclusive. PowerPyx's one-run combo uses the fling; readers ask whether a fling counts, and nobody confirms either way.",
+            "flags": [
+              "critical-dialogue",
+              "irreversible"
+            ],
+            "certainty": "unverified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "havarl",
+      "short": "H1",
+      "title": "Aya and Havarl",
+      "items": [
+        {
+          "id": "a-meet",
+          "kind": "step",
+          "name": "Avela: first talk and Recovering the Past",
+          "where": "After A Trail of Hope, find Avela Kjar on Aya (the docks or the museum). Pick \"To Meet People Like You\" and take \"Recovering the Past\" (a helmet from Havarl). When you bring it back: \"I did it for you\", then \"You got it\".",
+          "choice": {
+            "pick": "\"To Meet People Like You\"; \"I did it for you\" > \"You got it\"",
+            "effect": "Avela's romance starts",
+            "why": "Matchmaker needs three.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Aya",
+          "headingNote": "Where you are: the angara home world."
+        },
+        {
+          "id": "a-forgotten",
+          "kind": "step",
+          "name": "Avela: Forgotten History",
+          "where": "Take her follow-up. It needs relics from Voeld, Kadara and Elaaden. Each time you hand one over, flirt: \"Not everything, thanks to you\" and \"Hope it helps my chances\". Go back to Voeld for its relic."
+        },
+        {
+          "id": "gp11",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 11: Helping Havarl's Scientists",
+          "where": "Main mission: one glyph on a nearby monolith, one on a stone right of the console.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-solution-3.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ],
+          "heading": "Havarl",
+          "headingNote": "Where you are: the jungle planet."
+        },
+        {
+          "id": "gp12",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 12: Havarl vault, back console",
+          "where": "Side quest A Dying Planet, in the vault after the four lasers: two consoles; ignore the main one and use the one at the back. No glyphs to scan.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-10.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-4.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ],
+          "missable": true,
+          "missableNote": "Vault puzzles are gone once the vault is finished: you cannot go back in."
+        },
+        {
+          "id": "gp13",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 13: Havarl cave cables",
+          "where": "After the Havarl vault: a console in a cave. Follow the yellow cables with the scanner to more consoles and a gravity well, which puts you at the puzzle.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-14.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-15.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-solution-10.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ]
+        },
+        {
+          "id": "c-fastball",
+          "kind": "trophy",
+          "name": "Fastball",
+          "where": "Pull an enemy, then Throw it into another, 25 times. Keep the target close. Readers suggest the caves on Havarl with kett dogs.",
+          "trophyIds": [
+            10
           ]
         }
       ]
-    }
-  ],
-  "onlineTrophyIds": [
-    22
-  ],
-  "trophyTips": [
-    {
-      "trophyId": 55,
-      "tip": "20 Remnant puzzles in one run.",
-      "missable": true
-    }
-  ],
-  "sources": [
-    {
-      "title": "PowerPyx: Mass Effect Andromeda trophy guide",
-      "url": "https://www.powerpyx.com/mass-effect-andromeda-trophy-guide-roadmap/",
-      "kind": "guide"
     },
     {
-      "title": "EA forums: Andromeda connection reports",
-      "url": "https://forums.ea.com/discussions/mass-effect-franchise-discussion-en/mass-effect-andromeda-connectivity-issues/12133759",
-      "kind": "other"
+      "id": "kadara",
+      "short": "K1",
+      "title": "Kadara",
+      "items": [
+        {
+          "id": "gp14",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 14: Kadara monolith",
+          "where": "Healing Kadara's Heart: two glyphs low on the sides of the towers, one on top of a tower.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-6.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-5.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ],
+          "heading": "Kadara",
+          "headingNote": "Where you are: the outlaw planet. Pick up Avela's Kadara relic here."
+        },
+        {
+          "id": "gp15",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 15: Kadara vault side room",
+          "where": "In the Kadara vault during Healing Kadara's Heart: a hidden side room. No glyphs to scan.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-7.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-solution-8.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ],
+          "missable": true,
+          "missableNote": "Vault puzzles are gone once the vault is finished: you cannot go back in."
+        }
+      ]
+    },
+    {
+      "id": "elaaden",
+      "short": "L1",
+      "title": "Elaaden",
+      "items": [
+        {
+          "id": "gp16",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 16: Monolith 2",
+          "where": "Taming a Desert: three glyphs on top of the towers.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-8.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-8.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ],
+          "heading": "Elaaden",
+          "headingNote": "Where you are: the desert moon. Pick up Avela's Elaaden relic here."
+        },
+        {
+          "id": "gp17",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 17: Elaaden vault corner",
+          "where": "Later in Taming a Desert, in the vault: top right corner of its map. No glyphs. 2 skill points.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-9.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-solution-9.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ],
+          "missable": true,
+          "missableNote": "Vault puzzles are gone once the vault is finished: you cannot go back in."
+        },
+        {
+          "id": "gp18",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 18: Remnant Derelict door",
+          "where": "Heleus assignment Investigate the Remnant Derelict: the console that opens a door. One glyph behind a pillar nearby; follow the cables with the scanner.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-6.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ]
+        },
+        {
+          "id": "gp19",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 19: Cache Flow chest",
+          "where": "Task Cache Flow (or free roam): a chest in the vault in the north-east corner, behind sand dunes.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-17.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-9.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ]
+        },
+        {
+          "id": "gp20",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 20: West of the southern monolith",
+          "where": "Free roam: a Remnant vault directly west of the southernmost monolith.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-18.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-solution-11.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "remav",
+      "short": "R1",
+      "title": "H-047C (Remav)",
+      "items": [
+        {
+          "id": "gp21",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 21: The Remnant Tiller",
+          "where": "Heleus assignment The Remnant Tiller, last objective. First do \"From the Dust\": the marker in the orange dome near the Tempest landing spot.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-12.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ],
+          "heading": "H-047C",
+          "headingNote": "Where you are: the low-gravity moon in the Remav system."
+        },
+        {
+          "id": "e-hang",
+          "kind": "trophy",
+          "name": "Hang Time",
+          "where": "On the low-gravity moon H-047C (Remav system), drive the Nomad off a ledge and alternate boost and jump to stay in the air for 35 seconds. Nomad boost and thrust upgrades help.",
+          "trophyIds": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meridian",
+      "short": "M1",
+      "title": "Khi Tasira and the end",
+      "items": [
+        {
+          "id": "gp22",
+          "kind": "collectible",
+          "category": "Remnant puzzle",
+          "name": "Puzzle 22: Khi Tasira locked door",
+          "where": "The Journey to Meridian: after the first gravity well take the right path toward \"Garden Tower: Access the tower in the research sector\". Just before the marker, drop down the side of the bridge to a door locked by glyphs. The hardest puzzle.",
+          "trophyIds": [
+            55
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-location-16.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/glyph-puzzle-13.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/mass-effect-andromeda-glyph-puzzle-solutions-locations/"
+            }
+          ],
+          "missable": true,
+          "missableNote": "Only during The Journey to Meridian.",
+          "heading": "Khi Tasira",
+          "headingNote": "Where you are: The Journey to Meridian."
+        },
+        {
+          "id": "e-crypto",
+          "kind": "trophy",
+          "name": "Cryptographer",
+          "where": "Pops at the 20th puzzle. There are 22, so you can miss two at most.",
+          "trophyIds": [
+            55
+          ],
+          "missable": true,
+          "missableNote": "Counts per playthrough only."
+        },
+        {
+          "id": "a-kiss",
+          "kind": "step",
+          "name": "Avela: the kiss",
+          "where": "After The Journey to Meridian, visit her on Aya and choose to kiss her.",
+          "choice": {
+            "pick": "Kiss her",
+            "effect": "Avela's romance completes",
+            "why": "The last step.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "After Khi Tasira",
+          "headingNote": "Where you are: the Tempest, Aya and the Nexus, before the final mission."
+        },
+        {
+          "id": "k-date",
+          "kind": "step",
+          "name": "Keri: the date",
+          "where": "After The Journey to Meridian, meet Keri on the Nexus for the date.",
+          "choice": {
+            "pick": "Go on the date",
+            "effect": "Keri's romance completes",
+            "why": "The last step.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "s-matchmaker",
+          "kind": "trophy",
+          "name": "Matchmaker",
+          "where": "Peebee, Avela and Keri. Romances count across playthroughs, so one from your first run may already count.",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "s-insanity",
+          "kind": "trophy",
+          "name": "Unwavering",
+          "where": "Finish the final mission on Insanity.",
+          "trophyIds": [
+            20
+          ],
+          "heading": "The final mission",
+          "headingNote": "Where you are: Meridian, the end of the story."
+        }
+      ]
     }
   ]
 }

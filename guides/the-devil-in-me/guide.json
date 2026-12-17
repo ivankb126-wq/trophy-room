@@ -7,10 +7,10 @@
   "overview": {
     "difficulty": "Easy to medium: the endings need care with QTEs",
     "time": "About 5 to 6 hours per run",
-    "playthroughs": "At least 2 for the opposite endings, plus the Curator's Cut (unlocked after one finish)",
+    "playthroughs": "2: Run 1 everyone lives (Theatrical), Run 2 Curator's Cut with the opposite picks, plus one scene replay",
     "onlineTrophies": "None (co-op can help with Jamie's photo and some items)",
     "missableTrophies": "All the endings and choice trophies. Collectibles can be picked up on a replay",
-    "notes": "Secrets, pictures and obols you find carry over to new runs, so you only need each one once. Sections are sorted by chapter name A to Z, not story order. Two secrets and Jamie's photo need the Curator's Cut. Where Mark's crew photos are, and the full list for Handy, are not fully confirmed.",
+    "notes": "Two runs, in story order, scene by scene. Pink Pick cards mark every choice that decides a trophy. Secrets, pictures, cards and obols carry over between runs. Two secrets and Jamie's photo need the Curator's Cut. Mark's crew photo spots and the full list for Handy are not fully confirmed.",
     "platinumEstimate": {
       "hoursMin": 15,
       "hoursMax": 20,
@@ -20,1051 +20,29 @@
   "roadmap": [
     {
       "id": "stage-1",
-      "title": "Run for everyone alive",
+      "title": "Run 1: everyone lives",
       "steps": [
         {
           "id": "s1-1",
-          "text": "Happy Ending path: everyone survives, the dog too (Happier Ending), plus Toasty, Rekindled and Lend Me A Hand."
+          "text": "Theatrical Cut, QTE timers off. Follow parts P1 to P9 and every pink Pick card."
         },
         {
           "id": "s1-2",
-          "text": "Grab the secrets, pictures and cards in each chapter as you go."
+          "text": "Grab every secret, picture, card and obol as you pass it."
         }
       ]
     },
     {
       "id": "stage-2",
-      "title": "Opposite choices",
+      "title": "Run 2: Curator's Cut",
       "steps": [
         {
           "id": "s2-1",
-          "text": "Guilty, Extinguished and Ignited need the other choices: replay those chapters on a new save or do a second run."
+          "text": "Curator's Cut: Jamie's photo, the Party secrets, fail the wall QTE, Charlie dies at the compactor, Jamie takes the glass wall."
         },
         {
           "id": "s2-2",
-          "text": "Play the Curator's Cut for Jamie's photo and secrets 17 and 28."
-        }
-      ]
-    }
-  ],
-  "sections": [
-    {
-      "id": "endings",
-      "short": "End",
-      "title": "Endings and choices",
-      "items": [
-        {
-          "id": "autosave",
-          "kind": "step",
-          "name": "Autosave only",
-          "where": "There are no manual saves. Replaying a finished scene can overwrite what came after, so start a new save from that scene when you go back."
-        },
-        {
-          "id": "happy",
-          "kind": "trophy",
-          "name": "Happy Ending",
-          "where": "Lake (final chapter). All five must survive. Pass QTEs (the main cause of death). Risky choices: take the inhaler in Erin's dark room; hide when Jamie calls at Silver Ash; in the furnace lift the grate; in the airlock, choose to kill Kate (she survives, only Erin can die there); glass trap: Jamie keeps the screwdriver and does not press the red button.",
-          "trophyIds": [
-            4
-          ],
-          "missable": true,
-          "missableNote": "Everyone must live: one failed QTE can end it."
-        },
-        {
-          "id": "happier",
-          "kind": "trophy",
-          "name": "Happier Ending",
-          "where": "Lake (final chapter). Connie the dog must be alive at the end. Let Charlie die (furnace or waste disposal) so Mark meets the dog at Cliffside; there, do not throw the stone at Connie. At the Homestead cabin, do not attack her with the bottle. Never kill her in any scene.",
-          "trophyIds": [
-            5
-          ],
-          "missable": true,
-          "missableNote": "Depends on choices across the run."
-        },
-        {
-          "id": "guilty",
-          "kind": "trophy",
-          "name": "Guilty",
-          "where": "Lighthouse. Crew must distrust Charlie. As Erin at Silver Ash, use the inhaler first, then find and play the cassette recorder (fake Charlie voicemail). Erin, Charlie and Mark must all reach the lighthouse alive; tie Charlie up at the right spot. As Mark, ignore the two cassette recorders in the lighthouse.",
-          "trophyIds": [
-            9
-          ],
-          "missable": true,
-          "missableNote": "Needs a different set of choices from Happy Ending."
-        },
-        {
-          "id": "hand",
-          "kind": "trophy",
-          "name": "Lend Me A Hand?",
-          "where": "Wall chapter. Fail the QTEs when Charlie tries to warn the others as the walls close in, so his hand is crushed.",
-          "trophyIds": [
-            13
-          ]
-        },
-        {
-          "id": "rekindled",
-          "kind": "trophy",
-          "name": "Rekindled",
-          "where": "Lighthouse per TheGamer, but the choices are in Mark-Kate talks: hotel room (serious, soothing, hesitant, serious); after the library passage about Charlie (encouraging, empathetic, bitter, understanding); Kate's room about the crystal (accommodating, confused, surprised, hesitant); then choose the kiss. Relationship must be high by the end.",
-          "trophyIds": [
-            16
-          ],
-          "missable": true,
-          "missableNote": "Depends on Mark and Kate's talks through the run."
-        },
-        {
-          "id": "extinguished",
-          "kind": "trophy",
-          "name": "Extinguished",
-          "where": "Reflection (glass trap). Kate must hold the screwdriver. Give it to Kate, pick the crestfallen reply, and do not press the red button, which reverses the wall. Jamie sacrifices herself.",
-          "trophyIds": [
-            17
-          ],
-          "missable": true,
-          "missableNote": "The opposite of the Happy Ending choice in the glass trap."
-        },
-        {
-          "id": "ignited",
-          "kind": "trophy",
-          "name": "Ignited",
-          "where": "Breathless (suffocation chamber). Choose Erin over Kate when offered. GIGA's reading: choosing to kill Kate in the airlock leaves her alive and Erin as the only one who can die there.",
-          "trophyIds": [
-            18
-          ],
-          "missable": true,
-          "missableNote": "One choice in the suffocation chamber."
-        },
-        {
-          "id": "toasty",
-          "kind": "trophy",
-          "name": "Toasty",
-          "where": "Dinner, controlling Charlie. Give a kind, encouraging speech: pick soothing, playful, enthusiastic replies, then praise each guest and select the firm option at the toast.",
-          "trophyIds": [
-            20
-          ],
-          "missable": true,
-          "missableNote": "One dinner scene."
-        }
-      ]
-    },
-    {
-      "id": "collecting",
-      "short": "Col",
-      "title": "Collecting trophies",
-      "items": [
-        {
-          "id": "handy",
-          "kind": "trophy",
-          "name": "Handy",
-          "where": "Found all inventory items, which can be in any scene; unlocks when the last one is found. Some need scene replays. GIGA suggests the Curator's Cut and co-op (play characters not available solo). Item list not confirmed.",
-          "trophyIds": [
-            22
-          ],
-          "locationConfirmed": false,
-          "missable": true,
-          "missableNote": "Replay that chapter (or start a new save from it) if you miss it."
-        },
-        {
-          "id": "photographer",
-          "kind": "trophy",
-          "name": "Crime Scene Photographer",
-          "where": "Take every photo opportunity as Mark (see the Mark's photos tab). Failing the Workshop QTE after the chute loses his camera for the rest of the run.",
-          "trophyIds": [
-            23
-          ],
-          "missable": true,
-          "missableNote": "Replay that chapter (or start a new save from it) if you miss it."
-        },
-        {
-          "id": "investigator",
-          "kind": "trophy",
-          "name": "Investigator",
-          "where": "Find all the silver-framed secrets. They are among the 50 secrets, but the guides do not say which ones, so collect all 50.",
-          "trophyIds": [
-            25
-          ],
-          "missable": true,
-          "missableNote": "Replay that chapter (or start a new save from it) if you miss it."
-        },
-        {
-          "id": "money",
-          "kind": "trophy",
-          "name": "I Like Money",
-          "where": "200 obols. The count carries over between saves, so it adds up over replays. Obols are worth 1, 2, 5 or 10.",
-          "trophyIds": [
-            27
-          ]
-        },
-        {
-          "id": "collector",
-          "kind": "trophy",
-          "name": "Collector",
-          "where": "All 50 secrets (Secrets tab). Two need the Curator's Cut.",
-          "trophyIds": [
-            30
-          ],
-          "missable": true,
-          "missableNote": "Replay that chapter (or start a new save from it) if you miss it."
-        },
-        {
-          "id": "cheese",
-          "kind": "trophy",
-          "name": "Say Cheese!",
-          "where": "Photograph each crew member as Mark. Jamie's photo needs the Curator's Cut. Exact spots below are not fully confirmed.",
-          "trophyIds": [
-            24
-          ],
-          "missable": true,
-          "missableNote": "Each person must be alive when Mark meets them."
-        },
-        {
-          "id": "cheese-1",
-          "kind": "collectible",
-          "category": "Crew photo",
-          "name": "Kate",
-          "where": "Chapter: Scouting. Kate, standing by her room once the camera is usable.",
-          "trophyIds": [
-            24
-          ],
-          "locationConfirmed": false
-        },
-        {
-          "id": "cheese-2",
-          "kind": "collectible",
-          "category": "Crew photo",
-          "name": "Erin",
-          "where": "Chapter: Lighthouse. Erin, who must survive until this scene.",
-          "trophyIds": [
-            24
-          ],
-          "locationConfirmed": false
-        },
-        {
-          "id": "cheese-3",
-          "kind": "collectible",
-          "category": "Crew photo",
-          "name": "Charlie",
-          "where": "Chapter: Not named in guide. Charlie. Mark must side with Charlie in Erin's accusations; photo taken inside.",
-          "trophyIds": [
-            24
-          ],
-          "locationConfirmed": false
-        },
-        {
-          "id": "cheese-4",
-          "kind": "collectible",
-          "category": "Crew photo",
-          "name": "Jamie",
-          "where": "Chapter: Opportunity (Curator's Cut). Jamie. Play as Mark; the photo can capture all four crew members together.",
-          "trophyIds": [
-            24
-          ],
-          "locationConfirmed": false
-        }
-      ]
-    },
-    {
-      "id": "secrets",
-      "short": "Sec",
-      "title": "Secrets (by chapter, A to Z)",
-      "items": [
-        {
-          "id": "secret-15",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 15: FBI Memo",
-          "where": "Charlie. On a hallway floor beside a coat rack while exploring.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Blood Trail"
-        },
-        {
-          "id": "secret-12",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 12: Hotel Guest Book",
-          "where": "Charlie. On the lobby check-in counter.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Cigarettes"
-        },
-        {
-          "id": "secret-14",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 14: Front Page News",
-          "where": "Charlie. After entering the locked bar, on a table right of the door.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-19",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 19: Welcome Postcard",
-          "where": "Charlie. Locked drawer behind the check-in counter; Charlie picks it with his card.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-33",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 33: Morello Family Invitation",
-          "where": "Charlie. After leaving Erin at the open hotel atrium, go right; letter is on a table.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-43",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 43: Grand Opening Invitation",
-          "where": "Charlie. On a china cabinet by the left windows.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-9",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 9: Childhood Medical Record",
-          "where": "Charlie. Climb the scaffolding, shimmy the plank into the open window; in a locked desk drawer Charlie can unlock.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Cliffside"
-        },
-        {
-          "id": "secret-11",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 11: Clipboard",
-          "where": "Charlie. By the computer monitors, after pulling back a privacy curtain.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-16",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 16: APB Broadcast",
-          "where": "Charlie. In a tape player on a desk by broken shelving.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-7",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 7: Chicago PD Badge",
-          "where": "Kate. Face-down on the same desk as secret 47.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Director's Suite"
-        },
-        {
-          "id": "secret-38",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 38: Answerphone Tape",
-          "where": "Kate. In the tape player on the table beneath secret 40.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-40",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 40: Costume Design",
-          "where": "Kate. Upstairs, follow the left hallway; hangs on the wall above a table.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-47",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 47: Custom Mask Email",
-          "where": "Kate. Printed emails on the computer desk on the right, as Kate explores.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-34",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 34: Man's Body",
-          "where": "Jamie. After secrets 44 and 45, climb under a tree, shimmy the broken bridge to the shed; key is behind it; body in corner.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Homestead"
-        },
-        {
-          "id": "secret-44",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 44: Driver's License",
-          "where": "Jamie. After balancing on the high log to a second platform; in a pile of leaves on the right.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-45",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 45: Theme Park Photo",
-          "where": "Jamie. Directly beside secret 44.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-35",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 35: Photos of Victims",
-          "where": "Charlie. On a table to the left after opening the gated door.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Incinerator"
-        },
-        {
-          "id": "secret-42",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 42: Foreman's Log",
-          "where": "Charlie. Turn around after secret 35; it is on another table.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-27",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 27: Sherman Tape 4",
-          "where": "Jamie. Plays automatically when Jamie sees Du'Met and the smoking corpse through a window. Unmissable.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Interrogation"
-        },
-        {
-          "id": "secret-10",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 10: Stiletto Shoe",
-          "where": "Kate. On the right side of the path, after regaining control of Kate.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Island"
-        },
-        {
-          "id": "secret-20",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 20: Stiletto Heel",
-          "where": "Jamie. After seeing the groundskeeper and regaining Jamie, go right by the knocked-down iron fence.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-31",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 31: Vacation Photo",
-          "where": "Kate. Destroyed cabin with a locked door; hop the nearby broken wall and go through the back.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-30",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 30: Returned Letter",
-          "where": "Mark. Upstairs side room, on a wooden table right of the makeshift bed.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Lighthouse"
-        },
-        {
-          "id": "secret-36",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 36: List of Aliases",
-          "where": "Mark. Table to the right after going up the stairs into the bedroom.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-50",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 50: Degree Certificate",
-          "where": "Mark. After Du'Met's final business card, leave the bedroom, go right; in a box on a corner table.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-26",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 26: Chicago Killer Newspaper Cutting",
-          "where": "Erin. Secret space under the gazebo; facing the ladder, turn left to a corner table.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Maze"
-        },
-        {
-          "id": "secret-5",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 5: Body Snatching Article",
-          "where": "Kate. Hung on a vanity mirror in the room next to the one with secret 23.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Morellos"
-        },
-        {
-          "id": "secret-21",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 21: Mrs. Morello Animatronic",
-          "where": "Kate. Side room, after checking on the crying woman behind a mattress.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-23",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 23: J. Morello Sherman Book",
-          "where": "Kate. Under the right side of the window, after tracing the room code on the pad.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-17",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 17: Funeral Invitation",
-          "where": "Jamie. Inside a safe; the code is on paper under a mug in the same room. Curator's Cut only.",
-          "trophyIds": [
-            30
-          ],
-          "missable": true,
-          "missableNote": "Only in the Curator's Cut.",
-          "heading": "Party"
-        },
-        {
-          "id": "secret-28",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 28: Lucinda Munday Medical Report",
-          "where": "Jamie. Back hallways, room on the left, on the table with the old TV. Curator's Cut only.",
-          "trophyIds": [
-            30
-          ],
-          "missable": true,
-          "missableNote": "Only in the Curator's Cut."
-        },
-        {
-          "id": "secret-1",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 1: Wedding Ring",
-          "where": "Mark. Next to a mannequin lying on the floor beneath a window.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Pool"
-        },
-        {
-          "id": "secret-8",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 8: Disturbed Grave Letter",
-          "where": "Kate. On the kitchen table.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Reunion"
-        },
-        {
-          "id": "secret-48",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 48: Children's Book",
-          "where": "Kate. In the lap of the corpse animatronic.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-13",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 13: Sherman Tape 1",
-          "where": "Mark. Library side room, on the table by the door, in the tape player.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Scouting"
-        },
-        {
-          "id": "secret-22",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 22: J. Morello Holmes Book",
-          "where": "Mark. After the clock jumpscare, on the desk to your left.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-29",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 29: Newspaper Clipping",
-          "where": "Mark. Inside a book on a high shelf; use the tripod to reach it.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-24",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 24: Natalie's Remains",
-          "where": "Charlie. Back corner of the freezer, behind a hanging tarp.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Separated"
-        },
-        {
-          "id": "secret-18",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 18: School Letter",
-          "where": "Erin. Small writing table beneath a window in the office.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Silver Ash"
-        },
-        {
-          "id": "secret-37",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 37: Sherman Tape 3",
-          "where": "Erin. On the desk in the office.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-41",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 41: Resignation Letter",
-          "where": "Jamie. On the floor in a room on the left of the main hallway.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Spa"
-        },
-        {
-          "id": "secret-32",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 32: Construction Invoice",
-          "where": "Jamie. Floor in the corner behind a red utility cart, just past secret 39.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Staff Only"
-        },
-        {
-          "id": "secret-39",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 39: Auction Receipt",
-          "where": "Jamie. On a table to the right on entering the maintenance room.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-46",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 46: Will Amendment",
-          "where": "Jamie. Room beside the fuse box room (needs its code); top drawer of the desk straight ahead.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-49",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 49: Sherman Tape 2",
-          "where": "Jamie. After restoring power, press the red wall button in the theater room; collect the tape that falls to Jamie's right.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-2",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 2: FBI Badge",
-          "where": "Charlie. Clear the cart of limbs to pass; badge is under a hanging FBI jacket. Needs Charlie to have survived the Ignition incinerator.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Waste Disposal"
-        },
-        {
-          "id": "secret-3",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 3: FBI ID Card",
-          "where": "Mark. On the desk in the side office, after the mannequin prompts you to touch a button.",
-          "trophyIds": [
-            30
-          ],
-          "heading": "Workshop"
-        },
-        {
-          "id": "secret-4",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 4: FBI Training Photo",
-          "where": "Mark. On a table section of the white cabinet just past the desk for secret 3.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-6",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 6: Psychological Report",
-          "where": "Mark. Past secret 4, enter the next room, go sharp left; on top of a desk.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "secret-25",
-          "kind": "collectible",
-          "category": "Secret",
-          "name": "Secret 25: Real Human Teeth",
-          "where": "Mark. Embedded in a bloody animatronic head on the back shelf. Requires hiding as Mark and no QTE failures before exploring.",
-          "trophyIds": [
-            30
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pictures",
-      "short": "Pic",
-      "title": "Pictures and cards (by chapter, A to Z)",
-      "items": [
-        {
-          "id": "black-cured",
-          "kind": "collectible",
-          "category": "Black-framed picture",
-          "name": "Black-framed: Cured",
-          "where": "Charlie. On the lobby floor after you find it trashed.",
-          "trophyIds": [
-            28
-          ],
-          "heading": "Blood Trail"
-        },
-        {
-          "id": "card-2",
-          "kind": "collectible",
-          "category": "Du'Met card",
-          "name": "Du'Met card 2 (Designer)",
-          "where": "As Charlie in the wrecked lobby, on the floor beside an armchair, left of the blood trails.",
-          "trophyIds": [
-            26
-          ]
-        },
-        {
-          "id": "black-burnt",
-          "kind": "collectible",
-          "category": "Black-framed picture",
-          "name": "Black-framed: Burnt",
-          "where": "Charlie. On a wall on the left side of the bar.",
-          "trophyIds": [
-            28
-          ],
-          "heading": "Cigarettes"
-        },
-        {
-          "id": "card-1",
-          "kind": "collectible",
-          "category": "Du'Met card",
-          "name": "Du'Met card 1 (Architect)",
-          "where": "As Charlie, after searching his room. Go right, then left, then left again into a small side hall; the card is on the floor at the end, next to a dresser.",
-          "trophyIds": [
-            26
-          ]
-        },
-        {
-          "id": "gold-spaced-gold-picture",
-          "kind": "collectible",
-          "category": "Gold picture",
-          "name": "Gold: Spaced",
-          "where": "Charlie (or Mark if Charlie died). Inside the open window after shimmying across the scaffolding gap. Hints at the next game.",
-          "heading": "Cliffside"
-        },
-        {
-          "id": "card-4",
-          "kind": "collectible",
-          "category": "Du'Met card",
-          "name": "Du'Met card 4 (Doctor)",
-          "where": "As Charlie or Mark, whoever is alive. In the lit yard with trees, on the far side of the first tree cluster from the building, near the porch stairs.",
-          "trophyIds": [
-            26
-          ]
-        },
-        {
-          "id": "black-masked",
-          "kind": "collectible",
-          "category": "Black-framed picture",
-          "name": "Black-framed: Masked",
-          "where": "Jamie. On the wall right of the exit door. Entering the office first blocks the return.",
-          "trophyIds": [
-            28
-          ],
-          "heading": "Director's Suite"
-        },
-        {
-          "id": "black-crushed",
-          "kind": "collectible",
-          "category": "Black-framed picture",
-          "name": "Black-framed: Crushed",
-          "where": "Jamie. Behind a fake mirror in the red room; needs the screwdriver to pry open.",
-          "trophyIds": [
-            28
-          ],
-          "heading": "Interrogation"
-        },
-        {
-          "id": "white-turned",
-          "kind": "collectible",
-          "category": "White-framed picture",
-          "name": "White-framed: Turned",
-          "where": "Kate. On the desk in the burnt-out cabin, before hopping past the trolley car.",
-          "trophyIds": [
-            29
-          ],
-          "heading": "Island"
-        },
-        {
-          "id": "card-5",
-          "kind": "collectible",
-          "category": "Du'Met card",
-          "name": "Du'Met card 5 (Artist)",
-          "where": "As Mark, go up to the third-floor bedroom; the card is on the floor in front of the bed, between the chair and wardrobe. Going to the roof first locks you out.",
-          "trophyIds": [
-            26
-          ],
-          "missable": true,
-          "missableNote": "Go to the bedroom before the roof, or you are locked out.",
-          "heading": "Lighthouse"
-        },
-        {
-          "id": "white-searching",
-          "kind": "collectible",
-          "category": "White-framed picture",
-          "name": "White-framed: Searching",
-          "where": "Kate, Jamie or Erin. Small nook to the left, after passing the Don't Breathe segment.",
-          "trophyIds": [
-            29
-          ],
-          "heading": "Maze"
-        },
-        {
-          "id": "white-dragged",
-          "kind": "collectible",
-          "category": "White-framed picture",
-          "name": "White-framed: Dragged",
-          "where": "Kate. On the wall before the cushion blocking the door in the room with the crying noise.",
-          "trophyIds": [
-            29
-          ],
-          "heading": "Morellos"
-        },
-        {
-          "id": "black-stabbed",
-          "kind": "collectible",
-          "category": "Black-framed picture",
-          "name": "Black-framed: Stabbed",
-          "where": "Erin. Left wall in the corridor from Erin's room. Passing the Holmes execution photo may close the wall off.",
-          "trophyIds": [
-            28
-          ],
-          "heading": "Noises"
-        },
-        {
-          "id": "black-spiked",
-          "kind": "collectible",
-          "category": "Black-framed picture",
-          "name": "Black-framed: Spiked",
-          "where": "Mark. On the wall beside the exit door in the shower room.",
-          "trophyIds": [
-            28
-          ],
-          "heading": "Pool"
-        },
-        {
-          "id": "white-united",
-          "kind": "collectible",
-          "category": "White-framed picture",
-          "name": "White-framed: United",
-          "where": "Mark. End of the second-floor hallway, straight from the stair landing.",
-          "trophyIds": [
-            29
-          ],
-          "heading": "Scouting"
-        },
-        {
-          "id": "card-3",
-          "kind": "collectible",
-          "category": "Du'Met card",
-          "name": "Du'Met card 3 (Builder)",
-          "where": "As Jamie after the group splits. Pass the overturned locker, take the corridor to the left and follow it around; the card is by wrecked furniture.",
-          "trophyIds": [
-            26
-          ],
-          "heading": "Spa"
-        },
-        {
-          "id": "white-explosion",
-          "kind": "collectible",
-          "category": "White-framed picture",
-          "name": "White-framed: Explosion",
-          "where": "Charlie. On the wall right after the hide prompt in the shed.",
-          "trophyIds": [
-            29
-          ],
-          "heading": "Workshop"
-        },
-        {
-          "id": "white-uncanny",
-          "kind": "collectible",
-          "category": "White-framed picture",
-          "name": "White-framed: Uncanny",
-          "where": "Mark. Beside the mannequin with the three-button contraption.",
-          "trophyIds": [
-            29
-          ]
-        }
-      ]
-    },
-    {
-      "id": "mark",
-      "short": "Mk",
-      "title": "Mark's photos",
-      "items": [
-        {
-          "id": "mark-photo-5",
-          "kind": "collectible",
-          "category": "Mark's photo",
-          "name": "Mark's photo spots: Cliffside",
-          "where": "from the pier, the lighthouse, the curing facility first floor, and later rooms after Du'Met leaves.",
-          "trophyIds": [
-            23
-          ],
-          "heading": "Cliffside"
-        },
-        {
-          "id": "mark-photo-6",
-          "kind": "collectible",
-          "category": "Mark's photo",
-          "name": "Mark's photo spots: Lighthouse",
-          "where": "second-floor bedroom computer desk, and the tape recorders playing the doctored Charlie messages.",
-          "trophyIds": [
-            23
-          ],
-          "heading": "Lighthouse"
-        },
-        {
-          "id": "mark-photo-2",
-          "kind": "collectible",
-          "category": "Mark's photo",
-          "name": "Mark's photo spots: Mannequins",
-          "where": "dining room, all five mannequins at the table.",
-          "trophyIds": [
-            23
-          ],
-          "heading": "Mannequins"
-        },
-        {
-          "id": "mark-photo-4",
-          "kind": "collectible",
-          "category": "Mark's photo",
-          "name": "Mark's photo spots: Pool",
-          "where": "inside the empty pool, pool edge, deck, main building, changing rooms, and gore on the wall.",
-          "trophyIds": [
-            23
-          ],
-          "heading": "Pool"
-        },
-        {
-          "id": "mark-photo-1",
-          "kind": "collectible",
-          "category": "Mark's photo",
-          "name": "Mark's photo spots: Scouting",
-          "where": "library first room (desk gash after clock jumpscare), second room, and first-floor door in second area.",
-          "trophyIds": [
-            23
-          ],
-          "heading": "Scouting"
-        },
-        {
-          "id": "mark-photo-3",
-          "kind": "collectible",
-          "category": "Mark's photo",
-          "name": "Mark's photo spots: Workshop",
-          "where": "first room (acid vat, shelf boxes by tyre tracks), second room (Kate mannequin, bloody electrocution mannequin).",
-          "trophyIds": [
-            23
-          ],
-          "heading": "Workshop"
+          "text": "Cliffside as Mark for the last photos, then replay the Run 1 Lighthouse and turn on Charlie for Guilty."
         }
       ]
     }
@@ -1115,7 +93,1954 @@
       "title": "TheGamer: difficulty and time to platinum",
       "url": "https://www.thegamer.com/dark-pictures-anthology-devil-in-me-how-long-to-beat/",
       "kind": "guide"
+    },
+    {
+      "title": "TheGamer: how to get the best ending",
+      "url": "https://www.thegamer.com/the-dark-pictures-anthology-the-devil-in-me-best-ending-unlock-decisions-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "TheGamer: scene walkthroughs (Director's Suite, Waste Disposal, Homestead, Lake and others)",
+      "url": "https://www.thegamer.com/the-dark-pictures-anthology-the-devil-in-me-directors-suite-scene-walkthrough/",
+      "kind": "guide"
     }
   ],
-  "platform": "PS5"
+  "platform": "PS5",
+  "runs": [
+    {
+      "id": "r1",
+      "title": "Run 1: everyone lives",
+      "short": "Run 1",
+      "goal": "Theatrical Cut. Keep all five and Connie alive for Happy and Happier Ending, plus Ignited, Toasty and Rekindled, and pick up every collectible on the way."
+    },
+    {
+      "id": "r2",
+      "title": "Run 2: Curator's Cut, opposite picks",
+      "short": "Run 2",
+      "goal": "Curator's Cut for its extra secrets and Jamie's photo, Lend Me A Hand, Extinguished and Mark's Cliffside photos. Then one replay of the Run 1 Lighthouse for Guilty."
+    }
+  ],
+  "choiceMap": {
+    "intro": "The choices that decide trophies, run by run. Each step links to the spot where it happens.",
+    "conflicts": [
+      {
+        "title": "Happy Ending against Guilty, Extinguished and Lend Me A Hand",
+        "text": "Those three hurt or kill someone, so they wait for Run 2 and the replay."
+      },
+      {
+        "title": "Guilty against Mark's Cliffside photos",
+        "text": "The photos need Charlie dead before Cliffside; Guilty needs him alive at the Lighthouse. Run 2 kills him early and Guilty comes from a replay of Run 1."
+      },
+      {
+        "title": "Screwdriver at the glass trap and at the Lake",
+        "text": "With Kate holding it, Jamie must push the button (Run 1) and must jump off the boat. In Run 2 she does not push it."
+      }
+    ],
+    "chains": [
+      {
+        "id": "ch-alive",
+        "title": "Everyone and Connie alive",
+        "run": "r1",
+        "steps": [
+          {
+            "when": "Blackout",
+            "text": "Erin takes the inhaler",
+            "role": "must",
+            "itemId": "b-inhaler"
+          },
+          {
+            "when": "Silver Ash",
+            "text": "Erin hides",
+            "role": "must",
+            "itemId": "s-tape"
+          },
+          {
+            "when": "Ignition",
+            "text": "Charlie escapes the furnace",
+            "role": "must",
+            "itemId": "i-furnace"
+          },
+          {
+            "when": "Breathless",
+            "text": "Choose Kate",
+            "role": "must",
+            "itemId": "ignited"
+          },
+          {
+            "when": "Waste Disposal",
+            "text": "Charlie hides",
+            "role": "must",
+            "itemId": "wd-hide"
+          },
+          {
+            "when": "Director's Suite",
+            "text": "Kate gets the screwdriver, Jamie pushes the button",
+            "role": "must",
+            "itemId": "ds-screw"
+          },
+          {
+            "when": "Chase",
+            "text": "Save Jamie, run, Erin runs",
+            "role": "must",
+            "itemId": "c-chase"
+          },
+          {
+            "when": "Homestead",
+            "text": "Hide alone with Connie and spare him",
+            "role": "must",
+            "itemId": "h-dog"
+          },
+          {
+            "when": "Lighthouse",
+            "text": "Reassure about Charlie",
+            "role": "must",
+            "itemId": "l-trust"
+          },
+          {
+            "when": "Lake",
+            "text": "Jamie jumps, Kate attacks, pass every QTE",
+            "role": "must",
+            "itemId": "lk-boat"
+          }
+        ],
+        "result": "Happy Ending and Happier Ending.",
+        "wrong": "Someone dies. Fix: the game autosaves, so pick that scene from the menu and start it on a new save, then play on from there."
+      },
+      {
+        "id": "ch-rekindle",
+        "title": "Kate and Mark back together",
+        "run": "r1",
+        "steps": [
+          {
+            "when": "Island",
+            "text": "Kate kind to Mark",
+            "role": "helps",
+            "itemId": "k-island"
+          },
+          {
+            "when": "Scouting",
+            "text": "Mark's room and the balcony",
+            "role": "must",
+            "itemId": "k-scouting"
+          },
+          {
+            "when": "Wall",
+            "text": "Kate's room",
+            "role": "must",
+            "itemId": "k-wall"
+          },
+          {
+            "when": "Lighthouse",
+            "text": "Rekindled pops",
+            "role": "must",
+            "itemId": "rekindled"
+          }
+        ],
+        "result": "Rekindled.",
+        "wrong": "A cold reply lowers it. Fix: replay that talk scene on a new save before the Lighthouse."
+      },
+      {
+        "id": "ch-opposite",
+        "title": "The opposite picks",
+        "run": "r2",
+        "steps": [
+          {
+            "when": "Wall",
+            "text": "Fail the QTE",
+            "role": "must",
+            "itemId": "hand"
+          },
+          {
+            "when": "Waste Disposal",
+            "text": "Charlie goes back",
+            "role": "must",
+            "itemId": "q-charlie"
+          },
+          {
+            "when": "Director's Suite",
+            "text": "Kate gets the screwdriver",
+            "role": "must",
+            "itemId": "q-screw"
+          },
+          {
+            "when": "Glass trap",
+            "text": "Jamie doesn't push the button",
+            "role": "must",
+            "itemId": "extinguished"
+          },
+          {
+            "when": "Cliffside",
+            "text": "Mark's last photos",
+            "role": "must",
+            "itemId": "mark-photo-5"
+          },
+          {
+            "when": "Replay of Run 1",
+            "text": "Afraid of Charlie at the Lighthouse",
+            "role": "must",
+            "itemId": "guilty"
+          }
+        ],
+        "result": "Lend Me A Hand, Extinguished, Crime Scene Photographer, Guilty.",
+        "wrong": "A pick goes the other way. Fix: replay that scene on a new save."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "r1-rules",
+      "short": "AT",
+      "title": "Run 1: rules for the whole run",
+      "run": "r1",
+      "anyTime": true,
+      "items": [
+        {
+          "id": "autosave",
+          "kind": "step",
+          "name": "Autosave only, and easier QTEs",
+          "where": "There are no manual saves. Turn on the accessibility options before you start: Disable QTE Timeout, Disable QTE Combat Timer, Hold To Complete Button Task. Failed QTEs are the main way people die.",
+          "heading": "Before you start",
+          "headingNote": "Where you are: the main menu. Start a new Theatrical Cut game."
+        },
+        {
+          "id": "r1-kind",
+          "kind": "step",
+          "name": "Kate and Mark: always the kind reply",
+          "where": "Every time Kate and Mark talk, pick the warm option. Their relationship decides Rekindled. The exact picks are on the scenes where they talk (Island, Scouting, Wall).",
+          "choice": {
+            "pick": "Kind, warm replies between Kate and Mark",
+            "effect": "Their relationship rises",
+            "why": "Rekindled needs it high by the end.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r1-p1",
+      "short": "P1",
+      "title": "Opening to Island",
+      "run": "r1",
+      "items": [
+        {
+          "id": "ob-opportunity-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 1",
+          "where": "Charlie. Outside the lighthouse, in a locked box on the ground.",
+          "trophyIds": [
+            27
+          ],
+          "heading": "Opportunity",
+          "headingNote": "Where you are: the arrival at the lighthouse jetty, playing Charlie. The game teaches you its controls here."
+        },
+        {
+          "id": "secret-10",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 10: Stiletto Shoe",
+          "where": "Kate. On the right side of the path, after regaining control of Kate.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Island",
+          "headingNote": "Where you are: the walk up to the hotel, mostly as Kate. Be kind whenever Kate and Mark talk."
+        },
+        {
+          "id": "secret-20",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 20: Stiletto Heel",
+          "where": "Jamie. After seeing the groundskeeper and regaining Jamie, go right by the knocked-down iron fence.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-31",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 31: Vacation Photo",
+          "where": "Kate. Destroyed cabin with a locked door; hop the nearby broken wall and go through the back.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "white-turned",
+          "kind": "collectible",
+          "category": "White-framed picture",
+          "name": "White-framed: Turned",
+          "where": "Kate. On the desk in the burnt-out cabin, before hopping past the trolley car.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "ob-island-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 1",
+          "where": "Kate. At the barricaded gate, under the plywood.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "ob-island-2",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 1",
+          "where": "Kate. Once the women are over the cable car, turn right down a short path toward an ivy wall: on the ground at the end.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "ob-island-3",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 5",
+          "where": "Kate. After the ladder, climb the hills on your right instead of going to restore the power.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "k-island",
+          "kind": "step",
+          "name": "Kate on the walk up",
+          "where": "Be cheery or empathetic about Mark's fear of heights, then concerned rather than impatient.",
+          "choice": {
+            "pick": "Cheery or empathetic, then concerned",
+            "effect": "Kate and Mark grow closer",
+            "why": "Counts toward Rekindled.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r1-p2",
+      "short": "P2",
+      "title": "Guests to Scouting",
+      "run": "r1",
+      "items": [
+        {
+          "id": "secret-12",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 12: Hotel Guest Book",
+          "where": "Charlie. On the lobby check-in counter.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Cigarettes",
+          "headingNote": "Where you are: Charlie searching the hotel lobby and bar."
+        },
+        {
+          "id": "secret-14",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 14: Front Page News",
+          "where": "Charlie. After entering the locked bar, on a table right of the door.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-19",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 19: Welcome Postcard",
+          "where": "Charlie. Locked drawer behind the check-in counter; Charlie picks it with his card.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-33",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 33: Morello Family Invitation",
+          "where": "Charlie. After leaving Erin at the open hotel atrium, go right; letter is on a table.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-43",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 43: Grand Opening Invitation",
+          "where": "Charlie. On a china cabinet by the left windows.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "black-burnt",
+          "kind": "collectible",
+          "category": "Black-framed picture",
+          "name": "Black-framed: Burnt",
+          "where": "Charlie. On a wall on the left side of the bar.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "card-1",
+          "kind": "collectible",
+          "category": "Du'Met card",
+          "name": "Du'Met card 1 (Architect)",
+          "where": "As Charlie, after searching his room. Go right, then left, then left again into a small side hall; the card is on the floor at the end, next to a dresser.",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "ob-cigarettes-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 1",
+          "where": "Charlie. Upstairs corridor, under a hung photo of a hut.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "k-scouting",
+          "kind": "step",
+          "name": "Mark and Kate in Mark's room and on the balcony",
+          "where": "Mark's room: serious, soothing, hesitant, serious. After the library talk about Charlie: encouraging, empathetic, bitter, understanding.",
+          "choice": {
+            "pick": "The reply order above",
+            "effect": "Their relationship rises",
+            "why": "Counts toward Rekindled. From GIGA; TheGamer agrees the kind lines raise it.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Scouting",
+          "headingNote": "Where you are: Mark's first scene with the camera: his room, then the library."
+        },
+        {
+          "id": "secret-13",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 13: Sherman Tape 1",
+          "where": "Mark. Library side room, on the table by the door, in the tape player.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-22",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 22: J. Morello Holmes Book",
+          "where": "Mark. After the clock jumpscare, on the desk to your left.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-29",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 29: Newspaper Clipping",
+          "where": "Mark. Inside a book on a high shelf; use the tripod to reach it.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "white-united",
+          "kind": "collectible",
+          "category": "White-framed picture",
+          "name": "White-framed: United",
+          "where": "Mark. End of the second-floor hallway, straight from the stair landing.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "mark-photo-1",
+          "kind": "collectible",
+          "category": "Mark's photo",
+          "name": "Mark's photo spots: Scouting",
+          "where": "library first room (desk gash after clock jumpscare), second room, and first-floor door in second area.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "ob-scouting-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 5",
+          "where": "Mark. Second room of the library, where Mark moves the bookshelf to reach the upper level.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "cheese-1",
+          "kind": "collectible",
+          "category": "Crew photo",
+          "name": "Kate",
+          "where": "Kate, at her room once Mark can use the camera. Spot not fully confirmed.",
+          "trophyIds": [
+            24
+          ],
+          "locationConfirmed": false
+        }
+      ]
+    },
+    {
+      "id": "r1-p3",
+      "short": "P3",
+      "title": "Dinner to Blackout",
+      "run": "r1",
+      "items": [
+        {
+          "id": "toasty",
+          "kind": "step",
+          "name": "Toasty",
+          "where": "As Charlie, answer reassuringly, then give a kind, encouraging speech: soothing, playful, enthusiastic, praise each guest, and the firm option at the toast.",
+          "trophyIds": [
+            20
+          ],
+          "choice": {
+            "pick": "Kind and encouraging all through the speech",
+            "effect": "Charlie keeps the crew together",
+            "why": "A hostile or dismissive speech loses Toasty.",
+            "flags": [
+              "missable",
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Dinner",
+          "headingNote": "Where you are: Charlie at the dinner table."
+        },
+        {
+          "id": "black-stabbed",
+          "kind": "collectible",
+          "category": "Black-framed picture",
+          "name": "Black-framed: Stabbed",
+          "where": "Erin. Left wall in the corridor from Erin's room. Passing the Holmes execution photo may close the wall off.",
+          "trophyIds": [
+            28
+          ],
+          "heading": "Noises",
+          "headingNote": "Where you are: Erin in her room and the corridor outside."
+        },
+        {
+          "id": "secret-32",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 32: Construction Invoice",
+          "where": "Jamie. Floor in the corner behind a red utility cart, just past secret 39.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Staff Only",
+          "headingNote": "Where you are: Jamie in the staff areas, getting the power back."
+        },
+        {
+          "id": "secret-39",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 39: Auction Receipt",
+          "where": "Jamie. On a table to the right on entering the maintenance room.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-46",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 46: Will Amendment",
+          "where": "Jamie. Room beside the fuse box room (needs its code); top drawer of the desk straight ahead.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-49",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 49: Sherman Tape 2",
+          "where": "Jamie. After restoring power, press the red wall button in the theater room; collect the tape that falls to Jamie's right.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "ob-staff-only-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 5",
+          "where": "Jamie. Upstairs, along the wall of the balcony that overlooks the lobby.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "b-inhaler",
+          "kind": "step",
+          "name": "Erin: take the inhaler",
+          "where": "Du'Met offers Erin her inhaler in the dark. Take it.",
+          "choice": {
+            "pick": "Take the inhaler",
+            "effect": "Erin lives",
+            "why": "Attacking him gets her killed.",
+            "flags": [
+              "irreversible"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Blackout",
+          "headingNote": "Where you are: Erin locked in a dark room."
+        }
+      ]
+    },
+    {
+      "id": "r1-p4",
+      "short": "P4",
+      "title": "Blood Trail to Silver Ash",
+      "run": "r1",
+      "items": [
+        {
+          "id": "secret-15",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 15: FBI Memo",
+          "where": "Charlie. On a hallway floor beside a coat rack while exploring.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Blood Trail",
+          "headingNote": "Where you are: Charlie in the wrecked lobby."
+        },
+        {
+          "id": "black-cured",
+          "kind": "collectible",
+          "category": "Black-framed picture",
+          "name": "Black-framed: Cured",
+          "where": "Charlie. On the lobby floor after you find it trashed.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "card-2",
+          "kind": "collectible",
+          "category": "Du'Met card",
+          "name": "Du'Met card 2 (Designer)",
+          "where": "As Charlie in the wrecked lobby, on the floor beside an armchair, left of the blood trails.",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "ob-blood-trail-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 2",
+          "where": "Charlie. First-floor hallway, by a covered shelf just before the FBI Memo secret.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "k-wall",
+          "kind": "step",
+          "name": "Kate and Mark in Kate's room, then the wall",
+          "where": "Replies as Kate: compliant (\"Maybe you're right\"), either one, surprised, apprehensive. Then pass the QTE that keeps the wall open: Lend Me A Hand is left for Run 2.",
+          "choice": {
+            "pick": "Compliant, any, surprised, apprehensive; pass the wall QTE",
+            "effect": "Relationship rises; Charlie keeps his hand",
+            "why": "Counts toward Rekindled.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Wall",
+          "headingNote": "Where you are: Kate and Mark packing in Kate's room, then the closing wall."
+        },
+        {
+          "id": "secret-24",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 24: Natalie's Remains",
+          "where": "Charlie. Back corner of the freezer, behind a hanging tarp.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Separated",
+          "headingNote": "Where you are: the group split up in the first-floor hallways."
+        },
+        {
+          "id": "ob-separated-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 2",
+          "where": "Jamie. First-floor hallway, under the stairs.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "secret-18",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 18: School Letter",
+          "where": "Erin. Small writing table beneath a window in the office.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Silver Ash",
+          "headingNote": "Where you are: Erin in the Silver Ash Institute room with the two animatronics."
+        },
+        {
+          "id": "secret-37",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 37: Sherman Tape 3",
+          "where": "Erin. On the desk in the office.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "s-tape",
+          "kind": "step",
+          "name": "Erin: play the tape, then hide",
+          "where": "Find and play the cassette recorder (a faked Charlie message). Later, when \"Jamie\" speaks from the animatronic, choose hide.",
+          "choice": {
+            "pick": "Play the tape; hide, not run",
+            "effect": "Erin lives, and your save is ready for Guilty later",
+            "why": "Running gets her caught. The tape is what the crew argues about in the Lighthouse; Run 2 replays that scene.",
+            "flags": [
+              "irreversible"
+            ],
+            "certainty": "confirmed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r1-p5",
+      "short": "P5",
+      "title": "Mannequins to Breathless",
+      "run": "r1",
+      "items": [
+        {
+          "id": "mark-photo-2",
+          "kind": "collectible",
+          "category": "Mark's photo",
+          "name": "Mark's photo spots: Mannequins",
+          "where": "dining room, all five mannequins at the table.",
+          "trophyIds": [
+            23
+          ],
+          "heading": "Mannequins",
+          "headingNote": "Where you are: Mark in the dining room with the mannequins."
+        },
+        {
+          "id": "secret-35",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 35: Photos of Victims",
+          "where": "Charlie. On a table to the left after opening the gated door.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Incinerator",
+          "headingNote": "Where you are: Charlie in the basement."
+        },
+        {
+          "id": "secret-42",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 42: Foreman's Log",
+          "where": "Charlie. Turn around after secret 35; it is on another table.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "ob-incinerator-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 2",
+          "where": "Charlie. In a locked desk drawer: open it with Charlie's business card.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "i-furnace",
+          "kind": "step",
+          "name": "Charlie in the furnace",
+          "where": "You already have Phoenix: make the same picks as last time so Charlie gets out alive.",
+          "choice": {
+            "pick": "The same escape that gave you Phoenix",
+            "effect": "Charlie lives",
+            "why": "Guides disagree on the wording; your own Phoenix run is the safest reference.",
+            "flags": [
+              "irreversible"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Ignition",
+          "headingNote": "Where you are: Charlie in the furnace room."
+        },
+        {
+          "id": "secret-41",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 41: Resignation Letter",
+          "where": "Jamie. On the floor in a room on the left of the main hallway.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Spa",
+          "headingNote": "Where you are: Jamie after the group splits, in the spa and construction area."
+        },
+        {
+          "id": "card-3",
+          "kind": "collectible",
+          "category": "Du'Met card",
+          "name": "Du'Met card 3 (Builder)",
+          "where": "As Jamie after the group splits. Pass the overturned locker, take the corridor to the left and follow it around; the card is by wrecked furniture.",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "ob-spa-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 10",
+          "where": "Jamie. In the corner of the room with the hanged contractor mannequin.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "ob-spa-2",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 1",
+          "where": "Jamie. On a worktable in the construction area.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "ob-spa-3",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 5",
+          "where": "Jamie. On the balcony over the lobby with Mark: turn left for it before going right to Kate.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "ignited",
+          "kind": "step",
+          "name": "Ignited",
+          "where": "Both Kate and Erin are in the chambers. When Jamie must choose, choose to kill Kate: her chamber leaks, so she lives, and Erin is saved.",
+          "trophyIds": [
+            18
+          ],
+          "choice": {
+            "pick": "Choose Kate",
+            "effect": "Ignited, and both women live",
+            "why": "Choosing Erin kills Erin.",
+            "flags": [
+              "irreversible",
+              "missable"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Breathless",
+          "headingNote": "Where you are: Jamie at the suffocation chambers."
+        }
+      ]
+    },
+    {
+      "id": "r1-p6",
+      "short": "P6",
+      "title": "Plan to Morellos",
+      "run": "r1",
+      "items": [
+        {
+          "id": "w-camera",
+          "kind": "step",
+          "name": "Mark: keep the camera and hide",
+          "where": "Pass the first QTE after the chute or the camera is lost for the run. Then hide from Du'Met successfully, or the scene ends before you can explore.",
+          "choice": {
+            "pick": "Pass the QTE, hide well",
+            "effect": "Camera kept; whole workshop open",
+            "why": "Mark's photo trophy and secret 25 need it.",
+            "flags": [
+              "missable"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Workshop",
+          "headingNote": "Where you are: Mark after the trap door drops him into the workshop."
+        },
+        {
+          "id": "secret-3",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 3: FBI ID Card",
+          "where": "Mark. On the desk in the side office, after the mannequin prompts you to touch a button.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-4",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 4: FBI Training Photo",
+          "where": "Mark. On a table section of the white cabinet just past the desk for secret 3.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-6",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 6: Psychological Report",
+          "where": "Mark. Past secret 4, enter the next room, go sharp left; on top of a desk.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-25",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 25: Real Human Teeth",
+          "where": "Mark. Embedded in a bloody animatronic head on the back shelf. Requires hiding as Mark and no QTE failures before exploring.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "white-explosion",
+          "kind": "collectible",
+          "category": "White-framed picture",
+          "name": "White-framed: Explosion",
+          "where": "Charlie. On the wall right after the hide prompt in the shed.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "white-uncanny",
+          "kind": "collectible",
+          "category": "White-framed picture",
+          "name": "White-framed: Uncanny",
+          "where": "Mark. Beside the mannequin with the three-button contraption.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "mark-photo-3",
+          "kind": "collectible",
+          "category": "Mark's photo",
+          "name": "Mark's photo spots: Workshop",
+          "where": "first room (acid vat, shelf boxes by tyre tracks), second room (Kate mannequin, bloody electrocution mannequin).",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "ob-workshop-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 10",
+          "where": "Mark. On the ground in the first area, near the cellar.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "ob-workshop-2",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 5",
+          "where": "Mark. On the ground by the Uncanny picture. Only if Mark hid from Du'Met, or the scene ends early.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "secret-27",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 27: Sherman Tape 4",
+          "where": "Jamie. Plays automatically when Jamie sees Du'Met and the smoking corpse through a window. Unmissable.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Interrogation",
+          "headingNote": "Where you are: Jamie in the red rooms behind the mirrors."
+        },
+        {
+          "id": "black-crushed",
+          "kind": "collectible",
+          "category": "Black-framed picture",
+          "name": "Black-framed: Crushed",
+          "where": "Jamie. Behind a fake mirror in the red room; needs the screwdriver to pry open.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "ob-interrogation-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 5",
+          "where": "Jamie. On the desk in a bedroom, before you go behind the mirror.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "secret-5",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 5: Body Snatching Article",
+          "where": "Kate. Hung on a vanity mirror in the room next to the one with secret 23.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Morellos",
+          "headingNote": "Where you are: Kate in the Morello rooms."
+        },
+        {
+          "id": "secret-21",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 21: Mrs. Morello Animatronic",
+          "where": "Kate. Side room, after checking on the crying woman behind a mattress.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-23",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 23: J. Morello Sherman Book",
+          "where": "Kate. Under the right side of the window, after tracing the room code on the pad.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "white-dragged",
+          "kind": "collectible",
+          "category": "White-framed picture",
+          "name": "White-framed: Dragged",
+          "where": "Kate. On the wall before the cushion blocking the door in the room with the crying noise.",
+          "trophyIds": [
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r1-p7",
+      "short": "P7",
+      "title": "Waste Disposal to Chase",
+      "run": "r1",
+      "items": [
+        {
+          "id": "secret-2",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 2: FBI Badge",
+          "where": "Charlie. Clear the cart of limbs to pass; badge is under a hanging FBI jacket. Needs Charlie to have survived the Ignition incinerator.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Waste Disposal",
+          "headingNote": "Where you are: Charlie at the trash chute and compactor."
+        },
+        {
+          "id": "ob-waste-disposal-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 5",
+          "where": "Charlie. In a locked box in one of the basement rooms: open it with Charlie's tie clip.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "wd-hide",
+          "kind": "step",
+          "name": "Charlie: hide in the compactor",
+          "where": "Pass the conveyor QTEs, then choose hide (not go back), then pass one QTE and two Don't Move moments.",
+          "choice": {
+            "pick": "Hide",
+            "effect": "Charlie lives",
+            "why": "Going back gets him killed.",
+            "flags": [
+              "irreversible"
+            ],
+            "certainty": "confirmed"
+          }
+        },
+        {
+          "id": "secret-7",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 7: Chicago PD Badge",
+          "where": "Kate. Face-down on the same desk as secret 47.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Director's Suite",
+          "headingNote": "Where you are: Kate and Jamie in the director's suite, then Jamie as bait and the glass trap."
+        },
+        {
+          "id": "secret-38",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 38: Answerphone Tape",
+          "where": "Kate. In the tape player on the table beneath secret 40.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-40",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 40: Costume Design",
+          "where": "Kate. Upstairs, follow the left hallway; hangs on the wall above a table.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-47",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 47: Custom Mask Email",
+          "where": "Kate. Printed emails on the computer desk on the right, as Kate explores.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "black-masked",
+          "kind": "collectible",
+          "category": "Black-framed picture",
+          "name": "Black-framed: Masked",
+          "where": "Jamie. On the wall right of the exit door. Entering the office first blocks the return.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "ob-directors-suite-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 2",
+          "where": "Jamie. On a cabinet at the end of a third-floor dead-end hallway, while Jamie is the bait.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "ds-screw",
+          "kind": "step",
+          "name": "Screwdriver to Kate, then the glass trap",
+          "where": "When Jamie volunteers as bait, give the screwdriver to Kate. Pass Jamie's QTEs as Du'Met chases her. In the glass trap, as Jamie, push the button so the wall turns toward Kate: she breaks it with the screwdriver.",
+          "choice": {
+            "pick": "Kate gets the screwdriver; Jamie pushes the button",
+            "effect": "Both women live",
+            "why": "TheGamer's table. Remember Kate has it: at the Lake, Jamie must jump, not fight.",
+            "flags": [
+              "irreversible"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "c-chase",
+          "kind": "step",
+          "name": "Chase: three picks",
+          "where": "As Kate, save Jamie when Du'Met grabs her. In the barn, run instead of barricading. If Erin lags behind, tell her to run, not climb.",
+          "choice": {
+            "pick": "Save Jamie, run, Erin runs",
+            "effect": "Everyone gets away",
+            "why": "Each other option can kill Jamie or Erin.",
+            "flags": [
+              "irreversible"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Chase",
+          "headingNote": "Where you are: Kate (with Jamie and Erin) fleeing Du'Met over the roof and the barn."
+        }
+      ]
+    },
+    {
+      "id": "r1-p8",
+      "short": "P8",
+      "title": "Maze to Cliffside",
+      "run": "r1",
+      "items": [
+        {
+          "id": "secret-26",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 26: Chicago Killer Newspaper Cutting",
+          "where": "Erin. Secret space under the gazebo; facing the ladder, turn left to a corner table.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Maze",
+          "headingNote": "Where you are: the garden maze, as Erin if she is alive."
+        },
+        {
+          "id": "white-searching",
+          "kind": "collectible",
+          "category": "White-framed picture",
+          "name": "White-framed: Searching",
+          "where": "Kate, Jamie or Erin. Small nook to the left, after passing the Don't Breathe segment.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "ob-maze-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 10",
+          "where": "Erin or Kate. In the garden maze, near the barrels by the control panel.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "ob-maze-2",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 5",
+          "where": "Erin or Kate. In the speakeasy under the gazebo, on the bar near the taps.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "secret-1",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 1: Wedding Ring",
+          "where": "Mark. Next to a mannequin lying on the floor beneath a window.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Pool",
+          "headingNote": "Where you are: Mark at the pool house."
+        },
+        {
+          "id": "black-spiked",
+          "kind": "collectible",
+          "category": "Black-framed picture",
+          "name": "Black-framed: Spiked",
+          "where": "Mark. On the wall beside the exit door in the shower room.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "mark-photo-4",
+          "kind": "collectible",
+          "category": "Mark's photo",
+          "name": "Mark's photo spots: Pool",
+          "where": "inside the empty pool, pool edge, deck, main building, changing rooms, and gore on the wall.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "ob-pool-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 2",
+          "where": "Mark. On a table in the side room of the pool house.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "secret-9",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 9: Childhood Medical Record",
+          "where": "Charlie. Climb the scaffolding, shimmy the plank into the open window; in a locked desk drawer Charlie can unlock.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Cliffside",
+          "headingNote": "Where you are: the curing house on the cliff: Charlie if he is alive, otherwise Mark."
+        },
+        {
+          "id": "secret-11",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 11: Clipboard",
+          "where": "Charlie. By the computer monitors, after pulling back a privacy curtain.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-16",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 16: APB Broadcast",
+          "where": "Charlie. In a tape player on a desk by broken shelving.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "gold-spaced-gold-picture",
+          "kind": "collectible",
+          "category": "Gold picture",
+          "name": "Gold: Spaced",
+          "where": "Charlie (or Mark if Charlie died). Inside the open window after shimmying across the scaffolding gap. Hints at the next game."
+        },
+        {
+          "id": "card-4",
+          "kind": "collectible",
+          "category": "Du'Met card",
+          "name": "Du'Met card 4 (Doctor)",
+          "where": "As Charlie or Mark, whoever is alive. In the lit yard with trees, on the far side of the first tree cluster from the building, near the porch stairs.",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "ob-cliffside-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 2",
+          "where": "Charlie or Mark. Outside the curing house, under a tree near the cellar entrance.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "ob-cliffside-2",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 10",
+          "where": "Charlie. Upper balcony of the warehouse, in a locked box only Charlie can open.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "cl-note",
+          "kind": "step",
+          "name": "Mark's Cliffside photos wait for Run 2",
+          "where": "Charlie plays this scene because he is alive. Mark's photo spots here need Mark, so they come in Run 2, where Charlie dies before this scene."
+        }
+      ]
+    },
+    {
+      "id": "r1-p9",
+      "short": "P9",
+      "title": "Homestead and the Lighthouse",
+      "run": "r1",
+      "items": [
+        {
+          "id": "secret-34",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 34: Man's Body",
+          "where": "Jamie. After secrets 44 and 45, climb under a tree, shimmy the broken bridge to the shed; key is behind it; body in corner.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Homestead",
+          "headingNote": "Where you are: the woods and the farmhouse, as Jamie if she is alive."
+        },
+        {
+          "id": "secret-44",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 44: Driver's License",
+          "where": "Jamie. After balancing on the high log to a second platform; in a pile of leaves on the right.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-45",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 45: Theme Park Photo",
+          "where": "Jamie. Directly beside secret 44.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "ob-homestead-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 5",
+          "where": "Jamie or Kate. Next to a fallen branch on the ground, right where you get control.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "ob-homestead-2",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 5",
+          "where": "Jamie or Kate. On the little island with the shed, by the rocks outside it.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "h-dog",
+          "kind": "step",
+          "name": "Hide alone with Connie, spare him",
+          "where": "In the farmhouse, do not ask Kate to help with Connie. Jamie takes the dog into the closet; when he growls, do not stab him. Kate knocks Du'Met down and everyone runs.",
+          "choice": {
+            "pick": "Don't ask Kate; don't stab Connie",
+            "effect": "Everyone and Connie live",
+            "why": "Asking Kate gets Jamie killed; stabbing kills Connie and loses Happier Ending.",
+            "flags": [
+              "irreversible",
+              "missable"
+            ],
+            "certainty": "confirmed"
+          }
+        },
+        {
+          "id": "l-trust",
+          "kind": "step",
+          "name": "Mark: be reassuring toward Charlie",
+          "where": "Erin accuses Charlie with the tape. Pick reassuring. If you get the chance, side with Charlie.",
+          "choice": {
+            "pick": "Reassuring",
+            "effect": "Charlie stays free and lives",
+            "why": "Being afraid gets him tied up and killed (that is Guilty, for Run 2).",
+            "flags": [
+              "irreversible"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Lighthouse",
+          "headingNote": "Where you are: Mark at the lighthouse, with Charlie and Erin if they are alive."
+        },
+        {
+          "id": "secret-30",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 30: Returned Letter",
+          "where": "Mark. Upstairs side room, on a wooden table right of the makeshift bed.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-36",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 36: List of Aliases",
+          "where": "Mark. Table to the right after going up the stairs into the bedroom.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "secret-50",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 50: Degree Certificate",
+          "where": "Mark. After Du'Met's final business card, leave the bedroom, go right; in a box on a corner table.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "card-5",
+          "kind": "collectible",
+          "category": "Du'Met card",
+          "name": "Du'Met card 5 (Artist)",
+          "where": "As Mark, go up to the third-floor bedroom; the card is on the floor in front of the bed, between the chair and wardrobe. Going to the roof first locks you out.",
+          "trophyIds": [
+            26
+          ],
+          "missable": true,
+          "missableNote": "Go to the bedroom before the roof, or you are locked out."
+        },
+        {
+          "id": "mark-photo-6",
+          "kind": "collectible",
+          "category": "Mark's photo",
+          "name": "Mark's photo spots: Lighthouse",
+          "where": "second-floor bedroom computer desk, and the tape recorders playing the doctored Charlie messages.",
+          "trophyIds": [
+            23
+          ]
+        },
+        {
+          "id": "ob-lighthouse-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 5",
+          "where": "Mark. On the bedroom floor near a pile of boxes.",
+          "trophyIds": [
+            27
+          ]
+        },
+        {
+          "id": "cheese-2",
+          "kind": "collectible",
+          "category": "Crew photo",
+          "name": "Erin",
+          "where": "Erin, who is alive in this run. Spot not fully confirmed.",
+          "trophyIds": [
+            24
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "cheese-3",
+          "kind": "collectible",
+          "category": "Crew photo",
+          "name": "Charlie",
+          "where": "Charlie, after you side with him. Spot not fully confirmed.",
+          "trophyIds": [
+            24
+          ],
+          "locationConfirmed": false
+        },
+        {
+          "id": "rekindled",
+          "kind": "trophy",
+          "name": "Rekindled",
+          "where": "Pops here if Kate and Mark stayed close all run. If a kiss is offered, take it.",
+          "trophyIds": [
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r1-p10",
+      "short": "P10",
+      "title": "Reunion and the Lake",
+      "run": "r1",
+      "items": [
+        {
+          "id": "secret-8",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 8: Disturbed Grave Letter",
+          "where": "Kate. On the kitchen table.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Reunion",
+          "headingNote": "Where you are: Kate at the farmhouse kitchen."
+        },
+        {
+          "id": "secret-48",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 48: Children's Book",
+          "where": "Kate. In the lap of the corpse animatronic.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "lk-boat",
+          "kind": "step",
+          "name": "The boat: every pick",
+          "where": "Have Mark's stick, or take the cop's spray. Erin: be authoritative (grab the gun), then pass her QTEs. Pass Charlie's QTE. Jamie: jump off the boat (Kate has the screwdriver, so fighting kills her). Mark: pass the QTEs with the axe. Kate: attack Du'Met to save Mark. Mark: stick or spray, hook Du'Met, pass the last QTE.",
+          "choice": {
+            "pick": "Jamie jumps; Kate attacks; pass every QTE",
+            "effect": "All five and Connie reach the shore",
+            "why": "Any failed QTE here can still kill someone.",
+            "flags": [
+              "irreversible",
+              "ending"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Lake",
+          "headingNote": "Where you are: the boat, the final scene."
+        },
+        {
+          "id": "happy",
+          "kind": "trophy",
+          "name": "Happy Ending",
+          "where": "All five reach the shore.",
+          "trophyIds": [
+            4
+          ],
+          "missable": true,
+          "missableNote": "Everyone must live: one failed QTE can end it."
+        },
+        {
+          "id": "happier",
+          "kind": "trophy",
+          "name": "Happier Ending",
+          "where": "Connie was on the boat: Du'Met knocks him into the water and he swims to shore.",
+          "trophyIds": [
+            5
+          ],
+          "missable": true,
+          "missableNote": "Depends on choices across the run."
+        },
+        {
+          "id": "collector",
+          "kind": "trophy",
+          "name": "Collector",
+          "where": "All 50 secrets (Secrets tab). Two need the Curator's Cut.",
+          "trophyIds": [
+            30
+          ],
+          "missable": true,
+          "missableNote": "Replay that chapter (or start a new save from it) if you miss it.",
+          "heading": "When everything is found",
+          "headingNote": "Where you are: the end of Run 1. These pop by themselves with the last one found; secrets, pictures, cards and obols carry over to Run 2."
+        },
+        {
+          "id": "investigator",
+          "kind": "trophy",
+          "name": "Investigator",
+          "where": "Find all the silver-framed secrets. They are among the 50 secrets, but the guides do not say which ones, so collect all 50.",
+          "trophyIds": [
+            25
+          ],
+          "missable": true,
+          "missableNote": "Replay that chapter (or start a new save from it) if you miss it."
+        },
+        {
+          "id": "t-black",
+          "kind": "trophy",
+          "name": "Camera Shy",
+          "where": "All black-framed pictures.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "t-white",
+          "kind": "trophy",
+          "name": "Photogenic",
+          "where": "All white-framed pictures.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "t-cards",
+          "kind": "trophy",
+          "name": "Man of Many Interests",
+          "where": "All five of Du'Met's business cards.",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "handy",
+          "kind": "trophy",
+          "name": "Handy",
+          "where": "Found all inventory items, which can be in any scene; unlocks when the last one is found. Some need scene replays. GIGA suggests the Curator's Cut and co-op (play characters not available solo). Item list not confirmed.",
+          "trophyIds": [
+            22
+          ],
+          "locationConfirmed": false,
+          "missable": true,
+          "missableNote": "Replay that chapter (or start a new save from it) if you miss it."
+        }
+      ]
+    },
+    {
+      "id": "r2-rules",
+      "short": "AT2",
+      "title": "Run 2: rules",
+      "run": "r2",
+      "anyTime": true,
+      "items": [
+        {
+          "id": "r2-start",
+          "kind": "step",
+          "name": "Start the Curator's Cut",
+          "where": "New game, Curator's Cut. It swaps some scenes to other characters and adds a few. Do the opposite picks below; everything else can go any way. Grab the obols again: the count keeps adding up toward 200.",
+          "heading": "Before you start",
+          "headingNote": "Where you are: the main menu. Start a new Curator's Cut game."
+        },
+        {
+          "id": "money",
+          "kind": "trophy",
+          "name": "I Like Money",
+          "where": "The count carries over between saves and adds up, so Run 1 plus Run 2 gets you there if you take every obol both times (about 120 per run).",
+          "trophyIds": [
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2-p1",
+      "short": "Q1",
+      "title": "Curator's Cut: Opportunity",
+      "run": "r2",
+      "items": [
+        {
+          "id": "cheese-4",
+          "kind": "collectible",
+          "category": "Crew photo",
+          "name": "Jamie",
+          "where": "Jamie. In the Curator's Cut you play this scene as Mark; one photo can catch all four crew members. Spot not fully confirmed.",
+          "trophyIds": [
+            24
+          ],
+          "locationConfirmed": false,
+          "heading": "Opportunity",
+          "headingNote": "Where you are: the arrival at the lighthouse jetty, playing Charlie. The game teaches you its controls here."
+        },
+        {
+          "id": "cheese",
+          "kind": "trophy",
+          "name": "Say Cheese!",
+          "where": "Photograph each crew member as Mark. Jamie's photo needs the Curator's Cut. Exact spots below are not fully confirmed.",
+          "trophyIds": [
+            24
+          ],
+          "missable": true,
+          "missableNote": "Each person must be alive when Mark meets them."
+        }
+      ]
+    },
+    {
+      "id": "r2-p2",
+      "short": "Q2",
+      "title": "Curator's Cut: Wall and Party",
+      "run": "r2",
+      "items": [
+        {
+          "id": "hand",
+          "kind": "step",
+          "name": "Lend Me A Hand?",
+          "where": "Fail the QTE on purpose when Kate and Charlie try to hold the wall open: it crushes his hand.",
+          "trophyIds": [
+            13
+          ],
+          "choice": {
+            "pick": "Fail the wall QTE",
+            "effect": "Charlie's hand is crushed",
+            "why": "In Run 1 you passed it to keep things safe.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Wall",
+          "headingNote": "Where you are: Kate and Mark packing in Kate's room, then the closing wall."
+        },
+        {
+          "id": "secret-17",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 17: Funeral Invitation",
+          "where": "Jamie. In a safe; the code is on the paper under a mug in the same room.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Party",
+          "headingNote": "Where you are: Jamie in the lounge, a scene that only exists in the Curator's Cut."
+        },
+        {
+          "id": "secret-28",
+          "kind": "collectible",
+          "category": "Secret",
+          "name": "Secret 28: Lucinda Munday Medical Report",
+          "where": "Jamie. Back hallways, the room on the left, on the table with the old TV.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "ob2-party-1",
+          "kind": "collectible",
+          "category": "Obol",
+          "name": "Obol worth 5",
+          "where": "Jamie. In the lounge, behind the seated mannequin.",
+          "trophyIds": [
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2-p3",
+      "short": "Q3",
+      "title": "Curator's Cut: Waste Disposal to Reflection",
+      "run": "r2",
+      "items": [
+        {
+          "id": "q-charlie",
+          "kind": "step",
+          "name": "Charlie: go back",
+          "where": "At the compactor, choose go back.",
+          "choice": {
+            "pick": "Go back",
+            "effect": "Charlie dies",
+            "why": "So Mark plays Cliffside and can take its photos. Guilty comes from a replay of your Run 1 save instead.",
+            "flags": [
+              "irreversible",
+              "run-only"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Waste Disposal",
+          "headingNote": "Where you are: Charlie at the trash chute and compactor."
+        },
+        {
+          "id": "q-screw",
+          "kind": "step",
+          "name": "Screwdriver to Kate",
+          "where": "When Jamie volunteers as bait, give the screwdriver to Kate.",
+          "choice": {
+            "pick": "Kate",
+            "effect": "Sets up Extinguished",
+            "why": "With Kate holding it, Jamie not pushing the button means Jamie takes the wall.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Director's Suite",
+          "headingNote": "Where you are: Kate and Jamie in the director's suite, then Jamie as bait and the glass trap."
+        },
+        {
+          "id": "extinguished",
+          "kind": "step",
+          "name": "Extinguished",
+          "where": "In the glass trap, as Jamie, do not push the button. The wall comes for Jamie, who has no screwdriver.",
+          "trophyIds": [
+            17
+          ],
+          "choice": {
+            "pick": "Don't push the button",
+            "effect": "Jamie dies; Extinguished",
+            "why": "Pushing it would save her, as in Run 1.",
+            "flags": [
+              "irreversible",
+              "missable"
+            ],
+            "certainty": "confirmed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r2-p4",
+      "short": "Q4",
+      "title": "Curator's Cut: Cliffside as Mark",
+      "run": "r2",
+      "items": [
+        {
+          "id": "mark-photo-5",
+          "kind": "collectible",
+          "category": "Mark's photo",
+          "name": "Mark's photo spots: Cliffside",
+          "where": "Take the lighthouse photo from the pier on the way in (you cannot go back for it), then the curing house first floor, the bloody clothes in the first room, and the hanging bodies after Du'Met leaves.",
+          "trophyIds": [
+            23
+          ],
+          "heading": "Cliffside",
+          "headingNote": "Where you are: the curing house on the cliff. Charlie is dead in this run, so you play Mark."
+        },
+        {
+          "id": "photographer",
+          "kind": "trophy",
+          "name": "Crime Scene Photographer",
+          "where": "Pops with the last photo spot. Mark played every photo scene across Run 1 and here; if it does not pop, replay the scene where you missed one.",
+          "trophyIds": [
+            23
+          ],
+          "missable": true,
+          "missableNote": "Replay that chapter (or start a new save from it) if you miss it."
+        }
+      ]
+    },
+    {
+      "id": "r2-p5",
+      "short": "Q5",
+      "title": "Replay: Lighthouse from your Run 1 save",
+      "run": "r2",
+      "items": [
+        {
+          "id": "q-replay",
+          "kind": "step",
+          "name": "Load Run 1 and replay the Lighthouse",
+          "where": "From your finished Run 1 (Theatrical), pick the Lighthouse scene and start it on a new save, so Run 1 stays as it is.",
+          "heading": "Lighthouse",
+          "headingNote": "Where you are: the Run 1 Lighthouse, where Charlie and Erin are both alive and Erin has the tape."
+        },
+        {
+          "id": "guilty",
+          "kind": "step",
+          "name": "Guilty",
+          "where": "When Erin accuses Charlie, act afraid of him instead of reassuring. The crew ties him up outside, and Du'Met gets him. GIGA adds: as Mark, ignore the two cassette recorders in the lighthouse.",
+          "trophyIds": [
+            9
+          ],
+          "choice": {
+            "pick": "Afraid, not reassuring",
+            "effect": "Charlie is tied up and dies; Guilty",
+            "why": "Erin must have played the tape in Silver Ash, which Run 1 did.",
+            "flags": [
+              "irreversible",
+              "missable"
+            ],
+            "certainty": "one-source"
+          }
+        }
+      ]
+    }
+  ]
 }
