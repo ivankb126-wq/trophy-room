@@ -159,6 +159,12 @@ describe('guide progress', () => {
     expect(firstUnfinishedSection(demo, l).id).toBe('chapter-1');
   });
 
+  it('starts on the first story section, not an unfinished any-time one', () => {
+    const g = clone();
+    g.sections[0]!.anyTime = true;
+    expect(firstUnfinishedSection(g, lookup([])).id).toBe(g.sections[1]!.id);
+  });
+
   it('tick ids survive guide updates (reordered, renamed, new and removed items)', () => {
     const ticks = ['p-card-1', 'c1-card-2', 'c2-poem', 'removed-item'];
     const updated = clone();

@@ -98,8 +98,11 @@ export function sectionName(guide: Guide, section: GuideSection): string {
 }
 
 /** The first chapter with something left to do (or the last one when all are done). */
+// Any-time sections (Shelter, Free Ride) are never "where you are" in the story,
+// so the first unfinished story section wins over them.
 export function firstUnfinishedSection(guide: Guide, lookup: Lookup): GuideSection {
-  return guide.sections.find((s) => !isFinished(sectionProgress(s, lookup))) ?? guide.sections[guide.sections.length - 1]!;
+  const unfinished = guide.sections.filter((s) => !isFinished(sectionProgress(s, lookup)));
+  return unfinished.find((s) => !s.anyTime) ?? unfinished[0] ?? guide.sections[guide.sections.length - 1]!;
 }
 
 export interface Located {

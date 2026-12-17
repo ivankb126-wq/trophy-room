@@ -13,7 +13,7 @@
     "onlineTrophies": "None",
     "glitchyTrophies": "None listed by PowerPyx",
     "difficultyTrophies": "Lunar Supremacy: finish the game on Lunatic",
-    "notes": "Parts follow the sectors in the order you play them, with every collectible where you reach it. Each part is named after the game's own area numbers: M1 covers MPA 01 and 02, M3 covers MPA 03 and 04, M5 is MPA 05, and so on for Terra Dome (T), Lunum Mines (L) and Central Port (C). Some spots need the Lim Eraser (you get it in part M5) or Cleansing (part C1); those two parts have a step listing what to go back for. Red Zones need a Red Gate Key. Mini Cabins do not count toward a sector's 100%. Advanced Pragmatics, between Lunum Mines and Central Port, has no collectibles.",
+    "notes": "Parts follow the sectors in the order you play them, with every collectible and every story trophy where you reach it. Each part is named after the game's own area numbers: M1 covers MPA 01 and 02, M3 covers MPA 03 and 04, M5 is MPA 05, and so on for Terra Dome (T), Lunum Mines (L) and Central Port (C). Some spots need the Lim Eraser (you get it in part M5) or Cleansing (part C1); those two parts have a step listing what to go back for. Red Zones need a Red Gate Key. Mini Cabins do not count toward a sector's 100%. Advanced Pragmatics, between Lunum Mines and Central Port, has no collectibles; it sits at the top of part C1.",
     "platinumEstimate": {
       "difficulty": 6,
       "hoursMin": 30,
@@ -73,96 +73,6 @@
     }
   ],
   "sections": [
-    {
-      "id": "story",
-      "short": "Sty",
-      "title": "Story trophies (they pop on their own)",
-      "items": [
-        {
-          "id": "p-rendezvous",
-          "kind": "trophy",
-          "name": "Rendezvous",
-          "heading": "Story trophies",
-          "headingNote": "Where you are: a checklist for the whole first run. These come with the story on any difficulty and cannot be missed. Tick them as they pop.",
-          "where": "Reach the Shelter at the end of the prologue.",
-          "trophyIds": [
-            1
-          ]
-        },
-        {
-          "id": "p-power-trip",
-          "kind": "trophy",
-          "name": "Power Trip",
-          "where": "Restore power. A story step, it cannot be missed.",
-          "trophyIds": [
-            2
-          ]
-        },
-        {
-          "id": "p-purrfect",
-          "kind": "trophy",
-          "name": "The Purr-fect Guide",
-          "where": "Reach the Comms Tower at the end of Mass Production Array (part M5).",
-          "trophyIds": [
-            3
-          ]
-        },
-        {
-          "id": "p-another",
-          "kind": "trophy",
-          "name": "Another Pragmata",
-          "where": "Meet the trapped girl. A story step, it cannot be missed.",
-          "trophyIds": [
-            4
-          ]
-        },
-        {
-          "id": "p-entrusted",
-          "kind": "trophy",
-          "name": "Entrusted Memory",
-          "where": "Get the stop code. A story step, it cannot be missed.",
-          "trophyIds": [
-            5
-          ]
-        },
-        {
-          "id": "p-unveiled",
-          "kind": "trophy",
-          "name": "Mission Unveiled",
-          "where": "Reach the Nexus Tower at the end of Lunum Mines (part L4).",
-          "trophyIds": [
-            6
-          ]
-        },
-        {
-          "id": "p-awakening",
-          "kind": "trophy",
-          "name": "Awakening",
-          "where": "Fix up Diana. This happens in Advanced Pragmatics, the story area just before Central Port, where you also learn Cleansing.",
-          "trophyIds": [
-            7
-          ]
-        },
-        {
-          "id": "p-sentinel",
-          "kind": "trophy",
-          "name": "Sentinel Breach",
-          "where": "Beat the Sentinel in Central Port 04 (part C4).",
-          "trophyIds": [
-            8
-          ]
-        },
-        {
-          "id": "p-promise",
-          "kind": "trophy",
-          "name": "Our Promise",
-          "where": "Finish the story on any difficulty. The easiest one is fine.",
-          "trophyIds": [
-            9
-          ]
-        }
-      ]
-    },
     {
       "id": "shelter",
       "short": "Shl",
@@ -313,6 +223,17 @@
       "short": "SP",
       "title": "Solar Power Plant",
       "items": [
+        {
+          "id": "p-rendezvous",
+          "kind": "trophy",
+          "name": "Rendezvous",
+          "where": "Pops on its own when the prologue ends and you reach the Shelter for the first time.",
+          "trophyIds": [
+            1
+          ],
+          "heading": "Prologue",
+          "headingNote": "Where you are: the start of the game. The prologue has no collectibles and ends in the Shelter."
+        },
         {
           "id": "sp-se1",
           "kind": "collectible",
@@ -542,6 +463,15 @@
               "credit": "PowerPyx",
               "sourcePage": "https://www.powerpyx.com/pragmata-solar-power-plant-collectible-locations/"
             }
+          ]
+        },
+        {
+          "id": "p-power-trip",
+          "kind": "trophy",
+          "name": "Power Trip",
+          "where": "Pops when you beat the first boss, SectorGuard, at the top of The Concourse: that restores the power. Then grab Escape Hatch 3 below.",
+          "trophyIds": [
+            2
           ]
         },
         {
@@ -893,7 +823,7 @@
           "id": "mpa-sweeper",
           "kind": "trophy",
           "name": "You're Not Getting Away That Easy",
-          "where": "A Sweeper bot (small flying bot that runs away) may appear around the corner where a zipline leads to the next item. Aim at it and finish the hack before it flees. Its spawns are random, so take the first one you see. Other known spots: MPA 04 (the tall room with the Cartridge Holder), Lunum Mines 02 and Lunum Mines 03. A Stasis Net or Overdrive Protocol makes it easier.",
+          "where": "A Sweeper bot (small flying bot that runs away) may appear in the small alley that leads to REM Slide. Aim at it and finish the hack before it flees. Its spawns are random, so take the first one you see. Missed it? Later in this part (the tall room with the Cartridge Holder), in part L1 and in part L3 there is a reminder at each other known spot. A Stasis Net or Overdrive Protocol makes it easier.",
           "images": [
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-19.jpg",
@@ -1111,6 +1041,15 @@
           ]
         },
         {
+          "id": "mpa-sweeper-2",
+          "kind": "step",
+          "name": "Sweeper bot chance 2",
+          "where": "Only if You're Not Getting Away That Easy has not popped yet: this tall room with the Cartridge Holder is another spot where a Sweeper bot can appear. Look up and around before you climb on.",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
           "id": "mpa-sb14",
           "kind": "collectible",
           "name": "Safe Box 14",
@@ -1269,11 +1208,20 @@
           ]
         },
         {
+          "id": "p-purrfect",
+          "kind": "trophy",
+          "name": "The Purr-fect Guide",
+          "where": "Pops when you reach the Comms Tower, once all 6 beacons are on.",
+          "trophyIds": [
+            3
+          ]
+        },
+        {
           "id": "mpa-eh5",
           "kind": "collectible",
           "name": "Escape Hatch 5",
           "category": "Escape Hatch",
-          "where": "At the Comms Tower, behind the gate the 6 beacons open. Reaching the tower also gives The Purr-fect Guide.",
+          "where": "At the Comms Tower, behind the gate the 6 beacons open.",
           "images": [
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/Pragmata-MPA-4-5-22.jpg",
@@ -1805,6 +1753,15 @@
           ]
         },
         {
+          "id": "p-another",
+          "kind": "trophy",
+          "name": "Another Pragmata",
+          "where": "Climb the stairs into the room covered in trees and talk to Eight, the trapped girl. Pops on its own.",
+          "trophyIds": [
+            4
+          ]
+        },
+        {
           "id": "td-sb11",
           "kind": "collectible",
           "name": "Safe Box 11",
@@ -2118,6 +2075,15 @@
               "sourcePage": "https://www.powerpyx.com/pragmata-terra-dome-collectible-locations/"
             }
           ]
+        },
+        {
+          "id": "p-entrusted",
+          "kind": "trophy",
+          "name": "Entrusted Memory",
+          "where": "Beat the boss behind the WARNING door (the Garden Keeper). In the cutscene after it Eight passes the stop code to Diana and this pops.",
+          "trophyIds": [
+            5
+          ]
         }
       ]
     },
@@ -2347,6 +2313,15 @@
               "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
             }
           ]
+        },
+        {
+          "id": "lm-sweeper-3",
+          "kind": "step",
+          "name": "Sweeper bot chance 3",
+          "where": "Only if You're Not Getting Away That Easy has not popped yet: just before Lunum Mines 03, where you drop a container and a missile-firing bot shoots at you, a Sweeper bot can hide behind the pillar behind that bot.",
+          "trophyIds": [
+            21
+          ]
         }
       ]
     },
@@ -2539,6 +2514,15 @@
               "credit": "PowerPyx",
               "sourcePage": "https://www.powerpyx.com/pragmata-lunum-mines-collectible-locations/"
             }
+          ]
+        },
+        {
+          "id": "lm-sweeper-4",
+          "kind": "step",
+          "name": "Sweeper bot chance 4",
+          "where": "Only if You're Not Getting Away That Easy has not popped yet: in this room with the movable crate (a Safe Box each way), a Sweeper bot can sit on top of the containers.",
+          "trophyIds": [
+            21
           ]
         },
         {
@@ -2801,12 +2785,21 @@
           ]
         },
         {
+          "id": "p-unveiled",
+          "kind": "trophy",
+          "name": "Mission Unveiled",
+          "where": "Pops on its own when you reach the Nexus Tower.",
+          "trophyIds": [
+            6
+          ],
+          "heading": "Lunum Mines 05: Nexus Tower",
+          "headingNote": "Where you are: at the Nexus Tower, the end of the mines."
+        },
+        {
           "id": "lm-pl4",
           "kind": "collectible",
           "name": "Pure Lunum 4",
           "category": "Pure Lunum",
-          "heading": "Lunum Mines 05: Nexus Tower",
-          "headingNote": "Where you are: at the Nexus Tower. Reaching it gives Mission Unveiled.",
           "where": "Reward from Red Zone 2 back in area 04, but it counts for this area.",
           "images": [
             {
@@ -2939,11 +2932,22 @@
       "title": "Central Port 01 and 02: Port Entrance, Research Sector",
       "items": [
         {
+          "id": "p-awakening",
+          "kind": "trophy",
+          "name": "Awakening",
+          "where": "Pops when Hugh fixes Diana up. Right after, a scripted Sentinel fight starts: bullets do nothing, just dodge until Diana is repaired. The real Sentinel fight (Sentinel Breach) comes later in part C4.",
+          "trophyIds": [
+            7
+          ],
+          "heading": "Advanced Pragmatics",
+          "headingNote": "Where you are: right after the Lunum Mines, with Diana badly damaged. Some guides call this area Experimental Pragmatics. It has no collectibles, and you learn Cleansing here."
+        },
+        {
           "id": "cp-cleanse",
           "kind": "step",
           "name": "Cleansing: go back for these",
           "heading": "Central Port 01: Port Entrance",
-          "headingNote": "Where you are: off the train into Central Port, after Advanced Pragmatics (that area has no collectibles). You can now cleanse; a step below lists every earlier spot it opens.",
+          "headingNote": "Where you are: off the train into Central Port. You can now cleanse; this step lists every earlier spot it opens.",
           "where": "You learn Cleansing after fixing up Diana. It opens: MPA Safe Boxes 11 and 12 (part M3); Terra Dome Safe Boxes 8 and 9 and Pure Lunum 3 (part T2); Lunum Mines Storage Expander 1 and Safe Boxes 2 and 3 (part L1) and Safe Box 13 (part L4). Go now through the Escape Hatches, or leave them for after the story."
         },
         {
@@ -3292,15 +3296,15 @@
     {
       "id": "port-3",
       "short": "C4",
-      "title": "Central Port 04: Lunafilement Lab",
+      "title": "Central Port 04: Lunafilament Lab",
       "items": [
         {
           "id": "cp-eh4",
           "kind": "collectible",
           "name": "Escape Hatch 4",
           "category": "Escape Hatch",
-          "heading": "Central Port 04: Lunafilement Lab",
-          "headingNote": "Where you are: the room with taxis sticking out of the wall. The Sentinel fight (Sentinel Breach) is in this part.",
+          "heading": "Central Port 04: Lunafilament Lab",
+          "headingNote": "Where you are: the room with taxis sticking out of the wall. The Sentinel fight (Sentinel Breach) is behind the big 5-lock door here.",
           "where": "In the room with taxis sticking out of the wall.",
           "images": [
             {
@@ -3363,7 +3367,7 @@
           "kind": "collectible",
           "name": "Safe Box 5",
           "category": "Safe Box",
-          "where": "Through the door to the right of Escape Hatch 4 is a door with 5 locks. On the ground floor there, cleanse the dead Lunafilement to find the box.",
+          "where": "Through the door to the right of Escape Hatch 4 is a door with 5 locks. On the ground floor there, cleanse the dead Lunafilament to find the box.",
           "images": [
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/2026040823343573.jpg",
@@ -3423,7 +3427,7 @@
           "kind": "collectible",
           "name": "Safe Box 6",
           "category": "Safe Box",
-          "where": "Now the left side of Escape Hatch 4. After Hugh asks Diana whether she can cleanse people, go upstairs, cleanse the dead Lunafilement in the next room and drop down.",
+          "where": "Now the left side of Escape Hatch 4. After Hugh asks Diana whether she can cleanse people, go upstairs, cleanse the dead Lunafilament in the next room and drop down.",
           "images": [
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/2026040823455963.jpg",
@@ -3446,6 +3450,15 @@
               "credit": "PowerPyx",
               "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
             }
+          ]
+        },
+        {
+          "id": "p-sentinel",
+          "kind": "trophy",
+          "name": "Sentinel Breach",
+          "where": "Once all 5 locks of the big door are open, go back to it and restock first: the Sentinel waits behind it. Beat it for this trophy.",
+          "trophyIds": [
+            8
           ]
         },
         {
@@ -3630,6 +3643,15 @@
               "sourcePage": "https://www.powerpyx.com/pragmata-central-port-collectible-locations/"
             }
           ]
+        },
+        {
+          "id": "p-promise",
+          "kind": "trophy",
+          "name": "Our Promise",
+          "where": "Beat the final boss at the Orbital Elevator and watch the credits. Any difficulty counts.",
+          "trophyIds": [
+            9
+          ]
         }
       ]
     },
@@ -3706,7 +3728,7 @@
     },
     {
       "trophyId": 21,
-      "tip": "Sweeper bot spots: MPA 03 (part M3), MPA 04, Lunum Mines 02 and Lunum Mines 03. Spawns are random.",
+      "tip": "Sweeper bot spots: MPA 03 and MPA 04 (both part M3), Lunum Mines 02 (part L1) and Lunum Mines 03 (part L3). Spawns are random; each spot has a reminder in its part.",
       "missable": true
     }
   ],
@@ -3755,6 +3777,11 @@
       "title": "Exophase: Pragmata trophy list",
       "url": "https://www.exophase.com/game/pragmata-psn/trophies/",
       "kind": "other"
+    },
+    {
+      "title": "GameTrek: Pragmata walkthrough and trophy guide",
+      "url": "https://gmtreks.com/pragmata/main-story/14",
+      "kind": "guide"
     }
   ]
 }
