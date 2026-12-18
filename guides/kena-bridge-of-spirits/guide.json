@@ -43,87 +43,6 @@
       ]
     }
   ],
-  "sections": [
-    {
-      "id": "combat",
-      "short": "C",
-      "title": "Combat tricks (in story order)",
-      "items": [
-        {
-          "id": "c-quick-draw",
-          "kind": "trophy",
-          "name": "Quick Draw",
-          "where": "Hit 3 critical spots within 3 seconds. Use the small red explosive enemies (from the Fields onward): their glowing red sack is a critical spot. Best spot: the red-water platform ride in the Village Heart caves (Adira's Regret), where they come in threes. Tap the bow instead of charging.",
-          "trophyIds": [
-            24
-          ]
-        },
-        {
-          "id": "c-return",
-          "kind": "trophy",
-          "name": "Return to Sender",
-          "where": "Mages are story enemies: the first is a mini-boss after you restore the Ancient Shrines in the Forgotten Forest, two more on the way through the Village Heart caves. Save first, wear it down with the bow, then parry its red homing orb just before it hits so it flies back and finishes it. Do not raise the shield early.",
-          "missable": true,
-          "missableNote": "Mages only appear in the story; reload your save if it fails.",
-          "trophyIds": [
-            28
-          ]
-        },
-        {
-          "id": "c-triple-threat",
-          "kind": "trophy",
-          "name": "Triple Threat",
-          "where": "Weaken three enemies with the bow until each needs one more hit, group them, then parry one attack: the parry's small burst finishes all three.",
-          "trophyIds": [
-            29
-          ]
-        },
-        {
-          "id": "c-sharpshooter",
-          "kind": "trophy",
-          "name": "Sharpshooter",
-          "where": "After you get Bombs (Storehouse area, about halfway): throw a bomb at a weakened enemy and shoot it with the bow while it is still in the air. Jump and aim mid-air to slow time.",
-          "trophyIds": [
-            26
-          ]
-        },
-        {
-          "id": "c-triple-tap",
-          "kind": "trophy",
-          "name": "Triple Tap",
-          "where": "After you get Dash (late, back in the Village after the Village Heart): the first group on the Mask Maker path has three small enemies and one ranged one. Weaken the small ones, lure them next to the ranged enemy and dash through all of them. The dash hits only about one metre around.",
-          "trophyIds": [
-            31
-          ]
-        }
-      ]
-    },
-    {
-      "id": "progress",
-      "short": "U",
-      "title": "Upgrades and Master",
-      "items": [
-        {
-          "id": "u-upgrades",
-          "kind": "trophy",
-          "name": "Skillful Spirit Guide",
-          "where": "Buy all 18 upgrades (14 for Kena, 4 for the Rot). Points come from the story and collectibles; spend them right away.",
-          "trophyIds": [
-            35
-          ]
-        },
-        {
-          "id": "u-master",
-          "kind": "trophy",
-          "name": "Master Spirit Guide",
-          "where": "Finish the whole game on Master.",
-          "trophyIds": [
-            41
-          ]
-        }
-      ]
-    }
-  ],
   "trophyTips": [
     {
       "trophyId": 41,
@@ -140,6 +59,102 @@
       "title": "PowerPyx: Kena trophy guide and roadmap",
       "url": "https://www.powerpyx.com/kena-bridge-of-spirits-trophy-guide-roadmap/",
       "kind": "guide"
+    }
+  ],
+  "sections": [
+    {
+      "id": "progress",
+      "short": "Any",
+      "title": "All run long",
+      "anyTime": true,
+      "items": [
+        {
+          "id": "u-upgrades",
+          "kind": "trophy",
+          "name": "Skillful Spirit Guide",
+          "where": "Buy all 18 upgrades (14 for Kena, 4 for the Rot). Points come from the story and collectibles; spend them right away.",
+          "trophyIds": [
+            35
+          ],
+          "heading": "Upgrades",
+          "headingNote": "Where you are: spend Karma as soon as you have it, all through the Master run."
+        },
+        {
+          "id": "c-triple-threat",
+          "kind": "trophy",
+          "name": "Triple Threat",
+          "where": "Weaken three enemies with the bow until each needs one more hit, group them, then parry one attack: the parry's small burst finishes all three.",
+          "trophyIds": [
+            29
+          ],
+          "heading": "Any fight",
+          "headingNote": "Where you are: any group of three small enemies."
+        }
+      ]
+    },
+    {
+      "id": "combat",
+      "short": "M",
+      "title": "The Master run, in story order",
+      "items": [
+        {
+          "id": "c-quick-draw",
+          "kind": "trophy",
+          "name": "Quick Draw",
+          "where": "Hit 3 critical spots within 3 seconds. Use the small red explosive enemies (from the Fields onward): their glowing red sack is a critical spot. Best spot: the red-water platform ride in the Village Heart caves (Adira's Regret), where they come in threes. Tap the bow instead of charging.",
+          "trophyIds": [
+            24
+          ],
+          "heading": "The Fields",
+          "headingNote": "Where you are: from the Fields onward, where the red explosive enemies appear."
+        },
+        {
+          "id": "c-return",
+          "kind": "trophy",
+          "name": "Return to Sender",
+          "where": "Mages are story enemies: the first is a mini-boss after you restore the Ancient Shrines in the Forgotten Forest, two more on the way through the Village Heart caves. Save first, wear it down with the bow, then parry its red homing orb just before it hits so it flies back and finishes it. Do not raise the shield early.",
+          "missable": true,
+          "missableNote": "Mages only appear in the story; reload your save if it fails.",
+          "trophyIds": [
+            28
+          ],
+          "heading": "Forgotten Forest and the Villa",
+          "headingNote": "Where you are: the first Mage after the Ancient Shrines, more on the way through the Villa."
+        },
+        {
+          "id": "c-sharpshooter",
+          "kind": "trophy",
+          "name": "Sharpshooter",
+          "where": "After you get Bombs (Storehouse area, about halfway): throw a bomb at a weakened enemy and shoot it with the bow while it is still in the air. Jump and aim mid-air to slow time.",
+          "trophyIds": [
+            26
+          ],
+          "heading": "After the Storehouse",
+          "headingNote": "Where you are: about halfway, once you have Bombs."
+        },
+        {
+          "id": "c-triple-tap",
+          "kind": "trophy",
+          "name": "Triple Tap",
+          "where": "After you get Dash (late, back in the Village after the Village Heart): the first group on the Mask Maker path has three small enemies and one ranged one. Weaken the small ones, lure them next to the ranged enemy and dash through all of them. The dash hits only about one metre around.",
+          "trophyIds": [
+            31
+          ],
+          "heading": "The Mask Maker path",
+          "headingNote": "Where you are: late, back in the Village after the Village Heart, once you have Dash."
+        },
+        {
+          "id": "u-master",
+          "kind": "trophy",
+          "name": "Master Spirit Guide",
+          "where": "Finish the whole game on Master.",
+          "trophyIds": [
+            41
+          ],
+          "heading": "The end",
+          "headingNote": "Where you are: the final boss on Master."
+        }
+      ]
     }
   ]
 }

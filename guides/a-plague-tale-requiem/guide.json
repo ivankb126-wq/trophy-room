@@ -66,7 +66,9 @@
           ],
           "trophyIds": [
             20
-          ]
+          ],
+          "heading": "The Warehouse",
+          "headingNote": "Where you are: A Burden of Blood, sub-chapter \"The Warehouse\", objective \"escape the fort\". Use Chapter Select."
         }
       ]
     },
@@ -91,7 +93,9 @@
           ],
           "trophyIds": [
             20
-          ]
+          ],
+          "heading": "Risky Itinerary",
+          "headingNote": "Where you are: Protector's Duty, sub-chapter \"Risky Itinerary\", objective \"reach the Order's boat\". Use Chapter Select."
         }
       ]
     },
@@ -122,7 +126,9 @@
           ],
           "trophyIds": [
             20
-          ]
+          ],
+          "heading": "Reaction ferry",
+          "headingNote": "Where you are: In Our Wake, sub-chapter \"Reaction ferry\", objective \"reach the boat\". Use Chapter Select."
         }
       ]
     },
@@ -147,7 +153,9 @@
           ],
           "trophyIds": [
             20
-          ]
+          ],
+          "heading": "Call of the rats",
+          "headingNote": "Where you are: Leaving All Behind, sub-chapter \"Call of the rats\", objective \"find a way out of the building\". Use Chapter Select."
         }
       ]
     },
@@ -172,7 +180,9 @@
           ],
           "trophyIds": [
             20
-          ]
+          ],
+          "heading": "More Rats",
+          "headingNote": "Where you are: Felons, sub-chapter \"More Rats\", objective \"find the smugglers' hideout\". Use Chapter Select."
         }
       ]
     },
@@ -197,7 +207,9 @@
           ],
           "trophyIds": [
             20
-          ]
+          ],
+          "heading": "Exploration",
+          "headingNote": "Where you are: Tales and Revelations, sub-chapter \"Exploration\", objective \"follow the bird statues\". Use Chapter Select."
         },
         {
           "id": "chest-7",
@@ -240,7 +252,9 @@
           ],
           "trophyIds": [
             20
-          ]
+          ],
+          "heading": "In the courtyard",
+          "headingNote": "Where you are: Bloodline, sub-chapter \"In the courtyard\", objective \"use Sophia's prism\". Use Chapter Select."
         }
       ]
     },
@@ -265,7 +279,9 @@
           ],
           "trophyIds": [
             20
-          ]
+          ],
+          "heading": "Rat tank",
+          "headingNote": "Where you are: The Cradle of Centuries, sub-chapter \"Rat tank\", objective \"explore the rest of the underground\". Use Chapter Select."
         }
       ]
     },
@@ -290,7 +306,9 @@
           ],
           "trophyIds": [
             20
-          ]
+          ],
+          "heading": "Ruined village",
+          "headingNote": "Where you are: Nothing Left, sub-chapter \"Ruined village\", objective \"reach the port\". Use Chapter Select."
         }
       ]
     }
