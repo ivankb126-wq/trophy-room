@@ -1,0 +1,2408 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "007 First Light",
+  "platform": "PS5",
+  "sectionLabel": "Chapters",
+  "overview": {
+    "difficulty": "2 of 10 (PowerPyx)",
+    "time": "About 20 hours",
+    "playthroughs": "One. Chapter Select stays open, so anything you miss can be replayed",
+    "missableTrophies": "None: Chapter Select replays everything",
+    "onlineTrophies": "4 TacSim trophies need an internet connection",
+    "glitchyTrophies": "None, but collectible and TacSim Level 3 trophies can pop late",
+    "difficultyTrophies": "None: the easiest difficulty, Novice, is fine",
+    "notes": "There is only one autosave (no manual saves). Equip the Laser Strap in Chapter 9: collectibles in Chapters 10 and 12 need it, and Chapter Select may give you other gadgets, so replay from Chapter 9 if one is out of reach. Trophy numbers come from the PowerPyx list order and are checked once you start the game and it syncs.",
+    "platinumEstimate": {
+      "difficulty": 2,
+      "hoursMin": 20,
+      "source": "https://www.powerpyx.com/007-first-light-trophy-guide-roadmap/"
+    }
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Story and collectibles (about 20 hours)",
+      "steps": [
+        {
+          "id": "st1-1",
+          "text": "Play on Novice and go chapter by chapter: all 92 collectibles, the story trophies and the combat trophies are listed where they happen."
+        },
+        {
+          "id": "st1-2",
+          "text": "Hold L1 to scan: collectibles light up yellow."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "TacSim (about 30 minutes, online)",
+      "steps": [
+        {
+          "id": "st2-1",
+          "text": "Title Screen > Tactical Simulations: one Escalation through tier 3, one Operation after the story, Clearance Level 3."
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "title": "Mop-up",
+      "steps": [
+        {
+          "id": "st3-1",
+          "text": "Use Chapter Select for anything still open."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "ch1",
+      "short": "1",
+      "title": "Chapter 1: Against the Odds",
+      "items": [
+        {
+          "id": "card-7-of-acorns",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: 7 of Acorns",
+          "where": "After the two men crash the car and ask you to move it: on the shelves to the right of the remote.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Deployment Camp",
+          "headingNote": "Where you are: Chapter 1, Against the Odds. Checkpoint 4, Deployment Camp."
+        },
+        {
+          "id": "legacy-cruciform-key",
+          "kind": "collectible",
+          "category": "Legacy Item",
+          "name": "Legacy Item: Cruciform Key",
+          "where": "Once you drop into the enemy camp, go into container F8: on a shelf.",
+          "trophyIds": [
+            37,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Central Camp",
+          "headingNote": "Where you are: Checkpoint 6, Central Camp."
+        },
+        {
+          "id": "postcard-iceland-postcard",
+          "kind": "collectible",
+          "category": "Postcard",
+          "name": "Postcard: Iceland Postcard",
+          "where": "From F8 turn right into container B2. Take down the man at the desk; it is on the desk.",
+          "trophyIds": [
+            19,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-3.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "memento-satellite-part",
+          "kind": "collectible",
+          "category": "Memento",
+          "name": "Memento: Satellite Part",
+          "where": "Container G9, the one the story sends you into: right in front of you as you enter.",
+          "trophyIds": [
+            21,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-4.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "t-icebreaker",
+          "kind": "trophy",
+          "name": "Icebreaker",
+          "where": "Story: pops at the end of the chapter, not right after the helicopter crash.",
+          "trophyIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "short": "3",
+      "title": "Chapter 3: The Needle’s Eye",
+      "items": [
+        {
+          "id": "postcard-malta-postcard",
+          "kind": "collectible",
+          "category": "Postcard",
+          "name": "Postcard: Malta Postcard",
+          "where": "As soon as you get control, walk ahead: on a small folding table with water bottles, to the right near the training ground.",
+          "trophyIds": [
+            19,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-5-a.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Basic training",
+          "headingNote": "Where you are: Chapter 3, The Needle’s Eye. Checkpoint 1, Basic training."
+        },
+        {
+          "id": "t-sleight",
+          "kind": "trophy",
+          "name": "Sleight of hand",
+          "where": "Comes during the training here: shoot the hand of an enemy who aims at you.",
+          "trophyIds": [
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "short": "4",
+      "title": "Chapter 4: The Heart of the Matter",
+      "items": [
+        {
+          "id": "intel-workshop-notice",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Workshop Notice",
+          "where": "Q-Lab, where you meet Q and Selina Tan: back right corner, on the cupboard where two scientists are chatting.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-5-b.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Q-Lab",
+          "headingNote": "Where you are: Chapter 4, The Heart of the Matter. Checkpoint 4, Q-Lab."
+        },
+        {
+          "id": "intel-recruit-stats",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Recruit Stats",
+          "where": "Same room, only after you have talked to Q and done the Q-Watch tutorial: the screen behind where Q first stood, next to the test chamber with the green Range Rover. From now on the Q-Watch scan (hold L1) lights collectibles up in yellow.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-5-c.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "short": "5",
+      "title": "Chapter 5: A New Home",
+      "items": [
+        {
+          "id": "intel-family-photo",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Family Photo",
+          "where": "When you arrive at your new home, walk straight into the living room: on the cupboard in the right corner.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-6.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Home",
+          "headingNote": "Where you are: Chapter 5, A New Home. Checkpoint 1, Home."
+        },
+        {
+          "id": "intel-dress-box",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Dress Box",
+          "where": "Cressida's bedroom at the end of the hallway (story objective): the gift box on her bed.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-7.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "card-under-of-acorns",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: Under of Acorns",
+          "where": "Hack open the first gate, then walk back to the start and up the stairs to the platform where Greenway explained the rules: on the ledge straight ahead. The stairs only open after that first gate.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-under-of-acorns.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Advanced Training",
+          "headingNote": "Where you are: Checkpoint 2, Advanced Training."
+        },
+        {
+          "id": "t-soft-landing",
+          "kind": "trophy",
+          "name": "Soft landing",
+          "where": "Hold the grab button on an enemy (keep holding) and run him off a ledge, for example the top of a ladder: you both fall and he is knocked out. Good spot: checkpoint 10, Steal the flag.",
+          "trophyIds": [
+            24
+          ],
+          "heading": "Search the compound",
+          "headingNote": "Where you are: Checkpoint 10, Search the compound."
+        },
+        {
+          "id": "card-7-of-roses",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: 7 of Roses",
+          "where": "Down at the pier, the big double door by the stairs: kick it in (enemies hear it) or take the key from the enemy on the stairs. On pallets in the room ahead with three enemies.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-8-a.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "t-hell-live",
+          "kind": "trophy",
+          "name": "He'll live",
+          "where": "Keep shooting an enemy in the legs until he goes down: the last shot must hit a leg. Any fight works; the compound here is a good one.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "t-malta",
+          "kind": "trophy",
+          "name": "From Malta with love",
+          "where": "Story: pops at the end of this chapter.",
+          "trophyIds": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "short": "6",
+      "title": "Chapter 6: A Night Out",
+      "items": [
+        {
+          "id": "memento-cocktail-napkin",
+          "kind": "collectible",
+          "category": "Memento",
+          "name": "Memento: Cocktail Napkin",
+          "where": "On the counter behind the bar, along the Staff only route. Bluff your way in, or make the bartender sick with the Dartphone.",
+          "trophyIds": [
+            21,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-8-b.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Get upstairs",
+          "headingNote": "Where you are: Chapter 6, A Night Out. Checkpoint 5, Get upstairs."
+        },
+        {
+          "id": "card-ober-of-bells",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: Ober of Bells",
+          "where": "In the disco room go behind the stage, climb the backstage scaffolding and cross the pipes: on the floor just before you jump to the second floor (the Above and beyond objective).",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-8-c.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "t-exit-plan",
+          "kind": "trophy",
+          "name": "Always have an exit plan",
+          "where": "Walk in front of people in a restricted area until a confrontation starts (bluff or comply). During it, hold the Q-Watch button and use a gadget that distracts them. Gadgets unlock in Chapter 4; any restricted area works.",
+          "trophyIds": [
+            32
+          ]
+        },
+        {
+          "id": "t-shaken",
+          "kind": "trophy",
+          "name": "Shaken not stirred",
+          "where": "Story: pops at the end of this chapter. TacSim Escalations open now (see the TacSim part).",
+          "trophyIds": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch7",
+      "short": "7",
+      "title": "Chapter 7: A Matter of Considerable Delicacy",
+      "items": [
+        {
+          "id": "legacy-dagger-shoes",
+          "kind": "collectible",
+          "category": "Legacy Item",
+          "name": "Legacy Item: Dagger Shoes",
+          "where": "Back in the Q-Lab, go right into Q-07 Wearables. After the talk with Q: the shoes on the table.",
+          "trophyIds": [
+            37,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-8-d.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Field Equipment",
+          "headingNote": "Where you are: Chapter 7, A Matter of Considerable Delicacy. Checkpoint 3, Field Equipment."
+        },
+        {
+          "id": "intel-arrowhead-report",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Arrowhead Report",
+          "where": "Step out of the lift to Moneypenny's floor and go the opposite way from the objective: on the middle desk at the far end of the floor.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-9.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Operations",
+          "headingNote": "Where you are: Checkpoint 7, Operations."
+        },
+        {
+          "id": "intel-009-profile",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: 009 Profile",
+          "where": "On the desk in Moneypenny's office.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-10.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Master Manipulator",
+          "headingNote": "Where you are: Checkpoint 8, Master Manipulator."
+        }
+      ]
+    },
+    {
+      "id": "ch8",
+      "short": "8",
+      "title": "Chapter 8: All the Time in the World",
+      "items": [
+        {
+          "id": "card-ace-of-acorns",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: Ace of Acorns",
+          "where": "After you park and go on foot: up the stairs, then down the next stairs on the left. On the railing.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-11.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "In Position",
+          "headingNote": "Where you are: Chapter 8, All the Time in the World. Checkpoint 2, In Position."
+        },
+        {
+          "id": "memento-pillow-mint",
+          "kind": "collectible",
+          "category": "Memento",
+          "name": "Memento: Pillow Mint",
+          "where": "From the big hall full of guests, go left to the Staff Only room just before the stairs down. Distract the staffer walking there (Dartphone, or the vacuum cleaner at the top of the stairs) and pickpocket his key. Inside the room: on the wooden cabinet beside a chair that blocks a door. The same room has the Room 205 keycard.",
+          "trophyIds": [
+            21,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-12.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "The game is on",
+          "headingNote": "Where you are: Checkpoint 3, The game is on."
+        },
+        {
+          "id": "legacy-chess-biography",
+          "kind": "collectible",
+          "category": "Legacy Item",
+          "name": "Legacy Item: Chess Biography",
+          "where": "From the big hall go down the stairs on the left, take the next right and walk to the end of the hallway past an old woman you can listen in on: on the small table where two men talk about an Aston Martin.",
+          "trophyIds": [
+            37,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-13.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "card-ober-of-shields",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: Ober of Shields",
+          "where": "Back in the central hall with the chess game on stage, go along the left side into the Dining Room (seven round tables): on the table in the front left corner as you enter.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-14-a.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "memento-championship-badge",
+          "kind": "collectible",
+          "category": "Memento",
+          "name": "Memento: Championship Badge",
+          "where": "Back in the chess hall, squeeze through the gap in the boxes on the left to get backstage, then turn left into a side corridor: on a big black crate.",
+          "trophyIds": [
+            21,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-14-b.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "card-6-of-roses",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: 6 of Roses",
+          "where": "Downstairs at reception, go through the white door behind the desk to the Manager's Office in the back right corner (distract the guard, or go through the Staff Only room with two maids). The safe under the desk opens with 1952, the year on the middle wine bottle in the room.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-15.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "t-shocking",
+          "kind": "trophy",
+          "name": "Positively shocking",
+          "where": "Checkpoint 5, the laundry: keep a taser enemy (holster and vest) and one other enemy alive. When the blue taser line appears, hold grab on the other enemy and charge along the blue line so the taser hits him.",
+          "trophyIds": [
+            26
+          ],
+          "heading": "The laundry",
+          "headingNote": "Where you are: Checkpoint 5, The laundry."
+        },
+        {
+          "id": "t-firestarter",
+          "kind": "trophy",
+          "name": "Firestarter",
+          "where": "Same laundry: hold grab and push an enemy into the wall fire extinguisher in the back left corner of where you come in.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "postcard-slovakia-postcard",
+          "kind": "collectible",
+          "category": "Postcard",
+          "name": "Postcard: Slovakia Postcard",
+          "where": "Room 205, next to Room 206: pickpocket the keycard from the maid walking outside (distract her with the vacuum or a Dartphone dart), or use the keycard from the Staff Only room. On the bedside table.",
+          "trophyIds": [
+            19,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-16-a.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Accessing Room 206",
+          "headingNote": "Where you are: Checkpoint 7, Accessing Room 206."
+        },
+        {
+          "id": "card-6-of-acorns",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: 6 of Acorns",
+          "where": "After the story takes you through Room 206: at the end of the service corridor with the big blue cable, go through the door and left onto the terrace. On a table. The terrace stays locked until this objective.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-16-b.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Delivery Area",
+          "headingNote": "Where you are: Checkpoint 8, Delivery Area."
+        },
+        {
+          "id": "card-7-of-bells",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: 7 of Bells",
+          "where": "After the dining room puzzle (Lion, Snake, Goat) you reach a dark cellar. Vault the first table and turn left into the room with prison bars: on the crate before you squeeze through a gap.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-17.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "The vanishing",
+          "headingNote": "Where you are: Checkpoint 10, The vanishing."
+        },
+        {
+          "id": "t-expect",
+          "kind": "trophy",
+          "name": "I expect you to die",
+          "where": "Story: after you beat the blond man in the cellar and disarm the bomb.",
+          "trophyIds": [
+            4
+          ]
+        },
+        {
+          "id": "t-skyfall",
+          "kind": "trophy",
+          "name": "Skyfall",
+          "where": "Story: pops at the end of this chapter.",
+          "trophyIds": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch9",
+      "short": "9",
+      "title": "Chapter 9: Out of the Ashes",
+      "items": [
+        {
+          "id": "s-laser",
+          "kind": "step",
+          "name": "Equip the Laser Strap",
+          "where": "At the gadget table in the Q-Lab (story), equip the new Laser Strap. Several collectibles in Chapters 10 and 12 need it.",
+          "heading": "Start of the chapter",
+          "headingNote": "Where you are: Chapter 9, Out of the Ashes."
+        },
+        {
+          "id": "intel-facial-composite",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Facial Composite",
+          "where": "Take the lift up to Operations and go behind it: on the back left cabinet.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-18-b.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Talk to Moneypenny",
+          "headingNote": "Where you are: Checkpoint 5, Talk to Moneypenny."
+        },
+        {
+          "id": "t-laser-disarm",
+          "kind": "trophy",
+          "name": "Disarming personality",
+          "where": "With the Laser Strap equipped, let an armed enemy spot you and hit him with the laser while he aims (hold the Q-Watch button and its button). It needs blue battery charges. Do it in any fight from here.",
+          "trophyIds": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch10",
+      "short": "10",
+      "title": "Chapter 10: The Past Never Dies (market)",
+      "items": [
+        {
+          "id": "card-6-of-bells",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: 6 of Bells",
+          "where": "Leave the car and go on foot into the shipwreck with the market inside. Take the left path: in the bathroom.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-19.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Arriving at Aleph",
+          "headingNote": "Where you are: Chapter 10, The Past Never Dies. Checkpoint 2, Arriving at Aleph."
+        },
+        {
+          "id": "card-9-of-acorns",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: 9 of Acorns",
+          "where": "Go down to the market and right, to two guards you can listen in on: the card is inside their fish tank. Smash the tank with the Laser Strap.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-20-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Black Market",
+          "headingNote": "Where you are: Checkpoint 3, Black Market."
+        },
+        {
+          "id": "postcard-mauritania-postcard",
+          "kind": "collectible",
+          "category": "Postcard",
+          "name": "Postcard: Mauritania Postcard",
+          "where": "From the market entrance go left to the big red anchor stuck in the ground. Shoot the padlock of the fenced area with the Laser Strap: on the table inside.",
+          "trophyIds": [
+            19,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-21-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "card-ober-of-acorns",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: Ober of Acorns",
+          "where": "Leave that room and go left to a truck. On the wall behind it is a cabinet: open it with the Laser Strap.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-22-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "intel-delivery-box",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Delivery Box",
+          "where": "Take the open path next to the truck: on the stall just left of the shooting range, the back left corner of the market.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-23.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "card-ace-of-roses",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: Ace of Roses",
+          "where": "Back at the entrance ramp, walk straight through the market and the tunnel to the Fight Club. Upstairs, take the exit left of the bar onto a roof with training gear: in the small corner room, on a box.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-24-a.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "legacy-atac-device",
+          "kind": "collectible",
+          "category": "Legacy Item",
+          "name": "Legacy Item: ATAC Device",
+          "where": "At a stall across from the shooting range, listen in on a man on the phone talking about a crypto wallet. Track that objective (Touchpad) out of the market, past a brute on a roof, to the signal tower worth $50k. Drop down the ledges below the tower to a big metal beam and follow it to the end: on a crate.",
+          "trophyIds": [
+            37,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-24-b-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "memento-pirate-grillz",
+          "kind": "collectible",
+          "category": "Memento",
+          "name": "Memento: Pirate Grillz",
+          "where": "Only once you have the $100,000 for the auction: back at the start of the market, the merchant in a white shirt under a red umbrella, right of the pawn shop. Interact with it on his stand and you buy it.",
+          "trophyIds": [
+            21,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-24-c.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "t-auction",
+          "kind": "trophy",
+          "name": "Win, lose or die",
+          "where": "Story: after the drone auction, which you always win.",
+          "trophyIds": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch10-b",
+      "short": "10B",
+      "title": "Chapter 10: The Past Never Dies (ship)",
+      "items": [
+        {
+          "id": "card-banner-of-shields",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: Banner of Shields",
+          "where": "While you disarm the tripwires on the ship, go up the right staircase and turn round: at the front of the upper deck.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-25.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Find 009",
+          "headingNote": "Where you are: Chapter 10, The Past Never Dies, after the auction. Checkpoint 7, Find 009."
+        },
+        {
+          "id": "t-nobody",
+          "kind": "trophy",
+          "name": "Nobody lives forever",
+          "where": "Story: after sneaking through the ship with the tripwires.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "intel-photo-of-greenway",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Photo of Greenway",
+          "where": "While you investigate the crime scene: in the room at the end, on the left cupboard.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-26.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Examine the crime scene",
+          "headingNote": "Where you are: Checkpoint 8, Examine the crime scene."
+        },
+        {
+          "id": "memento-crocodile-tooth",
+          "kind": "collectible",
+          "category": "Memento",
+          "name": "Memento: Crocodile Tooth",
+          "where": "Behind the Land Rover, on the right, on a crate.",
+          "trophyIds": [
+            21,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-27.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Leaving Aleph",
+          "headingNote": "Where you are: Checkpoint 9, Leaving Aleph."
+        },
+        {
+          "id": "card-6-of-shields",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: 6 of Shields",
+          "where": "Inside the shipwreck, after the chain climb and the zip line: on a barrel in front of the blue pipe you climb to lower a drawbridge.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-28.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Find a way inside the shipwreck",
+          "headingNote": "Where you are: Checkpoint 10, Find a way inside the shipwreck."
+        },
+        {
+          "id": "t-short-fuse",
+          "kind": "trophy",
+          "name": "Short fuse",
+          "where": "Checkpoint 11, Ambush: hide behind cover and shoot an enemy while he swings his arm to throw a grenade. Aim slows time; the Q-Watch slows it too. Backup spot: Chapter 11, checkpoint 11.",
+          "trophyIds": [
+            27
+          ],
+          "heading": "Ambush",
+          "headingNote": "Where you are: Checkpoint 11, Ambush."
+        },
+        {
+          "id": "t-damp-squib",
+          "kind": "trophy",
+          "name": "Damp squib",
+          "where": "Same spot: when a grenade lands, look at it, hold the Q-Watch button and hack it before it goes off.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "t-trigger",
+          "kind": "trophy",
+          "name": "Trigger Mortis",
+          "where": "Story: pops at the end of this chapter.",
+          "trophyIds": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch11",
+      "short": "11",
+      "title": "Chapter 11: Uninvited",
+      "items": [
+        {
+          "id": "intel-bond-family-photo",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Bond Family Photo",
+          "where": "Bond's room: on the bedside table to the right of the bed.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-29.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Back home",
+          "headingNote": "Where you are: Chapter 11, Uninvited. Checkpoint 2, Back home."
+        },
+        {
+          "id": "card-8-of-acorns",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: 8 of Acorns",
+          "where": "First hall of the gala, back right corner, to the right of the reception desk: on a stone bench.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-30.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Gala Entrance",
+          "headingNote": "Where you are: Checkpoint 4, Gala Entrance."
+        },
+        {
+          "id": "legacy-concert-poster",
+          "kind": "collectible",
+          "category": "Legacy Item",
+          "name": "Legacy Item: Concert Poster",
+          "where": "Use the invitation to get into the gala room, then go to the back left corner into the Cafe: on the table in its back right corner.",
+          "trophyIds": [
+            37,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-33.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Get upstairs",
+          "headingNote": "Where you are: Checkpoint 5, Get upstairs."
+        },
+        {
+          "id": "intel-webb-industries-press-pack",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Webb Industries Press Pack",
+          "where": "Back in the hallway, go to the other end and into the press room on the right (big screen and cameras). Use the fuse box in the right corner to distract the guard, then bluff the woman: it is next to the guard.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-31.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "memento-anniversary-pin",
+          "kind": "collectible",
+          "category": "Memento",
+          "name": "Memento: Anniversary Pin",
+          "where": "Leave the press room and turn right: a single guard watches a restricted area at the end of the corridor. Distract him (Dartphone or Laser) and slip into the Cloakroom, turn right and squeeze through the gap: on the shelf.",
+          "trophyIds": [
+            21,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-32-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "card-ober-of-roses",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: Ober of Roses",
+          "where": "Next to the Cloakroom, kick down the door to the back hallway and go upstairs to a room with enemies. Clear them: the card is on a white box in the middle and is easy to miss.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-82.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "intel-security-notice",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Security Notice",
+          "where": "In the security area, go through the door at the front right: on the table.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-34.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Security Office",
+          "headingNote": "Where you are: Checkpoint 6, Security Office."
+        },
+        {
+          "id": "postcard-kensington-postcard",
+          "kind": "collectible",
+          "category": "Postcard",
+          "name": "Postcard: Kensington Postcard",
+          "where": "As you walk into the CCTV room: on a table to your left.",
+          "trophyIds": [
+            19,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-35.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "t-hard-man",
+          "kind": "trophy",
+          "name": "A hard man to kill",
+          "where": "Story: after the rooftop with the sniper.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "t-live-twice",
+          "kind": "trophy",
+          "name": "You only live twice",
+          "where": "Story: after the Murto boss fight.",
+          "trophyIds": [
+            10
+          ]
+        },
+        {
+          "id": "memento-tero-murto-locket",
+          "kind": "collectible",
+          "category": "Memento",
+          "name": "Memento: Tero Murto Locket",
+          "where": "After the Murto boss fight, the first room on the right in the next corridor is Room 4 Restoration: the metal box has the Restoration Room Keycard. Use it on Room 3 Restoration across the corridor: on the right table.",
+          "trophyIds": [
+            21,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-36-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Basement",
+          "headingNote": "Where you are: Checkpoint 7, Basement."
+        },
+        {
+          "id": "card-king-of-shields",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: King of Shields",
+          "where": "Once you are freed from the chair, turn round: on the table.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-37.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Storage room",
+          "headingNote": "Where you are: Checkpoint 9, Storage room."
+        },
+        {
+          "id": "card-8-of-roses",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: 8 of Roses",
+          "where": "After you jump across the light rig to the other balcony, go right: on a table.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-38.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "card-9-of-shields",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: 9 of Shields",
+          "where": "Drop into the courtyard, then go down to the dining hall in the back right corner. Crawl into the vent by the piano and break the padlock with the Laser Strap (or use code 3256 from the laptop in the library on the door): on a box in the maintenance room.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-39-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "The courtyard",
+          "headingNote": "Where you are: Checkpoint 10, The courtyard."
+        },
+        {
+          "id": "t-bin-lorry",
+          "kind": "trophy",
+          "name": "Agent under fire",
+          "where": "Story: pops at the end of this chapter.",
+          "trophyIds": [
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch12",
+      "short": "12",
+      "title": "Chapter 12: Knightfall",
+      "items": [
+        {
+          "id": "postcard-city-of-london-postcard",
+          "kind": "collectible",
+          "category": "Postcard",
+          "name": "Postcard: City of London Postcard",
+          "where": "After Greenway boosts you onto the statue, jump to the next balcony, follow it left and hop the railing. Shimmy along the ledge and climb in the window: on the counter to the left.",
+          "trophyIds": [
+            19,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-40-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Executive 1st Floor",
+          "headingNote": "Where you are: Chapter 12, Knightfall. Checkpoint 2, Executive 1st Floor."
+        },
+        {
+          "id": "intel-wooden-spoon",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Wooden Spoon",
+          "where": "Go downstairs into the bathroom and kick open the left stall for the office key. The locked door near the objective opens: R. Finch's office on the left, on a stand on the right.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-41-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "card-banner-of-roses",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: Banner of Roses",
+          "where": "One floor up with Greenway, at the end of the hallway on the right: the Maintenance room. Open the ceiling vent with the Laser Strap and climb in: on the floor of the vent.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-42-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "card-banner-of-bells",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: Banner of Bells",
+          "where": "After talking to Greenway at the railing by the two waterfalls, climb over and shimmy along the ledge between them. Turn left, hack the door sensor in the locked room and wait for Greenway to open it: on the billiard table.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-43-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "memento-office-toy",
+          "kind": "collectible",
+          "category": "Memento",
+          "name": "Memento: Office Toy",
+          "where": "In the hallway with the sensors, go down the right hallway and move the furniture with Greenway. Crawl into the vent and take the first exit on the left: on the counter at the top right of the office.",
+          "trophyIds": [
+            21,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-44.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "intel-employment-contract",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Employment Contract",
+          "where": "Back in the vent, take the other exit to the second office: on the left side of the desk.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-45.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "card-7-of-shields",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: 7 of Shields",
+          "where": "One floor up (Level 3), near the end of the hallway go left into the office marked Bohr, then hack the door of the Einstein office: on the desk. To go on, wait for Greenway to call you to the railing and climb the bookshelf by the bare tree for the Security Access Key.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-46.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "card-king-of-acorns",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: King of Acorns",
+          "where": "With the Security Access Key, go back towards the start of the Level 3 hallway and open the side doors to the balcony: on the table.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-47.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "t-penthouse",
+          "kind": "trophy",
+          "name": "All time high",
+          "where": "Story: when you get into the penthouse.",
+          "trophyIds": [
+            12
+          ],
+          "heading": "The Penthouse",
+          "headingNote": "Where you are: Checkpoint 3, The Penthouse."
+        },
+        {
+          "id": "legacy-blades-club-badge",
+          "kind": "collectible",
+          "category": "Legacy Item",
+          "name": "Legacy Item: Blades Club Badge",
+          "where": "As you enter the penthouse, turn right: on the bar table.",
+          "trophyIds": [
+            37,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-48-a.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "intel-psych-profile",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Psych Profile",
+          "where": "Back right corner of the penthouse, on the shelf. The safe code for the story is 1493 (diploma, painting, video game, scale model).",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-48-b.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "card-under-of-shields",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: Under of Shields",
+          "where": "When you reach the stairs up to the flight deck, go down instead: on a crate.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-49-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Cargo floor",
+          "headingNote": "Where you are: Checkpoint 9, Cargo floor."
+        },
+        {
+          "id": "t-no-time",
+          "kind": "trophy",
+          "name": "No time to die",
+          "where": "Story: pops at the end of this chapter.",
+          "trophyIds": [
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch13",
+      "short": "13",
+      "title": "Chapter 13: Going Old School",
+      "items": [
+        {
+          "id": "intel-driving-gloves",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Driving Gloves",
+          "where": "When you meet Q: on a desk to the right.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-50.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "In the zone",
+          "headingNote": "Where you are: Chapter 13, Going Old School. Checkpoint 4, In the zone."
+        }
+      ]
+    },
+    {
+      "id": "ch14",
+      "short": "14",
+      "title": "Chapter 14: Time to Die",
+      "items": [
+        {
+          "id": "card-banner-of-acorns",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: Banner of Acorns",
+          "where": "Inside the villa, go upstairs and down the right hallway into the bathroom: on the sink counter.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-51.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "A Package from Q",
+          "headingNote": "Where you are: Chapter 14, Time to Die. Checkpoint 3, A Package from Q."
+        },
+        {
+          "id": "card-8-of-shields",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: 8 of Shields",
+          "where": "After the reception, follow the signs to the Tranquility platform next to the Ocean View Bar: on top of a lantern near the edge.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-52.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "The three targets",
+          "headingNote": "Where you are: Checkpoint 5, The three targets."
+        },
+        {
+          "id": "card-9-of-roses",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: 9 of Roses",
+          "where": "Go down the stairs into the Tranquility Cave. Near the end, listen in on the man on the phone, dart him with the Dartphone and pickpocket the Storage Key. The storage room next to him: on the shelf on the left. The yoga disguise is in this room too (read the wall note and take the yoga mat).",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-53-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "card-under-of-bells",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: Under of Bells",
+          "where": "Inside the Hung Villa, go upstairs to Ramon Hernandez (story). Then the bathroom: on the sink counter. The yoga disguise lets you walk around freely.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-54.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "legacy-tarot-deck",
+          "kind": "collectible",
+          "category": "Legacy Item",
+          "name": "Legacy Item: Tarot Deck",
+          "where": "After talking to Ramon, go into the bedroom: on the bedside table left of the bed.",
+          "trophyIds": [
+            37,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-55.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "card-king-of-roses",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: King of Roses",
+          "where": "Follow the signs to the Lotus Bar (out of Ramon's villa, straight ahead and the next left): on the counter at the back.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-56.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "intel-keynote-presentation",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Keynote Presentation",
+          "where": "After the scene with Theresa Lorca: on the ground at your feet, in front of the pool.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-57.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "postcard-vietnam-postcard",
+          "kind": "collectible",
+          "category": "Postcard",
+          "name": "Postcard: Vietnam Postcard",
+          "where": "Ocean View Bar, where you meet Ellis White: on one of the tables on the right. Climb the railing left of the guards, or pickpocket the Party Flyer from the girls leaving the area.",
+          "trophyIds": [
+            19,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-58.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "memento-diving-watch",
+          "kind": "collectible",
+          "category": "Memento",
+          "name": "Memento: Diving Watch",
+          "where": "After tying the bow tie, turn round: on the bedside table right of the bed.",
+          "trophyIds": [
+            21,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-59.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Suit up",
+          "headingNote": "Where you are: Checkpoint 7, Suit up."
+        },
+        {
+          "id": "intel-caliban-profile",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Caliban Profile",
+          "where": "Same room: turn round and go through the left hallway. On the counter as you enter the living room.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-60.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "t-lorca",
+          "kind": "trophy",
+          "name": "Double or die",
+          "where": "Story: after the Murto boss fight.",
+          "trophyIds": [
+            14
+          ]
+        },
+        {
+          "id": "intel-gun-case",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Gun Case",
+          "where": "Once you are free of the handcuffs: on a wooden cable drum on the right.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-61.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Tracking Damien",
+          "headingNote": "Where you are: Checkpoint 15, Tracking Damien."
+        },
+        {
+          "id": "t-damien",
+          "kind": "trophy",
+          "name": "You know my name",
+          "where": "Story: pops at the end of this chapter.",
+          "trophyIds": [
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch15",
+      "short": "15",
+      "title": "Chapter 15: Man of the Hour",
+      "items": [
+        {
+          "id": "memento-niko-murto-locket",
+          "kind": "collectible",
+          "category": "Memento",
+          "name": "Memento: Niko Murto Locket",
+          "where": "In the room where the objective starts: on a desk on the second lowest level, where you can talk to Basil. Slightly left and down the short stairs.",
+          "trophyIds": [
+            21,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-62.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Stand down",
+          "headingNote": "Where you are: Chapter 15, Man of the Hour. Checkpoint 2, Stand down."
+        },
+        {
+          "id": "legacy-trilby-hat",
+          "kind": "collectible",
+          "category": "Legacy Item",
+          "name": "Legacy Item: Trilby Hat",
+          "where": "In the Q-Lab, Q-07 Wearables by the lift: in one of the changing rooms.",
+          "trophyIds": [
+            37,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-63.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "The betrayal",
+          "headingNote": "Where you are: Checkpoint 4, The betrayal."
+        },
+        {
+          "id": "postcard-q-lab-postcard",
+          "kind": "collectible",
+          "category": "Postcard",
+          "name": "Postcard: Q-Lab Postcard",
+          "where": "Go into Q-01 Gym, climb the lockers and jump to the ledge into the hallway: on a table at its end. Climb back down to equip gadgets (Laser Strap and Dartphone are good picks).",
+          "trophyIds": [
+            19,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-64.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "intel-qs-photo",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Q’s Photo",
+          "where": "Get into Q-03 Stress Testing by hitting the fire extinguisher above the door scanner with a gadget (the Laser Strap works). Inside, open the locked cabinet with 4397, the number plate of the car in the test chamber.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-65.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "t-solo",
+          "kind": "trophy",
+          "name": "Solo",
+          "where": "Story: pops at the end of this chapter.",
+          "trophyIds": [
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch16",
+      "short": "16",
+      "title": "Chapter 16: Wave of the Future",
+      "items": [
+        {
+          "id": "card-under-of-roses",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: Under of Roses",
+          "where": "Past the first group of enemies, inside the building: at the end of the hallway before the yellow scaffolding.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-66.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "The gantries",
+          "headingNote": "Where you are: Chapter 16, Wave of the Future. Checkpoint 3, The gantries."
+        },
+        {
+          "id": "card-ace-of-bells",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: Ace of Bells",
+          "where": "At the cable car, go up the stairs on the right and turn round at the top: on one of the couches on the left.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-67.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "The gate house",
+          "headingNote": "Where you are: Checkpoint 4, The gate house."
+        },
+        {
+          "id": "memento-snow-globe",
+          "kind": "collectible",
+          "category": "Memento",
+          "name": "Memento: Snow Globe",
+          "where": "Turn back towards the reception desk in the middle of the area: on the desk.",
+          "trophyIds": [
+            21,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-68.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "legacy-jaws-design-specs",
+          "kind": "collectible",
+          "category": "Legacy Item",
+          "name": "Legacy Item: Jaws Design Specs",
+          "where": "After the lift ride into Robotics (the big room with robots being tested), go to the left end: in the corner, on a crate.",
+          "trophyIds": [
+            37,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-69.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Robotics Department",
+          "headingNote": "Where you are: Checkpoint 8, Robotics Department."
+        },
+        {
+          "id": "card-9-of-bells",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: 9 of Bells",
+          "where": "From the Robotics entrance, go straight to the Utility door, then right: on a box.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-70.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "intel-m-profile",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: M Profile",
+          "where": "In the Security Office where you upgrade your ID bracelet (story): on the desk.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-71.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Operations Department",
+          "headingNote": "Where you are: Checkpoint 12, Operations Department."
+        },
+        {
+          "id": "intel-webbs-manuscript",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Webb’s Manuscript",
+          "where": "On the chair on the rock, next to the cat statue you turn to go on.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-72.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ]
+        },
+        {
+          "id": "postcard-antarctica-postcard",
+          "kind": "collectible",
+          "category": "Postcard",
+          "name": "Postcard: Antarctica Postcard",
+          "where": "At the bottom of the lift, beat the android and use the Override Key on the next door. Cross the metal beam: on a trolley by the window straight ahead.",
+          "trophyIds": [
+            19,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-73.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Safety off",
+          "headingNote": "Where you are: Checkpoint 16, Safety off."
+        },
+        {
+          "id": "memento-robot-keychain",
+          "kind": "collectible",
+          "category": "Memento",
+          "name": "Memento: Robot Keychain",
+          "where": "After the long climb down the silo, the zip line and the crawl through an air vent, you drop into an office: on a stand behind you.",
+          "trophyIds": [
+            21,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-74.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Silo entrance",
+          "headingNote": "Where you are: Checkpoint 19, Silo entrance."
+        },
+        {
+          "id": "t-isola",
+          "kind": "trophy",
+          "name": "The writing is on the wall",
+          "where": "Story: pops at the end of this chapter.",
+          "trophyIds": [
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch17",
+      "short": "17",
+      "title": "Chapter 17: For England",
+      "items": [
+        {
+          "id": "card-king-of-bells",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: King of Bells",
+          "where": "After talking to the wounded woman, go through the door and into the room straight ahead: on the table.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-75.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Null Space",
+          "headingNote": "Where you are: Chapter 17, For England. Checkpoint 3, Null Space."
+        },
+        {
+          "id": "postcard-mi6-postcard",
+          "kind": "collectible",
+          "category": "Postcard",
+          "name": "Postcard: MI6 Postcard",
+          "where": "After the red phone and the earpiece, go through the next door and squeeze past the shelves. Look down: on the floor.",
+          "trophyIds": [
+            19,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-81-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Backstairs",
+          "headingNote": "Where you are: Checkpoint 6, Backstairs."
+        },
+        {
+          "id": "card-ace-of-shields",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: Ace of Shields",
+          "where": "At Moneypenny's office, kick open the door of the office on the left: on the table.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-76-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Moneypenny’s pod",
+          "headingNote": "Where you are: Checkpoint 8, Moneypenny’s pod."
+        },
+        {
+          "id": "intel-wallet",
+          "kind": "collectible",
+          "category": "Intel",
+          "name": "Intel: Wallet",
+          "where": "After the two snipers, a service tunnel: turn off the fan at the wall panel and go through. On the ledge straight ahead, before the ladder down.",
+          "trophyIds": [
+            20,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-77.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Utility tunnels I",
+          "headingNote": "Where you are: Checkpoint 10, Utility tunnels I."
+        },
+        {
+          "id": "card-8-of-bells",
+          "kind": "collectible",
+          "category": "Playing Card",
+          "name": "Playing Card: 8 of Bells",
+          "where": "Drop through the lift shaft and beat the three enemies: on the desk to the right.",
+          "trophyIds": [
+            22,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-78.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "THEIA",
+          "headingNote": "Where you are: Checkpoint 12, THEIA."
+        },
+        {
+          "id": "memento-dashboard-toy",
+          "kind": "collectible",
+          "category": "Memento",
+          "name": "Memento: Dashboard Toy",
+          "where": "Back in the Q-Lab, Q-07 Wearables, where the objective is: on the small coffee table. That is the last one.",
+          "trophyIds": [
+            21,
+            23
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/007-first-light-collectible-79.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/"
+            }
+          ],
+          "heading": "Q Lab showdown",
+          "headingNote": "Where you are: Checkpoint 14, Q Lab showdown."
+        },
+        {
+          "id": "t-mi6",
+          "kind": "trophy",
+          "name": "For king and country",
+          "where": "Story: pops at the end of the game. TacSim Operations open now.",
+          "trophyIds": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tacsim",
+      "short": "TS",
+      "title": "TacSim (online)",
+      "anyTime": true,
+      "items": [
+        {
+          "id": "t-escalation",
+          "kind": "trophy",
+          "name": "A change of pace",
+          "where": "Title Screen > Tactical Simulations: play any Escalation. The first is a one-minute combat tutorial. Opens after Chapter 6.",
+          "trophyIds": [
+            34
+          ],
+          "heading": "Tactical Simulations",
+          "headingNote": "Where you are: the Title Screen, Tactical Simulations. Needs an internet connection; Escalations open after Chapter 6, Operations after the story."
+        },
+        {
+          "id": "t-tier3",
+          "kind": "trophy",
+          "name": "The readiness is all",
+          "where": "Play all three tiers of the first Escalation (about a minute each). Press Touchpad to see each tier's goals.",
+          "trophyIds": [
+            36
+          ]
+        },
+        {
+          "id": "t-operation",
+          "kind": "trophy",
+          "name": "What if…?",
+          "where": "After the story: play one Operation. The first takes about three minutes.",
+          "trophyIds": [
+            33
+          ]
+        },
+        {
+          "id": "t-clearance",
+          "kind": "trophy",
+          "name": "Keep moving forward",
+          "where": "Reach Clearance Level 3 from TacSim XP. The three trophies above usually get you there; if not, do a quick challenge (Touchpad shows them). It can pop late or only at Level 4.",
+          "trophyIds": [
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "totals",
+      "short": "All",
+      "title": "Collectible trophies",
+      "anyTime": true,
+      "items": [
+        {
+          "id": "t-postcards",
+          "kind": "trophy",
+          "name": "The world is not enough",
+          "where": "All 10 postcards.",
+          "trophyIds": [
+            19
+          ],
+          "heading": "Totals",
+          "headingNote": "Where you are: anywhere. These pop with the last item of each type. Chapter Select replays any chapter, so nothing is lost. Readers say they can pop late."
+        },
+        {
+          "id": "t-intel",
+          "kind": "trophy",
+          "name": "For your eyes only",
+          "where": "All 23 MI6 files (Intel).",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "t-mementos",
+          "kind": "trophy",
+          "name": "Recovered assets",
+          "where": "All 14 mementos.",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "t-cards",
+          "kind": "trophy",
+          "name": "Casino Royale",
+          "where": "All 36 playing cards.",
+          "trophyIds": [
+            22
+          ]
+        },
+        {
+          "id": "t-legacy",
+          "kind": "trophy",
+          "name": "A legacy of spycraft",
+          "where": "All 9 legacy items.",
+          "trophyIds": [
+            37
+          ]
+        },
+        {
+          "id": "t-all",
+          "kind": "trophy",
+          "name": "A collector’s habit",
+          "where": "All 92 collectibles.",
+          "trophyIds": [
+            23
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: 007 First Light trophy guide and roadmap",
+      "url": "https://www.powerpyx.com/007-first-light-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: 007 First Light all collectible locations",
+      "url": "https://www.powerpyx.com/007-first-light-all-collectible-locations-guide/",
+      "kind": "guide"
+    }
+  ]
+}

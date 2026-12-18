@@ -1,0 +1,1443 @@
+{
+  "$schema": "../guide.schema.json",
+  "schemaVersion": 1,
+  "title": "Assassin's Creed Shadows",
+  "platform": "PS5",
+  "sectionLabel": "Chapters",
+  "overview": {
+    "difficulty": "3.5 of 10 (PowerPyx)",
+    "time": "50 to 75 hours",
+    "playthroughs": "One. Free roam stays open after the story, but quests cannot be replayed",
+    "missableTrophies": "None, but Scouting Mission needs Guided Exploration OFF (you can switch it any time)",
+    "onlineTrophies": "All of them: trophies only pop while the game is connected to Ubisoft servers (no PS Plus needed)",
+    "glitchyTrophies": "An Oath Fulfilled, Limitless and In Case of Trouble can pop late. Restarting the game often pops them in the Animus Hub",
+    "difficultyTrophies": "None: the easiest settings are fine",
+    "notes": "Never sell legendary gear until Better than a Bucket and Limitless have popped. 20 manual save slots: save before risky tries. Trophy numbers come from the PowerPyx list order and are checked once you start the game and it syncs.",
+    "platinumEstimate": {
+      "difficulty": 3.5,
+      "hoursMin": 50,
+      "hoursMax": 75,
+      "source": "https://www.powerpyx.com/assassins-creed-shadows-trophy-guide-roadmap/"
+    }
+  },
+  "roadmap": [
+    {
+      "id": "stage-1",
+      "title": "Story (35 to 50 hours)",
+      "steps": [
+        {
+          "id": "st1-1",
+          "text": "Start with Guided Exploration OFF until Scouting Mission pops (part A1), then turn it on if you like."
+        },
+        {
+          "id": "st1-2",
+          "text": "Follow parts P, A1, A2 and A3. Do orange side activities as you go: they give the knowledge points the skill trophies need."
+        },
+        {
+          "id": "st1-3",
+          "text": "Each time the season changes, look at the Legendary Sumi-e part."
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "Side quests (about 10 hours)",
+      "steps": [
+        {
+          "id": "st2-1",
+          "text": "Parts SQ1 and SQ2: they open by themselves from the story."
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "title": "Collectibles and clean-up (about 3 hours)",
+      "steps": [
+        {
+          "id": "st3-1",
+          "text": "All 22 Kuji-kiri, one Kata, one kofun and the 5 legendary Sumi-e. Nothing else is needed."
+        },
+        {
+          "id": "st3-2",
+          "text": "Finish the skill trees (part Sk) and anything left in parts IS and W."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "start",
+      "short": "P",
+      "title": "Prologue and settings",
+      "items": [
+        {
+          "id": "s-settings",
+          "kind": "step",
+          "name": "Settings before you start",
+          "where": "Start the game with Guided Exploration OFF: Scouting Mission (part A1) needs it, and you can switch it on after that trophy. Turn on Options > Gameplay > Difficulty Tuning > Guaranteed Assassination, and set Quick Time Events to Auto. Neither affects trophies. Every trophy needs an internet connection to Ubisoft, so stay online.",
+          "heading": "New game",
+          "headingNote": "Where you are: the very start. Difficulty does not matter; the easiest is fine."
+        },
+        {
+          "id": "t-adept-samurai",
+          "kind": "trophy",
+          "name": "Adept Samurai",
+          "where": "Comes on its own in the prologue: as Yasuke, the last enemy of a fight dies in a finisher.",
+          "trophyIds": [
+            32
+          ]
+        },
+        {
+          "id": "t-adept-shinobi",
+          "kind": "trophy",
+          "name": "Adept Shinobi",
+          "where": "Comes on its own in the prologue: your first assassination as Naoe.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "t-unseen",
+          "kind": "trophy",
+          "name": "Unseen",
+          "where": "Five stealth kills in a row as Naoe without being spotted or a body found (kunai count). Easy in the prologue quest The Onryo Samurai, Retrieve the box, at Katano Castle. Forgiving stealth difficulty helps.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "t-prologue",
+          "kind": "trophy",
+          "name": "Prologue",
+          "where": "Story: after The Onryo Samurai, when Naoe gets the box.",
+          "trophyIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act1",
+      "short": "A1",
+      "title": "Act 1 and the hideout",
+      "items": [
+        {
+          "id": "t-hideout",
+          "kind": "trophy",
+          "name": "Sole Sanctum",
+          "where": "Story: main quest From Spark to Flame, when you build the first hideout building and the objectives board opens.",
+          "trophyIds": [
+            46
+          ],
+          "heading": "From Spark to Flame",
+          "headingNote": "Where you are: Act 1, Izumi Settsu. The hideout is in Lost Hills."
+        },
+        {
+          "id": "t-scouting",
+          "kind": "trophy",
+          "name": "Scouting Mission",
+          "where": "Right after: track any quest on the objectives board, then send a scout on the map to the area the clues point to. Needs Guided Exploration OFF. After it pops you can turn Guided Exploration on.",
+          "trophyIds": [
+            52
+          ]
+        },
+        {
+          "id": "t-waterfall",
+          "kind": "trophy",
+          "name": "Made You Look!",
+          "where": "In the hideout area, follow the stream east to the pond with waterfalls and walk through the waterfall into the cave. Kuji-kiri 4 is at the same pond (part K1).",
+          "trophyIds": [
+            54
+          ]
+        },
+        {
+          "id": "t-sumie-hang",
+          "kind": "trophy",
+          "name": "Chase the Morning",
+          "where": "Build the Study. In its Customize menu switch the stations to Station Set 2 (the empty wall), then on the Wall Station hang any sumi-e you painted.",
+          "trophyIds": [
+            47
+          ],
+          "heading": "Building the hideout",
+          "headingNote": "Where you are: the hideout in Lost Hills, Improve Hideout desk. Get materials from contracts and enemy camps."
+        },
+        {
+          "id": "t-pet",
+          "kind": "trophy",
+          "name": "Everybody Benefits!",
+          "where": "Pet an animal (golden akitas in towns and temples) or paint a sumi-e of a dog, fox, hare, tanuki or macaque. Then in the build menu, last tab, place it in the hideout.",
+          "trophyIds": [
+            49
+          ]
+        },
+        {
+          "id": "t-upgrade",
+          "kind": "trophy",
+          "name": "Against Wood and Stone",
+          "where": "Upgrade any one building to its third level.",
+          "trophyIds": [
+            48
+          ]
+        },
+        {
+          "id": "t-engrave",
+          "kind": "trophy",
+          "name": "Make it Personal",
+          "where": "Upgrade the Blacksmith to level 2. Then at the blacksmith, See Shop > Engrave, pick a weapon and hold to engrave.",
+          "trophyIds": [
+            17
+          ]
+        },
+        {
+          "id": "s-kakurega",
+          "kind": "step",
+          "name": "Build the Kakurega building",
+          "where": "It unlocks the small safehouses you buy around the map, needed for Would You Kindly? (part W)."
+        },
+        {
+          "id": "t-warrior-monk",
+          "kind": "trophy",
+          "name": "The Warrior Monk",
+          "where": "Story: track The Onryo > The Wounded (Wada Koretake). After The Fatherless Monk, beat the enemies south of Sakai and meet Yaya.",
+          "trophyIds": [
+            11
+          ],
+          "heading": "Act 1 story",
+          "headingNote": "Where you are: the objectives board, The Onryo circle. Act 1 ends after 3 of the 12 targets."
+        },
+        {
+          "id": "t-act1",
+          "kind": "trophy",
+          "name": "A New League Rises",
+          "where": "Story: after Mibuno Showdown. Yasuke is now playable in the open world.",
+          "trophyIds": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "izumi",
+      "short": "IS",
+      "title": "Izumi Settsu trophy spots",
+      "anyTime": true,
+      "items": [
+        {
+          "id": "t-shoji",
+          "kind": "trophy",
+          "name": "Master Shinobi",
+          "where": "Buy Mastery > Assassin > Shoji Door Assassin for Naoe and hold a katana. In the northeast corner of Katano Castle, enemies stand behind paper sliding doors: stab one through the door when the prompt shows. Save first. You can whistle to pull a guard to the door.",
+          "trophyIds": [
+            29
+          ],
+          "heading": "Katano Castle",
+          "headingNote": "Where you are: Izumi Settsu, Katano, the first big castle. Any time after the prologue."
+        },
+        {
+          "id": "t-guardian",
+          "kind": "trophy",
+          "name": "Giant Slayer",
+          "where": "At Katano Castle the alarm bell tower is in the southeast. Let a guard ring it: a Guardian appears. Get out of sight over the outer wall and assassinate him from above when the prompt shows. Guaranteed Assassination makes it a one-hit kill.",
+          "trophyIds": [
+            31
+          ]
+        },
+        {
+          "id": "t-acrobatics",
+          "kind": "trophy",
+          "name": "Acrobatics",
+          "where": "Between Amagasaki Castle and Muko Post Town, grapple a tree above a haystack and jump off at the top of the swing for a leap of faith. Climb down the rope a little for a higher swing if it fails.",
+          "trophyIds": [
+            26
+          ],
+          "heading": "Amagasaki",
+          "headingNote": "Where you are: Izumi Settsu, Amagasaki. Yasuke can come back here for Master Samurai (part A2): the castle has archers."
+        },
+        {
+          "id": "t-kofun",
+          "kind": "trophy",
+          "name": "Kofun Raider",
+          "where": "Finish the Old Kofun: a short climbing cave with a chest at the end. Open the chest.",
+          "trophyIds": [
+            41
+          ],
+          "heading": "Old Kofun",
+          "headingNote": "Where you are: Izumi Settsu, Izumi Coast."
+        },
+        {
+          "id": "t-swing",
+          "kind": "trophy",
+          "name": "Hook, Line, and Swinger",
+          "where": "Same kofun: near the end you swing across water from one grappling point to the next without touching the ground.",
+          "trophyIds": [
+            25
+          ]
+        },
+        {
+          "id": "t-reed",
+          "kind": "trophy",
+          "name": "Reeding is Fundamental",
+          "where": "Buy Mastery > Shinobi > Shallow Water Breathing for Naoe. North of Tennoji Temple there is shallow water under a bridge: get spotted, run there, lie down and stay still until the search ends. Not in winter, when it freezes.",
+          "trophyIds": [
+            23
+          ],
+          "heading": "Tennoji Temple",
+          "headingNote": "Where you are: Izumi Settsu, Tennoji Temple."
+        },
+        {
+          "id": "t-roll",
+          "kind": "trophy",
+          "name": "Sometimes",
+          "where": "Buy Mastery > Shinobi > Igan Roll for Naoe (Knowledge Rank 2). Jump off any roof and press the roll button as you land.",
+          "trophyIds": [
+            22
+          ],
+          "heading": "Anywhere, Knowledge Rank 2",
+          "headingNote": "Where you are: anywhere, once Naoe reaches Knowledge Rank 2 from the orange side activities."
+        },
+        {
+          "id": "t-bells",
+          "kind": "trophy",
+          "name": "Just Your Shadow",
+          "where": "Buy Mastery > Tools > Shinobi Bell for Naoe. Throw one bell right at an enemy's feet, wait for him to pick it up, and repeat until the same enemy has picked up three.",
+          "trophyIds": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act2",
+      "short": "A2",
+      "title": "Act 2",
+      "items": [
+        {
+          "id": "t-leap-fail",
+          "kind": "trophy",
+          "name": "Leap of Fail",
+          "where": "As Yasuke, climb any viewpoint and jump into the haystack.",
+          "trophyIds": [
+            27
+          ],
+          "heading": "Playing as Yasuke",
+          "headingNote": "Where you are: the start of Act 2. Switch characters from the inventory."
+        },
+        {
+          "id": "t-parry",
+          "kind": "trophy",
+          "name": "Master Samurai",
+          "where": "As Yasuke, find an archer (Amagasaki Castle has some) and parry when the glint shows, just before he shoots. Naoe's blocks do not count.",
+          "trophyIds": [
+            33
+          ]
+        },
+        {
+          "id": "t-kata",
+          "kind": "trophy",
+          "name": "Good Form",
+          "where": "As Yasuke, do one Kata: the nearest are in Izumi Settsu, at Osaka and in Yawata Plains. A white question mark on the map turns into the Kata icon up close.",
+          "trophyIds": [
+            42
+          ],
+          "heading": "First Kata",
+          "headingNote": "Where you are: Izumi Settsu, as Yasuke."
+        },
+        {
+          "id": "t-ally",
+          "kind": "trophy",
+          "name": "Build Your League",
+          "where": "Finish The Stray Dogs (The League > Yaya), open from the start of Act 2. Some players only got it when the season changed.",
+          "trophyIds": [
+            13
+          ],
+          "heading": "The League and the dojo",
+          "headingNote": "Where you are: the objectives board, The League, and the hideout."
+        },
+        {
+          "id": "t-dojo",
+          "kind": "trophy",
+          "name": "Front of the Pack",
+          "where": "Build the Dojo and upgrade it to level 3. Inside, use the board on the wall and buy both upgrades for one ally (Initiate, then Veteran): about 4,100 money. Sell materials to merchants for money.",
+          "trophyIds": [
+            14
+          ]
+        },
+        {
+          "id": "t-objective-board",
+          "kind": "trophy",
+          "name": "Mortal Reminder",
+          "where": "Story: to reach The Fool (Ise Sadaoki) you clear The Twisted Tree board. Hover over each finished target so it gets its red X.",
+          "trophyIds": [
+            39
+          ],
+          "heading": "The Fool",
+          "headingNote": "Where you are: the objectives board, The Shinbakufu > The Fool."
+        },
+        {
+          "id": "t-knee",
+          "kind": "trophy",
+          "name": "Adventurer",
+          "where": "The Twisted Tree main quest gives Yasuke a bow. Equip it and shoot an enemy in the knee.",
+          "trophyIds": [
+            38
+          ]
+        },
+        {
+          "id": "t-thief",
+          "kind": "trophy",
+          "name": "The Thief",
+          "where": "Story: after Missing Missive, keep going on The Fool's line until you meet Gennojo.",
+          "trophyIds": [
+            7
+          ]
+        },
+        {
+          "id": "t-sharpshooter",
+          "kind": "trophy",
+          "name": "The Sharpshooter",
+          "where": "Story: The Shinbakufu > The Naginata (Akechi Kagemitsu). After Against the Koga-ryu you meet Katsuhime.",
+          "trophyIds": [
+            12
+          ],
+          "heading": "The Naginata",
+          "headingNote": "Where you are: the objectives board, The Shinbakufu > The Naginata."
+        },
+        {
+          "id": "s-rokkaku",
+          "kind": "step",
+          "name": "Accept Requiem for Rokkaku",
+          "where": "Needed for the Act 2 trophy. After the main quest Showdown in Sakamoto, accept Requiem for Rokkaku (People of Omi > Shotei). Accepting it is enough for Act 2; killing the five Godai Shinobi it opens comes later (part SQ2).",
+          "heading": "Act 2 trophy",
+          "headingNote": "Where you are: Omi, after Showdown in Sakamoto."
+        },
+        {
+          "id": "t-act2",
+          "kind": "trophy",
+          "name": "An Oath Fulfilled",
+          "where": "Pops on the way to beating all 12 targets, often around 10 of 12, but only once Requiem for Rokkaku is accepted. If it does not pop, restart the game: it often shows up in the Animus Hub.",
+          "trophyIds": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "side-1",
+      "short": "SQ1",
+      "title": "Side quests: trophies",
+      "items": [
+        {
+          "id": "t-toxin",
+          "kind": "trophy",
+          "name": "The Toxin Master",
+          "where": "Finish the side quest Sweet Lies, north of Wakasa. It opens by itself later in the story. If it does not pop, restart and it shows up in the Animus Hub or a loading screen.",
+          "trophyIds": [
+            8
+          ],
+          "heading": "Quests with their own trophy",
+          "headingNote": "Where you are: all over Japan. These open by themselves from story progress; check the objectives board now and then."
+        },
+        {
+          "id": "t-eager",
+          "kind": "trophy",
+          "name": "The Eager Assassin",
+          "where": "Finish A Blade in the Dark in Harima.",
+          "trophyIds": [
+            9
+          ]
+        },
+        {
+          "id": "t-ronin",
+          "kind": "trophy",
+          "name": "The Ronin",
+          "where": "Finish Ambush Interrupted in Iga.",
+          "trophyIds": [
+            10
+          ]
+        },
+        {
+          "id": "t-tournament",
+          "kind": "trophy",
+          "name": "Test Your Might",
+          "where": "The Tournament starts right in front of your hideout in Lost Hills, marked ! during Act 2. Beat five fighters. Yasuke is the safer pick: charge a heavy hit, land it, step back, repeat. It also unlocks Naoe's Triple Threat skill.",
+          "trophyIds": [
+            40
+          ]
+        },
+        {
+          "id": "s-nobutsuna",
+          "kind": "step",
+          "name": "Nobutsuna's Students",
+          "where": "Opens in Act 2 from Yasuke's quests: People of Omi > Nobutsuna Sensei, starting at Azuchi in Omi. Beat his seven students to unlock the Samurai Stand skill."
+        },
+        {
+          "id": "t-stand",
+          "kind": "trophy",
+          "name": "Unstoppable",
+          "where": "Buy Samurai > Samurai Stand (Knowledge Rank 4), slot it, build adrenaline and switch it on. While it is active (10 seconds) kill the last enemy of a fight with a melee hit for the finisher.",
+          "trophyIds": [
+            34
+          ]
+        },
+        {
+          "id": "t-collector",
+          "kind": "trophy",
+          "name": "Collector",
+          "where": "Finish Tea Bowls for Rikyu (People of Yamashiro > Sen no Rikyu), open from Act 1. Six bowls are bought from merchants marked on the map; the seventh comes from beating The Wise late in Act 2. It also unlocks the Tea Room.",
+          "trophyIds": [
+            45
+          ]
+        },
+        {
+          "id": "t-critical",
+          "kind": "trophy",
+          "name": "Critical Hit!",
+          "where": "Patch quest A Critical Encounter at the hideout (People of Settsu > Rufino). It adds the Seta River Killers board: kill all of them, the Architect included. After 6 of 8, talk to the quest giver to reach the last two.",
+          "trophyIds": [
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "id": "side-2",
+      "short": "SQ2",
+      "title": "Side quests: skills and buildings",
+      "items": [
+        {
+          "id": "s-yamabushi",
+          "kind": "step",
+          "name": "Yamabushi Imposters",
+          "where": "Starts in Yamato. Unlocks Yasuke's Absolute Protection (needed for Art of Kenjutsu).",
+          "heading": "Quests that unlock skills",
+          "headingNote": "Where you are: all over Japan. Skills that say \"Progress further in the story\" actually come from these quests."
+        },
+        {
+          "id": "s-fallen",
+          "kind": "step",
+          "name": "Fallen Soldiers",
+          "where": "A level 41 quest late in the story: People of Harima > Koshiro. Each of Genzaburo's five soldiers gives a clue to the next. Unlocks Sweep the Leg (Naoe) and Defensive Breach (Yasuke)."
+        },
+        {
+          "id": "s-yokai",
+          "kind": "step",
+          "name": "The Yokai",
+          "where": "Starts in Yamashiro. Unlocks Naoe's Critical Insight and Yasuke's Level-Headed."
+        },
+        {
+          "id": "s-godai",
+          "kind": "step",
+          "name": "The Godai Shinobi",
+          "where": "The board Requiem for Rokkaku opens (part A2). Kill all five for Yasuke's Assassination Damage II."
+        },
+        {
+          "id": "s-kurai",
+          "kind": "step",
+          "name": "Kurai Eikyou",
+          "where": "Added after A Chance Encounter, the first quest of The Wise: Objectives > Kurai Eikyou > The Katsuragi Agent. Unlocks Naoe's Kunai Assassination Damage III and Yasuke's Silent Arrows III."
+        },
+        {
+          "id": "s-pirate",
+          "kind": "step",
+          "name": "The Pirate Alliance",
+          "where": "Added after The Music on The Fox's line: People of Wakasa > Shido the Biwa Master. Unlocks Naoe's Widespread and Yasuke's Quick Aim."
+        },
+        {
+          "id": "s-iron-hand",
+          "kind": "step",
+          "name": "The Iron Hand Guild",
+          "where": "Starts in Izumi Settsu. Unlocks the Zashiki building for the hideout.",
+          "heading": "Quests for Suture Self",
+          "headingNote": "Where you are: the hideout buildings and food quests needed for full rations (part Sk)."
+        },
+        {
+          "id": "s-feast",
+          "kind": "step",
+          "name": "Feast for Thought",
+          "where": "Added later in the story: People of Wakasa > Hong, the noodle maker. Visit food vendors around Japan for all 16 dishes."
+        }
+      ]
+    },
+    {
+      "id": "act3",
+      "short": "A3",
+      "title": "Act 3 and the epilogue",
+      "items": [
+        {
+          "id": "s-kuji4",
+          "kind": "step",
+          "name": "Do at least 4 Kuji-kiri",
+          "where": "Your first four Kuji-kiri start short quests from Naoe's past, and Act 3 needs them. Any four from parts K1 and K2 work.",
+          "heading": "Finishing the story",
+          "headingNote": "Where you are: Act 3: all 12 targets plus every quest of Naoe, Yasuke and Junjiro."
+        },
+        {
+          "id": "t-death-blossom",
+          "kind": "trophy",
+          "name": "Death Blossom",
+          "where": "Story: after The Man Behind the Mask, when The Horseman is unmasked. The Mourner and The Horseman are always spared; that is fine.",
+          "trophyIds": [
+            6
+          ]
+        },
+        {
+          "id": "t-act3",
+          "kind": "trophy",
+          "name": "Fall of the Shinbakufu",
+          "where": "Story: once the 12 targets and all quests of Naoe, Yasuke and Junjiro are done. If Junjiro's were last, it pops when you finish them; otherwise after the credits (restart if needed).",
+          "trophyIds": [
+            4
+          ]
+        },
+        {
+          "id": "t-epilogue",
+          "kind": "trophy",
+          "name": "Epilogue",
+          "where": "Play the League quest Out of the Shadows from Tomiko: talking to your team at the hideout.",
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "t-bucket",
+          "kind": "trophy",
+          "name": "Better than a Bucket",
+          "where": "Equip legendary (yellow) gear in both weapon slots, head, body and trinket on one character and play as that character. The story gives Yasuke more than enough; the last pieces come after the epilogue.",
+          "trophyIds": [
+            18
+          ],
+          "heading": "Legendary gear",
+          "headingNote": "Where you are: your inventory. Never sell legendary gear until both of these have popped."
+        },
+        {
+          "id": "t-limitless",
+          "kind": "trophy",
+          "name": "Limitless",
+          "where": "Own one legendary of every type for both characters (no horse needed). Naoe: katana, kusarigama, tanto, headwear, light armor, trinket. Yasuke: long katana, naginata, kanabo, bow, teppo, helmet, armor, amulet. Quest rewards give them all if you keep everything.",
+          "trophyIds": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "short": "Sk",
+      "title": "Skill trees and rations",
+      "items": [
+        {
+          "id": "s-rank6",
+          "kind": "step",
+          "name": "Reach Knowledge Rank 6",
+          "where": "Knowledge points come from the orange side activities on the map (Kuji-kiri, Katas, shrines and the like). Rank 6 unlocks the last mastery skills.",
+          "heading": "Knowledge Rank 6",
+          "headingNote": "Where you are: the skill menu, late in the game. You need only the first level of each skill unless a trophy says all."
+        },
+        {
+          "id": "t-ninjutsu",
+          "kind": "trophy",
+          "name": "Art of Ninjutsu",
+          "where": "Buy every skill in Naoe's Shinobi tree. Sweep the Leg comes from Fallen Soldiers and Critical Insight from The Yokai (part SQ2).",
+          "trophyIds": [
+            15
+          ]
+        },
+        {
+          "id": "t-kenjutsu",
+          "kind": "trophy",
+          "name": "Art of Kenjutsu",
+          "where": "Buy every skill in Yasuke's Samurai tree. Samurai Stand (Nobutsuna's Students, part SQ1), Defensive Breach (Fallen Soldiers), Assassination Damage II (Godai Shinobi) and Absolute Protection (Yamabushi Imposters) come from quests.",
+          "trophyIds": [
+            16
+          ]
+        },
+        {
+          "id": "t-trouble",
+          "kind": "trophy",
+          "name": "In Case of Trouble",
+          "where": "Buy every skill in Naoe's Tools tree and Yasuke's Teppo and Bow trees. Quest skills: Kurai Eikyou, The Tournament, The Pirate Alliance and The Yokai. It can be buggy: restart, reset and rebuy the trees, or buy skills in other trees until it pops.",
+          "trophyIds": [
+            20
+          ]
+        },
+        {
+          "id": "t-rations",
+          "kind": "trophy",
+          "name": "Suture Self",
+          "where": "Place the Zashiki and Tea Room in the hideout and finish Feast for Thought. Rations then heal 80% (Naoe 9, Yasuke 11). Check under Inventory > Tools & Consumables.",
+          "trophyIds": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "short": "W",
+      "title": "Around Japan",
+      "anyTime": true,
+      "items": [
+        {
+          "id": "t-provinces",
+          "kind": "trophy",
+          "name": "Pathfinder",
+          "where": "Set foot in all 9 provinces: Izumi Settsu, Yamashiro, Omi, Iga, Harima, Yamato, Wakasa, Kii and Tamba. Open from the end of the prologue.",
+          "trophyIds": [
+            51
+          ],
+          "heading": "Travel",
+          "headingNote": "Where you are: anywhere. These come naturally as you play."
+        },
+        {
+          "id": "t-contracts",
+          "kind": "trophy",
+          "name": "Would You Kindly?",
+          "where": "Buy one Kakurega safehouse in each of the 9 provinces (needs the Kakurega building) and finish one contract from its Browse Contracts box in each.",
+          "trophyIds": [
+            53
+          ]
+        },
+        {
+          "id": "t-highest",
+          "kind": "trophy",
+          "name": "Happy Place",
+          "where": "The viewpoint on the mountain in the far southeast of Yamato. Ride most of the way up, climb the last bit and synchronize.",
+          "trophyIds": [
+            50
+          ]
+        },
+        {
+          "id": "t-kick",
+          "kind": "trophy",
+          "name": "This is Japan, Actually",
+          "where": "As Yasuke with War Kick slotted and some adrenaline: at the Mount Koya viewpoint in Kii, kick one of the two enemies below it off the cliff. Lower drops often do not count.",
+          "trophyIds": [
+            35
+          ]
+        },
+        {
+          "id": "t-poison-daze",
+          "kind": "trophy",
+          "name": "Overdesign III",
+          "where": "Get one weapon with Daze Buildup and one with Poison Buildup (the stats show it). Fill the daze icon on a strong enemy, switch weapons and fill poison, then finish him with a melee finisher. If enemies die too fast, raise combat difficulty or use a weaker weapon.",
+          "trophyIds": [
+            36
+          ],
+          "heading": "Status effect trophies",
+          "headingNote": "Where you are: any fight. Gear vendors change stock every season; keep weapons instead of selling them."
+        },
+        {
+          "id": "t-bleed",
+          "kind": "trophy",
+          "name": "Final Hearing",
+          "where": "Use a weapon with Bleed Buildup (common on Yasuke). Fill the bleed icon, kill the enemy with a normal hit and sheathe your weapon at once. A slow finisher animation is too late.",
+          "trophyIds": [
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kuji-a",
+      "short": "K1",
+      "title": "Kuji-kiri 1 to 10",
+      "anyTime": true,
+      "items": [
+        {
+          "id": "kuji-1",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 1: Eboshigata Hachiman Shrine",
+          "where": "Izumi Settsu, Kawachi Heights: Eboshigata Hachiman Shrine. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-kuji-kiri-locations-1-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-kuji-kiri-locations-1-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ],
+          "heading": "Izumi Settsu",
+          "headingNote": "Where you are: Izumi Settsu province. Kuji-kiri are Naoe only. Tip: Options > Gameplay > Quick Time Events = Auto does the button presses for you and is fine for the trophy."
+        },
+        {
+          "id": "kuji-2",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 2: Sacred Bridge",
+          "where": "Izumi Settsu, Kawachi Heights: Sacred Bridge. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-kuji-kiri-locations-4-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-kuji-kiri-locations-4-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ]
+        },
+        {
+          "id": "kuji-3",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 3: Katano Foothills",
+          "where": "Izumi Settsu, Katano Foothills: Katano Foothills. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-kuji-kiri-locations-2-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-kuji-kiri-locations-2-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ]
+        },
+        {
+          "id": "kuji-4",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 4: League Hideout",
+          "where": "Izumi Settsu, Lost Hills: League Hideout. It is at the pond with the waterfalls east of your hideout, the same spot as Made You Look! (part A1).",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-kuji-kiri-locations-3-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-kuji-kiri-locations-3-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ]
+        },
+        {
+          "id": "kuji-5",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 5: Windy Shores",
+          "where": "Izumi Settsu, Nakayama Peak: Windy Shores. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-izumi-settsu-collectible-25-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-izumi-settsu-collectible-25-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ]
+        },
+        {
+          "id": "kuji-6",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 6: The Cliffs of Thought",
+          "where": "Yamashiro, Eagle’s Nest: The Cliffs of Thought. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-yamashiro-collectible-7-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-yamashiro-collectible-7-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ],
+          "heading": "Yamashiro",
+          "headingNote": "Where you are: Yamashiro province. Kuji-kiri are Naoe only. Tip: Options > Gameplay > Quick Time Events = Auto does the button presses for you and is fine for the trophy."
+        },
+        {
+          "id": "kuji-7",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 7: Kuramadera Temple",
+          "where": "Yamashiro, Genbu Highlands: Kuramadera Temple. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-yamashiro-collectible-22-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-yamashiro-collectible-22-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ]
+        },
+        {
+          "id": "kuji-8",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 8: Ginkakuji Garden",
+          "where": "Yamashiro, Hills of Meeting: Ginkakuji Garden. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-yamashiro-collectible-25-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-yamashiro-collectible-25-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ]
+        },
+        {
+          "id": "kuji-9",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 9: Himega Falls",
+          "where": "Omi, Takashima Shores: Himega Falls. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-omi-collectible-20-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-omi-collectible-20-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ],
+          "heading": "Omi",
+          "headingNote": "Where you are: Omi province. Kuji-kiri are Naoe only. Tip: Options > Gameplay > Quick Time Events = Auto does the button presses for you and is fine for the trophy."
+        },
+        {
+          "id": "kuji-10",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 10: Omi Trail",
+          "where": "Omi, Mount Hiei: Omi Trail. A level 40 boss, the Pond Yamabushi, can ambush you here. Come back stronger if he has a skull icon.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-omi-collectible-26-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-omi-collectible-26-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kuji-b",
+      "short": "K2",
+      "title": "Kuji-kiri 11 to 22",
+      "anyTime": true,
+      "items": [
+        {
+          "id": "kuji-11",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 11: Fujibayashi Homestead",
+          "where": "Iga, Mibuno Vale: Fujibayashi Homestead. You cannot walk to this one: your second Kuji-kiri, wherever it is, starts a flashback in Naoe's home village and this one completes by itself there.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-special-kuji-kiri-1-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-special-kuji-kiri-1-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ],
+          "heading": "Iga",
+          "headingNote": "Where you are: Iga province. Kuji-kiri are Naoe only. Tip: Options > Gameplay > Quick Time Events = Auto does the button presses for you and is fine for the trophy."
+        },
+        {
+          "id": "kuji-12",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 12: Cliffside Buddha",
+          "where": "Iga, Nabari Wilds: Cliffside Buddha. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-iga-collectible-13-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-iga-collectible-13-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ]
+        },
+        {
+          "id": "kuji-13",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 13: Harima’s Peak",
+          "where": "Harima, Mount Kasagata: Harima’s Peak. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-harima-collectible-22-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-harima-collectible-22-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ],
+          "heading": "Harima",
+          "headingNote": "Where you are: Harima province. Kuji-kiri are Naoe only. Tip: Options > Gameplay > Quick Time Events = Auto does the button presses for you and is fine for the trophy."
+        },
+        {
+          "id": "kuji-14",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 14: Mount Sen",
+          "where": "Harima, Mount Kasagata: Mount Sen. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-harima-collectible-26-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-harima-collectible-26-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ]
+        },
+        {
+          "id": "kuji-15",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 15: Soni Highlands",
+          "where": "Yamato, Uda Matsuyama: Soni Highlands. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-yamato-collectible-15-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-yamato-collectible-15-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ],
+          "heading": "Yamato",
+          "headingNote": "Where you are: Yamato province. Kuji-kiri are Naoe only. Tip: Options > Gameplay > Quick Time Events = Auto does the button presses for you and is fine for the trophy."
+        },
+        {
+          "id": "kuji-16",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 16: Nyoirinji Footpath",
+          "where": "Yamato, Yoshino: Nyoirinji Footpath. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-yamato-collectible-24-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-yamato-collectible-24-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ]
+        },
+        {
+          "id": "kuji-17",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 17: Kumano Nachi Waterfall",
+          "where": "Kii, Kumano Sanzan: Kumano Nachi Waterfall. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-kii-collectible-13-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-kii-collectible-13-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ],
+          "heading": "Kii",
+          "headingNote": "Where you are: Kii province. Kuji-kiri are Naoe only. Tip: Options > Gameplay > Quick Time Events = Auto does the button presses for you and is fine for the trophy."
+        },
+        {
+          "id": "kuji-18",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 18: Shores of Kii",
+          "where": "Kii, Sazae Oni Shores: Shores of Kii. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-kii-collectible-23-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-kii-collectible-23-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ]
+        },
+        {
+          "id": "kuji-19",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 19: Annoji Temple",
+          "where": "Tamba, Kameyama: Annoji Temple. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-tamba-collectible-19-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-tamba-collectible-19-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ],
+          "heading": "Tamba",
+          "headingNote": "Where you are: Tamba province. Kuji-kiri are Naoe only. Tip: Options > Gameplay > Quick Time Events = Auto does the button presses for you and is fine for the trophy."
+        },
+        {
+          "id": "kuji-20",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 20: Sukyoji Bell",
+          "where": "Tamba, Miyazu Bay: Sukyoji Bell. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-tamba-collectible-10-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-tamba-collectible-10-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ]
+        },
+        {
+          "id": "kuji-21",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 21: Kajii Monzeki Temple",
+          "where": "Wakasa, Onyu Pass: Kajii Monzeki Temple. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-wakasa-collectible-1-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-wakasa-collectible-1-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ],
+          "heading": "Wakasa",
+          "headingNote": "Where you are: Wakasa province. Kuji-kiri are Naoe only. Tip: Options > Gameplay > Quick Time Events = Auto does the button presses for you and is fine for the trophy."
+        },
+        {
+          "id": "kuji-22",
+          "kind": "collectible",
+          "category": "Kuji-kiri",
+          "name": "Kuji-kiri 22: Pond of the Heron",
+          "where": "Wakasa, Obama: Pond of the Heron. On the map it is a white question mark that turns into the Kuji-kiri icon up close. Play as Naoe.",
+          "trophyIds": [
+            43
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-wakasa-collectible-5-1.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-wakasa-collectible-5-2.jpg",
+              "caption": "spot",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/"
+            }
+          ]
+        },
+        {
+          "id": "t-zen",
+          "kind": "trophy",
+          "name": "Zen Master",
+          "where": "All 22 Kuji-kiri.",
+          "trophyIds": [
+            43
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sumie",
+      "short": "SE",
+      "title": "Legendary Sumi-e",
+      "anyTime": true,
+      "items": [
+        {
+          "id": "sumie-macaque",
+          "kind": "collectible",
+          "category": "Legendary Sumi-e",
+          "name": "Legendary Macaque",
+          "where": "Yamashiro, Little Leaf Glade, Sarumaru Shrine. Shows up in any season, but only at night. Sneak up as Naoe and hold L2 to paint it.",
+          "trophyIds": [
+            44
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-legendary-macaque-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-legendary-sumi-e-locations/"
+            }
+          ],
+          "heading": "Five legendary animals",
+          "headingNote": "Where you are: anywhere in Japan, as Naoe. Four of the five appear only in one season, so check this list each time the season changes. Even at the right season and time they show up only about one time in three: ride 200 m away and come back to try again. None are missable."
+        },
+        {
+          "id": "sumie-fox",
+          "kind": "collectible",
+          "category": "Legendary Sumi-e",
+          "name": "Legendary Silver Fox",
+          "where": "Kii, Nakahechi Route, Kamimisu Inari Shrine. Shows up only in autumn, at night. Sneak up as Naoe and hold L2 to paint it.",
+          "trophyIds": [
+            44
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-legendary-silver-fox-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-legendary-sumi-e-locations/"
+            }
+          ]
+        },
+        {
+          "id": "sumie-heron",
+          "kind": "collectible",
+          "category": "Legendary Sumi-e",
+          "name": "Legendary Grey Heron",
+          "where": "Wakasa, Lake Suigetsu. Shows up only in winter, by day. Sneak up as Naoe and hold L2 to paint it.",
+          "trophyIds": [
+            44
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-legendary-grey-heron-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-legendary-sumi-e-locations/"
+            }
+          ]
+        },
+        {
+          "id": "sumie-deer",
+          "kind": "collectible",
+          "category": "Legendary Sumi-e",
+          "name": "Legendary Deer",
+          "where": "Yamato, Yoshino. Shows up only in spring, at night. Sneak up as Naoe and hold L2 to paint it.",
+          "trophyIds": [
+            44
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-legendary-deer-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-legendary-sumi-e-locations/"
+            }
+          ]
+        },
+        {
+          "id": "sumie-tanuki",
+          "kind": "collectible",
+          "category": "Legendary Sumi-e",
+          "name": "Legendary Tanuki",
+          "where": "Omi, The Shimmering Fields, Shigaraki Hamlet. Shows up only in summer, by day. Sneak up as Naoe and hold L2 to paint it.",
+          "trophyIds": [
+            44
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/assassins-creed-shadows-legendary-tanuki-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/assassins-creed-shadows-all-legendary-sumi-e-locations/"
+            }
+          ]
+        },
+        {
+          "id": "t-rare",
+          "kind": "trophy",
+          "name": "A Rare Occurrence",
+          "where": "All 5 legendary Sumi-e.",
+          "trophyIds": [
+            44
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Assassin's Creed Shadows trophy guide and roadmap",
+      "url": "https://www.powerpyx.com/assassins-creed-shadows-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Assassin's Creed Shadows all Kuji-kiri locations",
+      "url": "https://www.powerpyx.com/assassins-creed-shadows-all-kuji-kiri-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Assassin's Creed Shadows all legendary Sumi-e locations",
+      "url": "https://www.powerpyx.com/assassins-creed-shadows-all-legendary-sumi-e-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Assassin's Creed Shadows all Kata locations",
+      "url": "https://www.powerpyx.com/assassins-creed-shadows-all-kata-locations/",
+      "kind": "guide"
+    }
+  ]
+}
