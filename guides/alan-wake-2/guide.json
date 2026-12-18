@@ -11,7 +11,7 @@
     "onlineTrophies": "None",
     "missableTrophies": "The Koskela Brothers, The Trail of the Writer and All Smiles in the main game, plus most Lake House trophies. There is no chapter select",
     "glitchyTrophies": "All Accounted For was fixed in patch 1.000.005. Shape of a Man is reported to need Quality mode",
-    "notes": "Chapter order: Return 1, Return 2, then Initiation 1 to 3, then you can switch at Break Room puddles. Saga's point of no return is the end of Return 6, Alan's is the end of Initiation 8. Some later collectible descriptions came from a summary of the PowerPyx guide, Rustic Charm needs 18 different charms (checked against several guides in December 2026; duplicate Coffee Mug charms do not count). Koskela commercial 1 can be picked up until the end of Return 3. If an entry does not match what you see, check the PowerPyx collectible page.",
+    "notes": "Chapter order: Return 1, Return 2, then Initiation 1 to 3, then you can switch at Break Room puddles. Saga's point of no return is the end of Return 6, Alan's is the end of Initiation 8. Some later collectible descriptions came from a summary of the PowerPyx guide, Rustic Charm needs 18 different charms (checked against several guides in December 2026; duplicate Coffee Mug charms do not count). Koskela commercial 1 can be picked up until the end of Return 3. If an entry does not match what you see, check the PowerPyx collectible page. Return 3 and Return 5 are split into parts in PowerPyx walk order.",
     "platinumEstimate": {
       "difficulty": 2,
       "hoursMin": 15,
@@ -63,12 +63,97 @@
       ]
     }
   ],
+  "trophyTips": [
+    {
+      "trophyId": 11,
+      "tip": "Six Koskela TV ads as Saga: Return 1, 3 (three), 5 and 8. Number 1 is the risky one.",
+      "missable": true,
+      "itemIds": [
+        "koskela-1",
+        "koskela-2",
+        "koskela-3",
+        "koskela-4",
+        "koskela-5",
+        "koskela-6"
+      ]
+    },
+    {
+      "trophyId": 12,
+      "tip": "Eight Writer's Journey TVs as Alan; 4 to 8 are chapter-bound.",
+      "missable": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "Destructoid: all Koskela commercials",
+      "url": "https://www.destructoid.com/all-koskela-brother-commercials-locations-in-alan-wake-2/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamepressure: all Koskela ads",
+      "url": "https://www.gamepressure.com/alan-wake-2/all-koskelas-ads/zc110f4",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Alan Wake 2 trophy guide",
+      "url": "https://www.powerpyx.com/alan-wake-2-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all collectible locations",
+      "url": "https://www.powerpyx.com/alan-wake-2-all-collectible-locations-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Night Springs DLC trophy guide",
+      "url": "https://www.powerpyx.com/alan-wake-2-dlc-1-night-springs-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: The Lake House DLC trophy guide",
+      "url": "https://www.powerpyx.com/alan-wake-2-dlc-2-the-lake-house-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all charm locations",
+      "url": "https://www.powerpyx.com/alan-wake-2-all-charm-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all cult stash locations",
+      "url": "https://www.powerpyx.com/alan-wake-2-all-cult-stash-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all lunch box locations",
+      "url": "https://www.powerpyx.com/alan-wake-2-all-lunch-box-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all nursery rhyme puzzle locations",
+      "url": "https://www.powerpyx.com/alan-wake-2-all-nursery-rhyme-puzzle-locations/",
+      "kind": "guide"
+    }
+  ],
+  "platform": "PS5",
   "sections": [
     {
       "id": "return-1-2",
       "short": "R1",
-      "title": "Return 1 and 2 (Saga)",
+      "title": "Return 1: Invitation (Saga)",
       "items": [
+        {
+          "id": "charm-1",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 1: Logan's Charm",
+          "where": "Return 1: already in your inventory at the start.",
+          "trophyIds": [
+            63
+          ],
+          "heading": "Bright Falls and Cauldron Lake",
+          "headingNote": "Where you are: Saga's first chapter, the murder case."
+        },
         {
           "id": "koskela-1",
           "kind": "collectible",
@@ -150,17 +235,14 @@
           "trophyIds": [
             60
           ]
-        },
-        {
-          "id": "charm-1",
-          "kind": "collectible",
-          "category": "Charm",
-          "name": "Charm 1: Logan's Charm",
-          "where": "Return 1: already in your inventory at the start.",
-          "trophyIds": [
-            63
-          ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "return-2",
+      "short": "R2",
+      "title": "Return 2: The Heart (Saga)",
+      "items": [
         {
           "id": "sawed-off",
           "kind": "collectible",
@@ -169,7 +251,9 @@
           "where": "Return 2: General Store back room, locker cabinet, code 739.",
           "trophyIds": [
             57
-          ]
+          ],
+          "heading": "Cauldron Lake",
+          "headingNote": "Where you are: Return 2, from the General Store to the Witchfinder's Station and Streamside."
         },
         {
           "id": "rhyme-1",
@@ -190,6 +274,26 @@
           "where": "Return 2: a bird drops it on the picnic table after Nursery Rhyme 1.",
           "trophyIds": [
             63
+          ]
+        },
+        {
+          "id": "stash-2",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 2",
+          "where": "Return 2: past the driftwood on the shore take the right path to the lockbox and press the 3 buttons in the order they light. Has an inventory upgrade.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-3",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 3",
+          "where": "Return 2, Witch sign area: follow the yellow arrows on rocks west past the wolf for the Stash Key; the stash is in a campsite to the north.",
+          "trophyIds": [
+            60
           ]
         },
         {
@@ -225,6 +329,16 @@
           ]
         },
         {
+          "id": "lunch-7",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 7 (9 fragments)",
+          "where": "Return 2: bushes northeast of the Witchfinder's Station, left of the path down to Streamside.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
           "id": "charm-4",
           "kind": "collectible",
           "category": "Charm",
@@ -235,41 +349,11 @@
           ]
         },
         {
-          "id": "stash-2",
-          "kind": "collectible",
-          "category": "Cult Stash",
-          "name": "Cult Stash 2",
-          "where": "Return 2: past the driftwood on the shore take the right path to the lockbox and press the 3 buttons in the order they light. Has an inventory upgrade.",
-          "trophyIds": [
-            60
-          ]
-        },
-        {
-          "id": "stash-3",
-          "kind": "collectible",
-          "category": "Cult Stash",
-          "name": "Cult Stash 3",
-          "where": "Return 2, Witch sign area: follow the yellow arrows on rocks west past the wolf for the Stash Key; the stash is in a campsite to the north.",
-          "trophyIds": [
-            60
-          ]
-        },
-        {
           "id": "stash-4",
           "kind": "collectible",
           "category": "Cult Stash",
           "name": "Cult Stash 4",
           "where": "Return 2, Streamside: southeast along the river path. Code 658 (glowing numbers on the trees).",
-          "trophyIds": [
-            60
-          ]
-        },
-        {
-          "id": "lunch-7",
-          "kind": "collectible",
-          "category": "Lunch Box",
-          "name": "Lunch Box 7 (9 fragments)",
-          "where": "Return 2: bushes northeast of the Witchfinder's Station, left of the path down to Streamside.",
           "trophyIds": [
             60
           ]
@@ -288,8 +372,8 @@
     },
     {
       "id": "return-3",
-      "short": "R3",
-      "title": "Return 3: Local Girl (Saga)",
+      "short": "R3a",
+      "title": "Return 3: to Coffee World",
       "items": [
         {
           "id": "koskela-2",
@@ -299,7 +383,9 @@
           "where": "Elderwood Palace Lodge lobby: plays as you leave. Cannot be missed.",
           "trophyIds": [
             11
-          ]
+          ],
+          "heading": "Bright Falls",
+          "headingNote": "Where you are: the start of Return 3, before Watery."
         },
         {
           "id": "koskela-3",
@@ -312,34 +398,6 @@
           ]
         },
         {
-          "id": "koskela-4",
-          "kind": "collectible",
-          "category": "Koskela commercial",
-          "name": "Koskela commercial 4",
-          "where": "Trailer park entrance, first trailer on the left (Parade Floats).",
-          "trophyIds": [
-            11
-          ]
-        },
-        {
-          "id": "screwdriver",
-          "kind": "trophy",
-          "name": "Finding a Way",
-          "where": "Story pickup at Coffee World (the Percolator).",
-          "trophyIds": [
-            6
-          ]
-        },
-        {
-          "id": "cutout",
-          "kind": "trophy",
-          "name": "Coffee-Themed Fun",
-          "where": "Shoot any cardboard cut-out in Coffee World, for example the bear by the Percolate sign.",
-          "trophyIds": [
-            61
-          ]
-        },
-        {
           "id": "rhyme-4",
           "kind": "collectible",
           "category": "Nursery Rhyme",
@@ -348,6 +406,28 @@
           "trophyIds": [
             10,
             59
+          ],
+          "heading": "The road to Coffee World",
+          "headingNote": "Where you are: Watery, the path past the first Taken Thrower and the Radio Tower."
+        },
+        {
+          "id": "charm-5",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 5: Coffee Mug Charm (copy)",
+          "where": "Back up the path from Nursery Rhyme 4, at the foot of a moose statue. A duplicate: does not count.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "stash-5",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 5",
+          "where": "Up the hill past the first Taken Thrower, on a ridge to the east: press the buttons as they flash.",
+          "trophyIds": [
+            60
           ]
         },
         {
@@ -362,16 +442,6 @@
           ]
         },
         {
-          "id": "charm-5",
-          "kind": "collectible",
-          "category": "Charm",
-          "name": "Charm 5: Coffee Mug Charm (copy)",
-          "where": "At the foot of a moose statue. A duplicate: does not count.",
-          "trophyIds": [
-            63
-          ]
-        },
-        {
           "id": "charm-6",
           "kind": "collectible",
           "category": "Charm",
@@ -382,105 +452,11 @@
           ]
         },
         {
-          "id": "rhyme-6",
+          "id": "lunch-9",
           "kind": "collectible",
-          "category": "Nursery Rhyme",
-          "name": "Nursery Rhyme 6",
-          "where": "End of the wharf: Waves and Sweets symbols. The Wise Elder and Bear dolls are at a sink in the fish cleaning station.",
-          "trophyIds": [
-            10,
-            59
-          ]
-        },
-        {
-          "id": "rhyme-7",
-          "kind": "collectible",
-          "category": "Nursery Rhyme",
-          "name": "Nursery Rhyme 7",
-          "where": "Cliff by the lighthouse: Waves and Eye symbols.",
-          "trophyIds": [
-            10,
-            59
-          ]
-        },
-        {
-          "id": "rhyme-8",
-          "kind": "collectible",
-          "category": "Nursery Rhyme",
-          "name": "Nursery Rhyme 8",
-          "where": "Latte Lagoon wharf: Waves, Jewellery and Boat symbols. The Mother and Child dolls are on a bench on the way.",
-          "trophyIds": [
-            10,
-            59
-          ]
-        },
-        {
-          "id": "rhyme-9",
-          "kind": "collectible",
-          "category": "Nursery Rhyme",
-          "name": "Nursery Rhyme 9",
-          "where": "Behind the Ranger Cabin: Tree and Heart symbols.",
-          "trophyIds": [
-            10,
-            59
-          ]
-        },
-        {
-          "id": "charm-7",
-          "kind": "collectible",
-          "category": "Charm",
-          "name": "Charm 7: Coffee World Token",
-          "where": "On the fish cleaning bench.",
-          "trophyIds": [
-            63
-          ]
-        },
-        {
-          "id": "charm-8",
-          "kind": "collectible",
-          "category": "Charm",
-          "name": "Charm 8: Lighthouse Charm",
-          "where": "On a rock on the beach south of the bridge.",
-          "trophyIds": [
-            63
-          ]
-        },
-        {
-          "id": "charm-9",
-          "kind": "collectible",
-          "category": "Charm",
-          "name": "Charm 9: Mr. Drippy Charm",
-          "where": "On a boat that drifts to the wharf after Nursery Rhyme 8.",
-          "trophyIds": [
-            63
-          ]
-        },
-        {
-          "id": "charm-10",
-          "kind": "collectible",
-          "category": "Charm",
-          "name": "Charm 10: FBC Charm",
-          "where": "Trailer area, on a bed upstairs.",
-          "trophyIds": [
-            63
-          ]
-        },
-        {
-          "id": "charm-11",
-          "kind": "collectible",
-          "category": "Charm",
-          "name": "Charm 11: Coffee Mug Charm",
-          "where": "In the letterbox outside (trailer area).",
-          "trophyIds": [
-            63
-          ]
-        },
-        {
-          "id": "stash-5",
-          "kind": "collectible",
-          "category": "Cult Stash",
-          "name": "Cult Stash 5",
-          "where": "Ridge to the east, up the hill: memory puzzle, press the buttons as they flash.",
+          "category": "Lunch Box",
+          "name": "Lunch Box 9 (7 fragments)",
+          "where": "Behind the Radio Tower on the northern ledge.",
           "trophyIds": [
             60
           ]
@@ -493,6 +469,52 @@
           "where": "Outside the Hunting Shack, code 527. Holds the Crossbow (Greatest Hits).",
           "trophyIds": [
             60
+          ]
+        },
+        {
+          "id": "crossbow",
+          "kind": "trophy",
+          "name": "Greatest Hits",
+          "where": "The Crossbow is in Cult Stash 6 (code 527).",
+          "trophyIds": [
+            15
+          ]
+        },
+        {
+          "id": "lunch-10",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 10 (5 fragments)",
+          "where": "Over the bridge to the west, small campsite before Coffee World.",
+          "trophyIds": [
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "id": "return-3-coffee",
+      "short": "R3b",
+      "title": "Return 3: Coffee World",
+      "items": [
+        {
+          "id": "screwdriver",
+          "kind": "trophy",
+          "name": "Finding a Way",
+          "where": "Story pickup at Coffee World (the Percolator).",
+          "trophyIds": [
+            6
+          ],
+          "heading": "Coffee World",
+          "headingNote": "Where you are: the theme park west of Watery."
+        },
+        {
+          "id": "cutout",
+          "kind": "trophy",
+          "name": "Coffee-Themed Fun",
+          "where": "Shoot any cardboard cut-out in Coffee World, for example the bear by the Percolate sign.",
+          "trophyIds": [
+            61
           ]
         },
         {
@@ -516,53 +538,24 @@
           ]
         },
         {
-          "id": "stash-9",
+          "id": "rhyme-8",
           "kind": "collectible",
-          "category": "Cult Stash",
-          "name": "Cult Stash 9",
-          "where": "Trailer park: the trailer that is not flooded; key on a light pole behind it.",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 8",
+          "where": "Latte Lagoon wharf inside Coffee World: Moose on the Waves, Trickster on the Jewellery, Deer on the Boat.",
           "trophyIds": [
-            60
+            10,
+            59
           ]
         },
         {
-          "id": "stash-10",
+          "id": "charm-9",
           "kind": "collectible",
-          "category": "Cult Stash",
-          "name": "Cult Stash 10",
-          "where": "Ledge northwest of the lighthouse; the code is in painted symbols.",
+          "category": "Charm",
+          "name": "Charm 9: Mr. Drippy Charm",
+          "where": "On the red and blue boat that drifts to the Latte Lagoon wharf after Nursery Rhyme 8.",
           "trophyIds": [
-            60
-          ]
-        },
-        {
-          "id": "stash-11",
-          "kind": "collectible",
-          "category": "Cult Stash",
-          "name": "Cult Stash 11",
-          "where": "Southeastern wharf.",
-          "trophyIds": [
-            60
-          ]
-        },
-        {
-          "id": "lunch-9",
-          "kind": "collectible",
-          "category": "Lunch Box",
-          "name": "Lunch Box 9 (7 fragments)",
-          "where": "Behind the Radio Tower on the northern ledge.",
-          "trophyIds": [
-            60
-          ]
-        },
-        {
-          "id": "lunch-10",
-          "kind": "collectible",
-          "category": "Lunch Box",
-          "name": "Lunch Box 10 (5 fragments)",
-          "where": "Over the bridge to the west, small campsite before Coffee World.",
-          "trophyIds": [
-            60
+            63
           ]
         },
         {
@@ -571,6 +564,65 @@
           "category": "Lunch Box",
           "name": "Lunch Box 11 (9 fragments)",
           "where": "Coffee World: leave by the southern exit, turn round: the right-hand coffee jug.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "boss-r3",
+          "kind": "trophy",
+          "name": "Bright Falls' Finest",
+          "where": "Story boss: Mulligan and Thornton. Once they are down, the flooding in Watery clears.",
+          "trophyIds": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "return-3-trailers",
+      "short": "R3c",
+      "title": "Return 3: trailer park and lighthouse",
+      "items": [
+        {
+          "id": "koskela-4",
+          "kind": "collectible",
+          "category": "Koskela commercial",
+          "name": "Koskela commercial 4",
+          "where": "Trailer park entrance, first trailer on the left (Parade Floats).",
+          "trophyIds": [
+            11
+          ],
+          "heading": "Lighthouse Trailer Park",
+          "headingNote": "Where you are: Watery after the flood has gone."
+        },
+        {
+          "id": "rhyme-6",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 6",
+          "where": "End of the trailer park wharf: Wise Elder on the Waves, Bear on the Sweets.",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "charm-7",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 7: Coffee World Token",
+          "where": "After Nursery Rhyme 6, follow the fish trail to the fish cleaning station; the charm is on the bench.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "stash-9",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 9",
+          "where": "Next to a trailer that is no longer flooded; the key is on top of the light pole behind it (walk up the plank).",
           "trophyIds": [
             60
           ]
@@ -586,11 +638,34 @@
           ]
         },
         {
-          "id": "lunch-13",
+          "id": "rhyme-7",
           "kind": "collectible",
-          "category": "Lunch Box",
-          "name": "Lunch Box 13 (6 fragments)",
-          "where": "Between two boats behind the Kalevala Knights Workshop.",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 7",
+          "where": "Cliff by the lighthouse: Waves and Eye symbols.",
+          "trophyIds": [
+            10,
+            59
+          ],
+          "heading": "The lighthouse",
+          "headingNote": "Where you are: the cliff south of the trailer park."
+        },
+        {
+          "id": "charm-8",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 8: Lighthouse Charm",
+          "where": "After Nursery Rhyme 7, go down the hill to the north onto the beach: on a rock.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "stash-10",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 10",
+          "where": "Ledge northwest of the lighthouse; the code is in painted symbols.",
           "trophyIds": [
             60
           ]
@@ -600,27 +675,61 @@
           "kind": "collectible",
           "category": "Lunch Box",
           "name": "Lunch Box 14 (9 fragments)",
-          "where": "On the ledge beside the stairs outside the Break Room.",
+          "where": "Outside the break room north of the lighthouse, on the ledge by the stairs going down.",
           "trophyIds": [
             60
           ]
+        }
+      ]
+    },
+    {
+      "id": "return-3-watery",
+      "short": "R3d",
+      "title": "Return 3: Ranger Cabin and back in Watery",
+      "items": [
+        {
+          "id": "rhyme-9",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 9",
+          "where": "Behind the Ranger Cabin: Tree and Heart symbols.",
+          "trophyIds": [
+            10,
+            59
+          ],
+          "heading": "Ranger Cabin",
+          "headingNote": "Where you are: Watery, the cabin with the puzzle outside."
         },
         {
-          "id": "crossbow",
-          "kind": "trophy",
-          "name": "Greatest Hits",
-          "where": "The Crossbow is in Cult Stash 6 (code 527).",
+          "id": "charm-10",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 10: FBC Charm",
+          "where": "Inside the Ranger Cabin, on a bed upstairs, after Nursery Rhyme 9.",
           "trophyIds": [
-            15
+            63
           ]
         },
         {
-          "id": "boss-r3",
-          "kind": "trophy",
-          "name": "Bright Falls' Finest",
-          "where": "Story boss: Mulligan and Thornton.",
+          "id": "lunch-13",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 13 (6 fragments)",
+          "where": "Between two boats behind the Kalevala Knights Workshop.",
           "trophyIds": [
-            24
+            60
+          ],
+          "heading": "Watery town",
+          "headingNote": "Where you are: back in Watery with the Screwdriver."
+        },
+        {
+          "id": "stash-11",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 11",
+          "where": "Southeastern wharf of Watery. Code 496.",
+          "trophyIds": [
+            60
           ]
         },
         {
@@ -632,6 +741,16 @@
           "trophyIds": [
             10,
             59
+          ]
+        },
+        {
+          "id": "charm-11",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 11: Coffee Mug Charm",
+          "where": "After Nursery Rhyme 10 in the building behind Suomi Hall: in the letterbox outside.",
+          "trophyIds": [
+            63
           ]
         },
         {
@@ -657,7 +776,9 @@
           "where": "Return 4: the Double-Barrelled Shotgun lies right in front of you as you leave the lodge. Cannot be missed.",
           "trophyIds": [
             19
-          ]
+          ],
+          "heading": "Elderwood Palace Lodge",
+          "headingNote": "Where you are: Return 4, a short chapter."
         },
         {
           "id": "ch-r4",
@@ -672,9 +793,94 @@
     },
     {
       "id": "return-5",
-      "short": "R5",
-      "title": "Return 5: Old Gods (Saga)",
+      "short": "R5a",
+      "title": "Return 5: Valhalla Nursing Home",
       "items": [
+        {
+          "id": "stash-12",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 12",
+          "where": "Northwest of Bunker Woods, up the hill from the break room.",
+          "trophyIds": [
+            60
+          ],
+          "heading": "Bunker Woods",
+          "headingNote": "Where you are: Return 5, the break room on the way to the Nursing Home."
+        },
+        {
+          "id": "rhyme-11",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 11",
+          "where": "Hill north of the break room: Mother on the House, Child on the Tree. The Maiden and Monster dolls are in an upstairs bedroom dresser (from Return 3).",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "charm-12",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 12: Lantern Charm",
+          "where": "Along the black marks on the path back to the break room.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "stash-13",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 13",
+          "where": "Back of a truck south of the break room. Code 177.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "stash-15",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 15",
+          "where": "North of the main path past the break room; the code is on rocks.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-15",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 15 (7 fragments)",
+          "where": "Hill west of Cult Stash 12, south of the manor path.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "koskela-5",
+          "kind": "collectible",
+          "category": "Koskela commercial",
+          "name": "Koskela commercial 5",
+          "where": "Rec Room next to the manor: walk into the lounge and back out (Bright Falls Blend).",
+          "trophyIds": [
+            11
+          ],
+          "heading": "Valhalla Nursing Home",
+          "headingNote": "Where you are: the manor and its grounds."
+        },
+        {
+          "id": "lunch-16",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 16 (5 fragments)",
+          "where": "Inside the manor, in the first room on the right (PowerPyx; another guide says next to the Valhalla map).",
+          "trophyIds": [
+            60
+          ]
+        },
         {
           "id": "boltcutters",
           "kind": "trophy",
@@ -694,24 +900,41 @@
           ]
         },
         {
-          "id": "koskela-5",
-          "kind": "collectible",
-          "category": "Koskela commercial",
-          "name": "Koskela commercial 5",
-          "where": "Rec Room next to the manor: walk into the lounge and back out (Bright Falls Blend).",
+          "id": "boss-r5",
+          "kind": "trophy",
+          "name": "Girl in Love",
+          "where": "Story boss: Cynthia. Afterwards the flooding to the south clears.",
           "trophyIds": [
-            11
+            25
           ]
+        }
+      ]
+    },
+    {
+      "id": "return-5-south",
+      "short": "R5b",
+      "title": "Return 5: south, Ranger Station and boat yard",
+      "items": [
+        {
+          "id": "stash-14",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 14",
+          "where": "Short track east of the path, behind a rock with a yellow arrow. Needs the Bunker Woods key.",
+          "trophyIds": [
+            60
+          ],
+          "heading": "South of the Nursing Home",
+          "headingNote": "Where you are: the southern gate, after the flood has gone."
         },
         {
-          "id": "rhyme-11",
+          "id": "lunch-17",
           "kind": "collectible",
-          "category": "Nursery Rhyme",
-          "name": "Nursery Rhyme 11",
-          "where": "Next to Cult Stash 12: House and Tree symbols. The Maiden and Monster dolls are in an upstairs bedroom dresser (from Return 3).",
+          "category": "Lunch Box",
+          "name": "Lunch Box 17 (9 fragments)",
+          "where": "Trees between the two western paths from the Nursing Home (Boltcutters).",
           "trophyIds": [
-            10,
-            59
+            60
           ]
         },
         {
@@ -723,6 +946,38 @@
           "trophyIds": [
             10,
             59
+          ],
+          "heading": "Ranger Station",
+          "headingNote": "Where you are: south of Valhalla."
+        },
+        {
+          "id": "charm-13",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 13: Coffee Mug Charm",
+          "where": "After Nursery Rhyme 12, open the east back door, turn round and follow the black footprints upstairs to the bathtub, then to the bed.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "stash-16",
+          "kind": "collectible",
+          "category": "Cult Stash",
+          "name": "Cult Stash 16",
+          "where": "Hill west of the Ranger Station; key by the chimney.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-18",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 18 (8 fragments)",
+          "where": "Northeast of Cult Stash 16, on the lower track.",
+          "trophyIds": [
+            60
           ]
         },
         {
@@ -734,6 +989,38 @@
           "trophyIds": [
             10,
             59
+          ],
+          "heading": "Beach and boat yard",
+          "headingNote": "Where you are: the coast past the Ranger Station."
+        },
+        {
+          "id": "charm-14",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 14: Valhalla Nursing Home Charm",
+          "where": "By an upturned boat near two Taken divers.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "lunch-19",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 19 (6 fragments)",
+          "where": "Trees right beside the beach.",
+          "trophyIds": [
+            60
+          ]
+        },
+        {
+          "id": "lunch-20",
+          "kind": "collectible",
+          "category": "Lunch Box",
+          "name": "Lunch Box 20 (9 fragments)",
+          "where": "Over the bridge, south of the boat yard entrance, by a tree.",
+          "trophyIds": [
+            60
           ]
         },
         {
@@ -748,69 +1035,6 @@
           ]
         },
         {
-          "id": "rhyme-15",
-          "kind": "collectible",
-          "category": "Nursery Rhyme",
-          "name": "Nursery Rhyme 15",
-          "where": "Watery, the trailer with the Boltcutter lock: Eye and Heart symbols.",
-          "trophyIds": [
-            10,
-            59
-          ]
-        },
-        {
-          "id": "rhyme-16",
-          "kind": "collectible",
-          "category": "Nursery Rhyme",
-          "name": "Nursery Rhyme 16",
-          "where": "Cauldron Lake, Cabin 4 (past Cabin 5): Hatchling, Eye and Jewellery symbols. Afterwards the Father doll appears in an FBC crate in Cabin 6.",
-          "trophyIds": [
-            10,
-            59
-          ]
-        },
-        {
-          "id": "rhyme-17",
-          "kind": "collectible",
-          "category": "Nursery Rhyme",
-          "name": "Nursery Rhyme 17",
-          "where": "Witchfinder's Station: dolls go on symbols around the house on both floors. The last one gives a fourth charm slot.",
-          "trophyIds": [
-            10,
-            59
-          ]
-        },
-        {
-          "id": "charm-12",
-          "kind": "collectible",
-          "category": "Charm",
-          "name": "Charm 12: Lantern Charm",
-          "where": "Along the black marks on the path back to the break room.",
-          "trophyIds": [
-            63
-          ]
-        },
-        {
-          "id": "charm-13",
-          "kind": "collectible",
-          "category": "Charm",
-          "name": "Charm 13: Coffee Mug Charm",
-          "where": "Ranger Station: follow the footprints to the bed upstairs.",
-          "trophyIds": [
-            63
-          ]
-        },
-        {
-          "id": "charm-14",
-          "kind": "collectible",
-          "category": "Charm",
-          "name": "Charm 14: Valhalla Nursing Home Charm",
-          "where": "By an upturned boat near two Taken divers.",
-          "trophyIds": [
-            63
-          ]
-        },
-        {
           "id": "charm-15",
           "kind": "collectible",
           "category": "Charm",
@@ -819,77 +1043,14 @@
           "trophyIds": [
             63
           ]
-        },
-        {
-          "id": "charm-16",
-          "kind": "collectible",
-          "category": "Charm",
-          "name": "Charm 16: Deerfest Charm",
-          "where": "In a low cabinet by the trailer exit.",
-          "trophyIds": [
-            63
-          ]
-        },
-        {
-          "id": "charm-17",
-          "kind": "collectible",
-          "category": "Charm",
-          "name": "Charm 17: Coffee Mug Charm",
-          "where": "Cabin 6, next to the TV. The door stays locked until Nursery Rhyme 16 is done.",
-          "trophyIds": [
-            63
-          ]
-        },
-        {
-          "id": "stash-12",
-          "kind": "collectible",
-          "category": "Cult Stash",
-          "name": "Cult Stash 12",
-          "where": "Northwest of Bunker Woods, up the hill from the break room.",
-          "trophyIds": [
-            60
-          ]
-        },
-        {
-          "id": "stash-13",
-          "kind": "collectible",
-          "category": "Cult Stash",
-          "name": "Cult Stash 13",
-          "where": "South of the break room, in the back of a truck.",
-          "trophyIds": [
-            60
-          ]
-        },
-        {
-          "id": "stash-14",
-          "kind": "collectible",
-          "category": "Cult Stash",
-          "name": "Cult Stash 14",
-          "where": "Short track east of the path, behind a rock with a yellow arrow. Needs the Bunker Woods key.",
-          "trophyIds": [
-            60
-          ]
-        },
-        {
-          "id": "stash-15",
-          "kind": "collectible",
-          "category": "Cult Stash",
-          "name": "Cult Stash 15",
-          "where": "North of the main path past the break room; the code is on rocks.",
-          "trophyIds": [
-            60
-          ]
-        },
-        {
-          "id": "stash-16",
-          "kind": "collectible",
-          "category": "Cult Stash",
-          "name": "Cult Stash 16",
-          "where": "Hill west of the Ranger Station; key by the chimney.",
-          "trophyIds": [
-            60
-          ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "return-5-towns",
+      "short": "R5c",
+      "title": "Return 5: Boltcutter trip",
+      "items": [
         {
           "id": "stash-17",
           "kind": "collectible",
@@ -898,7 +1059,9 @@
           "where": "Near the Lodge, next to a white van.",
           "trophyIds": [
             60
-          ]
+          ],
+          "heading": "Bright Falls",
+          "headingNote": "Where you are: Boltcutters in hand, a loop back through the towns."
         },
         {
           "id": "stash-18",
@@ -928,6 +1091,52 @@
           "where": "Behind the gate next to the Kalevala Knights Workshop.",
           "trophyIds": [
             60
+          ],
+          "heading": "Watery",
+          "headingNote": "Where you are: the Kalevala Knights Workshop and the trailer park."
+        },
+        {
+          "id": "rhyme-15",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 15",
+          "where": "Watery, the trailer with the Boltcutter lock: Eye and Heart symbols.",
+          "trophyIds": [
+            10,
+            59
+          ]
+        },
+        {
+          "id": "charm-16",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 16: Deerfest Charm",
+          "where": "In a low cabinet by the trailer exit.",
+          "trophyIds": [
+            63
+          ]
+        },
+        {
+          "id": "rhyme-16",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 16",
+          "where": "Cauldron Lake, Cabin 4 (past Cabin 5): Hatchling, Eye and Jewellery symbols. Afterwards the Father doll appears in an FBC crate in Cabin 6.",
+          "trophyIds": [
+            10,
+            59
+          ],
+          "heading": "Cauldron Lake",
+          "headingNote": "Where you are: the rental cabins north of the lake."
+        },
+        {
+          "id": "charm-17",
+          "kind": "collectible",
+          "category": "Charm",
+          "name": "Charm 17: Coffee Mug Charm",
+          "where": "Cabin 6, next to the TV. The door stays locked until Nursery Rhyme 16 is done.",
+          "trophyIds": [
+            63
           ]
         },
         {
@@ -936,66 +1145,6 @@
           "category": "Cult Stash",
           "name": "Cult Stash 21",
           "where": "Behind the tree numbered \"2\" to the north for the key; the stash is in Cabin 1.",
-          "trophyIds": [
-            60
-          ]
-        },
-        {
-          "id": "lunch-15",
-          "kind": "collectible",
-          "category": "Lunch Box",
-          "name": "Lunch Box 15 (7 fragments)",
-          "where": "Hill west of Cult Stash 12, south of the manor path.",
-          "trophyIds": [
-            60
-          ]
-        },
-        {
-          "id": "lunch-16",
-          "kind": "collectible",
-          "category": "Lunch Box",
-          "name": "Lunch Box 16 (5 fragments)",
-          "where": "Right next to the Valhalla map.",
-          "trophyIds": [
-            60
-          ]
-        },
-        {
-          "id": "lunch-17",
-          "kind": "collectible",
-          "category": "Lunch Box",
-          "name": "Lunch Box 17 (9 fragments)",
-          "where": "Trees between the two western paths from the Nursing Home (Boltcutters).",
-          "trophyIds": [
-            60
-          ]
-        },
-        {
-          "id": "lunch-18",
-          "kind": "collectible",
-          "category": "Lunch Box",
-          "name": "Lunch Box 18 (8 fragments)",
-          "where": "Northeast of Cult Stash 16, on the lower track.",
-          "trophyIds": [
-            60
-          ]
-        },
-        {
-          "id": "lunch-19",
-          "kind": "collectible",
-          "category": "Lunch Box",
-          "name": "Lunch Box 19 (6 fragments)",
-          "where": "Trees right beside the beach.",
-          "trophyIds": [
-            60
-          ]
-        },
-        {
-          "id": "lunch-20",
-          "kind": "collectible",
-          "category": "Lunch Box",
-          "name": "Lunch Box 20 (9 fragments)",
-          "where": "Over the bridge, south of the boat yard entrance, by a tree.",
           "trophyIds": [
             60
           ]
@@ -1011,13 +1160,17 @@
           ]
         },
         {
-          "id": "boss-r5",
-          "kind": "trophy",
-          "name": "Girl in Love",
-          "where": "Story boss: Cynthia.",
+          "id": "rhyme-17",
+          "kind": "collectible",
+          "category": "Nursery Rhyme",
+          "name": "Nursery Rhyme 17",
+          "where": "Witchfinder's Station: dolls go on symbols around the house on both floors. The last one gives a fourth charm slot.",
           "trophyIds": [
-            25
-          ]
+            10,
+            59
+          ],
+          "heading": "Witchfinder's Station",
+          "headingNote": "Where you are: Cauldron Lake, once 16 rhymes are done."
         },
         {
           "id": "ch-r5",
@@ -1044,7 +1197,9 @@
           "trophyIds": [
             16,
             57
-          ]
+          ],
+          "heading": "Return 6: Scratch",
+          "headingNote": "Where you are: the Sheriff Station in Bright Falls."
         },
         {
           "id": "stash-22",
@@ -1097,7 +1252,9 @@
           "where": "Story boss in Return 7: Scratch.",
           "trophyIds": [
             26
-          ]
+          ],
+          "heading": "Return 7 to 9",
+          "headingNote": "Where you are: after the point of no return, night for good."
         },
         {
           "id": "ch-r7",
@@ -1142,8 +1299,8 @@
     },
     {
       "id": "initiation",
-      "short": "In",
-      "title": "Initiation 1 to 9 (Alan)",
+      "short": "In1",
+      "title": "Initiation 1 to 4 (Alan)",
       "items": [
         {
           "id": "writer-1",
@@ -1153,7 +1310,9 @@
           "where": "Initiation 1: plays by itself at the end of the final cutscene.",
           "trophyIds": [
             12
-          ]
+          ],
+          "heading": "Initiation 1: Late Night",
+          "headingNote": "Where you are: Alan in the Dark Place, the talk show and New York streets."
         },
         {
           "id": "writer-2",
@@ -1181,7 +1340,9 @@
           "where": "Initiation 2: Flashlight and Revolver at the end of the northwest alley.",
           "trophyIds": [
             17
-          ]
+          ],
+          "heading": "Initiation 2: Casey",
+          "headingNote": "Where you are: the alleys and the subway."
         },
         {
           "id": "word",
@@ -1227,7 +1388,9 @@
           "where": "Switch character once at a Break Room puddle (possible after Initiation 3).",
           "trophyIds": [
             66
-          ]
+          ],
+          "heading": "Initiation 3: Haunting",
+          "headingNote": "Where you are: from here you can switch at a Break Room puddle."
         },
         {
           "id": "ch-i3",
@@ -1245,7 +1408,9 @@
           "where": "Initiation 4: the Flare Gun is on the story path.",
           "trophyIds": [
             18
-          ]
+          ],
+          "heading": "Initiation 4: We Sing",
+          "headingNote": "Where you are: the payphone streets again."
         },
         {
           "id": "writer-4",
@@ -1267,7 +1432,14 @@
           "trophyIds": [
             51
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "initiation-2",
+      "short": "In2",
+      "title": "Initiation 5 to 9 (Alan)",
+      "items": [
         {
           "id": "writer-5",
           "kind": "collectible",
@@ -1278,7 +1450,9 @@
             12
           ],
           "missable": true,
-          "missableNote": "Initiation 5 only."
+          "missableNote": "Initiation 5 only.",
+          "heading": "Initiation 5: Room 665",
+          "headingNote": "Where you are: the Oceanview Hotel."
         },
         {
           "id": "double-barrel-alan",
@@ -1306,7 +1480,9 @@
           "where": "Finish the chapter \"Return\". Comes with the story.",
           "trophyIds": [
             53
-          ]
+          ],
+          "heading": "Initiation 6 and 7",
+          "headingNote": "Where you are: Return and Masks."
         },
         {
           "id": "writer-6",
@@ -1339,7 +1515,9 @@
             12
           ],
           "missable": true,
-          "missableNote": "Initiation 8 only."
+          "missableNote": "Initiation 8 only.",
+          "heading": "Initiation 8: Zane's Film",
+          "headingNote": "Where you are: Poet's Cinema. Its end is Alan's point of no return."
         },
         {
           "id": "writer-8",
@@ -1375,7 +1553,9 @@
           "where": "Finish the chapter \"Gone\". Comes with the story.",
           "trophyIds": [
             56
-          ]
+          ],
+          "heading": "Initiation 9: Gone",
+          "headingNote": "Where you are: the last chapter."
         },
         {
           "id": "finish",
@@ -1756,58 +1936,5 @@
         }
       ]
     }
-  ],
-  "trophyTips": [
-    {
-      "trophyId": 11,
-      "tip": "Six Koskela TV ads as Saga: Return 1, 3 (three), 5 and 8. Number 1 is the risky one.",
-      "missable": true,
-      "itemIds": [
-        "koskela-1",
-        "koskela-2",
-        "koskela-3",
-        "koskela-4",
-        "koskela-5",
-        "koskela-6"
-      ]
-    },
-    {
-      "trophyId": 12,
-      "tip": "Eight Writer's Journey TVs as Alan; 4 to 8 are chapter-bound.",
-      "missable": true
-    }
-  ],
-  "sources": [
-    {
-      "title": "Destructoid: all Koskela commercials",
-      "url": "https://www.destructoid.com/all-koskela-brother-commercials-locations-in-alan-wake-2/",
-      "kind": "guide"
-    },
-    {
-      "title": "Gamepressure: all Koskela ads",
-      "url": "https://www.gamepressure.com/alan-wake-2/all-koskelas-ads/zc110f4",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: Alan Wake 2 trophy guide",
-      "url": "https://www.powerpyx.com/alan-wake-2-trophy-guide-roadmap/",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: all collectible locations",
-      "url": "https://www.powerpyx.com/alan-wake-2-all-collectible-locations-guide/",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: Night Springs DLC trophy guide",
-      "url": "https://www.powerpyx.com/alan-wake-2-dlc-1-night-springs-trophy-guide-roadmap/",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: The Lake House DLC trophy guide",
-      "url": "https://www.powerpyx.com/alan-wake-2-dlc-2-the-lake-house-trophy-guide-roadmap/",
-      "kind": "guide"
-    }
-  ],
-  "platform": "PS5"
+  ]
 }

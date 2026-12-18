@@ -7,7 +7,7 @@
   "sectionLabel": "Areas",
   "overview": {
     "time": "40 to 60 hours for everything (PowerPyx)",
-    "playthroughs": "Two runs with opposite choices (or one run plus a backup save)",
+    "playthroughs": "Two new runs: a kill run and a flip run. Your first run mixed flipping and killing, so neither racket trophy popped.",
     "missableTrophies": "The underboss and racket boss outcomes. Back up your save (PS Plus cloud or USB) before big choices",
     "difficultyTrophies": "None",
     "notes": "Money and takedown counters carry over between playthroughs. The DLC trophies are not needed for the platinum, but they are on your list. For the DLC I could not read a full trophy guide (TrueAchievements and CheatCC block automated reading), so those entries give the trophy text plus the tips I could confirm.",
@@ -21,29 +21,29 @@
   "roadmap": [
     {
       "id": "stage-1",
-      "title": "Run 1: flip and keep everyone",
+      "title": "Run 1: kill everyone",
       "steps": [
         {
-          "id": "r1-flip",
-          "text": "Flip all 16 racket bosses you can (The New Boss). Wiretap the district first; in the fight, beat him with melee and choose to flip."
+          "id": "r2-kill",
+          "text": "Flambé in the second mission, then execute every racket boss and kill 15 informants."
         },
         {
-          "id": "r1-family",
-          "text": "Keep all three underbosses and finish their personal side missions so all reach Loyal (Family)."
+          "id": "r2-one",
+          "text": "All 6 free districts to one underboss, no side missions, kill the other two near the end."
         }
       ]
     },
     {
       "id": "stage-2",
-      "title": "Run 2 (or from a backup): kill and favour one",
+      "title": "Run 2: flip everyone",
       "steps": [
         {
-          "id": "r2-kill",
-          "text": "Execute every racket boss (No Loose Ends) and kill 15 informants (Can't Trust a Rat)."
+          "id": "r1-flip",
+          "text": "Flip every racket boss (The New Boss)."
         },
         {
-          "id": "r2-one",
-          "text": "Give every district to one underboss (Big Earner) and keep only that one alive until \"Yet Here We Are\" (Just You and Me). Do not do side missions for the two you will drop."
+          "id": "r1-family",
+          "text": "Districts split three ways, all side missions done (Family)."
         }
       ]
     },
@@ -62,112 +62,150 @@
       ]
     }
   ],
-  "sections": [
+  "trophyTips": [
     {
-      "id": "rackets",
-      "short": "R",
-      "title": "Rackets and underbosses",
-      "missableNote": "These outcomes exclude each other. Make a backup save before deciding.",
-      "items": [
-        {
-          "id": "r-new-boss",
-          "kind": "trophy",
-          "name": "The New Boss",
-          "where": "Flip 16 racket bosses: wiretap their district through the junction boxes, then beat the boss with melee and press the flip prompt. The first boss dies in the story and cannot be flipped.",
-          "trophyIds": [
-            29
-          ],
-          "missable": true,
-          "missableNote": "Excludes No Loose Ends in the same run."
-        },
-        {
-          "id": "r-family",
-          "kind": "trophy",
-          "name": "Family",
-          "where": "All three underbosses (Cassandra, Burke, Vito) at Loyal: finish each one's personal side missions and keep all three alive.",
-          "trophyIds": [
-            26
-          ],
-          "missable": true,
-          "missableNote": "Excludes Just You and Me in the same run."
-        },
-        {
-          "id": "r-no-loose",
-          "kind": "trophy",
-          "name": "No Loose Ends",
-          "where": "Kill every racket boss: shoot him down and choose execute instead of flip.",
-          "trophyIds": [
-            31
-          ],
-          "missable": true,
-          "missableNote": "Excludes The New Boss."
-        },
-        {
-          "id": "r-rats",
-          "kind": "trophy",
-          "name": "Can't Trust a Rat",
-          "where": "Kill 15 racket informants (the lure-out objectives in each racket) instead of flipping them.",
-          "trophyIds": [
-            32
-          ],
-          "missable": true,
-          "missableNote": "Flipping informants instead counts toward a different trophy."
-        },
-        {
-          "id": "r-big-earner",
-          "kind": "trophy",
-          "name": "Big Earner",
-          "where": "Receive $10,000 kickback from one underboss: give that underboss every district and its rackets.",
-          "trophyIds": [
-            28
-          ],
-          "missable": true,
-          "missableNote": "Same setup as Just You and Me: one underboss gets everything."
-        },
-        {
-          "id": "r-just-you",
-          "kind": "trophy",
-          "name": "Just You and Me",
-          "where": "Give all free districts to one underboss and keep only that one alive until \"Yet Here We Are\". Kill the other two when the game offers it near the end, and skip their side missions.",
-          "trophyIds": [
-            24
-          ],
-          "missable": true,
-          "missableNote": "Excludes Family in the same run: use a backup save."
-        }
+      "trophyId": 24,
+      "tip": "Kill run: everything to one underboss, no side missions, kill the other two near the end.",
+      "itemIds": [
+        "a-sides",
+        "a-districts",
+        "a-kill"
       ]
     },
     {
+      "trophyId": 26,
+      "tip": "Flip run: three-way split and all side missions. Reported glitchy.",
+      "itemIds": [
+        "b-split",
+        "b-sides"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Mafia 3 trophy guide and roadmap",
+      "url": "https://www.powerpyx.com/mafia-3-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "TrueAchievements: Mafia III DLC walkthrough (not readable automatically)",
+      "url": "https://www.trueachievements.com/game/Mafia-III-Definitive-Edition/walkthrough/6",
+      "kind": "guide"
+    }
+  ],
+  "runs": [
+    {
+      "id": "r1",
+      "title": "Run 1: kill everyone",
+      "short": "Kill",
+      "goal": "No Loose Ends, Can't Trust a Rat, Big Earner, Just You and Me, Flambé and the DLCs"
+    },
+    {
+      "id": "r2",
+      "title": "Run 2: flip everyone",
+      "short": "Flip",
+      "goal": "The New Boss and another try at Family"
+    }
+  ],
+  "choiceMap": {
+    "intro": "The racket trophies come in opposite pairs, so each run makes every pick the same way.",
+    "conflicts": [
+      {
+        "title": "The New Boss against No Loose Ends",
+        "text": "Flip all bosses in one run, execute all in the other."
+      },
+      {
+        "title": "Family against Just You and Me",
+        "text": "Family needs all three alive and Loyal; Just You and Me needs two of them dead."
+      }
+    ],
+    "chains": [
+      {
+        "id": "ch-kill",
+        "title": "Kill run",
+        "run": "r1",
+        "steps": [
+          {
+            "when": "Whole run",
+            "text": "No side missions",
+            "role": "must",
+            "itemId": "a-sides"
+          },
+          {
+            "when": "Each district",
+            "text": "All 6 to one underboss",
+            "role": "must",
+            "itemId": "a-districts"
+          },
+          {
+            "when": "Each racket",
+            "text": "Kill informants",
+            "role": "must",
+            "itemId": "a-informants"
+          },
+          {
+            "when": "Each boss",
+            "text": "Execute",
+            "role": "must",
+            "itemId": "a-execute"
+          },
+          {
+            "when": "Near the end",
+            "text": "Kill the other two",
+            "role": "must",
+            "itemId": "a-kill"
+          }
+        ],
+        "result": "No Loose Ends, Can't Trust a Rat, Big Earner, Just You and Me.",
+        "wrong": "One boss flipped by mistake. Fix: copy back the last USB or PS Plus backup."
+      },
+      {
+        "id": "ch-flip",
+        "title": "Flip run",
+        "run": "r2",
+        "steps": [
+          {
+            "when": "Each district",
+            "text": "Three-way split",
+            "role": "must",
+            "itemId": "b-split"
+          },
+          {
+            "when": "Early on",
+            "text": "All side missions",
+            "role": "must",
+            "itemId": "b-sides"
+          },
+          {
+            "when": "Each boss",
+            "text": "Flip",
+            "role": "must",
+            "itemId": "b-flip"
+          }
+        ],
+        "result": "The New Boss and Family.",
+        "wrong": "One boss executed by mistake. Fix: copy back the last backup."
+      }
+    ]
+  },
+  "sections": [
+    {
       "id": "money-combat",
       "short": "C",
-      "title": "Money and combat",
+      "title": "Counters, both runs",
+      "anyTime": true,
+      "run": "r1",
       "items": [
-        {
-          "id": "c-rich",
-          "kind": "trophy",
-          "name": "Baby, You're a Rich Man",
-          "where": "Earn $500,000 in total (lifetime stat, carries over between runs).",
-          "trophyIds": [
-            21
-          ]
-        },
-        {
-          "id": "c-spend",
-          "kind": "trophy",
-          "name": "Hole in Your Pocket",
-          "where": "Spend $500,000 in total (lifetime stat). Spend your cash before starting another run.",
-          "trophyIds": [
-            27
-          ]
-        },
         {
           "id": "c-combat",
           "kind": "trophy",
           "name": "Combat Specialist",
-          "where": "300 takedowns of any kind. Police in hostile mode are an easy supply.",
+          "where": "300 takedowns of any kind; the count carries into the next run. Police shooting at you are an easy supply. Several players report these counters stop tracking; one fix that worked for a player was starting the new game from deleted saves while offline (one source).",
           "trophyIds": [
             38
-          ]
+          ],
+          "heading": "Takedowns",
+          "headingNote": "Where you are: any time in either run."
         },
         {
           "id": "c-stealth",
@@ -203,7 +241,9 @@
           "where": "10 vehicle takedowns on police cars: in a chase, aim a pistol at a tyre and fire when the marker turns green so the car flips.",
           "trophyIds": [
             37
-          ]
+          ],
+          "heading": "Police",
+          "headingNote": "Where you are: any time: cause chaos until someone calls the cops."
         },
         {
           "id": "c-insurance",
@@ -215,10 +255,46 @@
           ]
         },
         {
+          "id": "c-rich",
+          "kind": "trophy",
+          "name": "Baby, You're a Rich Man",
+          "where": "Earn $500,000 in total (lifetime stat, carries over between runs).",
+          "trophyIds": [
+            21
+          ],
+          "heading": "Money",
+          "headingNote": "Where you are: lifetime totals that carry across runs."
+        },
+        {
+          "id": "c-spend",
+          "kind": "trophy",
+          "name": "Hole in Your Pocket",
+          "where": "Spend $500,000 in total (lifetime stat). Spend everything before you start the next run, or that cash is lost.",
+          "trophyIds": [
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-start",
+      "short": "A1",
+      "title": "Kill run: the start",
+      "run": "r1",
+      "items": [
+        {
+          "id": "a-new",
+          "kind": "step",
+          "name": "New game, any difficulty",
+          "where": "Start a new game (easy is fine; difficulty does not matter). Back up your save to PS Plus or USB now and then, so a wrong pick can be undone.",
+          "heading": "New game",
+          "headingNote": "Where you are: the opening missions."
+        },
+        {
           "id": "c-flambe",
           "kind": "trophy",
           "name": "Flambé",
-          "where": "10 enemies killed by their own Molotovs: in the early mission \"The Home Fires Burn\" in the Bayou, shoot a Molotov thrower with a weak pistol as he shouts. Let yourself die to restart the loop (not the checkpoint restart).",
+          "where": "Second story mission, \"The Home Fires Burn\" in the Bayou. Pick up a weak pistol at the start. After Finding Baka, hide behind cover; the enemy on the right throws a Molotov about every 20 seconds. Shoot him with the weak pistol as he shouts so he drops it and burns. Then let the other enemies kill you (not the checkpoint restart) and repeat 10 times.",
           "trophyIds": [
             51
           ],
@@ -228,9 +304,142 @@
       ]
     },
     {
+      "id": "a-rackets",
+      "short": "A2",
+      "title": "Kill run: every district",
+      "run": "r1",
+      "items": [
+        {
+          "id": "a-sides",
+          "kind": "step",
+          "name": "No underboss side missions",
+          "where": "In this run do none of Cassandra's, Burke's or Vito's side missions.",
+          "choice": {
+            "pick": "Skip all side missions",
+            "effect": "The option to kill underbosses shows up",
+            "why": "PowerPyx: the kill option may not appear for an underboss whose side missions you did.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Every district",
+          "headingNote": "Where you are: the racket loop, from the first district to the last."
+        },
+        {
+          "id": "a-districts",
+          "kind": "step",
+          "name": "Every free district to one underboss",
+          "where": "Each underboss gets one district from the story. Give all 6 other districts, and every racket in them, to the same underboss.",
+          "choice": {
+            "pick": "All 6 to one underboss",
+            "effect": "Big Earner and the kill option for the other two",
+            "why": "Just You and Me needs only one underboss left in favour.",
+            "flags": [
+              "irreversible"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "a-informants",
+          "kind": "step",
+          "name": "Kill the informants",
+          "where": "In each racket, the informants are on the map. Kill them instead of recruiting.",
+          "choice": {
+            "pick": "Kill",
+            "effect": "Counts toward Can't Trust a Rat",
+            "why": "Recruiting is the opposite trophy, which you already have.",
+            "flags": [
+              "irreversible"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "r-rats",
+          "kind": "trophy",
+          "name": "Can't Trust a Rat",
+          "where": "15 racket informants killed. Mark the informant objectives in each racket and kill them.",
+          "trophyIds": [
+            32
+          ]
+        },
+        {
+          "id": "a-execute",
+          "kind": "step",
+          "name": "Execute every racket boss",
+          "where": "Shoot each racket boss down, walk up and pick execute. The first one dies in the story anyway.",
+          "choice": {
+            "pick": "Execute",
+            "effect": "No Loose Ends",
+            "why": "Flipping even one boss breaks it.",
+            "flags": [
+              "irreversible"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "r-no-loose",
+          "kind": "trophy",
+          "name": "No Loose Ends",
+          "where": "Every racket boss executed. Some players report it not popping after all 18; back up your save before the last boss (one source).",
+          "trophyIds": [
+            31
+          ]
+        },
+        {
+          "id": "r-big-earner",
+          "kind": "trophy",
+          "name": "Big Earner",
+          "where": "$10,000 kickback from the underboss who holds the 6 extra districts.",
+          "trophyIds": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-end",
+      "short": "A3",
+      "title": "Kill run: the end",
+      "run": "r1",
+      "items": [
+        {
+          "id": "a-kill",
+          "kind": "step",
+          "name": "Kill the other two underbosses",
+          "where": "Near the end the game offers to kill the underbosses who got nothing. Kill both.",
+          "choice": {
+            "pick": "Kill both",
+            "effect": "Just You and Me",
+            "why": "Only one may be alive at \"Yet Here We Are\".",
+            "flags": [
+              "irreversible",
+              "ending"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Near the end",
+          "headingNote": "Where you are: the last missions before \"Yet Here We Are\"."
+        },
+        {
+          "id": "r-just-you",
+          "kind": "trophy",
+          "name": "Just You and Me",
+          "where": "Pops at \"Yet Here We Are\" with only one underboss alive.",
+          "trophyIds": [
+            24
+          ]
+        }
+      ]
+    },
+    {
       "id": "faster-baby",
       "short": "FB",
       "title": "DLC: Faster, Baby!",
+      "run": "r1",
       "items": [
         {
           "id": "fb-billboards",
@@ -240,7 +449,9 @@
           "trophyIds": [
             63
           ],
-          "locationConfirmed": false
+          "locationConfirmed": false,
+          "heading": "The DLCs",
+          "headingNote": "Where you are: any time in the kill run, once the DLC missions unlock."
         },
         {
           "id": "fb-mines",
@@ -266,6 +477,7 @@
       "id": "stones-unturned",
       "short": "SU",
       "title": "DLC: Stones Unturned",
+      "run": "r1",
       "items": [
         {
           "id": "su-habit",
@@ -363,6 +575,7 @@
       "id": "sign-of-times",
       "short": "ST",
       "title": "DLC: Sign of the Times",
+      "run": "r1",
       "items": [
         {
           "id": "st-slowmo",
@@ -383,30 +596,70 @@
           ]
         }
       ]
-    }
-  ],
-  "trophyTips": [
-    {
-      "trophyId": 24,
-      "tip": "One underboss gets everything and is the only one alive at \"Yet Here We Are\". Opposite of Family: use a backup save or a second run.",
-      "missable": true
     },
     {
-      "trophyId": 26,
-      "tip": "All three underbosses Loyal and alive.",
-      "missable": true
-    }
-  ],
-  "sources": [
-    {
-      "title": "PowerPyx: Mafia 3 trophy guide and roadmap",
-      "url": "https://www.powerpyx.com/mafia-3-trophy-guide-roadmap/",
-      "kind": "guide"
-    },
-    {
-      "title": "TrueAchievements: Mafia III DLC walkthrough (not readable automatically)",
-      "url": "https://www.trueachievements.com/game/Mafia-III-Definitive-Edition/walkthrough/6",
-      "kind": "guide"
+      "id": "b-rackets",
+      "short": "B1",
+      "title": "Flip run: every district",
+      "run": "r2",
+      "items": [
+        {
+          "id": "b-split",
+          "kind": "step",
+          "name": "Split districts three ways",
+          "where": "Cassandra: Delray Hollow, Barclay Mills, Frisco Fields. Burke: Pointe Verdun, Tickfaw Harbor, Southdowns. Vito: River Row, Downtown, French Ward. Give all rackets in a district to the same underboss before the district.",
+          "choice": {
+            "pick": "PowerPyx split",
+            "effect": "All three stay alive and can reach Loyal",
+            "why": "An uneven split makes underbosses turn on you.",
+            "flags": [
+              "irreversible"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Every district",
+          "headingNote": "Where you are: a new game, the racket loop again."
+        },
+        {
+          "id": "b-sides",
+          "kind": "step",
+          "name": "All side missions",
+          "where": "Do all of Burke's (5 vehicles), Vito's (5 kills) and Cassandra's (5 trucks) side missions."
+        },
+        {
+          "id": "b-flip",
+          "kind": "step",
+          "name": "Flip every racket boss",
+          "where": "Wiretap the district first. In the fight, beat the boss with melee, then press Circle to flip him.",
+          "choice": {
+            "pick": "Flip",
+            "effect": "The New Boss",
+            "why": "Executing even one boss can leave you short of 16.",
+            "flags": [
+              "irreversible"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "r-new-boss",
+          "kind": "trophy",
+          "name": "The New Boss",
+          "where": "Flip 16 racket bosses: wiretap their district through the junction boxes, then beat the boss with melee and press the flip prompt. The first boss dies in the story and cannot be flipped.",
+          "trophyIds": [
+            29
+          ]
+        },
+        {
+          "id": "r-family",
+          "kind": "trophy",
+          "name": "Family",
+          "where": "All three underbosses Loyal and alive. You did their side missions in your first run and it did not pop; PowerPyx lists Family as glitched, so this run is the retry.",
+          "trophyIds": [
+            26
+          ]
+        }
+      ]
     }
   ]
 }
