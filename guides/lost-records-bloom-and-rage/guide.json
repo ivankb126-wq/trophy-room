@@ -56,185 +56,195 @@
       ]
     }
   ],
-  "sections": [
+  "trophyTips": [
     {
-      "id": "tape-1",
-      "short": "T1",
-      "title": "Tape 1: Bloom (trophies)",
-      "items": [
-        {
-          "id": "alarm",
-          "kind": "trophy",
-          "name": "Gordon, it’s 10:10am",
-          "where": "Tape 1, scene 3 (Swann Holloway 1995). Examine Swann's alarm clock at exactly 10:10. It reads 10:07 on entry, so you have about 3 minutes. If missed, reload the checkpoint.",
-          "trophyIds": [
-            31
-          ],
-          "missable": true,
-          "missableNote": "Scene 3 only. Reload the checkpoint if the clock passes 10:10."
-        },
-        {
-          "id": "cat",
-          "kind": "trophy",
-          "name": "Geez-o-Meow",
-          "where": "Pet your cat on two different days. The cat is in Swann's bedroom in scene 3 and lies on the trunk in scene 14. Steps not fully confirmed.",
-          "trophyIds": [
-            28
-          ],
-          "locationConfirmed": false,
-          "missable": true,
-          "missableNote": "Tied to scenes 3 and 14."
-        },
-        {
-          "id": "bag",
-          "kind": "trophy",
-          "name": "Chekhov's Gun",
-          "where": "Tape 1, scene 4 (Welcome to Velvet Cove). After the flashback, avoid the bathroom (it ends the scene). Go left to the back booth by the window and look at Autumn's bag for a few seconds.",
-          "trophyIds": [
-            32
-          ],
-          "missable": true,
-          "missableNote": "Scene 4 only."
-        },
-        {
-          "id": "dice",
-          "kind": "trophy",
-          "name": "Critical Roll",
-          "where": "Tape 1, scene 5 (The Day We Met). Climb the ladder at the back of the building to the roof, examine the yellow dice on the table near the back, and keep rolling until you get a 20.",
-          "trophyIds": [
-            34
-          ],
-          "missable": true,
-          "missableNote": "Scene 5 only."
-        },
-        {
-          "id": "documentary",
-          "kind": "trophy",
-          "name": "Documentary Filmmaker",
-          "where": "Tape 1, scene 6 (The First Night). Skip recording one of the three new friends on the first play. Then scene select, replay scene 6 in collectibles mode, and record the skipped friend.",
-          "trophyIds": [
-            23
-          ]
-        },
-        {
-          "id": "peanut",
-          "kind": "trophy",
-          "name": "Patient Zero",
-          "where": "Tape 1, scene 8 (Reunion), at the very start while seated at the bar. Interact with the peanut basket on the bar top twice so Swann eats a peanut, before talking to Gus.",
-          "trophyIds": [
-            35
-          ],
-          "missable": true,
-          "missableNote": "Only at the very start of scene 8."
-        },
-        {
-          "id": "moo",
-          "kind": "trophy",
-          "name": "MOO!",
-          "where": "Tape 1, scene 9 (Garage Band). As soon as you gain control, look right at the pig-shaped kids buggy. Examine the moo box on its seat and rotate it once.",
-          "trophyIds": [
-            36
-          ],
-          "missable": true,
-          "missableNote": "Scene 9 only."
-        },
-        {
-          "id": "lovelock",
-          "kind": "trophy",
-          "name": "Heartbreak",
-          "where": "Tape 1, scene 10, after the first story memoir cutscene. Walk up the path past the fence of bike locks and interact with Cory and Dylan's padlock. Enter code 0827.",
-          "trophyIds": [
-            37
-          ],
-          "missable": true,
-          "missableNote": "Scene 10 only."
-        },
-        {
-          "id": "cairn",
-          "kind": "trophy",
-          "name": "Jusant",
-          "where": "Tape 1, scene 10, near the end. Take the left path down the hill to the pond, examine the cairn, then add the nearby small rock to it.",
-          "trophyIds": [
-            38
-          ],
-          "missable": true,
-          "missableNote": "Scene 10 only."
-        },
-        {
-          "id": "mary",
-          "kind": "trophy",
-          "name": "Here’s Mary!",
-          "where": "Tape 1, scene 20 (truth or dare by the fire). Choose dare, then go to the outhouse mirror and say bloody mary 13 times total, continuing past the third repeat until a cutscene plays.",
-          "trophyIds": [
-            39
-          ],
-          "missable": true,
-          "missableNote": "Scene 20 only, after choosing dare."
-        },
-        {
-          "id": "lights",
-          "kind": "trophy",
-          "name": "Lights Out",
-          "where": "Use the bar's breaker panel and switch the power off. The panel is in the bar basement in scene 24 (the \"Setting the Stage\" memoir films it). Not confirmed by a trophy guide.",
-          "trophyIds": [
-            40
-          ],
-          "locationConfirmed": false,
-          "missable": true,
-          "missableNote": "Tied to the bar scene."
-        },
-        {
-          "id": "butterfly",
-          "kind": "trophy",
-          "name": "Butterfly Effect",
-          "where": "Alter the story. No guide covered this one, so the exact steps are not confirmed.",
-          "trophyIds": [
-            30
-          ],
-          "locationConfirmed": false
-        },
-        {
-          "id": "ch-autumn",
-          "kind": "trophy",
-          "name": "New Beginnings",
-          "where": "Finish \"Autumn Lockhart, 1995\". Story.",
-          "trophyIds": [
-            1
-          ]
-        },
-        {
-          "id": "ch-abyss",
-          "kind": "trophy",
-          "name": "The Abyss",
-          "where": "Finish \"The Abyss\". Story.",
-          "trophyIds": [
-            2
-          ]
-        },
-        {
-          "id": "ch-rage",
-          "kind": "trophy",
-          "name": "The Last Note",
-          "where": "Finish \"...& Rage\". Story.",
-          "trophyIds": [
-            3
-          ]
-        },
-        {
-          "id": "finish-tape-1",
-          "kind": "trophy",
-          "name": "Tape 1: BLOOM",
-          "where": "Finish Tape 1.",
-          "trophyIds": [
-            4
-          ]
-        }
-      ]
+      "trophyId": 16,
+      "tip": "Complete 20% of all memoirs. The guide does not list every memoir yet.",
+      "incompleteList": true
     },
+    {
+      "trophyId": 17,
+      "tip": "Complete 50% of all memoirs. The guide does not list every memoir yet.",
+      "incompleteList": true
+    },
+    {
+      "trophyId": 18,
+      "tip": "Every memoir. Scene select in collectible mode lets you film missed ones.",
+      "incompleteList": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "Destructoid: achievement guide (editing trophies)",
+      "url": "https://www.destructoid.com/achievement-guide-for-lost-records-bloom-rage/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: all Tape 1 memoirs",
+      "url": "https://gamersocialclub.ca/2025/03/09/lost-records-bloom-rage-all-tape-1-memoirs/",
+      "kind": "guide"
+    },
+    {
+      "title": "GameSpew: Tape 2 walkthrough",
+      "url": "https://www.gamespew.com/2025/12/lost-records-bloom-rage-tape-2-walkthrough/",
+      "kind": "guide"
+    },
+    {
+      "title": "NoobFeed: Tape 2 Lost and Found",
+      "url": "https://noobfeed.com/articles/lost-records-bloom-rage-tape-2-guide-how-to-complete-lost-and-found-achievement-trophy",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: Gordon, it's 10:10am",
+      "url": "https://gamersocialclub.ca/2025/02/18/lost-records-bloom-rage-gordon-its-1010am-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: Chekhov's Gun",
+      "url": "https://gamersocialclub.ca/2025/02/21/lost-records-bloom-rage-chekhovs-gun-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: Documentary Filmmaker",
+      "url": "https://gamersocialclub.ca/2025/02/21/lost-records-bloom-rage-documentary-filmmaker-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: Critical Roll",
+      "url": "https://gamersocialclub.ca/2025/02/20/lost-records-bloom-rage-critical-roll-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: Patient Zero",
+      "url": "https://gamersocialclub.ca/2025/02/21/lost-records-bloom-rage-patient-zero-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: MOO!",
+      "url": "https://gamersocialclub.ca/2025/02/22/lost-records-bloom-rage-moo-achievement-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: Heartbreak",
+      "url": "https://gamersocialclub.ca/2025/02/22/lost-records-bloom-rage-heartbreak-achievement-trophy-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: Jusant",
+      "url": "https://gamersocialclub.ca/2025/02/22/lost-records-bloom-rage-jusant-achievement-trophy-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "Gamer Social Club: Here's Mary!",
+      "url": "https://gamersocialclub.ca/2025/02/24/lost-records-bloom-rage-heres-mary-achievement-trophy-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "NoobFeed: 90s Chic",
+      "url": "https://www.noobfeed.com/articles/lost-records-bloom-rage-tape-2-guide-how-to-unlock-90s-chic-achievement-trophy",
+      "kind": "guide"
+    },
+    {
+      "title": "NoobFeed: Nailed it!",
+      "url": "https://www.noobfeed.com/articles/lost-records-bloom-rage-tape-2-guide-how-to-unlock-nailed-it-achievement-trophy",
+      "kind": "guide"
+    }
+  ],
+  "platform": "PS5",
+  "runs": [
+    {
+      "id": "r1",
+      "title": "Run 1: the story, Tape 1 and Tape 2",
+      "short": "Story",
+      "goal": "All story, choice and scene trophies, most memoirs"
+    },
+    {
+      "id": "r2",
+      "title": "Run 2: collectible mode clean-up",
+      "short": "Clean-up",
+      "goal": "Documentary Filmmaker and missed memoirs"
+    }
+  ],
+  "choiceMap": {
+    "intro": "Few choices lock trophies; these are the ones to get right in the story run.",
+    "conflicts": [
+      {
+        "title": "Filming every friend in scene 6",
+        "text": "Leave one friend unfilmed so collectible mode has a new subject for Documentary Filmmaker."
+      }
+    ],
+    "chains": [
+      {
+        "id": "chn-autumn",
+        "title": "Autumn",
+        "run": "r1",
+        "steps": [
+          {
+            "when": "Tape 2, scene 6",
+            "text": "Stick together, they're beautiful",
+            "role": "must",
+            "itemId": "partners-pick"
+          },
+          {
+            "when": "Tape 2, scene 10",
+            "text": "Hug Autumn",
+            "role": "must",
+            "itemId": "hug"
+          }
+        ],
+        "result": "Partners in Time and Lost and Found.",
+        "wrong": "Other lines picked. Fix: replay the scene from scene select."
+      },
+      {
+        "id": "ch-bonds",
+        "title": "All the girls",
+        "run": "r1",
+        "steps": [
+          {
+            "when": "Tape 1",
+            "text": "Friendly answers to Nora, Autumn and Kat",
+            "role": "helps",
+            "itemId": "doc-skip"
+          },
+          {
+            "when": "Tape 2, scene 14",
+            "text": "I'd do it all again, trust Kat",
+            "role": "must",
+            "itemId": "coven-pick"
+          }
+        ],
+        "result": "Stand by Me.",
+        "wrong": "Bonds too weak. Fix: not confirmed; GameSpew suggests checking Extras and replaying Tape 1 scenes."
+      },
+      {
+        "id": "ch-doc",
+        "title": "Documentary Filmmaker",
+        "steps": [
+          {
+            "when": "Tape 1, scene 6",
+            "text": "Skip one friend",
+            "role": "must",
+            "itemId": "doc-skip"
+          },
+          {
+            "when": "Collectible mode",
+            "text": "Film her on the replay",
+            "role": "must",
+            "itemId": "documentary"
+          }
+        ],
+        "result": "Documentary Filmmaker.",
+        "wrong": "Filmed all three. Fix: not confirmed; try another scene with an unfilmed subject."
+      }
+    ]
+  },
+  "sections": [
     {
       "id": "editing",
       "short": "Ed",
-      "title": "Memoir editing (any time)",
+      "title": "Camcorder menu, any time",
+      "anyTime": true,
+      "run": "r1",
       "items": [
         {
           "id": "remix",
@@ -243,7 +253,9 @@
           "where": "Open the camcorder menu and pick a memoir. Swap one of its clips for a different clip you filmed.",
           "trophyIds": [
             20
-          ]
+          ],
+          "heading": "Camcorder menu",
+          "headingNote": "Where you are: any time in Tape 1; nothing here can be missed."
         },
         {
           "id": "directors",
@@ -302,15 +314,52 @@
       ]
     },
     {
-      "id": "memoirs-1",
-      "short": "M1",
-      "title": "Tape 1 memoirs",
+      "id": "tape-1",
+      "short": "T1a",
+      "title": "Tape 1: scene 3, Swann's bedroom",
+      "run": "r1",
       "items": [
         {
           "id": "graffiti-note",
           "kind": "step",
           "name": "Graffiti",
-          "where": "Only 10 graffiti are needed for that memoir; the first ones are in scenes 4 and 5."
+          "where": "Only 10 graffiti are needed for that memoir; the first ones are in scenes 4 and 5.",
+          "heading": "Before you start",
+          "headingNote": "Where you are: Tape 1. Memoirs are clips you film with the camcorder; missed ones can be filmed later in collectible mode."
+        },
+        {
+          "id": "alarm",
+          "kind": "trophy",
+          "name": "Gordon, it’s 10:10am",
+          "where": "Tape 1, scene 3 (Swann Holloway 1995). Examine Swann's alarm clock at exactly 10:10. It reads 10:07 on entry, so you have about 3 minutes. If missed, reload the checkpoint.",
+          "trophyIds": [
+            31
+          ],
+          "missable": true,
+          "missableNote": "Scene 3 only. Reload the checkpoint if the clock passes 10:10.",
+          "heading": "Scene 3: Swann Holloway, 1995",
+          "headingNote": "Where you are: Swann's bedroom. The clock reads 10:07 when you get control."
+        },
+        {
+          "id": "cat",
+          "kind": "trophy",
+          "name": "Geez-o-Meow",
+          "where": "First pet: the cat in Swann's bedroom in scene 3. The second is in scene 14. Steps not fully confirmed.",
+          "trophyIds": [
+            28
+          ],
+          "locationConfirmed": false,
+          "missable": true,
+          "missableNote": "Tied to scenes 3 and 14."
+        },
+        {
+          "id": "out-1",
+          "kind": "step",
+          "name": "Change clothes (1 of 6)",
+          "where": "Swann's bedroom closet, scene 3. Counts toward 90s Chic.",
+          "trophyIds": [
+            43
+          ]
         },
         {
           "id": "t1-s3-birds-1-15-northern-cardinal",
@@ -322,8 +371,7 @@
             16,
             17,
             18
-          ],
-          "heading": "Scene 3"
+          ]
         },
         {
           "id": "t1-s3-water-tower-1-4",
@@ -420,6 +468,27 @@
             17,
             18
           ]
+        }
+      ]
+    },
+    {
+      "id": "memoirs-1",
+      "short": "T1b",
+      "title": "Tape 1: scene 4, Velvet Cove and the woods",
+      "run": "r1",
+      "items": [
+        {
+          "id": "bag",
+          "kind": "trophy",
+          "name": "Chekhov's Gun",
+          "where": "Tape 1, scene 4 (Welcome to Velvet Cove). After the flashback, avoid the bathroom (it ends the scene). Go left to the back booth by the window and look at Autumn's bag for a few seconds.",
+          "trophyIds": [
+            32
+          ],
+          "missable": true,
+          "missableNote": "Scene 4 only.",
+          "heading": "Scene 4: Welcome to Velvet Cove",
+          "headingNote": "Where you are: present day, the bar booth by the window."
         },
         {
           "id": "t1-s4-hunting-1-8-hunting-blind",
@@ -431,8 +500,7 @@
             16,
             17,
             18
-          ],
-          "heading": "Scene 4"
+          ]
         },
         {
           "id": "t1-s4-hunting-2-8-stag",
@@ -565,6 +633,27 @@
             17,
             18
           ]
+        }
+      ]
+    },
+    {
+      "id": "t1-s5",
+      "short": "T1c",
+      "title": "Tape 1: scene 5, the roof",
+      "run": "r1",
+      "items": [
+        {
+          "id": "dice",
+          "kind": "trophy",
+          "name": "Critical Roll",
+          "where": "Tape 1, scene 5 (The Day We Met). Climb the ladder at the back of the building to the roof, examine the yellow dice on the table near the back, and keep rolling until you get a 20.",
+          "trophyIds": [
+            34
+          ],
+          "missable": true,
+          "missableNote": "Scene 5 only.",
+          "heading": "Scene 5: The Day We Met",
+          "headingNote": "Where you are: the ice cream stand and its roof."
         },
         {
           "id": "t1-s5-critters-5-6-ants",
@@ -576,8 +665,7 @@
             16,
             17,
             18
-          ],
-          "heading": "Scene 5"
+          ]
         },
         {
           "id": "t1-s5-watch-tower-2-4-water-tower-sunset",
@@ -722,6 +810,31 @@
             17,
             18
           ]
+        }
+      ]
+    },
+    {
+      "id": "t1-s6",
+      "short": "T1d",
+      "title": "Tape 1: scene 6, the playground",
+      "run": "r1",
+      "items": [
+        {
+          "id": "doc-skip",
+          "kind": "step",
+          "name": "Leave one friend unfilmed",
+          "where": "In scene 6, do not record one of the three new friends. You film her later in collectible mode for Documentary Filmmaker.",
+          "choice": {
+            "pick": "Skip one friend",
+            "effect": "Documentary Filmmaker becomes possible",
+            "why": "The trophy needs a new subject captured in collectible mode.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Scene 6: The First Night",
+          "headingNote": "Where you are: the forgotten playground at night."
         },
         {
           "id": "t1-s6-spotlight-nora-autumn-kat",
@@ -733,8 +846,7 @@
             16,
             17,
             18
-          ],
-          "heading": "Scene 6"
+          ]
         },
         {
           "id": "t1-s6-water-tower-3-4-night",
@@ -891,6 +1003,40 @@
             17,
             18
           ]
+        }
+      ]
+    },
+    {
+      "id": "t1-s8",
+      "short": "T1e",
+      "title": "Tape 1: scenes 8 to 10",
+      "run": "r1",
+      "items": [
+        {
+          "id": "peanut",
+          "kind": "trophy",
+          "name": "Patient Zero",
+          "where": "Tape 1, scene 8 (Reunion), at the very start while seated at the bar. Interact with the peanut basket on the bar top twice so Swann eats a peanut, before talking to Gus.",
+          "trophyIds": [
+            35
+          ],
+          "missable": true,
+          "missableNote": "Only at the very start of scene 8.",
+          "heading": "Scene 8: Reunion",
+          "headingNote": "Where you are: present day, seated at the bar."
+        },
+        {
+          "id": "moo",
+          "kind": "trophy",
+          "name": "MOO!",
+          "where": "Tape 1, scene 9 (Garage Band). As soon as you gain control, look right at the pig-shaped kids buggy. Examine the moo box on its seat and rotate it once.",
+          "trophyIds": [
+            36
+          ],
+          "missable": true,
+          "missableNote": "Scene 9 only.",
+          "heading": "Scene 9: Garage Band",
+          "headingNote": "Where you are: the garage, as soon as you get control."
         },
         {
           "id": "t1-s9-terrible-toys-3-6-bunny-car",
@@ -902,8 +1048,31 @@
             16,
             17,
             18
+          ]
+        },
+        {
+          "id": "lovelock",
+          "kind": "trophy",
+          "name": "Heartbreak",
+          "where": "Tape 1, scene 10, after the first story memoir cutscene. Walk up the path past the fence of bike locks and interact with Cory and Dylan's padlock. Enter code 0827.",
+          "trophyIds": [
+            37
           ],
-          "heading": "Scene 9"
+          "missable": true,
+          "missableNote": "Scene 10 only.",
+          "heading": "Scene 10",
+          "headingNote": "Where you are: the trail with the fence of padlocks and the pond."
+        },
+        {
+          "id": "cairn",
+          "kind": "trophy",
+          "name": "Jusant",
+          "where": "Tape 1, scene 10, near the end. Take the left path down the hill to the pond, examine the cairn, then add the nearby small rock to it.",
+          "trophyIds": [
+            38
+          ],
+          "missable": true,
+          "missableNote": "Scene 10 only."
         },
         {
           "id": "t1-s10-birds-6-15-great-blue-heron",
@@ -915,8 +1084,7 @@
             16,
             17,
             18
-          ],
-          "heading": "Scene 10"
+          ]
         },
         {
           "id": "t1-s10-scenic-view-3-5-pond",
@@ -1025,7 +1193,15 @@
             17,
             18
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "t1-s13",
+      "short": "T1f",
+      "title": "Tape 1: scenes 13 to 16",
+      "run": "r1",
+      "items": [
         {
           "id": "t1-s13-birds-9-15-common-raven",
           "kind": "collectible",
@@ -1037,7 +1213,8 @@
             17,
             18
           ],
-          "heading": "Scene 13"
+          "heading": "Scene 13",
+          "headingNote": "Where you are: the cabin and its attic."
         },
         {
           "id": "t1-s13-terrible-toys-5-6-voodoo-dolls",
@@ -1052,6 +1229,26 @@
           ]
         },
         {
+          "id": "out-2",
+          "kind": "step",
+          "name": "Change clothes (2 of 6)",
+          "where": "Scene 14, Swann's bedroom. Counts toward 90s Chic.",
+          "trophyIds": [
+            43
+          ],
+          "heading": "Scene 14",
+          "headingNote": "Where you are: Swann's bedroom again."
+        },
+        {
+          "id": "cat-pet-2",
+          "kind": "step",
+          "name": "Pet the cat again",
+          "where": "Scene 14: the cat lies on the trunk under the window. Pet it for the second day of Geez-o-Meow (not fully confirmed).",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
           "id": "t1-s14-more-cat-5-9-cat-on-trunk",
           "kind": "collectible",
           "category": "Memoir",
@@ -1061,8 +1258,7 @@
             16,
             17,
             18
-          ],
-          "heading": "Scene 14"
+          ]
         },
         {
           "id": "t1-s14-more-cat-6-9-treats",
@@ -1099,7 +1295,8 @@
             17,
             18
           ],
-          "heading": "Scene 15"
+          "heading": "Scene 15",
+          "headingNote": "Where you are: outside the cabin in daylight."
         },
         {
           "id": "t1-s15-woodland-ruins-1-6-our-cabin",
@@ -1184,8 +1381,17 @@
             17,
             18
           ],
-          "heading": "Scene 16"
-        },
+          "heading": "Scene 16",
+          "headingNote": "Where you are: the shoreline."
+        }
+      ]
+    },
+    {
+      "id": "t1-s18",
+      "short": "T1g",
+      "title": "Tape 1: scenes 18 to 23",
+      "run": "r1",
+      "items": [
         {
           "id": "t1-s18-birds-12-15-tufted-titmouse",
           "kind": "collectible",
@@ -1197,7 +1403,19 @@
             17,
             18
           ],
-          "heading": "Scene 18"
+          "heading": "Scene 18",
+          "headingNote": "Where you are: the woods by the birdhouse."
+        },
+        {
+          "id": "out-3",
+          "kind": "step",
+          "name": "Change clothes (3 of 6)",
+          "where": "Scene 19. Counts toward 90s Chic.",
+          "trophyIds": [
+            43
+          ],
+          "heading": "Scene 19",
+          "headingNote": "Where you are: the water and the campfire."
         },
         {
           "id": "t1-s19-birds-13-15-goldfinch",
@@ -1209,8 +1427,7 @@
             16,
             17,
             18
-          ],
-          "heading": "Scene 19"
+          ]
         },
         {
           "id": "t1-s19-mothgirl-chronicles-2-6",
@@ -1237,6 +1454,34 @@
           ]
         },
         {
+          "id": "mary-dare",
+          "kind": "step",
+          "name": "Truth or dare: dare",
+          "where": "In scene 20, by the fire, pick dare.",
+          "choice": {
+            "pick": "Dare",
+            "effect": "Opens Here's Mary!",
+            "why": "Truth skips the outhouse mirror.",
+            "flags": [
+              "missable"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Scene 20",
+          "headingNote": "Where you are: truth or dare by the fire."
+        },
+        {
+          "id": "mary",
+          "kind": "trophy",
+          "name": "Here’s Mary!",
+          "where": "Tape 1, scene 20 (truth or dare by the fire). Choose dare, then go to the outhouse mirror and say bloody mary 13 times total, continuing past the third repeat until a cutscene plays.",
+          "trophyIds": [
+            39
+          ],
+          "missable": true,
+          "missableNote": "Scene 20 only, after choosing dare."
+        },
+        {
           "id": "t1-s21-bullies-7-7-the-boyfriend",
           "kind": "collectible",
           "category": "Memoir",
@@ -1247,7 +1492,8 @@
             17,
             18
           ],
-          "heading": "Scene 21"
+          "heading": "Scene 21",
+          "headingNote": "Where you are: the argument with Cory."
         },
         {
           "id": "t1-s23-birds-15-15-bluejay",
@@ -1260,7 +1506,8 @@
             17,
             18
           ],
-          "heading": "Scene 23"
+          "heading": "Scene 23",
+          "headingNote": "Where you are: the forgotten playground by day."
         },
         {
           "id": "t1-s23-water-tower-4-4-day",
@@ -1297,7 +1544,15 @@
             17,
             18
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "t1-s23",
+      "short": "T1h",
+      "title": "Tape 1: scene 24, the end",
+      "run": "r1",
+      "items": [
         {
           "id": "t1-s24-mothgirl-chronicles-5-6",
           "kind": "collectible",
@@ -1309,7 +1564,8 @@
             17,
             18
           ],
-          "heading": "Scene 24"
+          "heading": "Scene 24",
+          "headingNote": "Where you are: the bar, its back gate, parking lot and basement."
         },
         {
           "id": "t1-s24-setting-the-stage-1-7-old-boat-trailer",
@@ -1418,13 +1674,64 @@
             17,
             18
           ]
+        },
+        {
+          "id": "lights",
+          "kind": "trophy",
+          "name": "Lights Out",
+          "where": "Use the bar's breaker panel and switch the power off. The panel is in the bar basement in scene 24 (the \"Setting the Stage\" memoir films it). Not confirmed by a trophy guide.",
+          "trophyIds": [
+            40
+          ],
+          "locationConfirmed": false,
+          "missable": true,
+          "missableNote": "Tied to the bar scene."
+        },
+        {
+          "id": "ch-autumn",
+          "kind": "trophy",
+          "name": "New Beginnings",
+          "where": "Pops at the end of the scene \"Autumn Lockhart, 1995\". Story.",
+          "trophyIds": [
+            1
+          ],
+          "heading": "Tape 1 story trophies",
+          "headingNote": "Where you are: they pop at the end of the scene with the same name."
+        },
+        {
+          "id": "ch-abyss",
+          "kind": "trophy",
+          "name": "The Abyss",
+          "where": "Finish \"The Abyss\". Story.",
+          "trophyIds": [
+            2
+          ]
+        },
+        {
+          "id": "ch-rage",
+          "kind": "trophy",
+          "name": "The Last Note",
+          "where": "Finish \"...& Rage\". Story.",
+          "trophyIds": [
+            3
+          ]
+        },
+        {
+          "id": "finish-tape-1",
+          "kind": "trophy",
+          "name": "Tape 1: BLOOM",
+          "where": "Finish Tape 1.",
+          "trophyIds": [
+            4
+          ]
         }
       ]
     },
     {
       "id": "tape-2",
-      "short": "T2",
-      "title": "Tape 2: Rage (trophies)",
+      "short": "T2a",
+      "title": "Tape 2: scene 3, Swann's room",
+      "run": "r1",
       "items": [
         {
           "id": "screening",
@@ -1433,7 +1740,9 @@
           "where": "Tape 2, scene 3 (Alone Again). Interact with the VHS player below the TV.",
           "trophyIds": [
             41
-          ]
+          ],
+          "heading": "Scene 3: Alone Again",
+          "headingNote": "Where you are: Swann's bedroom, 1995."
         },
         {
           "id": "phone",
@@ -1481,126 +1790,14 @@
           ]
         },
         {
-          "id": "outfits",
-          "kind": "trophy",
-          "name": "90s Chic",
-          "where": "Change Swann's clothes in six scenes: Tape 1 scenes 3, 14, 19; Tape 2 scenes 3 (bedroom closet), 5 (chair in cabin), 7 (shopping bag in Nora's garage). Older game versions had bugs; use the latest patch.",
+          "id": "out-4",
+          "kind": "step",
+          "name": "Change clothes (4 of 6)",
+          "where": "Bedroom closet, Tape 2 scene 3. Counts toward 90s Chic.",
           "trophyIds": [
             43
-          ],
-          "missable": true,
-          "missableNote": "One outfit change per listed scene."
-        },
-        {
-          "id": "pam-book",
-          "kind": "trophy",
-          "name": "Heart Event",
-          "where": "Tape 2, scene 4 (A Tale of Two Sisters). Take the book from the dumpster and return it to Pam.",
-          "trophyIds": [
-            48
           ]
         },
-        {
-          "id": "partners",
-          "kind": "trophy",
-          "name": "Partners in Time",
-          "where": "Tape 2, scene 6 (Pieces of Autumn). In the later dialogue with Autumn, pick the option about sticking together, then the option calling the scene's subject beautiful.",
-          "trophyIds": [
-            10
-          ],
-          "missable": true,
-          "missableNote": "Dialogue choice in scene 6."
-        },
-        {
-          "id": "kat",
-          "kind": "trophy",
-          "name": "Dead Poets Society",
-          "where": "Tape 2, scene 9 (Rapunzel). Get the scissors from the wardrobe drawer and the mirror from Kat's backpack front pocket, then give both to Kat.",
-          "trophyIds": [
-            11
-          ]
-        },
-        {
-          "id": "escape",
-          "kind": "trophy",
-          "name": "Breakfast Club",
-          "where": "Tape 2, scene 9 (Infiltration). During the escape from the house, wait until Corey starts moving before you move, using the bushes for cover.",
-          "trophyIds": [
-            12
-          ]
-        },
-        {
-          "id": "lost-found",
-          "kind": "trophy",
-          "name": "Lost and Found",
-          "where": "Story: finish \"Pieces of Autumn Part 2\" (one guide says hugging Autumn in scene 10 triggers it).",
-          "trophyIds": [
-            5
-          ]
-        },
-        {
-          "id": "deer",
-          "kind": "trophy",
-          "name": "Free Spirit",
-          "where": "Tape 2, scene 12 (Anarchist's Dream). After opening the barn lock, release each deer; when you reach Gertie, pet her.",
-          "trophyIds": [
-            49
-          ]
-        },
-        {
-          "id": "girls",
-          "kind": "trophy",
-          "name": "Stand by Me",
-          "where": "Tape 2, scene 14 (The Coven). Say you'd do it all again, then tell Kat you trust her too. Dialogue choice.",
-          "trophyIds": [
-            13
-          ],
-          "missable": true,
-          "missableNote": "Dialogue choices in scene 14."
-        },
-        {
-          "id": "pact",
-          "kind": "trophy",
-          "name": "The Pact",
-          "where": "Tape 2, scene 16 (Enter the Void). Decide whether to stop Kat or do nothing.",
-          "trophyIds": [
-            6
-          ]
-        },
-        {
-          "id": "remember",
-          "kind": "trophy",
-          "name": "Remember Us",
-          "where": "Tape 2, scene 18 (Remember Us). After leaving the bar, record the last part of the Punk Showdown memoir.",
-          "trophyIds": [
-            7
-          ]
-        },
-        {
-          "id": "void",
-          "kind": "trophy",
-          "name": "Enter the Void",
-          "where": "Tape 2, scene 19 (Lost Records). Walk through the forest and interact with the abyss. Scene 16's choice is a separate trophy (The Pact).",
-          "trophyIds": [
-            9
-          ]
-        },
-        {
-          "id": "finish-tape-2",
-          "kind": "trophy",
-          "name": "Tape 2: RAGE",
-          "where": "Finish Tape 2.",
-          "trophyIds": [
-            8
-          ]
-        }
-      ]
-    },
-    {
-      "id": "memoirs-2",
-      "short": "M2",
-      "title": "Tape 2 memoirs",
-      "items": [
         {
           "id": "t2-s3-water-tower",
           "kind": "collectible",
@@ -1611,8 +1808,26 @@
             16,
             17,
             18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "memoirs-2",
+      "short": "T2b",
+      "title": "Tape 2: scenes 4 to 7",
+      "run": "r1",
+      "items": [
+        {
+          "id": "pam-book",
+          "kind": "trophy",
+          "name": "Heart Event",
+          "where": "Tape 2, scene 4 (A Tale of Two Sisters). Take the book from the dumpster and return it to Pam.",
+          "trophyIds": [
+            48
           ],
-          "heading": "Scene 3"
+          "heading": "Scene 4: A Tale of Two Sisters",
+          "headingNote": "Where you are: the bar and its dumpster."
         },
         {
           "id": "t2-s4-consequences",
@@ -1624,8 +1839,18 @@
             16,
             17,
             18
+          ]
+        },
+        {
+          "id": "out-5",
+          "kind": "step",
+          "name": "Change clothes (5 of 6)",
+          "where": "Chair in the cabin, Tape 2 scene 5. Counts toward 90s Chic.",
+          "trophyIds": [
+            43
           ],
-          "heading": "Scene 4"
+          "heading": "Scene 5: An Empty Cabin",
+          "headingNote": "Where you are: the band cabin."
         },
         {
           "id": "t2-s5-empty-nest",
@@ -1637,8 +1862,7 @@
             16,
             17,
             18
-          ],
-          "heading": "Scene 5"
+          ]
         },
         {
           "id": "t2-s5-terrible-toys",
@@ -1653,6 +1877,44 @@
           ]
         },
         {
+          "id": "partners-pick",
+          "kind": "step",
+          "name": "Stick together",
+          "where": "In the later talk with Autumn pick \"We should stick together\", then \"They're beautiful\".",
+          "choice": {
+            "pick": "\"We should stick together\", then \"They're beautiful\"",
+            "effect": "Partners in Time",
+            "why": "GameSpew gives these two lines.",
+            "flags": [
+              "critical-dialogue",
+              "missable"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Scene 6: Pieces of Autumn",
+          "headingNote": "Where you are: the talk with Autumn."
+        },
+        {
+          "id": "partners",
+          "kind": "trophy",
+          "name": "Partners in Time",
+          "where": "Pops after the two lines with Autumn in scene 6.",
+          "trophyIds": [
+            10
+          ]
+        },
+        {
+          "id": "outfits",
+          "kind": "trophy",
+          "name": "90s Chic",
+          "where": "Last of six: the shopping bag in Nora's garage, Tape 2 scene 7. Earlier ones: Tape 1 scenes 3, 14, 19 and Tape 2 scenes 3 and 5.",
+          "trophyIds": [
+            43
+          ],
+          "heading": "Scene 7: Nora's Grief",
+          "headingNote": "Where you are: Nora's garage."
+        },
+        {
           "id": "t2-s7-hazy-days",
           "kind": "collectible",
           "category": "Memoir",
@@ -1662,8 +1924,7 @@
             16,
             17,
             18
-          ],
-          "heading": "Scene 7"
+          ]
         },
         {
           "id": "t2-s7-terrible-toys",
@@ -1676,6 +1937,25 @@
             17,
             18
           ]
+        }
+      ]
+    },
+    {
+      "id": "t2-s8",
+      "short": "T2c",
+      "title": "Tape 2: scenes 8 and 9",
+      "run": "r1",
+      "items": [
+        {
+          "id": "escape",
+          "kind": "trophy",
+          "name": "Breakfast Club",
+          "where": "Scene 8 (Infiltration). During the escape round the front of the house, wait until Corey starts moving before you move; use the bushes.",
+          "trophyIds": [
+            12
+          ],
+          "heading": "Scene 8: Infiltration",
+          "headingNote": "Where you are: the Mikaelsen ranch at night."
         },
         {
           "id": "t2-s9-infiltration-live-with-nora",
@@ -1687,8 +1967,7 @@
             16,
             17,
             18
-          ],
-          "heading": "Scene 9 (Infiltration)"
+          ]
         },
         {
           "id": "t2-s9-infiltration-prison-break",
@@ -1715,6 +1994,17 @@
           ]
         },
         {
+          "id": "kat",
+          "kind": "trophy",
+          "name": "Dead Poets Society",
+          "where": "Tape 2, scene 9 (Rapunzel). Get the scissors from the wardrobe drawer and the mirror from Kat's backpack front pocket, then give both to Kat.",
+          "trophyIds": [
+            11
+          ],
+          "heading": "Scene 9: Rapunzel",
+          "headingNote": "Where you are: Kat's room."
+        },
+        {
           "id": "t2-s9-rapunzel-terrible-toys",
           "kind": "collectible",
           "category": "Memoir",
@@ -1724,8 +2014,7 @@
             16,
             17,
             18
-          ],
-          "heading": "Scene 9 (Rapunzel)"
+          ]
         },
         {
           "id": "t2-s9-rapunzel-bullies",
@@ -1750,6 +2039,115 @@
             17,
             18
           ]
+        }
+      ]
+    },
+    {
+      "id": "t2-s10",
+      "short": "T2d",
+      "title": "Tape 2: scenes 10 to 19, the end",
+      "run": "r1",
+      "items": [
+        {
+          "id": "hug",
+          "kind": "step",
+          "name": "Hug Autumn",
+          "where": "When Autumn appears, go through her lines and choose to hug her.",
+          "choice": {
+            "pick": "Hug her",
+            "effect": "Lost and Found",
+            "why": "NoobFeed and GameSpew both tie the trophy to the hug.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Scene 10: Wishing on a Star",
+          "headingNote": "Where you are: present day with Nora."
+        },
+        {
+          "id": "lost-found",
+          "kind": "trophy",
+          "name": "Lost and Found",
+          "where": "Pops after the hug in scene 10, as \"Pieces of Autumn Part 2\" ends.",
+          "trophyIds": [
+            5
+          ]
+        },
+        {
+          "id": "deer",
+          "kind": "trophy",
+          "name": "Free Spirit",
+          "where": "Tape 2, scene 12 (Anarchist's Dream). After opening the barn lock, release each deer; when you reach Gertie, pet her.",
+          "trophyIds": [
+            49
+          ],
+          "heading": "Scene 12: Anarchist's Dream",
+          "headingNote": "Where you are: the barn."
+        },
+        {
+          "id": "coven-pick",
+          "kind": "step",
+          "name": "I'd do it all again",
+          "where": "Say \"I'd do it all again\", then tell Kat you trust her too.",
+          "choice": {
+            "pick": "\"I'd do it all again\", then trust Kat",
+            "effect": "Stand by Me",
+            "why": "GameSpew warns weak Tape 1 friendships may block it; check Extras on the main menu.",
+            "flags": [
+              "critical-dialogue",
+              "missable"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Scene 14: The Coven",
+          "headingNote": "Where you are: the barricaded cabin."
+        },
+        {
+          "id": "girls",
+          "kind": "trophy",
+          "name": "Stand by Me",
+          "where": "Pops after the two lines in scene 14 if all bonds are strong enough.",
+          "trophyIds": [
+            13
+          ]
+        },
+        {
+          "id": "pact-pick",
+          "kind": "step",
+          "name": "Stop Kat or do nothing",
+          "where": "Either answer works.",
+          "choice": {
+            "pick": "Either",
+            "effect": "The Pact",
+            "why": "The trophy is for making the decision.",
+            "flags": [
+              "ending"
+            ],
+            "certainty": "confirmed"
+          },
+          "heading": "Scene 16: Enter the Void",
+          "headingNote": "Where you are: the abyss with Kat."
+        },
+        {
+          "id": "pact",
+          "kind": "trophy",
+          "name": "The Pact",
+          "where": "Tape 2, scene 16 (Enter the Void). Decide whether to stop Kat or do nothing.",
+          "trophyIds": [
+            6
+          ]
+        },
+        {
+          "id": "remember",
+          "kind": "trophy",
+          "name": "Remember Us",
+          "where": "Tape 2, scene 18 (Remember Us). After leaving the bar, record the last part of the Punk Showdown memoir.",
+          "trophyIds": [
+            7
+          ],
+          "heading": "Scene 18: Remember Us",
+          "headingNote": "Where you are: present day, leaving the bar."
         },
         {
           "id": "t2-s18-punk-showdown-last-part",
@@ -1761,105 +2159,64 @@
             16,
             17,
             18
+          ]
+        },
+        {
+          "id": "void",
+          "kind": "trophy",
+          "name": "Enter the Void",
+          "where": "Tape 2, scene 19 (Lost Records). Walk through the forest and interact with the abyss. Scene 16's choice is a separate trophy (The Pact).",
+          "trophyIds": [
+            9
           ],
-          "heading": "Scene 18"
+          "heading": "Scene 19: Lost Records",
+          "headingNote": "Where you are: the forest and the abyss."
+        },
+        {
+          "id": "finish-tape-2",
+          "kind": "trophy",
+          "name": "Tape 2: RAGE",
+          "where": "Finish Tape 2.",
+          "trophyIds": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cleanup",
+      "short": "CM",
+      "title": "Clean-up in collectible mode",
+      "run": "r2",
+      "items": [
+        {
+          "id": "documentary",
+          "kind": "trophy",
+          "name": "Documentary Filmmaker",
+          "where": "Scene select, Tape 1 scene 6 in collectible mode: film the friend you skipped.",
+          "trophyIds": [
+            23
+          ],
+          "heading": "Collectible mode",
+          "headingNote": "Where you are: scene select from the pause menu. Story Mode replays lock later scenes, so use collectible mode."
+        },
+        {
+          "id": "cm-memoirs",
+          "kind": "step",
+          "name": "Missed memoirs",
+          "where": "Replay any scene in collectible mode to film memoir clips you missed. Complete Box Set needs all of them."
+        },
+        {
+          "id": "butterfly",
+          "kind": "trophy",
+          "name": "Butterfly Effect",
+          "where": "Alter the story. No guide covered this one, so the exact steps are not confirmed.",
+          "trophyIds": [
+            30
+          ],
+          "locationConfirmed": false
         }
       ]
     }
-  ],
-  "trophyTips": [
-    {
-      "trophyId": 16,
-      "tip": "Complete 20% of all memoirs. The guide does not list every memoir yet.",
-      "incompleteList": true
-    },
-    {
-      "trophyId": 17,
-      "tip": "Complete 50% of all memoirs. The guide does not list every memoir yet.",
-      "incompleteList": true
-    },
-    {
-      "trophyId": 18,
-      "tip": "Every memoir. Scene select in collectible mode lets you film missed ones.",
-      "incompleteList": true
-    }
-  ],
-  "sources": [
-    {
-      "title": "Destructoid: achievement guide (editing trophies)",
-      "url": "https://www.destructoid.com/achievement-guide-for-lost-records-bloom-rage/",
-      "kind": "guide"
-    },
-    {
-      "title": "Gamer Social Club: all Tape 1 memoirs",
-      "url": "https://gamersocialclub.ca/2025/03/09/lost-records-bloom-rage-all-tape-1-memoirs/",
-      "kind": "guide"
-    },
-    {
-      "title": "GameSpew: Tape 2 walkthrough",
-      "url": "https://www.gamespew.com/2025/12/lost-records-bloom-rage-tape-2-walkthrough/",
-      "kind": "guide"
-    },
-    {
-      "title": "NoobFeed: Tape 2 Lost and Found",
-      "url": "https://noobfeed.com/articles/lost-records-bloom-rage-tape-2-guide-how-to-complete-lost-and-found-achievement-trophy",
-      "kind": "guide"
-    },
-    {
-      "title": "Gamer Social Club: Gordon, it's 10:10am",
-      "url": "https://gamersocialclub.ca/2025/02/18/lost-records-bloom-rage-gordon-its-1010am-guide/",
-      "kind": "guide"
-    },
-    {
-      "title": "Gamer Social Club: Chekhov's Gun",
-      "url": "https://gamersocialclub.ca/2025/02/21/lost-records-bloom-rage-chekhovs-gun-guide/",
-      "kind": "guide"
-    },
-    {
-      "title": "Gamer Social Club: Documentary Filmmaker",
-      "url": "https://gamersocialclub.ca/2025/02/21/lost-records-bloom-rage-documentary-filmmaker-guide/",
-      "kind": "guide"
-    },
-    {
-      "title": "Gamer Social Club: Critical Roll",
-      "url": "https://gamersocialclub.ca/2025/02/20/lost-records-bloom-rage-critical-roll-guide/",
-      "kind": "guide"
-    },
-    {
-      "title": "Gamer Social Club: Patient Zero",
-      "url": "https://gamersocialclub.ca/2025/02/21/lost-records-bloom-rage-patient-zero-guide/",
-      "kind": "guide"
-    },
-    {
-      "title": "Gamer Social Club: MOO!",
-      "url": "https://gamersocialclub.ca/2025/02/22/lost-records-bloom-rage-moo-achievement-guide/",
-      "kind": "guide"
-    },
-    {
-      "title": "Gamer Social Club: Heartbreak",
-      "url": "https://gamersocialclub.ca/2025/02/22/lost-records-bloom-rage-heartbreak-achievement-trophy-guide/",
-      "kind": "guide"
-    },
-    {
-      "title": "Gamer Social Club: Jusant",
-      "url": "https://gamersocialclub.ca/2025/02/22/lost-records-bloom-rage-jusant-achievement-trophy-guide/",
-      "kind": "guide"
-    },
-    {
-      "title": "Gamer Social Club: Here's Mary!",
-      "url": "https://gamersocialclub.ca/2025/02/24/lost-records-bloom-rage-heres-mary-achievement-trophy-guide/",
-      "kind": "guide"
-    },
-    {
-      "title": "NoobFeed: 90s Chic",
-      "url": "https://www.noobfeed.com/articles/lost-records-bloom-rage-tape-2-guide-how-to-unlock-90s-chic-achievement-trophy",
-      "kind": "guide"
-    },
-    {
-      "title": "NoobFeed: Nailed it!",
-      "url": "https://www.noobfeed.com/articles/lost-records-bloom-rage-tape-2-guide-how-to-unlock-nailed-it-achievement-trophy",
-      "kind": "guide"
-    }
-  ],
-  "platform": "PS5"
+  ]
 }

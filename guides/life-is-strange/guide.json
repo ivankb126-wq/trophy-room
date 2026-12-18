@@ -10,7 +10,7 @@
     "playthroughs": "One, then replay chapters for any photos you missed",
     "onlineTrophies": "None",
     "missableTrophies": "The optional photos are tied to their scene, but you can replay a chapter from the main menu (Collectible Mode) to pick up ones you missed",
-    "notes": "Each episode has 10 optional photos and a bronze for each, plus one for the full set. Several need a rewind or a dialogue choice first; the steps say when. Story choices do not affect any trophy.",
+    "notes": "Each episode has 10 optional photos and a bronze for each, plus one for the full set. Several need a rewind or a dialogue choice first; the steps say when. Story choices do not affect any trophy. Story choices do not affect any trophy; only the five dialogue answers marked as choices open photos.",
     "platinumEstimate": {
       "difficulty": 1,
       "hoursMin": 12,
@@ -56,7 +56,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://gamepressure.com/lifeisstrange/chrysalis-photos/z57338"
             }
-          ]
+          ],
+          "heading": "Classroom",
+          "headingNote": "Where you are: Episode 1, Jefferson's class at the start."
         },
         {
           "id": "e1-photo-2",
@@ -75,7 +77,24 @@
               "credit": "Gamepressure",
               "sourcePage": "https://gamepressure.com/lifeisstrange/chrysalis-photos/z57338"
             }
-          ]
+          ],
+          "heading": "Campus",
+          "headingNote": "Where you are: outside Blackwell, after the bathroom."
+        },
+        {
+          "id": "e1-tre",
+          "kind": "step",
+          "name": "Justin: the Tre Flip answer",
+          "where": "Talk to Justin, rewind, and give the Tre Flip answer.",
+          "choice": {
+            "pick": "Tre Flip",
+            "effect": "Opens photo 3",
+            "why": "The photo only shows up after this answer. If you miss it, replay the chapter.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          }
         },
         {
           "id": "e1-photo-3",
@@ -132,7 +151,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://gamepressure.com/lifeisstrange/chrysalis-photos/z57338"
             }
-          ]
+          ],
+          "heading": "The dorms",
+          "headingNote": "Where you are: Blackwell girls' dorm."
         },
         {
           "id": "e1-photo-6",
@@ -170,7 +191,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://gamepressure.com/lifeisstrange/chrysalis-photos/z57338"
             }
-          ]
+          ],
+          "heading": "Back outside",
+          "headingNote": "Where you are: the campus after the dorms."
         },
         {
           "id": "e1-photo-8",
@@ -189,7 +212,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://gamepressure.com/lifeisstrange/chrysalis-photos/z57338"
             }
-          ]
+          ],
+          "heading": "Parking lot",
+          "headingNote": "Where you are: Blackwell parking lot."
         },
         {
           "id": "e1-photo-9",
@@ -208,7 +233,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://gamepressure.com/lifeisstrange/chrysalis-photos/z57338"
             }
-          ]
+          ],
+          "heading": "To the lighthouse",
+          "headingNote": "Where you are: the cliff path after Chloe's house."
         },
         {
           "id": "e1-photo-10",
@@ -262,7 +289,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/out-of-time-photos/z575de"
             }
-          ]
+          ],
+          "heading": "The dorm",
+          "headingNote": "Where you are: Episode 2, the morning in the dorm."
         },
         {
           "id": "e2-photo-2",
@@ -300,7 +329,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/out-of-time-photos/z575de"
             }
-          ]
+          ],
+          "heading": "Two Whales",
+          "headingNote": "Where you are: the diner and its back alley."
         },
         {
           "id": "e2-photo-4",
@@ -357,7 +388,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/out-of-time-photos/z575de"
             }
-          ]
+          ],
+          "heading": "Junkyard",
+          "headingNote": "Where you are: Chloe's junkyard hideout."
         },
         {
           "id": "e2-photo-7",
@@ -414,7 +447,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/out-of-time-photos/z575de"
             }
-          ]
+          ],
+          "heading": "Class",
+          "headingNote": "Where you are: Blackwell, the classroom with Warren."
         },
         {
           "id": "e2-photo-10",
@@ -468,7 +503,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/chaos-theory-photos/z37840"
             }
-          ]
+          ],
+          "heading": "The dorm at night",
+          "headingNote": "Where you are: Episode 3, sneaking out."
         },
         {
           "id": "e3-photo-2",
@@ -506,7 +543,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/chaos-theory-photos/z37840"
             }
-          ]
+          ],
+          "heading": "Blackwell at night",
+          "headingNote": "Where you are: the chemistry lab and the principal's office."
         },
         {
           "id": "e3-photo-4",
@@ -563,7 +602,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/chaos-theory-photos/z37840"
             }
-          ]
+          ],
+          "heading": "Chloe's house",
+          "headingNote": "Where you are: the next morning."
         },
         {
           "id": "e3-photo-7",
@@ -583,6 +624,23 @@
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/chaos-theory-photos/z37840"
             }
           ]
+        },
+        {
+          "id": "e3-truck",
+          "kind": "step",
+          "name": "Trucker: 1977 Needham",
+          "where": "Talk to the trucker, rewind and pick the 1977 Needham answer.",
+          "choice": {
+            "pick": "1977 Needham",
+            "effect": "Opens photo 8",
+            "why": "The photo only shows up after this answer. If you miss it, replay the chapter.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Two Whales",
+          "headingNote": "Where you are: the diner."
         },
         {
           "id": "e3-photo-8",
@@ -620,7 +678,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/chaos-theory-photos/z37840"
             }
-          ]
+          ],
+          "heading": "Last chapter",
+          "headingNote": "Where you are: the end of the episode."
         },
         {
           "id": "e3-photo-10",
@@ -674,7 +734,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/dark-room-photos/zf7a34"
             }
-          ]
+          ],
+          "heading": "Chloe's room",
+          "headingNote": "Where you are: Episode 4, chapter 2, after waking."
         },
         {
           "id": "e4-photo-2",
@@ -693,7 +755,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/dark-room-photos/zf7a34"
             }
-          ]
+          ],
+          "heading": "David's garage",
+          "headingNote": "Where you are: Chloe's house."
         },
         {
           "id": "e4-photo-3",
@@ -712,7 +776,24 @@
               "credit": "Gamepressure",
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/dark-room-photos/zf7a34"
             }
-          ]
+          ],
+          "heading": "Blackwell",
+          "headingNote": "Where you are: the campus and the dorms."
+        },
+        {
+          "id": "e4-squirrel",
+          "kind": "step",
+          "name": "Samuel: the squirrel",
+          "where": "Ask Samuel about the town and pick the squirrel option.",
+          "choice": {
+            "pick": "Squirrel",
+            "effect": "Opens photo 4",
+            "why": "The photo only shows up after this answer. If you miss it, replay the chapter.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          }
         },
         {
           "id": "e4-photo-4",
@@ -769,7 +850,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/dark-room-photos/zf7a34"
             }
-          ]
+          ],
+          "heading": "The beach and the barn",
+          "headingNote": "Where you are: chapter 3, on the way to Frank's camper and the barn."
         },
         {
           "id": "e4-photo-7",
@@ -826,7 +909,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/dark-room-photos/zf7a34"
             }
-          ]
+          ],
+          "heading": "Vortex Club party",
+          "headingNote": "Where you are: the swimming pool party."
         },
         {
           "id": "e4-photo-10",
@@ -864,6 +949,23 @@
       "title": "Episode 5: Polarized",
       "items": [
         {
+          "id": "e5-comfort",
+          "kind": "step",
+          "name": "Kate: Comfort",
+          "where": "Walk to Kate and pick Comfort.",
+          "choice": {
+            "pick": "Comfort",
+            "effect": "Opens photo 1",
+            "why": "The photo only shows up after this answer. If you miss it, replay the chapter.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Jefferson's classroom",
+          "headingNote": "Where you are: Episode 5, waking up in the classroom."
+        },
+        {
           "id": "e5-photo-1",
           "kind": "collectible",
           "category": "Optional photo",
@@ -899,7 +1001,24 @@
               "credit": "Gamepressure",
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/photos/z77df6"
             }
-          ]
+          ],
+          "heading": "The gallery",
+          "headingNote": "Where you are: the gallery with Jefferson."
+        },
+        {
+          "id": "e5-lastpic",
+          "kind": "step",
+          "name": "Jefferson: One last picture?",
+          "where": "In the talk with Jefferson, pick \"One last picture?\".",
+          "choice": {
+            "pick": "\"One last picture?\"",
+            "effect": "Opens photo 3",
+            "why": "The photo only shows up after this answer. If you miss it, replay the chapter.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          }
         },
         {
           "id": "e5-photo-3",
@@ -937,7 +1056,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/photos/z77df6"
             }
-          ]
+          ],
+          "heading": "Two Whales in the storm",
+          "headingNote": "Where you are: outside Joyce's diner."
         },
         {
           "id": "e5-photo-5",
@@ -975,7 +1096,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/photos/z77df6"
             }
-          ]
+          ],
+          "heading": "The nightmare",
+          "headingNote": "Where you are: Jefferson's classroom again, then the dream corridors."
         },
         {
           "id": "e5-photo-7",
@@ -1051,7 +1174,9 @@
               "credit": "Gamepressure",
               "sourcePage": "https://www.gamepressure.com/lifeisstrange/photos/z77df6"
             }
-          ]
+          ],
+          "heading": "Junkyard",
+          "headingNote": "Where you are: the last photo of the game."
         },
         {
           "id": "finish-5",

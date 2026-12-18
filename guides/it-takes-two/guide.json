@@ -53,7 +53,9 @@
           "where": "The Depths: starts on its own after a cutscene in the sawdust room.",
           "trophyIds": [
             2
-          ]
+          ],
+          "heading": "The Depths",
+          "headingNote": "Where you are: The Shed, the first level after the opening."
         },
         {
           "id": "minigame-2",
@@ -80,7 +82,9 @@
           "where": "Captured: the cave after the furnace launch, football on the right, tambourine on the left.",
           "trophyIds": [
             2
-          ]
+          ],
+          "heading": "Captured",
+          "headingNote": "Where you are: The Tree, the squirrel base."
         },
         {
           "id": "minigame-4",
@@ -90,7 +94,9 @@
           "where": "Deeply Rooted: straight ahead after riding the blue catfish, after a cutscene.",
           "trophyIds": [
             2
-          ]
+          ],
+          "heading": "Deeply Rooted",
+          "headingNote": "Where you are: The Tree, after the catfish ride."
         }
       ]
     },
@@ -106,7 +112,9 @@
           "where": "Pillow Fort: near the start, right of the flashlight, climb the pillows to a plastic prison with 2 figures. Both players ground-pound the buttons in front of them at the same time.",
           "trophyIds": [
             5
-          ]
+          ],
+          "heading": "Pillow Fort",
+          "headingNote": "Where you are: Rose's Room, the first level."
         },
         {
           "id": "minigame-5",
@@ -125,7 +133,9 @@
           "where": "Spaced Out: in the yellow portal, take the first yellow bounce pad on the right up the pillow tower. Use the antenna at the top to tune in 4 frequencies and listen to each.",
           "trophyIds": [
             6
-          ]
+          ],
+          "heading": "Spaced Out",
+          "headingNote": "Where you are: Rose's Room, the space level with portals."
         },
         {
           "id": "minigame-6",
@@ -155,7 +165,9 @@
           "where": "Hopscotch: go straight to the end instead of the story path on the right; on top of the pillows.",
           "trophyIds": [
             2
-          ]
+          ],
+          "heading": "Hopscotch",
+          "headingNote": "Where you are: Rose's Room, the toy level with rails."
         },
         {
           "id": "minigame-9",
@@ -184,7 +196,9 @@
           "where": "Dino Land: Player 1 rides the tall dinosaur. Player 2 stands on the platform Player 1 raises. Line up the head with the left stick pushed down, then press Triangle to eat Player 2.",
           "trophyIds": [
             10
-          ]
+          ],
+          "heading": "Dino Land",
+          "headingNote": "Where you are: Rose's Room, the room with the tall toy dinosaur, before the castle."
         },
         {
           "id": "minigame-11",
@@ -194,7 +208,9 @@
           "where": "Once Upon a Time: TV screen on the left at the end of the courtyard.",
           "trophyIds": [
             2
-          ]
+          ],
+          "heading": "Once Upon a Time",
+          "headingNote": "Where you are: Rose's Room, the castle courtyard."
         },
         {
           "id": "art",
@@ -229,7 +245,9 @@
           "where": "Gates of Time: town square funfair, far right; use the two horses.",
           "trophyIds": [
             2
-          ]
+          ],
+          "heading": "Gates of Time",
+          "headingNote": "Where you are: Cuckoo Clock, the town square and funfair."
         },
         {
           "id": "minigame-13",
@@ -274,7 +292,9 @@
           "where": "Winter Village: at the left tower (activate it first).",
           "trophyIds": [
             2
-          ]
+          ],
+          "heading": "Winter Village",
+          "headingNote": "Where you are: Snow Globe, the village with three bell towers."
         },
         {
           "id": "minigame-15",
@@ -322,7 +342,9 @@
           "where": "Beneath the Ice: after the underwater station, swim up to the wooden start line.",
           "trophyIds": [
             2
-          ]
+          ],
+          "heading": "Beneath the Ice",
+          "headingNote": "Where you are: Snow Globe, under the frozen lake."
         },
         {
           "id": "fish",
@@ -357,7 +379,9 @@
           "where": "Weed Whacking: climb the stones on the right from the start; the swing is below.",
           "trophyIds": [
             2
-          ]
+          ],
+          "heading": "Weed Whacking",
+          "headingNote": "Where you are: Garden, the first level."
         },
         {
           "id": "minigame-19",
@@ -377,7 +401,9 @@
           "where": "Frog Pond: after leaving the frogs and crawling through a tunnel, around the corner right of the big lantern.",
           "trophyIds": [
             2
-          ]
+          ],
+          "heading": "Frog Pond",
+          "headingNote": "Where you are: Garden, after the frogs."
         }
       ]
     },
@@ -394,7 +420,9 @@
           "where": "Setting the Stage: straight ahead from the start, race track on the floor at the end of the first area.",
           "trophyIds": [
             2
-          ]
+          ],
+          "heading": "Setting the Stage",
+          "headingNote": "Where you are: The Attic hub; it opens up more after Rehearsal and Symphony."
         },
         {
           "id": "minigame-22",
@@ -423,7 +451,9 @@
           "where": "Symphony: in the outdoor cloud area where you get the jetpack, go into the big tambourine in front of the golden dome and both sit on the stools. Each player must do it.",
           "trophyIds": [
             20
-          ]
+          ],
+          "heading": "Symphony",
+          "headingNote": "Where you are: The Attic, the cloud area with the jetpack."
         },
         {
           "id": "minigame-24",
@@ -443,7 +473,9 @@
           "where": "Setting the Stage (after Symphony): arcade right of the next level entrance in the hub.",
           "trophyIds": [
             2
-          ]
+          ],
+          "heading": "Back in the hub",
+          "headingNote": "Where you are: The Attic, after Symphony."
         }
       ]
     }
