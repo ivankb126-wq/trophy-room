@@ -300,7 +300,7 @@
           "id": "w-psycho",
           "kind": "step",
           "name": "6 Cyberpsycho Sightings",
-          "where": "Watson has six: Bloody Ritual, Demons of War, Lt. Mower, Six Feet Under, Ticket to the Major Leagues, Where the Bodies Hit the Floor. They count with the gigs.",
+          "where": "Watson has six. Kabuki: Demons of War and Lt. Mower. Northside: Six Feet Under, Where the Bodies Hit the Floor, and Bloody Ritual (only after Playing for Time, and its marker appears only if you go there after 8 pm). Little China: Ticket to the Major Leagues. The rest open after The Rescue. They count with the gigs.",
           "trophyIds": [
             17
           ],
@@ -447,7 +447,8 @@
             22
           ],
           "heading": "Cyberpsychos and NCPD",
-          "headingNote": "Where you are: anywhere in Heywood."
+          "headingNote": "Where you are: anywhere in Heywood.",
+          "where": "Heywood, Wellsprings. Regina sends it once the main job The Rescue is done; follow the map marker."
         },
         {
           "id": "hw-psycho-seaside-cafe",
@@ -455,7 +456,8 @@
           "name": "Cyberpsycho Sighting: Seaside Cafe",
           "trophyIds": [
             22
-          ]
+          ],
+          "where": "Heywood, Wellsprings, after The Rescue. At the marker, drop down to the terrace below: if you are quick you can take her down in one hit before she starts running."
         },
         {
           "id": "hw-ncpd",
@@ -530,7 +532,8 @@
             24
           ],
           "heading": "Cyberpsychos and NCPD",
-          "headingNote": "Where you are: anywhere in City Center."
+          "headingNote": "Where you are: anywhere in City Center.",
+          "where": "City Center, Downtown, after Playing for Time. He is inside a parking garage you can only reach from the highway about 40 m northwest of the marker: take the stairs up to the bridge, drop onto the highway and find the garage entrance at the top. Loot the shard on him and a second shard in the marked box."
         },
         {
           "id": "cc-psycho-phantom-of-night-city",
@@ -538,7 +541,8 @@
           "name": "Cyberpsycho Sighting: Phantom of Night City",
           "trophyIds": [
             24
-          ]
+          ],
+          "where": "City Center, Corpo Plaza, after The Rescue. Go in at street level, east of the marker. He vanishes and comes back at full health a few times; keep at it until he stays down."
         },
         {
           "id": "cc-ncpd",
@@ -565,7 +569,7 @@
           ],
           "where": "Baptiste Street, West Wind Estate. Mr. Hands lists it with Dogtown, but it counts for Pacifica.",
           "heading": "Gigs",
-          "headingNote": "Where you are: Pacifica. Gigs show up once your Street Cred is high enough and some only at day or at night. If one is missing, skip time (sleep at an apartment) and check the map. Failed gigs still count if the journal says Completed. A reader says For My Son (listed under Santo Domingo) shows a Pacifica icon."
+          "headingNote": "Where you are: Pacifica. Gigs show up once your Street Cred is high enough and some only at day or at night. If one is missing, skip time (sleep at an apartment) and check the map. Failed gigs still count if the journal says Completed. If Pacifica stays one short, one reader says the gig For My Son showed a Pacifica icon in the journal. PowerPyx lists it under Santo Domingo, which you already have."
         },
         {
           "id": "p-psycho-lex-talionis",
@@ -575,7 +579,8 @@
             19
           ],
           "heading": "Cyberpsychos and NCPD",
-          "headingNote": "Where you are: anywhere in Pacifica."
+          "headingNote": "Where you are: anywhere in Pacifica.",
+          "where": "Pacifica, Coastview, after the main job Transmission: the underpass near the Grand Imperial Mall."
         },
         {
           "id": "p-psycho-smoke-on-the-water",
@@ -583,7 +588,8 @@
           "name": "Cyberpsycho Sighting: Smoke on the Water",
           "trophyIds": [
             19
-          ]
+          ],
+          "where": "Pacifica, Coastview, after The Rescue. Start at the pier. A woman lies in the back of the van on the beach under the pier: carry her somewhere afterwards for extra money."
         },
         {
           "id": "p-ncpd",
@@ -619,7 +625,7 @@
           "trophyIds": [
             20
           ],
-          "where": "Southern Badlands."
+          "where": "Southern Badlands, at the Night City and SoCal border: break the smuggler Bruce Wellby out of the Militech detention center. Needs Street Cred 11."
         },
         {
           "id": "b-mia",
@@ -666,7 +672,7 @@
           "trophyIds": [
             20
           ],
-          "where": "Eastern Badlands."
+          "where": "Eastern Badlands, in Wraith territory: find the mechanic Iris Tanner, deal with her guard and talk to her."
         },
         {
           "id": "b-sparring-partner",
@@ -675,7 +681,7 @@
           "trophyIds": [
             20
           ],
-          "where": "Eastern Badlands."
+          "where": "Eastern Badlands: find the broken sparring bot, pull its shard and leave the shard at the drop point. Needs Street Cred 11."
         },
         {
           "id": "b-radar-love",
@@ -694,7 +700,8 @@
             20
           ],
           "heading": "Cyberpsychos and NCPD",
-          "headingNote": "Where you are: anywhere in the Badlands. Readers report missed hustles under the bridge."
+          "headingNote": "Where you are: anywhere in the Badlands. Readers report missed hustles under the bridge.",
+          "where": "Badlands, east, on the outskirts of the city. Opens after the main job Life During Wartime; follow the map marker."
         },
         {
           "id": "b-psycho-second-chances",
@@ -702,7 +709,8 @@
           "name": "Cyberpsycho Sighting: Second Chances",
           "trophyIds": [
             20
-          ]
+          ],
+          "where": "Badlands, east, after Life During Wartime. Follow the trail to its east end and scan the mural on a stone: the psycho then appears in a tower further east and shoots at you with a sniper rifle."
         },
         {
           "id": "b-psycho-the-wasteland",
@@ -710,7 +718,8 @@
           "name": "Cyberpsycho Sighting: The Wasteland",
           "trophyIds": [
             20
-          ]
+          ],
+          "where": "Badlands, east, after Life During Wartime. Scan for traces at the marker and follow the blood trail to the psycho."
         },
         {
           "id": "b-ncpd",
@@ -736,7 +745,8 @@
             43
           ],
           "heading": "By district",
-          "headingNote": "Where you are: all over the map. Purple pins (metro stations are purple M icons) only appear within about 20 metres. Filter the map by Fast Travel to compare. Metro stations count. The mobile Nomad camp counts once, wherever it is."
+          "headingNote": "Where you are: all over the map. Purple pins (metro stations are purple M icons) only appear within about 20 metres. Filter the map by Fast Travel to compare. Metro stations count. The mobile Nomad camp counts once, wherever it is.",
+          "where": "Visit every point in Watson. PowerPyx's fast travel page (in the sources) has a map of each one."
         },
         {
           "id": "ft-westbrook",
@@ -744,7 +754,8 @@
           "name": "Westbrook: 26 points",
           "trophyIds": [
             43
-          ]
+          ],
+          "where": "Visit every point in Westbrook. PowerPyx's fast travel page (in the sources) has a map of each one."
         },
         {
           "id": "ft-heywood",
@@ -752,7 +763,8 @@
           "name": "Heywood: 27 points",
           "trophyIds": [
             43
-          ]
+          ],
+          "where": "Visit every point in Heywood. PowerPyx's fast travel page (in the sources) has a map of each one."
         },
         {
           "id": "ft-center",
@@ -760,7 +772,8 @@
           "name": "City Center: 14 points",
           "trophyIds": [
             43
-          ]
+          ],
+          "where": "Visit every point in City Center. PowerPyx's fast travel page (in the sources) has a map of each one."
         },
         {
           "id": "ft-santo",
@@ -768,7 +781,8 @@
           "name": "Santo Domingo: 21 points",
           "trophyIds": [
             43
-          ]
+          ],
+          "where": "Visit every point in Santo Domingo. PowerPyx's fast travel page (in the sources) has a map of each one."
         },
         {
           "id": "ft-pacifica",
@@ -776,7 +790,8 @@
           "name": "Pacifica: 7 points",
           "trophyIds": [
             43
-          ]
+          ],
+          "where": "Visit every point in Pacifica. PowerPyx's fast travel page (in the sources) has a map of each one."
         },
         {
           "id": "ft-badlands",
