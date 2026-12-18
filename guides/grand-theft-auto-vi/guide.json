@@ -43,6 +43,14 @@
       ]
     }
   ],
+  "sources": [
+    {
+      "title": "PowerPyx: GTA 6 trophy guide",
+      "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+      "kind": "guide"
+    }
+  ],
+  "platform": "PS5",
   "sections": [
     {
       "id": "story",
@@ -56,7 +64,9 @@
           "where": "Chapter 3 main mission \"The Cartel Heist\".",
           "trophyIds": [
             8
-          ]
+          ],
+          "heading": "Chapter 3",
+          "headingNote": "Where you are: the main missions, in story order."
         },
         {
           "id": "vice-city",
@@ -65,7 +75,9 @@
           "where": "Story: pops after the first two Chapter 4 missions (\"Ocean Beach\" and \"Another Life\").",
           "trophyIds": [
             4
-          ]
+          ],
+          "heading": "Chapter 4",
+          "headingNote": "Where you are: Vice City and Ocean Beach."
         },
         {
           "id": "childs-play",
@@ -110,7 +122,9 @@
           "where": "Chapter 5 main mission \"Operation Savage Glory\".",
           "trophyIds": [
             12
-          ]
+          ],
+          "heading": "Chapter 5 and the end",
+          "headingNote": "Where you are: the last chapter."
         },
         {
           "id": "final",
@@ -129,22 +143,15 @@
       "title": "Side characters",
       "items": [
         {
-          "id": "andy",
-          "kind": "trophy",
-          "name": "Road to Rehabilitation",
-          "where": "Lucia only. Andy's 5 quests start in Chapter 3 after a call and text; the last is \"Puff Puff Pass\".",
-          "trophyIds": [
-            21
-          ]
-        },
-        {
           "id": "kenton",
           "kind": "trophy",
           "name": "This Was No Boat Accident",
           "where": "Kenton's quests (after Chapter 1): dive for treasure at his sites, then \"Maritime Dispute\" (from Chapter 3).",
           "trophyIds": [
             22
-          ]
+          ],
+          "heading": "From Chapter 1 and 2",
+          "headingNote": "Where you are: side characters call or text you as the story goes on."
         },
         {
           "id": "billy",
@@ -154,6 +161,26 @@
           "trophyIds": [
             23
           ]
+        },
+        {
+          "id": "bret",
+          "kind": "trophy",
+          "name": "Fair Game",
+          "where": "Jason only, after \"Veteran Hunted\" in Chapter 2. Hunt a unique animal for Bret: through his Target Decks, or photograph one of the 9 unique animals and call him.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "andy",
+          "kind": "trophy",
+          "name": "Road to Rehabilitation",
+          "where": "Lucia only. Andy's 5 quests start in Chapter 3 after a call and text; the last is \"Puff Puff Pass\".",
+          "trophyIds": [
+            21
+          ],
+          "heading": "From Chapter 3",
+          "headingNote": "Where you are: more callers once the Key Cloner and Chapter 3 are reached."
         },
         {
           "id": "randy",
@@ -174,22 +201,15 @@
           ]
         },
         {
-          "id": "bret",
-          "kind": "trophy",
-          "name": "Fair Game",
-          "where": "Jason only, after \"Veteran Hunted\" in Chapter 2. Hunt a unique animal for Bret: through his Target Decks, or photograph one of the 9 unique animals and call him.",
-          "trophyIds": [
-            28
-          ]
-        },
-        {
           "id": "strangers",
           "kind": "trophy",
           "name": "Strangers & Freaks",
           "where": "Finish 8 stranger strands. Only these count: Kirk, Kyle, Alvan, Yago, Pilot Pete, Dr. Merle, Freddie and Papa Audacity.",
           "trophyIds": [
             24
-          ]
+          ],
+          "heading": "Strangers",
+          "headingNote": "Where you are: stranger icons around the map; only the 8 named ones count."
         }
       ]
     },
@@ -205,7 +225,9 @@
           "where": "Try each activity once: fishing, hunting, golf, shooting range, pool, basketball hoops, an arcade game, winning a race (drone races count) and a stunt.",
           "trophyIds": [
             15
-          ]
+          ],
+          "heading": "Try everything",
+          "headingNote": "Where you are: activity icons all over the map."
         },
         {
           "id": "shootist",
@@ -250,7 +272,9 @@
           "where": "Do 250 of 397 stunts (jumps, Under the Bridges, Knife Flights, Base Jumps). Under the Bridges are quickest. Progress > Activities > Stunts.",
           "trophyIds": [
             14
-          ]
+          ],
+          "heading": "Around the map",
+          "headingNote": "Where you are: stunt spots and purple meditation icons; fitness clubs from Chapter 2."
         },
         {
           "id": "meditate",
@@ -277,7 +301,9 @@
           "where": "Complete 50 of the 80 challenges (Progress > Challenges).",
           "trophyIds": [
             31
-          ]
+          ],
+          "heading": "Progress menu",
+          "headingNote": "Where you are: Progress > Challenges; most come on their own."
         }
       ]
     },
@@ -293,7 +319,9 @@
           "where": "With your partner, lose a 4-star wanted level and escape the red zone. PowerPyx suggests the train tunnel north of Ambrosia.",
           "trophyIds": [
             32
-          ]
+          ],
+          "heading": "With your partner",
+          "headingNote": "Where you are: Jason and Lucia together (from \"Coffee Break\")."
         },
         {
           "id": "retail",
@@ -311,7 +339,9 @@
           "where": "Take down 5 enemies in one Combat Focus (L3 and R3 while aiming). The bikers on the roof at the Irons Building Supply gang operation in Ambrosia work well.",
           "trophyIds": [
             35
-          ]
+          ],
+          "heading": "Grab and go",
+          "headingNote": "Where you are: set spots for weapons, planes and tanks."
         },
         {
           "id": "plane",
@@ -332,13 +362,33 @@
           ]
         },
         {
+          "id": "showroom",
+          "kind": "trophy",
+          "name": "Capital Offense",
+          "where": "After the Key Cloner (Chapter 3), steal the blue Banshee in the southern Vice City showroom and drive out through the window.",
+          "trophyIds": [
+            44
+          ]
+        },
+        {
+          "id": "kicks",
+          "kind": "trophy",
+          "name": "Ten Pin",
+          "where": "On a bike, kick 10 people with Square within 60 seconds (busy Vice City or Ocean Beach).",
+          "trophyIds": [
+            50
+          ]
+        },
+        {
           "id": "jewelry",
           "kind": "trophy",
           "name": "Sneakthief",
           "where": "After Yasmani's jewellery jobs (Chapter 3), open a jewellery store's back door with the Snap Gun, use the safe code from the back-room note, and switch off the alarm and footage. Richardson Jewelry & Diamonds is suggested.",
           "trophyIds": [
             38
-          ]
+          ],
+          "heading": "Robberies",
+          "headingNote": "Where you are: jewellery stores, banks and gang operations, from Chapter 3."
         },
         {
           "id": "vaults",
@@ -368,15 +418,6 @@
           ]
         },
         {
-          "id": "showroom",
-          "kind": "trophy",
-          "name": "Capital Offense",
-          "where": "After the Key Cloner (Chapter 3), steal the blue Banshee in the southern Vice City showroom and drive out through the window.",
-          "trophyIds": [
-            44
-          ]
-        },
-        {
           "id": "payday",
           "kind": "trophy",
           "name": "Bad Luck, I Guess",
@@ -386,22 +427,15 @@
           ]
         },
         {
-          "id": "kicks",
-          "kind": "trophy",
-          "name": "Ten Pin",
-          "where": "On a bike, kick 10 people with Square within 60 seconds (busy Vice City or Ocean Beach).",
-          "trophyIds": [
-            50
-          ]
-        },
-        {
           "id": "actions",
           "kind": "trophy",
           "name": "Actions Speak Louder",
           "where": "500 actions that change your criminal profile. Usually comes on its own.",
           "trophyIds": [
             47
-          ]
+          ],
+          "heading": "Comes on its own",
+          "headingNote": "Where you are: anywhere while you play."
         },
         {
           "id": "marked-bills",
@@ -420,13 +454,35 @@
       "title": "Exploring and collecting",
       "items": [
         {
+          "id": "martini",
+          "kind": "trophy",
+          "name": "In The Beginning…",
+          "where": "At Ocean View Rooftop Bar on Ocean Beach, buy an Apple Martini and drink it next to the bar.",
+          "trophyIds": [
+            43
+          ],
+          "heading": "Set spots",
+          "headingNote": "Where you are: Ocean Beach and Kelly County."
+        },
+        {
+          "id": "ufo",
+          "kind": "trophy",
+          "name": "The Truth Is Out There",
+          "where": "After 2 am, alone, on the road northwest of the Starlet Motel in Kelly County: find the blinking car, follow the path to the UFO, talk to the woman and take her back to her car. It is random, so it can take several nights.",
+          "trophyIds": [
+            49
+          ]
+        },
+        {
           "id": "map",
           "kind": "trophy",
           "name": "The Goodtime State",
           "where": "Clear all fog on the map: fly a plane over the dark parts.",
           "trophyIds": [
             41
-          ]
+          ],
+          "heading": "All over the map",
+          "headingNote": "Where you are: fly over the dark parts, scan WAiNK spots, collect cards."
         },
         {
           "id": "wainks",
@@ -447,31 +503,15 @@
           ]
         },
         {
-          "id": "martini",
-          "kind": "trophy",
-          "name": "In The Beginning…",
-          "where": "At Ocean View Rooftop Bar on Ocean Beach, buy an Apple Martini and drink it next to the bar.",
-          "trophyIds": [
-            43
-          ]
-        },
-        {
-          "id": "ufo",
-          "kind": "trophy",
-          "name": "The Truth Is Out There",
-          "where": "After 2 am, alone, on the road northwest of the Starlet Motel in Kelly County: find the blinking car, follow the path to the UFO, talk to the woman and take her back to her car. It is random, so it can take several nights.",
-          "trophyIds": [
-            49
-          ]
-        },
-        {
           "id": "spend",
           "kind": "trophy",
           "name": "Treat Yo Self",
           "where": "Spend $100,000 in shops (guns, car mods, tattoos).",
           "trophyIds": [
             52
-          ]
+          ],
+          "heading": "Money",
+          "headingNote": "Where you are: shops, the Real Estate app and Moses in Port Gellhorn."
         },
         {
           "id": "garages",
@@ -498,17 +538,11 @@
           "where": "100% on the checklist (Progress > Stats > 100% Completion, after the story). Most of it comes from the other trophies.",
           "trophyIds": [
             13
-          ]
+          ],
+          "heading": "After the story",
+          "headingNote": "Where you are: Progress > Stats > 100% Completion."
         }
       ]
     }
-  ],
-  "sources": [
-    {
-      "title": "PowerPyx: GTA 6 trophy guide",
-      "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
-      "kind": "guide"
-    }
-  ],
-  "platform": "PS5"
+  ]
 }

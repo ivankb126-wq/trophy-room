@@ -58,6 +58,38 @@
       ]
     }
   ],
+  "onlineTrophyIds": [
+    22,
+    23,
+    24,
+    25,
+    27,
+    55
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 12,
+      "tip": "24 Key Data puzzles, shown on the map. Only one needs a skill (\"Environmental RC\", 2 points)."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Watch Dogs 2 trophy guide",
+      "url": "https://www.powerpyx.com/watch-dogs-2-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all Key Data locations",
+      "url": "https://www.powerpyx.com/watch-dogs-2-all-key-data-locations-solutions-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Key Data video",
+      "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+      "kind": "video"
+    }
+  ],
+  "platform": "PS4",
   "sections": [
     {
       "id": "story",
@@ -71,7 +103,9 @@
           "where": "Finish Operation \"Power to the Sheeple\". Comes with the story.",
           "trophyIds": [
             45
-          ]
+          ],
+          "heading": "Story",
+          "headingNote": "Where you are: the main operations, in story order."
         },
         {
           "id": "robot-wars",
@@ -108,31 +142,15 @@
       "title": "Around the city",
       "items": [
         {
-          "id": "shoes",
-          "kind": "trophy",
-          "name": "In Style",
-          "where": "Buy the pink Gatorfeet \"Whine Country\" shoes ($65) at the Plainstock clothing store in eastern Oakland.",
-          "trophyIds": [
-            4
-          ]
-        },
-        {
           "id": "cable-car",
           "kind": "trophy",
           "name": "DedSec-A-Roni",
           "where": "Ride a cable car in central San Francisco, near the Transamerica Pyramid. They run on a small loop: follow the tracks or wait.",
           "trophyIds": [
             5
-          ]
-        },
-        {
-          "id": "nudle",
-          "kind": "trophy",
-          "name": "Only God Can Judge Me",
-          "where": "Fast travel to the Nudle vending machine in southern Silicon Valley and buy a $5 T-shirt.",
-          "trophyIds": [
-            6
-          ]
+          ],
+          "heading": "San Francisco",
+          "headingNote": "Where you are: central San Francisco and the piers."
         },
         {
           "id": "dogs",
@@ -141,15 +159,6 @@
           "where": "Pet dogs 10 times. PowerPyx says petting the same dog 10 times works; there is always a dog at Pier 39 in San Francisco, and sunny beaches have many.",
           "trophyIds": [
             7
-          ]
-        },
-        {
-          "id": "boat",
-          "kind": "trophy",
-          "name": "Bad Boys",
-          "where": "Hijack a boat: plenty spawn near the Yacht Club in Marin, north of the map.",
-          "trophyIds": [
-            10
           ]
         },
         {
@@ -162,15 +171,6 @@
           ]
         },
         {
-          "id": "vomit",
-          "kind": "trophy",
-          "name": "Hold My Hair",
-          "where": "Take a photo of someone throwing up. They appear at random on the pier at Jack London Square in Oakland: walk up and down until one does.",
-          "trophyIds": [
-            20
-          ]
-        },
-        {
           "id": "donut",
           "kind": "trophy",
           "name": "Feeding Frenzy",
@@ -180,13 +180,55 @@
           ]
         },
         {
+          "id": "vomit",
+          "kind": "trophy",
+          "name": "Hold My Hair",
+          "where": "Take a photo of someone throwing up. They appear at random on the pier at Jack London Square in Oakland: walk up and down until one does.",
+          "trophyIds": [
+            20
+          ],
+          "heading": "Oakland",
+          "headingNote": "Where you are: Jack London Square and eastern Oakland."
+        },
+        {
+          "id": "shoes",
+          "kind": "trophy",
+          "name": "In Style",
+          "where": "Buy the pink Gatorfeet \"Whine Country\" shoes ($65) at the Plainstock clothing store in eastern Oakland.",
+          "trophyIds": [
+            4
+          ]
+        },
+        {
+          "id": "boat",
+          "kind": "trophy",
+          "name": "Bad Boys",
+          "where": "Hijack a boat: plenty spawn near the Yacht Club in Marin, north of the map.",
+          "trophyIds": [
+            10
+          ],
+          "heading": "Marin and Silicon Valley",
+          "headingNote": "Where you are: the Yacht Club in the north, then the Nudle vending machine in the south."
+        },
+        {
+          "id": "nudle",
+          "kind": "trophy",
+          "name": "Only God Can Judge Me",
+          "where": "Fast travel to the Nudle vending machine in southern Silicon Valley and buy a $5 T-shirt.",
+          "trophyIds": [
+            6
+          ]
+        },
+        {
           "id": "scoutx",
           "kind": "trophy",
           "name": "Got The Shutterbug",
           "where": "Take 25 of the 57 ScoutX photos. The ScoutX app shows the nearest spot with a reference picture.",
           "trophyIds": [
             28
-          ]
+          ],
+          "heading": "Phone apps",
+          "headingNote": "Where you are: anywhere."
         },
         {
           "id": "apps",
@@ -197,7 +239,8 @@
             31
           ]
         }
-      ]
+      ],
+      "anyTime": true
     },
     {
       "id": "vehicles",
@@ -211,7 +254,9 @@
           "where": "Buy a Merengue at Total Motors ($43,125) or order it with Car on Demand, then drive it 4 km. The trophy pops when you stop.",
           "trophyIds": [
             14
-          ]
+          ],
+          "heading": "Dealers and races",
+          "headingNote": "Where you are: Total Motors, then the green race icons on the map."
         },
         {
           "id": "jump",
@@ -258,12 +303,13 @@
             33
           ]
         }
-      ]
+      ],
+      "anyTime": true
     },
     {
       "id": "key-data",
-      "short": "KD",
-      "title": "Key Data (24)",
+      "short": "KD1",
+      "title": "Key Data 1: Remote Ctrl, Vehicles, Social",
       "items": [
         {
           "id": "key-1",
@@ -279,7 +325,9 @@
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 5,
             "credit": "PowerPyx"
-          }
+          },
+          "heading": "Remote Ctrl",
+          "headingNote": "Where you are: open the Research app and press Triangle on a Key Data skill: the map shows the rough search area. Many puzzles need the RC Jumper or the Quadcopter (bought at Hacker HQ); one needs the Environmental RC skill (2 research points). Nothing is missable."
         },
         {
           "id": "key-2",
@@ -343,7 +391,9 @@
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 190,
             "credit": "PowerPyx"
-          }
+          },
+          "heading": "Vehicle Hacking",
+          "headingNote": "Where you are: the same Research app list, next tree."
         },
         {
           "id": "key-6",
@@ -407,7 +457,9 @@
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 357,
             "credit": "PowerPyx"
-          }
+          },
+          "heading": "Social Engineering",
+          "headingNote": "Where you are: the same Research app list, next tree."
         },
         {
           "id": "key-10",
@@ -424,7 +476,14 @@
             "startSeconds": 394,
             "credit": "PowerPyx"
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "key-data-2",
+      "short": "KD2",
+      "title": "Key Data 2: City Disruption, Tinkering",
+      "items": [
         {
           "id": "key-11",
           "kind": "collectible",
@@ -439,7 +498,9 @@
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 433,
             "credit": "PowerPyx"
-          }
+          },
+          "heading": "City Disruption",
+          "headingNote": "Where you are: the Research app list; bring the Quadcopter."
         },
         {
           "id": "key-12",
@@ -503,7 +564,9 @@
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 735,
             "credit": "PowerPyx"
-          }
+          },
+          "heading": "Tinkering",
+          "headingNote": "Where you are: the same Research app list, next tree."
         },
         {
           "id": "key-16",
@@ -552,7 +615,14 @@
             "startSeconds": 866,
             "credit": "PowerPyx"
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "key-data-3",
+      "short": "KD3",
+      "title": "Key Data 3: Marksmanship",
+      "items": [
         {
           "id": "key-19",
           "kind": "collectible",
@@ -567,7 +637,9 @@
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 969,
             "credit": "PowerPyx"
-          }
+          },
+          "heading": "Marksmanship",
+          "headingNote": "Where you are: the last tree in the Research app list."
         },
         {
           "id": "key-20",
@@ -663,7 +735,9 @@
           "where": "Do 5 DedSec Events in online co-op free roam with a partner. They pop up at random, so stay near your partner. A patch made them able to show up solo too.",
           "trophyIds": [
             22
-          ]
+          ],
+          "heading": "Online",
+          "headingNote": "Where you are: free roam with online play switched on."
         },
         {
           "id": "hunter",
@@ -698,7 +772,9 @@
           "trophyIds": [
             50
           ],
-          "locationConfirmed": false
+          "locationConfirmed": false,
+          "heading": "DLC operations",
+          "headingNote": "Where you are: the DLC operations on your phone."
         },
         {
           "id": "automata",
@@ -752,37 +828,5 @@
         }
       ]
     }
-  ],
-  "onlineTrophyIds": [
-    22,
-    23,
-    24,
-    25,
-    27,
-    55
-  ],
-  "trophyTips": [
-    {
-      "trophyId": 12,
-      "tip": "24 Key Data puzzles, shown on the map. Only one needs a skill (\"Environmental RC\", 2 points)."
-    }
-  ],
-  "sources": [
-    {
-      "title": "PowerPyx: Watch Dogs 2 trophy guide",
-      "url": "https://www.powerpyx.com/watch-dogs-2-trophy-guide-roadmap/",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: all Key Data locations",
-      "url": "https://www.powerpyx.com/watch-dogs-2-all-key-data-locations-solutions-guide/",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: Key Data video",
-      "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
-      "kind": "video"
-    }
-  ],
-  "platform": "PS4"
+  ]
 }
