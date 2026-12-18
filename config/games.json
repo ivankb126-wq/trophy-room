@@ -34,6 +34,8 @@
     {"slug": "indiana-jones-and-the-great-circle", "name": "Indiana Jones and the Great Circle", "npCommunicationId": "NPWR47914_00", "psnName": "Indiana Jones and the Great Circle", "group": "barely"},
     {"slug": "life-is-strange-double-exposure", "name": "Life is Strange: Double Exposure", "npCommunicationId": "NPWR40463_00", "psnName": "Life is Strange: Double Exposure", "group": "barely"},
     {"slug": "directive-8020", "name": "The Dark Pictures Anthology: Directive 8020", "npCommunicationId": "NPWR38611_00", "psnName": "Directive 8020", "group": "barely"},
-    {"slug": "pragmata", "name": "Pragmata", "npCommunicationId": "NPWR53259_00", "psnName": "Pragmata", "group": "barely"}
+    {"slug": "pragmata", "name": "Pragmata", "npCommunicationId": "NPWR53259_00", "psnName": "Pragmata", "group": "barely"},
+    {"slug": "007-first-light", "name": "007 First Light", "aliases": ["007: First Light", "007 First Light"], "platform": "PS5", "group": "barely"},
+    {"slug": "assassins-creed-shadows", "name": "Assassin's Creed Shadows", "aliases": ["Assassin's Creed Shadows", "Assassin’s Creed Shadows"], "platform": "PS5", "group": "barely"}
   ]
 }
