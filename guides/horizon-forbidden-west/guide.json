@@ -588,7 +588,7 @@
             }
           ],
           "heading": "The south-east",
-          "headingNote": "Where you are: the far south-east corner. You already have a first Tallneck and a first open-world Cauldron: if they were these two, tick them."
+          "headingNote": "Where you are: the far south-east corner. If your map already shows this Cauldron or Tallneck as done, just tick it."
         },
         {
           "id": "t-cinnabar",
@@ -821,7 +821,7 @@
           "id": "mq10",
           "kind": "trophy",
           "name": "Main quest 10: Cradle of Echoes",
-          "where": "Follow Beta's distress signal and bring her back to base.",
+          "where": "Follow Beta's distress signal and bring her back to base. Recovered Beta pops at the end.",
           "trophyIds": [
             11
           ],
@@ -882,7 +882,7 @@
           "id": "mq11",
           "kind": "trophy",
           "name": "Main quest 11: The Sea of Sands",
-          "where": "Drain Las Vegas and recover POSEIDON. Suggested level 22.",
+          "where": "Drain Las Vegas and recover POSEIDON. Suggested level 22. Recovered POSEIDON pops at the end.",
           "trophyIds": [
             9
           ]
@@ -910,7 +910,7 @@
           "id": "mq12",
           "kind": "trophy",
           "name": "Main quest 12: Seeds of the Past",
-          "where": "Varl starts it at the Base. Meet the Quen on the far western coast and recover DEMETER. Suggested level 24.",
+          "where": "Varl starts it at the Base. Meet the Quen on the far western coast and recover DEMETER. Suggested level 24. Recovered DEMETER pops at the end.",
           "trophyIds": [
             10
           ],
@@ -978,7 +978,7 @@
           "id": "mq13",
           "kind": "trophy",
           "name": "Main quest 13: Faro's Tomb",
-          "where": "Survive Thebes and befriend the Quen.",
+          "where": "Survive Thebes and befriend the Quen. Discovered Faro's Fate pops at the end.",
           "trophyIds": [
             12
           ]
@@ -1022,13 +1022,14 @@
         {
           "id": "mq15",
           "kind": "step",
-          "name": "Main quest 15: All That Remains"
+          "name": "Main quest 15: All That Remains",
+          "where": "Story only, no trophy here. Carry on to main quest 16."
         },
         {
           "id": "mq16",
           "kind": "trophy",
           "name": "Main quest 16: The Wings of the Ten",
-          "where": "Defeat Regalla. The flying mount is yours afterwards.",
+          "where": "Defeat Regalla. The flying mount is yours afterwards. Flew on the Wings of the Ten pops at the end.",
           "trophyIds": [
             13
           ]
@@ -1088,7 +1089,7 @@
           "id": "mq17",
           "kind": "trophy",
           "name": "Main quest 17: Singularity",
-          "where": "Finish the story. Dialogue choices do not matter. You can keep playing in the open world afterwards.",
+          "where": "Finish the story. Dialogue choices do not matter. You can keep playing in the open world afterwards. Discovered Nemesis pops at the end.",
           "trophyIds": [
             14
           ]
@@ -1757,7 +1758,7 @@
           "kind": "collectible",
           "category": "Delver Trinket",
           "name": "Trinket: Mighty Pint",
-          "where": "PowerPyx shows this one only in pictures; it is marked on the map once found nearby.",
+          "where": "The far west of the DLC map: the grassy headland at the western tip. It sits on a wooden chest in a narrow rock corner there, and shows on the map once you are close.",
           "images": [
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-5.jpg",
@@ -1787,7 +1788,7 @@
           "kind": "collectible",
           "category": "Delver Trinket",
           "name": "Trinket: Old Pot",
-          "where": "PowerPyx shows this one only in pictures.",
+          "where": "The north coast of the DLC map, a little north of the middle: a small camp with an orange-and-white striped awning. On the wooden table beside it.",
           "images": [
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-8.jpg",
@@ -1847,7 +1848,7 @@
           "kind": "collectible",
           "category": "Delver Trinket",
           "name": "Trinket: Music Box",
-          "where": "PowerPyx shows this one only in pictures.",
+          "where": "The north of the DLC map, in the jungle just south of the coast: a small cave with a wooden doorframe in a hillside, by a bend in the dirt path. Inside, on a crate.",
           "images": [
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/horizon-forbidden-west-burning-shores-delver-trinket-location-17.jpg",
@@ -1999,7 +2000,7 @@
             76
           ],
           "heading": "Aerial Captures",
-          "headingNote": "Where you are: the DLC skies, on a Waterwing. Follow each Waterwing Focus trail to its eye symbol. Do them in this order and save before each one (the North one has been buggy)."
+          "headingNote": "Where you are: the DLC skies, on a Waterwing. Each capture starts at a black box on the ground, shown in that card's map picture: examine it, call your Waterwing, fly to the start of the Focus trail and follow it to the eye symbol at the end, then press the button there. Do them in this order and save before each one (the North one has been buggy)."
         },
         {
           "id": "bs-air-2",

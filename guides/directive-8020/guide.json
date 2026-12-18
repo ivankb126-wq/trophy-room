@@ -712,7 +712,7 @@
           "id": "d1-oracle",
           "kind": "step",
           "name": "The Oracle's reboot",
-          "where": "You are asked to allow or reject the Oracle's system reboot. Gamer Social Club says Medical (next heading, 2 secrets and 1 recording) is only visited if you reject it. Space4Games suggests allowing it for the safest run. If you allow it, get the Medical items later with a Turning Point."
+          "where": "You are asked to allow or reject the Oracle's system reboot. Gamer Social Club says Medical (next heading, 2 secrets and 1 recording) is only visited if you reject it. Space4Games suggests allowing it for the safest run. If you allow it, get the Medical items later with a Turning Point. Either is fine for trophies: if you allowed it, Run 3 rejects it and picks up the Medical items (Run 3, part E1)."
         },
         {
           "id": "d1-brave",
@@ -1665,7 +1665,7 @@
           "id": "d4-refuse",
           "kind": "step",
           "name": "Loaded Question: the gun",
-          "where": "Stafford asks Eisele to authorize the gun. The choice only shows if Carter got away in Episode 1 and Cooper found his Utility Strap in Episode 3.",
+          "where": "Stafford asks Eisele to authorize the gun. The choice only shows if Carter got away in Episode 1 and Cooper found his Utility Strap in Episode 3. You already authorized it in Run 1 (Right to Bear Arms is yours), so see the Eisele check at the start of Episode 7.",
           "choice": {
             "pick": "Refuse",
             "effect": "Eisele: Sympathetic goes up.",
@@ -2212,6 +2212,22 @@
           },
           "heading": "Episode 7: Holdout",
           "headingNote": "Where you are: a flashback with Young before the launch. Guides do not say exactly when in Episode 7 it plays; pick this whenever it comes up."
+        },
+        {
+          "id": "d7-eisele-check",
+          "kind": "step",
+          "name": "Eisele's traits: you authorized the gun",
+          "where": "PSN shows Right to Bear Arms, so Eisele authorized the gun in Episode 4 and got a Rational push. Open the Crew page now and look at Eisele's Sympathetic and Rational.",
+          "choice": {
+            "pick": "Take every caring line for Eisele from here to the end",
+            "effect": "Eisele: Sympathetic goes up.",
+            "why": "NDA Breaker (her Humanitarian destiny) needs Sympathetic higher than Rational when she locks after the credits. Helping in Snap Decision (Episode 8) adds Sympathetic too. If she still ends as the Scientist, Run 3 plays her the caring way instead (see the Run 3 overview card).",
+            "flags": [
+              "critical-dialogue",
+              "ending"
+            ],
+            "certainty": "one-source"
+          }
         },
         {
           "id": "d7-truth",
@@ -2866,7 +2882,7 @@
           "id": "r3-cold",
           "kind": "step",
           "name": "How to play everyone this run",
-          "where": "Keep every survival pick from Run 1 (Landing Computer, Fire Control back on, sit down in the crash, test the Eiseles, the right-hand path, help, let Mitchell in) unless a card here says otherwise. Only the dialogue changes. People may still die; that is fine as long as each character with a destiny lives to their lock point. Pick these traits: Stafford Resolute (make calls for the whole crew), Cooper Professional (serious, sincere), Young Serious (the mission first), Cernan Focused (keep his past to himself), Eisele Rational (obey orders, mission first).",
+          "where": "Keep every survival pick from Run 1 (Landing Computer, Fire Control back on, sit down in the crash, test the Eiseles, the right-hand path, help, let Mitchell in) unless a card here says otherwise. Only the dialogue changes. People may still die; that is fine as long as each character with a destiny lives to their lock point. Pick these traits: Stafford Resolute (make calls for the whole crew), Cooper Professional (serious, sincere), Young Serious (the mission first), Cernan Focused (keep his past to himself), Eisele Rational (obey orders, mission first). Eisele: if Run 1 ended with her as the Scientist (likely, since she authorized the gun), do the opposite of her cards here and take every caring line, so Run 3 gives the Humanitarian.",
           "choice": {
             "pick": "The cold, mission-first line every time",
             "effect": "Stafford Commander, Cooper Medic, Young Pragmatist, Cernan Focused, Eisele Scientist.",
@@ -2941,9 +2957,9 @@
           "where": "Pass the spacewalk QTEs, then get Carter away from Simms.",
           "choice": {
             "pick": "Do not get caught",
-            "why": "The gun choice in Episode 4 (Right to Bear Arms) only shows if Carter got away on this pass.",
+            "why": "Only matters for the gun choice in Episode 4, which is now just a push for Eisele's destiny: Right to Bear Arms is already yours.",
             "flags": [
-              "missable"
+              "run-only"
             ],
             "certainty": "confirmed"
           }
@@ -2999,6 +3015,22 @@
             "pick": "Question",
             "effect": "Eisele: no Sympathetic from Contemplate.",
             "why": "Eisele's Scientist destiny at the very end.",
+            "flags": [
+              "critical-dialogue",
+              "run-only"
+            ],
+            "certainty": "unverified"
+          }
+        },
+        {
+          "id": "r3-decompression",
+          "kind": "step",
+          "name": "Decompression: Simms locks Eisele in",
+          "where": "The same scene as Run 1: Simms locks the door and opens the airlock on Eisele. The lines are Plead, Threaten, or stay silent.",
+          "choice": {
+            "pick": "Threaten (Plead only if you are going for the Humanitarian this run)",
+            "effect": "Eisele: no Sympathetic from pleading.",
+            "why": "Run 1 pleaded here. No guide says which trait each line moves, so this is a best guess: Plead sounds like the Sympathetic line, and Threaten keeps her away from it. Then hurry to the vent.",
             "flags": [
               "critical-dialogue",
               "run-only"
@@ -3066,9 +3098,9 @@
           "where": "Search: the same spot as Run 1, under the Cassiopeia sign in the Mess Lobby (follow the beeping).",
           "choice": {
             "pick": "Pick up the strap",
-            "why": "The gun choice in Episode 4 needs the strap on this pass too.",
+            "why": "Only matters for the gun choice in Episode 4, which is now just a push for Eisele's destiny: Right to Bear Arms is already yours.",
             "flags": [
-              "missable"
+              "run-only"
             ],
             "certainty": "confirmed"
           }
@@ -3107,7 +3139,7 @@
           "choice": {
             "pick": "Authorize",
             "effect": "Eisele: Rational goes up.",
-            "why": "Right to Bear Arms, and a push toward Eisele's Scientist destiny.",
+            "why": "You already have Right to Bear Arms from Run 1, so this is only a destiny push. Authorize if you are going for the Scientist this run; Refuse if Run 1 already gave you the Scientist.",
             "flags": [
               "run-only",
               "missable"
