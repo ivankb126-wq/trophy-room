@@ -486,7 +486,9 @@
           "where": "DLC story: investigate the scene.",
           "trophyIds": [
             66
-          ]
+          ],
+          "heading": "Stones Unturned",
+          "headingNote": "Where you are: the Stones Unturned DLC story."
         },
         {
           "id": "su-devotchka",
@@ -584,7 +586,9 @@
           "where": "Kill 4 or more enemies within one use of Slow-Mo shooting, 10 times.",
           "trophyIds": [
             83
-          ]
+          ],
+          "heading": "Sign of the Times",
+          "headingNote": "Where you are: the Sign of the Times DLC story."
         },
         {
           "id": "st-knives",

@@ -176,7 +176,7 @@
             }
           ],
           "heading": "Basic training",
-          "headingNote": "Where you are: Chapter 3, The Needle’s Eye. Checkpoint 1, Basic training."
+          "headingNote": "Where you are: Chapter 3, The Needle’s Eye. Checkpoint 1, Basic training. Chapter 2 has no collectibles or trophies, so there is no part for it."
         },
         {
           "id": "t-sleight",
@@ -306,7 +306,7 @@
           "id": "t-soft-landing",
           "kind": "trophy",
           "name": "Soft landing",
-          "where": "Hold the grab button on an enemy (keep holding) and run him off a ledge, for example the top of a ladder: you both fall and he is knocked out. Good spot: checkpoint 10, Steal the flag.",
+          "where": "Hold the grab button on an enemy (keep holding) and run him off a ledge, for example the top of a ladder: you both fall and he is knocked out. Good spot: checkpoint 10, Search the compound (objective: Steal the flag).",
           "trophyIds": [
             24
           ],
@@ -905,7 +905,7 @@
           "kind": "collectible",
           "category": "Memento",
           "name": "Memento: Pirate Grillz",
-          "where": "Only once you have the $100,000 for the auction: back at the start of the market, the merchant in a white shirt under a red umbrella, right of the pawn shop. Interact with it on his stand and you buy it.",
+          "where": "Only once you have the $100,000 for the auction: back at the start of the market, the merchant in a white shirt under a red umbrella, right of the pawn shop. Interact with it on his stand and you buy it. The story has you raise the $100,000 auction fee in this market; the crypto wallet job (Legacy Item: ATAC Device above) pays $50k of it.",
           "trophyIds": [
             21,
             23
@@ -1808,7 +1808,7 @@
           "id": "t-lorca",
           "kind": "trophy",
           "name": "Double or die",
-          "where": "Story: after the Murto boss fight.",
+          "where": "Story: after the Murto boss fight in this chapter (the second Murto fight; the first was in Chapter 11).",
           "trophyIds": [
             14
           ]

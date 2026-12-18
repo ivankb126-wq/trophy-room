@@ -34,6 +34,10 @@
           "text": "Follow parts P, A1, A2 and A3. Do orange side activities as you go: they give the knowledge points the skill trophies need."
         },
         {
+          "id": "st1-4",
+          "text": "Do at least 4 Kuji-kiri during the story: Act 3 needs them (parts K1 and K2)."
+        },
+        {
           "id": "st1-3",
           "text": "Each time the season changes, look at the Legendary Sumi-e part."
         }
@@ -154,7 +158,7 @@
           "id": "t-sumie-hang",
           "kind": "trophy",
           "name": "Chase the Morning",
-          "where": "Build the Study. In its Customize menu switch the stations to Station Set 2 (the empty wall), then on the Wall Station hang any sumi-e you painted.",
+          "where": "Build the Study. In its Customize menu switch the stations to Station Set 2 (the empty wall), then on the Wall Station hang any sumi-e you painted. To paint one, sneak up on an animal as Naoe when the sumi-e icon shows on the compass and hold L2.",
           "trophyIds": [
             47
           ],

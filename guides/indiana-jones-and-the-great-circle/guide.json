@@ -19062,7 +19062,8 @@
           "where": "Push an enemy off a ledge; guards in watchtowers are easy.",
           "trophyIds": [
             28
-          ]
+          ],
+          "headingNote": "Where you are: anywhere in the game. Fighting trophies you can earn in any area."
         },
         {
           "id": "a-medicine",

@@ -1580,7 +1580,9 @@
           "where": "Light a Hand Flare when an enemy grabs you (prompt on R2).",
           "trophyIds": [
             1
-          ]
+          ],
+          "heading": "Any time",
+          "headingNote": "Where you are: anywhere in the main game. Combat trophies and totals that build up as you play."
         },
         {
           "id": "dodge",
@@ -1706,7 +1708,9 @@
           "where": "Episode 1: take the \"accessories\" in the kitchen when you grab the weapons at the start.",
           "trophyIds": [
             67
-          ]
+          ],
+          "heading": "Night Springs",
+          "headingNote": "Where you are: the Night Springs DLC, separate from the main story."
         },
         {
           "id": "ns-biscuits",
@@ -1828,7 +1832,9 @@
           "id": "lh-backup",
           "kind": "step",
           "name": "Back up first",
-          "where": "Most Lake House trophies are lost once you move on, so keep a manual save."
+          "where": "Most Lake House trophies are lost once you move on, so keep a manual save.",
+          "heading": "The Lake House",
+          "headingNote": "Where you are: The Lake House DLC, separate from the main story."
         },
         {
           "id": "lh-files",

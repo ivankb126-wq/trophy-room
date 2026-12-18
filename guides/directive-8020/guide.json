@@ -384,7 +384,7 @@
             "when": "Episode 8, Explanations",
             "text": "Cernan: Philosopher in Run 1, Focused in Run 3",
             "role": "must",
-            "itemId": "r3-cernan"
+            "itemId": "r3-why"
           },
           {
             "when": "After the credits",
@@ -819,7 +819,7 @@
     },
     {
       "id": "ep2",
-      "title": "Episode 2: Best Laid Plans",
+      "title": "Episode 2: Best Laid Plans (Young)",
       "short": "E2",
       "run": "r1",
       "items": [
@@ -1044,7 +1044,15 @@
             ],
             "certainty": "confirmed"
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "ep2-b",
+      "short": "E2b",
+      "title": "Episode 2: Best Laid Plans (Sleuth)",
+      "run": "r1",
+      "items": [
         {
           "id": "d2-carter",
           "kind": "collectible",
@@ -2595,7 +2603,7 @@
           "kind": "collectible",
           "name": "This Doesn't Belong Here",
           "category": "Curator's secret",
-          "where": "On the floor next to the At Peace screen: an odd coin (the Obol). Picking it up is the first Curator's secret and makes the other four appear in earlier episodes (see the last part).",
+          "where": "On the floor next to the At Peace screen: an odd coin (the Obol). Picking it up is the first Curator's secret and makes the other four appear in earlier episodes (Run 3: parts E1, E3 and E5).",
           "images": [
             {
               "url": "https://gamersocialclub.ca/wp-content/uploads/2026/05/directive-8020-2026_05_11-04-38-26-1024x576.webp",
@@ -2880,7 +2888,7 @@
           "choice": {
             "pick": "Reject",
             "effect": "Carter goes through Medical.",
-            "why": "Medical has the first Curator's secret (it exists now, after the coin), plus 2 secrets and 1 recording if you missed them.",
+            "why": "Medical has one of the Curator's secrets, The Man in the Bowler Hat (it only appears after you pick up the coin in Episode 8), plus 2 secrets and 1 recording if you missed them.",
             "flags": [
               "run-only"
             ],
