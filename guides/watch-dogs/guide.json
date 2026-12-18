@@ -52,6 +52,47 @@
       ]
     }
   ],
+  "onlineTrophyIds": [
+    32,
+    33,
+    34,
+    36,
+    38,
+    47
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 30,
+      "tip": "All 23 songs: 17 by SongSneak at fixed places, 3 from story missions, 3 from hacking phones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PS4 Trophies Gaming: Watch Dogs trophy guide",
+      "url": "https://ps4trophiesgaming.com/?p=1372",
+      "kind": "guide"
+    },
+    {
+      "title": "PS4 Trophies Gaming: SongSneak song locations",
+      "url": "https://www.ps4trophiesgaming.com/watch-dogs-2/disk-space-full/",
+      "kind": "guide"
+    },
+    {
+      "title": "PlayStation LifeStyle: Bad Blood trophy guide",
+      "url": "https://www.playstationlifestyle.net/2014/10/01/watch-dogs-bad-blood-trophy-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Watch Dogs guide",
+      "url": "https://www.powerpyx.com/guides/watch_dogs.html",
+      "kind": "guide"
+    },
+    {
+      "title": "PSNProfiles forum: servers still working?",
+      "url": "https://forum.psnprofiles.com/topic/186602-servers-still-working/",
+      "kind": "other"
+    }
+  ],
   "sections": [
     {
       "id": "police",
@@ -65,7 +106,9 @@
           "where": "Escape 15 police scans: leave the yellow circles on the minimap. Jam Coms (craftable) turn them white for a moment.",
           "trophyIds": [
             20
-          ]
+          ],
+          "heading": "Free roam",
+          "headingNote": "Where you are: anywhere in Chicago, the busier the better."
         },
         {
           "id": "p-level5",
@@ -85,7 +128,8 @@
             22
           ]
         }
-      ]
+      ],
+      "anyTime": true
     },
     {
       "id": "city-games",
@@ -99,7 +143,9 @@
           "where": "Play 5 different city games: Drinking Game, Chess, Shell Game, Poker and Slot Machine (the slot machine is in the bar inside the baseball stadium). Winning is not needed.",
           "trophyIds": [
             16
-          ]
+          ],
+          "heading": "Bars and city games",
+          "headingNote": "Where you are: the city game icons on the map."
         },
         {
           "id": "g-drinking",
@@ -114,8 +160,8 @@
     },
     {
       "id": "songs",
-      "short": "S",
-      "title": "SongSneak (Disk Space Full)",
+      "short": "S1",
+      "title": "Songs 1: Brandon Docks and Parker Square",
       "items": [
         {
           "id": "song-alarm-clocks",
@@ -126,18 +172,8 @@
           "trophyIds": [
             30
           ],
-          "heading": "All 23 songs",
-          "headingNote": "Use SongSneak near the place while the song plays. Three come from story missions and three only from hacking pedestrians' phones."
-        },
-        {
-          "id": "song-bright-idea",
-          "kind": "collectible",
-          "category": "Song",
-          "name": "Song: Bright Idea",
-          "where": "The Loop: the lounge with the poker icon.",
-          "trophyIds": [
-            30
-          ]
+          "heading": "Brandon Docks and Parker Square",
+          "headingNote": "Where you are: SongSneak (Disk Space Full): stand in the spot and use SongSneak when music plays. Each song is offered in several places; one is enough."
         },
         {
           "id": "song-cluj-napoca",
@@ -170,36 +206,6 @@
           ]
         },
         {
-          "id": "song-going-down-high",
-          "kind": "collectible",
-          "category": "Song",
-          "name": "Song: Going Down High",
-          "where": "Mad Mile: the bar with the slot machine icon, or the restaurant.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "song-high-class-slim-came-floatin-in",
-          "kind": "collectible",
-          "category": "Song",
-          "name": "Song: High Class Slim Came Floatin' In",
-          "where": "The Loop: the lounge with the poker icon.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
-          "id": "song-lost-boys",
-          "kind": "collectible",
-          "category": "Song",
-          "name": "Song: Lost Boys",
-          "where": "Parker Square coffee shop (chess icon).",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
           "id": "song-my-my-my",
           "kind": "collectible",
           "category": "Song",
@@ -220,21 +226,72 @@
           ]
         },
         {
-          "id": "song-out-to-lunch",
-          "kind": "collectible",
-          "category": "Song",
-          "name": "Song: Out To Lunch",
-          "where": "The Wards: around the gun shop and pawn shop.",
-          "trophyIds": [
-            30
-          ]
-        },
-        {
           "id": "song-simplify",
           "kind": "collectible",
           "category": "Song",
           "name": "Song: Simplify",
           "where": "Brandon Docks bar, The Loop coffee shops, or the gun shops in The Loop, Mad Mile and Pawnee.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-wake-up-sunshine",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Wake Up Sunshine",
+          "where": "Brandon Docks restaurants or the Parker Square pawn shop.",
+          "trophyIds": [
+            30
+          ]
+        },
+        {
+          "id": "song-you-burnt-me",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: You Burnt Me",
+          "where": "Brandon Docks bar, Parker Square basement or pawn shop, Pawnee gun shop, or The Wards coffee shop.",
+          "trophyIds": [
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "id": "songs-2",
+      "short": "S2",
+      "title": "Songs 2: The Loop, Mad Mile and the Wards",
+      "items": [
+        {
+          "id": "song-lost-boys",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Lost Boys",
+          "where": "Parker Square coffee shop (chess icon).",
+          "trophyIds": [
+            30
+          ],
+          "heading": "Parker Square",
+          "headingNote": "Where you are: the coffee shop with the chess icon."
+        },
+        {
+          "id": "song-bright-idea",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Bright Idea",
+          "where": "The Loop: the lounge with the poker icon.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "The Loop and Mad Mile",
+          "headingNote": "Where you are: downtown lounges, coffee shops and gun shops."
+        },
+        {
+          "id": "song-high-class-slim-came-floatin-in",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: High Class Slim Came Floatin' In",
+          "where": "The Loop: the lounge with the poker icon.",
           "trophyIds": [
             30
           ]
@@ -260,14 +317,26 @@
           ]
         },
         {
-          "id": "song-wake-up-sunshine",
+          "id": "song-going-down-high",
           "kind": "collectible",
           "category": "Song",
-          "name": "Song: Wake Up Sunshine",
-          "where": "Brandon Docks restaurants or the Parker Square pawn shop.",
+          "name": "Song: Going Down High",
+          "where": "Mad Mile: the bar with the slot machine icon, or the restaurant.",
           "trophyIds": [
             30
           ]
+        },
+        {
+          "id": "song-out-to-lunch",
+          "kind": "collectible",
+          "category": "Song",
+          "name": "Song: Out To Lunch",
+          "where": "The Wards: around the gun shop and pawn shop.",
+          "trophyIds": [
+            30
+          ],
+          "heading": "The Wards",
+          "headingNote": "Where you are: around the gun shop and pawn shop."
         },
         {
           "id": "song-where-the-sidewalk-ends",
@@ -278,17 +347,14 @@
           "trophyIds": [
             30
           ]
-        },
-        {
-          "id": "song-you-burnt-me",
-          "kind": "collectible",
-          "category": "Song",
-          "name": "Song: You Burnt Me",
-          "where": "Brandon Docks bar, Parker Square basement or pawn shop, Pawnee gun shop, or The Wards coffee shop.",
-          "trophyIds": [
-            30
-          ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "songs-3",
+      "short": "S3",
+      "title": "Songs 3: story and phone hacks",
+      "items": [
         {
           "id": "song-c-r-e-a-m",
           "kind": "collectible",
@@ -297,7 +363,9 @@
           "where": "Story: unlocks when you complete Act 2, Mission 11.",
           "trophyIds": [
             30
-          ]
+          ],
+          "heading": "Story songs",
+          "headingNote": "Where you are: they unlock as you finish story missions."
         },
         {
           "id": "song-jesus-built-my-hot-rod",
@@ -327,7 +395,9 @@
           "where": "Only by hacking pedestrians' phones (random); one guide photo places it at the north end of Mad Mile.",
           "trophyIds": [
             30
-          ]
+          ],
+          "heading": "Phone hacks only",
+          "headingNote": "Where you are: anywhere; hack pedestrians' phones until they turn up."
         },
         {
           "id": "song-dark-steering",
@@ -363,7 +433,9 @@
           "where": "Finish Act 1.",
           "trophyIds": [
             40
-          ]
+          ],
+          "heading": "Bad Blood",
+          "headingNote": "Where you are: the DLC from the main menu, T-Bone's Chicago."
         },
         {
           "id": "bb-act2",
@@ -443,7 +515,6 @@
       "id": "online",
       "short": "O",
       "title": "Online (may no longer work)",
-      "missableNote": "Needs Ubisoft's online services. They have been unreliable in 2026 (outages since February, and one Ubisoft support reply calls them decommissioned). Try when online play connects; it may no longer be possible.",
       "items": [
         {
           "id": "o-hacking",
@@ -453,7 +524,9 @@
           "trophyIds": [
             32
           ],
-          "locationConfirmed": false
+          "locationConfirmed": false,
+          "heading": "Online",
+          "headingNote": "Where you are: free roam with online invasions switched on."
         },
         {
           "id": "o-tailing",
@@ -505,48 +578,8 @@
           ],
           "locationConfirmed": false
         }
-      ]
-    }
-  ],
-  "onlineTrophyIds": [
-    32,
-    33,
-    34,
-    36,
-    38,
-    47
-  ],
-  "trophyTips": [
-    {
-      "trophyId": 30,
-      "tip": "All 23 songs: 17 by SongSneak at fixed places, 3 from story missions, 3 from hacking phones."
-    }
-  ],
-  "sources": [
-    {
-      "title": "PS4 Trophies Gaming: Watch Dogs trophy guide",
-      "url": "https://ps4trophiesgaming.com/?p=1372",
-      "kind": "guide"
-    },
-    {
-      "title": "PS4 Trophies Gaming: SongSneak song locations",
-      "url": "https://www.ps4trophiesgaming.com/watch-dogs-2/disk-space-full/",
-      "kind": "guide"
-    },
-    {
-      "title": "PlayStation LifeStyle: Bad Blood trophy guide",
-      "url": "https://www.playstationlifestyle.net/2014/10/01/watch-dogs-bad-blood-trophy-guide/",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: Watch Dogs guide",
-      "url": "https://www.powerpyx.com/guides/watch_dogs.html",
-      "kind": "guide"
-    },
-    {
-      "title": "PSNProfiles forum: servers still working?",
-      "url": "https://forum.psnprofiles.com/topic/186602-servers-still-working/",
-      "kind": "other"
+      ],
+      "missableNote": "Needs Ubisoft's online services. They have been unreliable in 2026 (outages since February, and one Ubisoft support reply calls them decommissioned). Try when online play connects; it may no longer be possible."
     }
   ]
 }

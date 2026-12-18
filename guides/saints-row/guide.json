@@ -59,6 +59,32 @@
       ]
     }
   ],
+  "onlineTrophyIds": [
+    39
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Saints Row trophy guide",
+      "url": "https://www.powerpyx.com/saints-row-2022-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: The Heist and the Hazardous DLC",
+      "url": "https://www.powerpyx.com/saints-row-the-heist-and-the-hazardous-dlc-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Doc Ketchum's Murder Circus DLC",
+      "url": "https://www.powerpyx.com/saints-row-doc-ketchums-murder-circus-dlc-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: A Song of Ice and Dust DLC",
+      "url": "https://www.powerpyx.com/saints-row-a-song-of-ice-and-dust-dlc-trophy-guide-roadmap/",
+      "kind": "guide"
+    }
+  ],
+  "platform": "PS5",
   "sections": [
     {
       "id": "empire",
@@ -72,7 +98,9 @@
           "where": "Reach Criminal Empire Tier 4: build 10 Ventures, finish 5 Ventures, and complete the main mission \"Good Cop / Bad Cop\".",
           "trophyIds": [
             2
-          ]
+          ],
+          "heading": "During the story",
+          "headingNote": "Where you are: the main missions and the Empire Table at the HQ."
         },
         {
           "id": "et-tu",
@@ -90,7 +118,9 @@
           "where": "Build all 15 Ventures. The 15th is Saints Tower ($8 million) at the Empire Table, which starts the last mission \"Let's Build a Skyscraper\".",
           "trophyIds": [
             3
-          ]
+          ],
+          "heading": "End of the story",
+          "headingNote": "Where you are: the Empire Table, once Saints Tower can be built."
         },
         {
           "id": "karaoke",
@@ -115,7 +145,7 @@
     {
       "id": "districts",
       "short": "Di",
-      "title": "Districts and activities",
+      "title": "District completion",
       "items": [
         {
           "id": "districts-10",
@@ -124,7 +154,9 @@
           "where": "Complete 10 districts. A district is done when all its Threats, Side Hustles, Discoveries, Stores and Venture missions are done (gold icon, \"District Complete\"). Threats appear once you build Ventures at the Empire Table.",
           "trophyIds": [
             45
-          ]
+          ],
+          "heading": "Inner-city districts",
+          "headingNote": "Where you are: the 15 districts with Threats; desert and lake areas do not count."
         },
         {
           "id": "districts-15",
@@ -160,7 +192,9 @@
           "where": "Finish all the yellow Photo Hunt discoveries (a few are in the desert).",
           "trophyIds": [
             44
-          ]
+          ],
+          "heading": "Discoveries",
+          "headingNote": "Where you are: all over the map, a few in the desert."
         },
         {
           "id": "collector",
@@ -170,7 +204,14 @@
           "trophyIds": [
             10
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "apps",
+      "short": "App",
+      "title": "Apps, challenges and shopping",
+      "items": [
         {
           "id": "wanted-app",
           "kind": "trophy",
@@ -178,7 +219,9 @@
           "where": "Finish all 12 jobs in the Wanted app (grab the dead drop, take out the target). They unlock through the story.",
           "trophyIds": [
             13
-          ]
+          ],
+          "heading": "Phone apps",
+          "headingNote": "Where you are: anywhere; jobs unlock through the story."
         },
         {
           "id": "crimes",
@@ -223,7 +266,9 @@
           "where": "Own 100 different clothing items. Impressions in Lakeshore South has the most; rewards count too. Best done after the story when money is easier.",
           "trophyIds": [
             38
-          ]
+          ],
+          "heading": "Shops",
+          "headingNote": "Where you are: Impressions in Lakeshore South and Chicken Dance Studio in East Flats."
         },
         {
           "id": "emotes",
@@ -241,9 +286,12 @@
           "where": "Drive a car slowly into people without killing them until one gets angry (red dot) and pulls you out.",
           "trophyIds": [
             8
-          ]
+          ],
+          "heading": "Anywhere",
+          "headingNote": "Where you are: any street with people."
         }
-      ]
+      ],
+      "anyTime": true
     },
     {
       "id": "combat",
@@ -257,7 +305,9 @@
           "where": "Defeat all 6 Idols Collective members (cat helmets), tracked by the challenge \"The Collective\": four in story missions, one from a Threat in Old Town West (build a Venture there first) and one from the Wanted app job \"Litterbugs\". Rarely bugs out.",
           "trophyIds": [
             23
-          ]
+          ],
+          "heading": "Fights",
+          "headingNote": "Where you are: story missions, Threats and the radio tower icons."
         },
         {
           "id": "minibosses",
@@ -275,7 +325,9 @@
           "where": "Unlock Pugnus Sanctus Dei with the Hidden History discoveries St. Thomas Corvacho (East Providencia, the 5 signs) and Meeker Square (Old Town West). Equip it and hit a car until it blows up.",
           "trophyIds": [
             24
-          ]
+          ],
+          "heading": "Weapons",
+          "headingNote": "Where you are: Hidden History discoveries and the Ventures that unlock weapons."
         },
         {
           "id": "quantum",
@@ -304,7 +356,8 @@
             22
           ]
         }
-      ]
+      ],
+      "anyTime": true
     },
     {
       "id": "vehicles",
@@ -318,7 +371,9 @@
           "where": "Buy the Upgrade Kit three times on one car ($130,000 total) at the HQ garage or JimRob's. Needs player level 15 and that car's Signature Ability unlocked.",
           "trophyIds": [
             28
-          ]
+          ],
+          "heading": "Garage and stunts",
+          "headingNote": "Where you are: the HQ garage or JimRob's, then out on the road."
         },
         {
           "id": "signatures",
@@ -347,7 +402,8 @@
             42
           ]
         }
-      ]
+      ],
+      "anyTime": true
     },
     {
       "id": "online",
@@ -361,7 +417,9 @@
           "where": "Online co-op only. Both players turn on Co-Op Pranking. Hold left on the d-pad to see a random task, do it, then hold left again to prank. Make a manual save first and do it last: co-op can freeze Challenge progress.",
           "trophyIds": [
             39
-          ]
+          ],
+          "heading": "Online co-op",
+          "headingNote": "Where you are: free roam with a partner."
         }
       ]
     },
@@ -374,7 +432,9 @@
           "id": "heist-start",
           "kind": "step",
           "name": "Start the DLC",
-          "where": "Starts from your phone once the Saints HQs are unlocked. Its missions cannot be replayed."
+          "where": "Starts from your phone once the Saints HQs are unlocked. Its missions cannot be replayed.",
+          "heading": "From your phone",
+          "headingNote": "Where you are: once the Saints HQs are unlocked."
         },
         {
           "id": "heist-wanted",
@@ -414,7 +474,18 @@
           "id": "prodigy",
           "kind": "step",
           "name": "Buy Prodigy first",
-          "where": "The Prodigy perk (5,000 Boot Coins) doubles XP and cuts the runs needed."
+          "where": "The Prodigy perk (5,000 Boot Coins) doubles XP and cuts the runs needed.",
+          "heading": "Murder Circus",
+          "headingNote": "Where you are: the DLC arena."
+        },
+        {
+          "id": "gimme-five",
+          "kind": "trophy",
+          "name": "Gimme Five",
+          "where": "Level 5 with all four contestants: comes on the way to level 8.",
+          "trophyIds": [
+            58
+          ]
         },
         {
           "id": "consuela",
@@ -453,15 +524,6 @@
           ]
         },
         {
-          "id": "gimme-five",
-          "kind": "trophy",
-          "name": "Gimme Five",
-          "where": "Level 5 with all four contestants: comes on the way to level 8.",
-          "trophyIds": [
-            58
-          ]
-        },
-        {
           "id": "groin",
           "kind": "trophy",
           "name": "Just Like Old Times",
@@ -483,7 +545,9 @@
           "id": "dust-start",
           "kind": "step",
           "name": "Start the DLC",
-          "where": "Start \"The Blue Wedding\" from the Missions app. PowerPyx says if it is missing, finish the story and build Saints Tower. Missions cannot be replayed."
+          "where": "Start \"The Blue Wedding\" from the Missions app. PowerPyx says if it is missing, finish the story and build Saints Tower. Missions cannot be replayed.",
+          "heading": "From the Missions app",
+          "headingNote": "Where you are: the DLC fantasy world."
         },
         {
           "id": "blue-wedding",
@@ -493,6 +557,22 @@
           "trophyIds": [
             60
           ]
+        },
+        {
+          "id": "dust-culprit",
+          "kind": "step",
+          "name": "Murder mystery: name Clarissa",
+          "where": "In the DustFaire Games murder mystery.",
+          "choice": {
+            "pick": "Clarissa",
+            "effect": "DustFaire Champion",
+            "why": "The missions cannot be replayed.",
+            "flags": [
+              "critical-dialogue",
+              "missable"
+            ],
+            "certainty": "one-source"
+          }
         },
         {
           "id": "dustfaire",
@@ -532,31 +612,5 @@
         }
       ]
     }
-  ],
-  "onlineTrophyIds": [
-    39
-  ],
-  "sources": [
-    {
-      "title": "PowerPyx: Saints Row trophy guide",
-      "url": "https://www.powerpyx.com/saints-row-2022-trophy-guide-roadmap/",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: The Heist and the Hazardous DLC",
-      "url": "https://www.powerpyx.com/saints-row-the-heist-and-the-hazardous-dlc-trophy-guide-roadmap/",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: Doc Ketchum's Murder Circus DLC",
-      "url": "https://www.powerpyx.com/saints-row-doc-ketchums-murder-circus-dlc-trophy-guide-roadmap/",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: A Song of Ice and Dust DLC",
-      "url": "https://www.powerpyx.com/saints-row-a-song-of-ice-and-dust-dlc-trophy-guide-roadmap/",
-      "kind": "guide"
-    }
-  ],
-  "platform": "PS5"
+  ]
 }

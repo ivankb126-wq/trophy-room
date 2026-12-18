@@ -66,11 +66,159 @@
       ]
     }
   ],
+  "onlineTrophyIds": [
+    47,
+    48,
+    49,
+    50,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
+  ],
+  "trophyTips": [
+    {
+      "trophyId": 20,
+      "tip": "All 75 eBooks in one run; see the eBooks tab for the video.",
+      "missable": true,
+      "itemIds": [
+        "all-ebooks"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gamer Guides: MS06 01011000 walkthrough",
+      "url": "https://www.gamerguides.com/deus-ex-mankind-divided/guide/walkthrough/prague-at-night/ms06-01011000",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Deus Ex Mankind Divided trophy guide",
+      "url": "https://www.powerpyx.com/deus-ex-mankind-divided-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: all eBook locations",
+      "url": "https://www.powerpyx.com/deus-ex-mankind-divided-all-ebook-locations-guide-collectibles/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: eBook video",
+      "url": "https://www.youtube.com/watch?v=kZZZs8BtB3U",
+      "kind": "video"
+    }
+  ],
+  "platform": "PS4",
+  "runs": [
+    {
+      "id": "r1",
+      "title": "Run 1: clean-up, any difficulty",
+      "short": "Cleanup",
+      "goal": "Missables, eBooks, augs, both Otar and Time Traveler"
+    },
+    {
+      "id": "r2",
+      "title": "Run 2: permadeath stealth",
+      "short": "Stealth",
+      "goal": "Pacifist, Foxiest of the Hounds, I Never Asked For This"
+    },
+    {
+      "id": "r3",
+      "title": "Main menu extras",
+      "short": "Extras",
+      "goal": "Breach, System Rift, A Criminal Past"
+    }
+  ],
+  "choiceMap": {
+    "intro": "The picks that decide your trophies, in the order they come.",
+    "conflicts": [
+      {
+        "title": "Time Traveler against Honor Holds Us All Together",
+        "text": "Taking the calibrator early blocks the Otar debate. Save at the start of mission 2, do one, reload, do the other."
+      },
+      {
+        "title": "Allison against the bank heist",
+        "text": "God Killer and Ballsy need the Allison path; the bank heist path has one eBook. Take one path per run."
+      }
+    ],
+    "chains": [
+      {
+        "id": "chn-otar",
+        "title": "Otar",
+        "run": "r1",
+        "steps": [
+          {
+            "when": "Mission 2",
+            "text": "Manual save",
+            "role": "must",
+            "itemId": "backup-m2"
+          },
+          {
+            "when": "Mission 2",
+            "text": "Take the calibrator",
+            "role": "must",
+            "itemId": "tt-pick"
+          },
+          {
+            "when": "Mission 4",
+            "text": "Reload and talk Otar round",
+            "role": "must",
+            "itemId": "otar-reload"
+          },
+          {
+            "when": "Second visit",
+            "text": "One Last Favor",
+            "role": "must",
+            "itemId": "family"
+          }
+        ],
+        "result": "Time Traveler, Honor Holds Us All Together and All in the Family.",
+        "wrong": "Calibrator taken with no save. Fix: the debate waits for another run."
+      },
+      {
+        "id": "chn-stealth",
+        "title": "The permadeath run",
+        "run": "r2",
+        "steps": [
+          {
+            "when": "After mission 10",
+            "text": "Help Allison",
+            "role": "helps",
+            "itemId": "r2-allison"
+          },
+          {
+            "when": "Mission 13",
+            "text": "Call Vega",
+            "role": "must",
+            "itemId": "r2-vega"
+          },
+          {
+            "when": "Final fight",
+            "text": "EMP Marchenko, then melee",
+            "role": "must",
+            "itemId": "r2-marchenko"
+          }
+        ],
+        "result": "Pacifist, Foxiest of the Hounds and I Never Asked For This.",
+        "wrong": "A kill or an alarm. Fix: restore the copied save."
+      }
+    ]
+  },
   "sections": [
     {
       "id": "early",
       "short": "1-3",
-      "title": "Missions 1 to 3",
+      "title": "Missions 1 to 3, first Prague visit",
+      "run": "r1",
       "items": [
         {
           "id": "tutorials",
@@ -82,7 +230,9 @@
           ],
           "locationConfirmed": false,
           "missable": true,
-          "missableNote": "Mission 1 only: needs a new game if missed."
+          "missableNote": "Mission 1 only: needs a new game if missed.",
+          "heading": "Mission 1: Dubai",
+          "headingNote": "Where you are: the opening mission."
         },
         {
           "id": "keypad",
@@ -97,7 +247,24 @@
           "id": "backup-m2",
           "kind": "step",
           "name": "Manual save at the start of mission 2",
-          "where": "Time Traveler and Honor Holds Us All Together lock each other out, so you need this save to get both."
+          "where": "Time Traveler and Honor Holds Us All Together lock each other out, so you need this save to get both.",
+          "heading": "Mission 2: Prague",
+          "headingNote": "Where you are: back in Prague, before the Russian casino."
+        },
+        {
+          "id": "tt-pick",
+          "kind": "step",
+          "name": "Take the calibrator early",
+          "where": "Take the Neuroplasticity Calibrator from the casino safe now and give it to Koller after mission 3.",
+          "choice": {
+            "pick": "Take the calibrator",
+            "effect": "Time Traveler",
+            "why": "Taking it early blocks the Otar debate; reload the save for that.",
+            "flags": [
+              "missable"
+            ],
+            "certainty": "one-source"
+          }
         },
         {
           "id": "time-traveler",
@@ -109,6 +276,22 @@
           ],
           "missable": true,
           "missableNote": "Locks out Honor Holds Us All Together: reload the mission 2 save afterwards."
+        },
+        {
+          "id": "otar-reload",
+          "kind": "step",
+          "name": "Reload, then talk Otar round",
+          "where": "Load the mission 2 save, leave the calibrator, and play on to side mission 4 from Koller in mission 4.",
+          "choice": {
+            "pick": "Straight, Compliment, Straight",
+            "effect": "Honor Holds Us All Together",
+            "why": "Otar also has to live for All in the Family later.",
+            "flags": [
+              "critical-dialogue",
+              "missable"
+            ],
+            "certainty": "one-source"
+          }
         },
         {
           "id": "otar-debate",
@@ -128,6 +311,32 @@
           "where": "Side mission 0: in the fenced yard near Adam's apartment (one guard), open the safe and read the pocket secretary to start it.",
           "trophyIds": [
             43
+          ],
+          "heading": "Side missions, first Prague visit",
+          "headingNote": "Where you are: Prague around Adam's apartment."
+        },
+        {
+          "id": "helle-talk",
+          "kind": "step",
+          "name": "Helle's choices",
+          "where": "In the Future-Past Antiky basement (step 4 of 01011000).",
+          "choice": {
+            "pick": "\"You're in danger\", then \"You can walk\"",
+            "effect": "01011000",
+            "why": "The other lines are not covered by the guide read.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "helle",
+          "kind": "trophy",
+          "name": "01011000",
+          "where": "Side mission 6, Prague at night. 1) Look at a flickering ad panel in Prague (one is near Zelen Apartments) to start \"The Glitch\". 2) Use the messenger computer in the pawn shop basement to talk to Helle and agree to help. 3) Go into the closed tourism centre down the alley north of Zelen, deal with the mercenaries, open the keypad with 1591 and take the Memory Disk. 4) Go to the Future-Past Antiky shop in north Prague and, in the basement, choose \"You're in danger\" and then \"You can walk\". 5) In your apartment, install the Memory Disk Reader, use the disk, then fight off the mercenaries in the apartment, stairwell and courtyard. The guide does not say when this stops being available, so do it on your first night in Prague.",
+          "trophyIds": [
+            39
           ]
         }
       ]
@@ -136,12 +345,15 @@
       "id": "casino",
       "short": "Aug",
       "title": "Augmentation trophies",
+      "run": "r1",
       "items": [
         {
           "id": "backup-augs",
           "kind": "step",
           "name": "Back up before buying augs",
-          "where": "Reloading gives your praxis kits back, so save before buying an aug just for a trophy. The Russian casino in side mission 4 is a good arena."
+          "where": "Reloading gives your praxis kits back, so save before buying an aug just for a trophy. The Russian casino in side mission 4 is a good arena.",
+          "heading": "Any time",
+          "headingNote": "Where you are: once you have praxis kits to spend."
         },
         {
           "id": "titan",
@@ -215,13 +427,33 @@
             21
           ]
         }
-      ]
+      ],
+      "anyTime": true
     },
     {
       "id": "mid",
       "short": "7-9",
       "title": "Missions 7 to 9",
+      "run": "r1",
       "items": [
+        {
+          "id": "cult-talk",
+          "kind": "step",
+          "name": "Richard's talk",
+          "where": "After installing the 3 signal scramblers (side mission 2).",
+          "choice": {
+            "pick": "Pity, then Mitigate",
+            "effect": "Cult of Personality",
+            "why": "Side mission 2 only runs during the first or second Prague visit.",
+            "flags": [
+              "critical-dialogue",
+              "missable"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Side mission 2",
+          "headingNote": "Where you are: the sewers under Prague, first or second visit."
+        },
         {
           "id": "cult",
           "kind": "trophy",
@@ -242,7 +474,9 @@
             15
           ],
           "missable": true,
-          "missableNote": "Mission 7 only."
+          "missableNote": "Mission 7 only.",
+          "heading": "Mission 7",
+          "headingNote": "Where you are: Prague, after the police stop, then the market."
         },
         {
           "id": "cucumbers",
@@ -264,7 +498,9 @@
             41
           ],
           "missable": true,
-          "missableNote": "Second Prague visit only, and depends on earlier choices."
+          "missableNote": "Second Prague visit only, and depends on earlier choices.",
+          "heading": "Second Prague visit",
+          "headingNote": "Where you are: side mission 9, One Last Favor."
         },
         {
           "id": "nsn",
@@ -275,7 +511,9 @@
             17
           ],
           "missable": true,
-          "missableNote": "Mission 9 only."
+          "missableNote": "Mission 9 only.",
+          "heading": "Mission 9",
+          "headingNote": "Where you are: the TF29 neural subnet."
         }
       ]
     },
@@ -283,7 +521,26 @@
       "id": "late",
       "short": "10+",
       "title": "Missions 10 to 17",
+      "run": "r1",
       "items": [
+        {
+          "id": "allison-pick",
+          "kind": "step",
+          "name": "Help Allison",
+          "where": "After mission 10, take the Allison path, not the bank heist.",
+          "choice": {
+            "pick": "Help Allison",
+            "effect": "God Killer and Ballsy",
+            "why": "The bank heist path has one eBook; if you still need it, do that path in the other run.",
+            "flags": [
+              "critical-dialogue",
+              "missable"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "Mission 10 and 11",
+          "headingNote": "Where you are: Prague, after mission 10."
+        },
         {
           "id": "allison",
           "kind": "trophy",
@@ -315,16 +572,9 @@
             36
           ],
           "missable": true,
-          "missableNote": "Must be finished before mission 13."
-        },
-        {
-          "id": "helle",
-          "kind": "trophy",
-          "name": "01011000",
-          "where": "Side mission 6, Prague at night. 1) Look at a flickering ad panel in Prague (one is near Zelen Apartments) to start \"The Glitch\". 2) Use the messenger computer in the pawn shop basement to talk to Helle and agree to help. 3) Go into the closed tourism centre down the alley north of Zelen, deal with the mercenaries, open the keypad with 1591 and take the Memory Disk. 4) Go to the Future-Past Antiky shop in north Prague and, in the basement, choose \"You're in danger\" and then \"You can walk\". 5) In your apartment, install the Memory Disk Reader, use the disk, then fight off the mercenaries in the apartment, stairwell and courtyard. The guide does not say when this stops being available, so do it on your first night in Prague.",
-          "trophyIds": [
-            39
-          ]
+          "missableNote": "Must be finished before mission 13.",
+          "heading": "Side mission 10",
+          "headingNote": "Where you are: Too Close to Home, after mission 11 or 12; finish before mission 13."
         },
         {
           "id": "cloak",
@@ -335,7 +585,9 @@
             30
           ],
           "missable": true,
-          "missableNote": "Mission 17 only."
+          "missableNote": "Mission 17 only.",
+          "heading": "Mission 17",
+          "headingNote": "Where you are: the last mission, after Marchenko."
         }
       ]
     },
@@ -343,6 +595,7 @@
       "id": "ebooks",
       "short": "eB",
       "title": "eBooks",
+      "run": "r1",
       "items": [
         {
           "id": "all-ebooks",
@@ -358,20 +611,26 @@
             "credit": "PowerPyx"
           },
           "missable": true,
-          "missableNote": "No mission select: books in finished missions are gone for that run."
+          "missableNote": "No mission select: books in finished missions are gone for that run.",
+          "heading": "All run long",
+          "headingNote": "Where you are: every mission; the video gives times."
         }
-      ]
+      ],
+      "anyTime": true
     },
     {
       "id": "hardcore",
       "short": "Run",
-      "title": "Stealth run (no kills, no alarms)",
+      "title": "Run 2: permadeath, no kills, no alarms",
+      "run": "r2",
       "items": [
         {
           "id": "unlock-inaft",
           "kind": "step",
           "name": "Unlocked after one finish",
-          "where": "I Never Asked For This (permadeath) unlocks after beating the game once on any difficulty, and starts from scratch (no New Game+)."
+          "where": "I Never Asked For This (permadeath) unlocks after beating the game once on any difficulty, and starts from scratch (no New Game+).",
+          "heading": "Before you start",
+          "headingNote": "Where you are: the main menu."
         },
         {
           "id": "backup-inaft",
@@ -380,13 +639,74 @@
           "where": "Keep one manual save and copy it to cloud or USB. If you die, restore the copy."
         },
         {
+          "id": "r2-allison",
+          "kind": "step",
+          "name": "Help Allison again",
+          "where": "After mission 10, take the Allison path.",
+          "choice": {
+            "pick": "Help Allison",
+            "effect": "Easier route for the stealth run",
+            "why": "PowerPyx takes this path for the permadeath run.",
+            "flags": [
+              "run-only"
+            ],
+            "certainty": "one-source"
+          },
+          "heading": "During the run",
+          "headingNote": "Where you are: Prague and the missions in story order."
+        },
+        {
+          "id": "r2-vega",
+          "kind": "step",
+          "name": "Call Vega at GARM",
+          "where": "Mission 13, at GARM.",
+          "choice": {
+            "pick": "Call Vega",
+            "effect": "Foxiest of the Hounds",
+            "why": "Calling Miller is not part of the no-alarm route PowerPyx gives.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
+          "id": "r2-cso",
+          "kind": "step",
+          "name": "Put down everyone in CSO 10/10",
+          "where": "Mission 15."
+        },
+        {
+          "id": "r2-miller",
+          "kind": "step",
+          "name": "See Miller before Marchenko",
+          "where": "Mission 16."
+        },
+        {
+          "id": "r2-marchenko",
+          "kind": "step",
+          "name": "Marchenko: no kill switch",
+          "where": "Final fight: EMP him, then one melee hit.",
+          "choice": {
+            "pick": "EMP, then melee",
+            "effect": "Pacifist",
+            "why": "Marchenko's kill switch counts as a kill.",
+            "flags": [
+              "critical-dialogue"
+            ],
+            "certainty": "one-source"
+          }
+        },
+        {
           "id": "pacifist",
           "kind": "trophy",
           "name": "Pacifist",
           "where": "No kills all game, bosses included. Use tranquiliser, stun gun, gas and takedowns. Sleeping (ZZZ) is fine, a skull means dead. Do not use Marchenko's kill switch: EMP him, then one melee hit. Story deaths do not count.",
           "trophyIds": [
             2
-          ]
+          ],
+          "heading": "At the end",
+          "headingNote": "Where you are: the credits of the permadeath run."
         },
         {
           "id": "foxiest",
@@ -412,6 +732,7 @@
       "id": "breach",
       "short": "Br",
       "title": "Breach",
+      "run": "r3",
       "items": [
         {
           "id": "breach-t1",
@@ -420,7 +741,9 @@
           "where": "Breach (main menu): clear every server in the Tier 1 network once. Hyperlinks and 100% are not needed.",
           "trophyIds": [
             47
-          ]
+          ],
+          "heading": "Breach",
+          "headingNote": "Where you are: the main menu, Breach mode."
         },
         {
           "id": "breach-dark",
@@ -455,6 +778,7 @@
       "id": "breach-dlc",
       "short": "BrD",
       "title": "Breach DLC",
+      "run": "r3",
       "items": [
         {
           "id": "hourglass",
@@ -464,7 +788,9 @@
           "trophyIds": [
             59
           ],
-          "locationConfirmed": false
+          "locationConfirmed": false,
+          "heading": "Breach expansion",
+          "headingNote": "Where you are: the main menu, Breach mode."
         },
         {
           "id": "ashes",
@@ -592,6 +918,7 @@
       "id": "rift",
       "short": "SR",
       "title": "DLC: System Rift",
+      "run": "r3",
       "items": [
         {
           "id": "rift-data",
@@ -601,7 +928,9 @@
           "trophyIds": [
             51
           ],
-          "locationConfirmed": false
+          "locationConfirmed": false,
+          "heading": "System Rift",
+          "headingNote": "Where you are: the main menu, Jensen Stories."
         },
         {
           "id": "rift-truth",
@@ -679,6 +1008,7 @@
       "id": "criminal",
       "short": "CP",
       "title": "DLC: A Criminal Past",
+      "run": "r3",
       "items": [
         {
           "id": "cp-finish",
@@ -688,7 +1018,9 @@
           "trophyIds": [
             72
           ],
-          "locationConfirmed": false
+          "locationConfirmed": false,
+          "heading": "A Criminal Past",
+          "headingNote": "Where you are: the main menu, Jensen Stories."
         },
         {
           "id": "cp-clean",
@@ -782,57 +1114,5 @@
         }
       ]
     }
-  ],
-  "onlineTrophyIds": [
-    47,
-    48,
-    49,
-    50,
-    59,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68,
-    69,
-    70,
-    71
-  ],
-  "trophyTips": [
-    {
-      "trophyId": 20,
-      "tip": "All 75 eBooks in one run; see the eBooks tab for the video.",
-      "missable": true,
-      "itemIds": [
-        "all-ebooks"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "title": "Gamer Guides: MS06 01011000 walkthrough",
-      "url": "https://www.gamerguides.com/deus-ex-mankind-divided/guide/walkthrough/prague-at-night/ms06-01011000",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: Deus Ex Mankind Divided trophy guide",
-      "url": "https://www.powerpyx.com/deus-ex-mankind-divided-trophy-guide-roadmap/",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: all eBook locations",
-      "url": "https://www.powerpyx.com/deus-ex-mankind-divided-all-ebook-locations-guide-collectibles/",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: eBook video",
-      "url": "https://www.youtube.com/watch?v=kZZZs8BtB3U",
-      "kind": "video"
-    }
-  ],
-  "platform": "PS4"
+  ]
 }
