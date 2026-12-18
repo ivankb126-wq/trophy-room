@@ -9,8 +9,8 @@
     "time": "Long: open world clean-up after the story",
     "playthroughs": "One. Free roam continues after the story",
     "onlineTrophies": "None",
-    "missableTrophies": "None. Resistance HQ closes after Main Quest 20, but its logs and notes have replacements elsewhere",
-    "notes": "One autosave, no manual saves. The platinum needs only the base game. The Sky Breaker and Secrets of the Spires DLC have no guide I could reach: their quest trophies are listed with the trophy text and marked \"Location not confirmed\".",
+    "missableTrophies": "None for good, with one trap: finish the story before the Kame'tire contributions in Clouded Forest, or One with the Clans can get stuck.",
+    "notes": "One autosave, no manual saves. The platinum needs only the base game. Parts follow the regions in story order: Kinglor Forest, Upper Plains, Clouded Forest. The Sky Breaker and Secrets of the Spires have no full guide yet, so their quest order is not confirmed.",
     "platinumEstimate": {
       "difficulty": 3,
       "hoursMin": 40,
@@ -25,7 +25,7 @@
       "steps": [
         {
           "id": "s1-1",
-          "text": "Finish the campaign, picking up kites, dolls, flutes and recon sites as you pass."
+          "text": "Play the campaign, doing each region part as the story opens it up. Leave the Kame'tire contributions for after the story."
         }
       ]
     },
@@ -39,7 +39,7 @@
         },
         {
           "id": "s2-2",
-          "text": "Finish the collectible tabs, clan contributions and Steady Wings."
+          "text": "Finish the region parts, the comics and the Kame'tire contributions."
         }
       ]
     },
@@ -54,6 +54,72 @@
       ]
     }
   ],
+  "trophyTips": [
+    {
+      "trophyId": 24,
+      "tip": "All 57 RDA sites: 35 installations, 19 outposts, 3 bases."
+    },
+    {
+      "trophyId": 29,
+      "tip": "Do the Kame'tire contributions only after the story, or Part 3 can get stuck.",
+      "itemIds": [
+        "clan-kametire"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "PowerPyx: Avatar trophy guide",
+      "url": "https://www.powerpyx.com/avatar-frontiers-of-pandora-trophy-guide-roadmap/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: windswept kites",
+      "url": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-windswept-kite-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: windswept dolls",
+      "url": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-windswept-doll-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: treasure hunt comics",
+      "url": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-treasure-hunt-comic-locations-computer-terminals/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: aeolian wind flutes",
+      "url": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: recon retrievals",
+      "url": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/",
+      "kind": "guide"
+    },
+    {
+      "title": "TheGamer: trophy guide (From the Ashes)",
+      "url": "https://www.thegamer.com/avatar-frontiers-of-pandora-trophies-achievements-complete-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Sarentu totems",
+      "url": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: bladewing moth trails",
+      "url": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/",
+      "kind": "guide"
+    },
+    {
+      "title": "Patch Crazy: Zeykoma fruit locations",
+      "url": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/",
+      "kind": "guide"
+    }
+  ],
+  "platform": "PS5",
   "sections": [
     {
       "id": "story",
@@ -67,7 +133,9 @@
           "where": "Main Quest 19 \"Combined Forces\".",
           "trophyIds": [
             9
-          ]
+          ],
+          "heading": "Main quests",
+          "headingNote": "Where you are: the campaign. These pop on their own; the region parts below follow the order the story opens them up."
         },
         {
           "id": "revelations",
@@ -99,36 +167,21 @@
       ]
     },
     {
-      "id": "world",
-      "short": "Wo",
-      "title": "Open world tasks",
+      "id": "anytime",
+      "short": "AT",
+      "title": "Any time, any region",
+      "anyTime": true,
       "items": [
-        {
-          "id": "thanator",
-          "kind": "trophy",
-          "name": "No Easy Prey",
-          "where": "Kill a normal (not feral) Thanator in Kinglor Forest, Gossamer Lakes: follow the loud heartbeat until it attacks. It is level 20; PowerPyx suggests level 16 or more on Easy.",
-          "trophyIds": [
-            2
-          ]
-        },
         {
           "id": "saplings",
           "kind": "trophy",
           "name": "Sprouting Potential",
-          "where": "Touch 20 Tarsyu saplings (there are more than 20, and they give skill points).",
+          "where": "Touch 20 Tarsyu saplings. PowerPyx counts 17 in Kinglor Forest, 20 in Upper Plains and 13 in Clouded Forest; they show on the map as you clear the fog and give skill points.",
           "trophyIds": [
             4
-          ]
-        },
-        {
-          "id": "apex",
-          "kind": "trophy",
-          "name": "Peak Performance",
-          "where": "Buy every skill in one tree, then finish that tree's Apex Challenge (icon at the top of the tree).",
-          "trophyIds": [
-            17
-          ]
+          ],
+          "heading": "Everywhere",
+          "headingNote": "Where you are: anywhere on the map. Easier once you can fly (Main Quest 11, Take Flight)."
         },
         {
           "id": "logs",
@@ -149,40 +202,306 @@
           ]
         },
         {
-          "id": "totems",
-          "kind": "trophy",
-          "name": "Vision of the Ancestors",
-          "where": "Complete all 12 Sarentu totems.",
-          "trophyIds": [
-            26
-          ]
-        },
-        {
           "id": "mycelium",
           "kind": "trophy",
           "name": "Mushroom Navigator",
-          "where": "Do 10 mycelium network activities. Only 9 exist, but they come back after about a day, so repeat one.",
+          "where": "Budding Watchers on the map. Follow the white mushrooms from the big one to a mid-size one, interact, then go back. Only 9 exist: they come back after about 24 real hours, so redo one for the tenth.",
           "trophyIds": [
             27
           ]
         },
         {
-          "id": "moths",
+          "id": "apex",
           "kind": "trophy",
-          "name": "Fleet-Footed",
-          "where": "Follow all 11 bladewing moth trails to their nests.",
+          "name": "Peak Performance",
+          "where": "Buy every skill in one tree, then finish that tree's Apex Challenge (icon at the top of the tree).",
           "trophyIds": [
-            28
+            17
           ]
         },
         {
-          "id": "clans",
+          "id": "air",
           "kind": "trophy",
-          "name": "One with the Clans",
-          "where": "Finish part 3 of the Aranahe, Zeswa and Kame'tire Community Contributions: bring the requested items to the basket in each camp. Zeswa may need its side quests first. Part 3 was reported to get stuck at 0/5 for some players.",
+          "name": "Reclaim Pandora",
+          "where": "Destroy all 57 RDA sites (35 installations, 19 outposts, 3 bases); they show brown on the map even under fog. Many fall during the story, so do the rest after it. Some players say the counter stalls at times.",
+          "trophyIds": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kinglor-forest",
+      "short": "K1",
+      "title": "Kinglor Forest",
+      "items": [
+        {
+          "id": "totem-1",
+          "kind": "collectible",
+          "category": "Sarentu totem",
+          "name": "Totem 1: Waterway Valley",
+          "where": "Kinglor Forest > Waterway Valley. Follow the blue kite sticking out of the totem, then the trail of blue kites, to the viewpoint, and look at the totem from there.",
+          "trophyIds": [
+            26
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-1-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-1-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            }
+          ],
+          "heading": "Sarentu totems",
+          "headingNote": "Where you are: Kinglor Forest, the first region."
+        },
+        {
+          "id": "totem-2",
+          "kind": "collectible",
+          "category": "Sarentu totem",
+          "name": "Totem 2: Spinner's Circle",
+          "where": "Kinglor Forest > Spinner's Circle. Follow the blue kite sticking out of the totem, then the trail of blue kites, to the viewpoint, and look at the totem from there.",
+          "trophyIds": [
+            26
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-2-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-2-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            }
+          ]
+        },
+        {
+          "id": "totem-3",
+          "kind": "collectible",
+          "category": "Sarentu totem",
+          "name": "Totem 3: Silk Woods",
+          "where": "Kinglor Forest > Silk Woods. Follow the blue kite sticking out of the totem, then the trail of blue kites, to the viewpoint, and look at the totem from there.",
+          "trophyIds": [
+            26
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-3-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-3-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            }
+          ]
+        },
+        {
+          "id": "totem-4",
+          "kind": "collectible",
+          "category": "Sarentu totem",
+          "name": "Totem 4: Gossamer Lakes",
+          "where": "Kinglor Forest > Gossamer Lakes. Follow the blue kite sticking out of the totem, then the trail of blue kites, to the viewpoint, and look at the totem from there.",
+          "trophyIds": [
+            26
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-4-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-4-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            }
+          ]
+        },
+        {
+          "id": "moth-1",
+          "kind": "collectible",
+          "category": "Bladewing moth trail",
+          "name": "Moth trail 1",
+          "where": "Kinglor Forest, at the spot in the pictures. The moths fly off: follow them back to their nest.",
+          "trophyIds": [
+            28
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-1-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-1-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            }
+          ],
+          "heading": "Moth trails",
+          "headingNote": "Where you are: Kinglor Forest."
+        },
+        {
+          "id": "moth-2",
+          "kind": "collectible",
+          "category": "Bladewing moth trail",
+          "name": "Moth trail 2",
+          "where": "Kinglor Forest, at the spot in the pictures. The moths fly off: follow them back to their nest.",
+          "trophyIds": [
+            28
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-2-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-2-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            }
+          ]
+        },
+        {
+          "id": "moth-3",
+          "kind": "collectible",
+          "category": "Bladewing moth trail",
+          "name": "Moth trail 3",
+          "where": "Kinglor Forest, at the spot in the pictures. The moths fly off: follow them back to their nest.",
+          "trophyIds": [
+            28
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-11-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-11-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            }
+          ]
+        },
+        {
+          "id": "moth-4",
+          "kind": "collectible",
+          "category": "Bladewing moth trail",
+          "name": "Moth trail 4",
+          "where": "Kinglor Forest, at the spot in the pictures. The moths fly off: follow them back to their nest.",
+          "trophyIds": [
+            28
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-3-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-3-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            }
+          ]
+        },
+        {
+          "id": "recon-1",
+          "kind": "collectible",
+          "category": "Recon retrieval",
+          "name": "Recon retrieval 1",
+          "where": "Kinglor Forest. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing).",
+          "trophyIds": [
+            13
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-1-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-1-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            }
+          ],
+          "heading": "Recon retrievals",
+          "headingNote": "Where you are: Kinglor Forest. Called Data Collectors on the map."
+        },
+        {
+          "id": "recon-2",
+          "kind": "collectible",
+          "category": "Recon retrieval",
+          "name": "Recon retrieval 2",
+          "where": "Kinglor Forest. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing).",
+          "trophyIds": [
+            13
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-2-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-2-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            }
+          ]
+        },
+        {
+          "id": "thanator",
+          "kind": "trophy",
+          "name": "No Easy Prey",
+          "where": "Kill a normal (not feral) Thanator in Kinglor Forest, Gossamer Lakes: follow the loud heartbeat until it attacks. It is level 20; PowerPyx suggests level 16 or more on Easy.",
+          "trophyIds": [
+            2
+          ],
+          "heading": "Gossamer Lakes",
+          "headingNote": "Where you are: the Gossamer Lakes area of Kinglor Forest."
+        },
+        {
+          "id": "clan-aranahe",
+          "kind": "step",
+          "name": "Aranahe Community Contributions, parts 1 to 3",
+          "where": "Interact with the community basket at the Aranahe Hometree and at each Kinglor camp (red tents on the map); each basket gives one request. Parts need 3, 5 and 7 deliveries. Scan and keep one of every plant and animal part you find: it saves searching later.",
           "trophyIds": [
             29
-          ]
+          ],
+          "heading": "Aranahe Hometree",
+          "headingNote": "Where you are: the Aranahe clan home and camps in Kinglor Forest."
         },
         {
           "id": "kinglor",
@@ -192,29 +511,415 @@
           "trophyIds": [
             30
           ]
+        }
+      ]
+    },
+    {
+      "id": "plains-flutes",
+      "short": "U1",
+      "title": "Upper Plains: wind flutes",
+      "items": [
+        {
+          "id": "flute-1",
+          "kind": "collectible",
+          "category": "Wind flute",
+          "name": "Flute 1",
+          "where": "Upper Plains. Part of Main Quest 18 \"The Weeping Gorge\": tuned during the story.",
+          "trophyIds": [
+            25
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-1-1.jpg",
+              "caption": "flute 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            }
+          ],
+          "heading": "The Weeping Gorge",
+          "headingNote": "Where you are: Main Quest 18. The first four flutes are part of the quest."
         },
         {
-          "id": "air",
-          "kind": "trophy",
-          "name": "Reclaim Pandora",
-          "where": "Destroy all 57 RDA sites (35 installations, 19 outposts, 3 bases), shown brown on the map even under fog. Track it with the \"Cleaning the Air\" quest at Resistance HQ. Some players say the counter stalls at times.",
+          "id": "flute-2",
+          "kind": "collectible",
+          "category": "Wind flute",
+          "name": "Flute 2",
+          "where": "Upper Plains. Part of Main Quest 18 \"The Weeping Gorge\": tuned during the story.",
           "trophyIds": [
-            24
+            25
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-2.jpg",
+              "caption": "flute 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            }
+          ]
+        },
+        {
+          "id": "flute-3",
+          "kind": "collectible",
+          "category": "Wind flute",
+          "name": "Flute 3",
+          "where": "Upper Plains. Part of Main Quest 18 \"The Weeping Gorge\": tuned during the story.",
+          "trophyIds": [
+            25
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-3.jpg",
+              "caption": "flute 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            }
+          ]
+        },
+        {
+          "id": "flute-4",
+          "kind": "collectible",
+          "category": "Wind flute",
+          "name": "Flute 4",
+          "where": "Upper Plains. Part of Main Quest 18 \"The Weeping Gorge\": tuned during the story.",
+          "trophyIds": [
+            25
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-4.jpg",
+              "caption": "flute 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            }
+          ]
+        },
+        {
+          "id": "flute-5",
+          "kind": "collectible",
+          "category": "Wind flute",
+          "name": "Flute 5",
+          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
+          "trophyIds": [
+            25
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-5-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-5-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            }
+          ],
+          "heading": "Open world flutes",
+          "headingNote": "Where you are: all over Upper Plains. They show on the map as you clear the fog."
+        },
+        {
+          "id": "flute-6",
+          "kind": "collectible",
+          "category": "Wind flute",
+          "name": "Flute 6",
+          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
+          "trophyIds": [
+            25
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-6-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-6-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            }
+          ]
+        },
+        {
+          "id": "flute-7",
+          "kind": "collectible",
+          "category": "Wind flute",
+          "name": "Flute 7",
+          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
+          "trophyIds": [
+            25
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-7-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-7-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            }
+          ]
+        },
+        {
+          "id": "flute-8",
+          "kind": "collectible",
+          "category": "Wind flute",
+          "name": "Flute 8",
+          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
+          "trophyIds": [
+            25
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-8-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-8-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            }
+          ]
+        },
+        {
+          "id": "flute-9",
+          "kind": "collectible",
+          "category": "Wind flute",
+          "name": "Flute 9",
+          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
+          "trophyIds": [
+            25
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-9-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-9-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            }
+          ]
+        },
+        {
+          "id": "flute-10",
+          "kind": "collectible",
+          "category": "Wind flute",
+          "name": "Flute 10",
+          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
+          "trophyIds": [
+            25
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-10-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-10-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            }
+          ]
+        },
+        {
+          "id": "flute-11",
+          "kind": "collectible",
+          "category": "Wind flute",
+          "name": "Flute 11",
+          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
+          "trophyIds": [
+            25
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-11-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-11-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            }
+          ]
+        },
+        {
+          "id": "flute-12",
+          "kind": "collectible",
+          "category": "Wind flute",
+          "name": "Flute 12",
+          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
+          "trophyIds": [
+            25
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-12-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-12-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            }
+          ]
+        },
+        {
+          "id": "flute-13",
+          "kind": "collectible",
+          "category": "Wind flute",
+          "name": "Flute 13",
+          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
+          "trophyIds": [
+            25
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-13-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-13-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            }
+          ]
+        },
+        {
+          "id": "flute-14",
+          "kind": "collectible",
+          "category": "Wind flute",
+          "name": "Flute 14",
+          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
+          "trophyIds": [
+            25
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-14-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-14-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            }
+          ]
+        },
+        {
+          "id": "flute-15",
+          "kind": "collectible",
+          "category": "Wind flute",
+          "name": "Flute 15",
+          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
+          "trophyIds": [
+            25
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-15-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-15-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            }
+          ]
+        },
+        {
+          "id": "flute-16",
+          "kind": "collectible",
+          "category": "Wind flute",
+          "name": "Flute 16",
+          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
+          "trophyIds": [
+            25
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-16-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-16-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            }
+          ]
+        },
+        {
+          "id": "flute-17",
+          "kind": "collectible",
+          "category": "Wind flute",
+          "name": "Flute 17",
+          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
+          "trophyIds": [
+            25
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-17-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-17-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
+            }
           ]
         }
       ]
     },
     {
-      "id": "kites",
-      "short": "Ki",
-      "title": "Kites (Upper Plains)",
+      "id": "plains-kites",
+      "short": "U2",
+      "title": "Upper Plains: kites",
       "items": [
         {
           "id": "kite-1",
           "kind": "collectible",
           "category": "Windswept kite",
           "name": "Kite 1: Spite Kite",
-          "where": "Upper Plains. PowerPyx gives pictures only, no written directions, and kites are not on the map. All 9 are close together.",
+          "where": "Upper Plains. Kites are not on the map: match the pictures. All 9 are close together.",
           "trophyIds": [
             6
           ],
@@ -237,14 +942,16 @@
               "credit": "PowerPyx",
               "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-windswept-kite-locations/"
             }
-          ]
+          ],
+          "heading": "Windswept kites",
+          "headingNote": "Where you are: Upper Plains. The kite owner is at The Circle."
         },
         {
           "id": "kite-2",
           "kind": "collectible",
           "category": "Windswept kite",
           "name": "Kite 2: Transforming Kite",
-          "where": "Upper Plains. PowerPyx gives pictures only, no written directions, and kites are not on the map. All 9 are close together.",
+          "where": "Upper Plains. Kites are not on the map: match the pictures. All 9 are close together.",
           "trophyIds": [
             6
           ],
@@ -274,7 +981,7 @@
           "kind": "collectible",
           "category": "Windswept kite",
           "name": "Kite 3: Storm Kite",
-          "where": "Upper Plains. PowerPyx gives pictures only, no written directions, and kites are not on the map. All 9 are close together.",
+          "where": "Upper Plains. Kites are not on the map: match the pictures. All 9 are close together.",
           "trophyIds": [
             6
           ],
@@ -304,7 +1011,7 @@
           "kind": "collectible",
           "category": "Windswept kite",
           "name": "Kite 4: Spirit of the Clan Kite",
-          "where": "Upper Plains. PowerPyx gives pictures only, no written directions, and kites are not on the map. All 9 are close together.",
+          "where": "Upper Plains. Kites are not on the map: match the pictures. All 9 are close together.",
           "trophyIds": [
             6
           ],
@@ -334,7 +1041,7 @@
           "kind": "collectible",
           "category": "Windswept kite",
           "name": "Kite 5: Flower Kite",
-          "where": "Upper Plains. PowerPyx gives pictures only, no written directions, and kites are not on the map. All 9 are close together.",
+          "where": "Upper Plains. Kites are not on the map: match the pictures. All 9 are close together.",
           "trophyIds": [
             6
           ],
@@ -364,7 +1071,7 @@
           "kind": "collectible",
           "category": "Windswept kite",
           "name": "Kite 6: Warning Kite",
-          "where": "Upper Plains. PowerPyx gives pictures only, no written directions, and kites are not on the map. All 9 are close together.",
+          "where": "Upper Plains. Kites are not on the map: match the pictures. All 9 are close together.",
           "trophyIds": [
             6
           ],
@@ -394,7 +1101,7 @@
           "kind": "collectible",
           "category": "Windswept kite",
           "name": "Kite 7: Fog Guiding Kite",
-          "where": "Upper Plains. PowerPyx gives pictures only, no written directions, and kites are not on the map. All 9 are close together.",
+          "where": "Upper Plains. Kites are not on the map: match the pictures. All 9 are close together.",
           "trophyIds": [
             6
           ],
@@ -424,7 +1131,7 @@
           "kind": "collectible",
           "category": "Windswept kite",
           "name": "Kite 8: Fight Kite",
-          "where": "Upper Plains. PowerPyx gives pictures only, no written directions, and kites are not on the map. All 9 are close together.",
+          "where": "Upper Plains. Kites are not on the map: match the pictures. All 9 are close together.",
           "trophyIds": [
             6
           ],
@@ -454,7 +1161,7 @@
           "kind": "collectible",
           "category": "Windswept kite",
           "name": "Kite 9: Kite of Water",
-          "where": "Upper Plains. PowerPyx gives pictures only, no written directions, and kites are not on the map. All 9 are close together.",
+          "where": "Upper Plains. Kites are not on the map: match the pictures. All 9 are close together.",
           "trophyIds": [
             6
           ],
@@ -488,9 +1195,345 @@
       ]
     },
     {
-      "id": "dolls",
-      "short": "Do",
-      "title": "Dolls (Clouded Forest)",
+      "id": "plains",
+      "short": "U3",
+      "title": "Upper Plains: totems, moths, recon, clan",
+      "items": [
+        {
+          "id": "totem-5",
+          "kind": "collectible",
+          "category": "Sarentu totem",
+          "name": "Totem 5: The Celebration Valley",
+          "where": "Upper Plains > The Celebration Valley. Follow the blue kite sticking out of the totem, then the trail of blue kites, to the viewpoint, and look at the totem from there.",
+          "trophyIds": [
+            26
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-5-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-5-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            }
+          ],
+          "heading": "Sarentu totems",
+          "headingNote": "Where you are: Upper Plains."
+        },
+        {
+          "id": "totem-6",
+          "kind": "collectible",
+          "category": "Sarentu totem",
+          "name": "Totem 6: Mother of Rivers",
+          "where": "Upper Plains > Mother of Rivers. Follow the blue kite sticking out of the totem, then the trail of blue kites, to the viewpoint, and look at the totem from there.",
+          "trophyIds": [
+            26
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-6-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-6-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            }
+          ]
+        },
+        {
+          "id": "totem-7",
+          "kind": "collectible",
+          "category": "Sarentu totem",
+          "name": "Totem 7: Mother of Rivers",
+          "where": "Upper Plains > Mother of Rivers. Follow the blue kite sticking out of the totem, then the trail of blue kites, to the viewpoint, and look at the totem from there.",
+          "trophyIds": [
+            26
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-7-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-7-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            }
+          ]
+        },
+        {
+          "id": "totem-8",
+          "kind": "collectible",
+          "category": "Sarentu totem",
+          "name": "Totem 8: Mother of Rivers",
+          "where": "Upper Plains > Mother of Rivers. Follow the blue kite sticking out of the totem, then the trail of blue kites, to the viewpoint, and look at the totem from there.",
+          "trophyIds": [
+            26
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-8-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-8-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            }
+          ]
+        },
+        {
+          "id": "totem-9",
+          "kind": "collectible",
+          "category": "Sarentu totem",
+          "name": "Totem 9: The Stone Hold",
+          "where": "Upper Plains > The Stone Hold. Follow the blue kite sticking out of the totem, then the trail of blue kites, to the viewpoint, and look at the totem from there.",
+          "trophyIds": [
+            26
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-9-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-9-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            }
+          ]
+        },
+        {
+          "id": "moth-5",
+          "kind": "collectible",
+          "category": "Bladewing moth trail",
+          "name": "Moth trail 5",
+          "where": "Upper Plains, at the spot in the pictures. The moths fly off: follow them back to their nest.",
+          "trophyIds": [
+            28
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-4-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-4-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            }
+          ],
+          "heading": "Moth trails",
+          "headingNote": "Where you are: Upper Plains."
+        },
+        {
+          "id": "moth-6",
+          "kind": "collectible",
+          "category": "Bladewing moth trail",
+          "name": "Moth trail 6",
+          "where": "Upper Plains, at the spot in the pictures. The moths fly off: follow them back to their nest.",
+          "trophyIds": [
+            28
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-5-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-5-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            }
+          ]
+        },
+        {
+          "id": "moth-7",
+          "kind": "collectible",
+          "category": "Bladewing moth trail",
+          "name": "Moth trail 7",
+          "where": "Upper Plains, at the spot in the pictures. The moths fly off: follow them back to their nest.",
+          "trophyIds": [
+            28
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-6-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-6-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            }
+          ]
+        },
+        {
+          "id": "moth-8",
+          "kind": "collectible",
+          "category": "Bladewing moth trail",
+          "name": "Moth trail 8",
+          "where": "Upper Plains, at the spot in the pictures. The moths fly off: follow them back to their nest.",
+          "trophyIds": [
+            28
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-7-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-7-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            }
+          ]
+        },
+        {
+          "id": "moth-9",
+          "kind": "collectible",
+          "category": "Bladewing moth trail",
+          "name": "Moth trail 9",
+          "where": "Upper Plains, at the spot in the pictures. The moths fly off: follow them back to their nest.",
+          "trophyIds": [
+            28
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-8-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-8-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            }
+          ]
+        },
+        {
+          "id": "recon-3",
+          "kind": "collectible",
+          "category": "Recon retrieval",
+          "name": "Recon retrieval 3",
+          "where": "Upper Plains. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing).",
+          "trophyIds": [
+            13
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-3-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-3-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            }
+          ],
+          "heading": "Recon retrievals",
+          "headingNote": "Where you are: Upper Plains."
+        },
+        {
+          "id": "recon-4",
+          "kind": "collectible",
+          "category": "Recon retrieval",
+          "name": "Recon retrieval 4",
+          "where": "Upper Plains. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing).",
+          "trophyIds": [
+            13
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-4-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-4-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            }
+          ]
+        },
+        {
+          "id": "recon-5",
+          "kind": "collectible",
+          "category": "Recon retrieval",
+          "name": "Recon retrieval 5",
+          "where": "Upper Plains. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing).",
+          "trophyIds": [
+            13
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-5-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-5-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            }
+          ]
+        },
+        {
+          "id": "clan-zeswa",
+          "kind": "step",
+          "name": "Zeswa Community Contributions, parts 1 to 3",
+          "where": "Same as the Aranahe ones: one basket per Zeswa camp, 3, 5 and 7 deliveries. PowerPyx notes Zeswa may need its side quests first.",
+          "trophyIds": [
+            29
+          ],
+          "heading": "Zeswa camps",
+          "headingNote": "Where you are: the Zeswa clan home and camps in Upper Plains."
+        }
+      ]
+    },
+    {
+      "id": "clouded-dolls",
+      "short": "C1",
+      "title": "Clouded Forest: dolls",
       "items": [
         {
           "id": "doll-1",
@@ -520,7 +1563,9 @@
               "credit": "PowerPyx",
               "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-windswept-doll-locations/"
             }
-          ]
+          ],
+          "heading": "Windswept dolls",
+          "headingNote": "Where you are: Clouded Forest, the third region."
         },
         {
           "id": "doll-2",
@@ -765,6 +1810,273 @@
       ]
     },
     {
+      "id": "clouded",
+      "short": "C2",
+      "title": "Clouded Forest: totems, moths, recon, clan",
+      "items": [
+        {
+          "id": "totem-10",
+          "kind": "collectible",
+          "category": "Sarentu totem",
+          "name": "Totem 10: Cradling Pines",
+          "where": "Clouded Forest > Cradling Pines. Follow the blue kite sticking out of the totem, then the trail of blue kites, to the viewpoint, and look at the totem from there.",
+          "trophyIds": [
+            26
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-10-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-10-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            }
+          ],
+          "heading": "Sarentu totems",
+          "headingNote": "Where you are: Clouded Forest."
+        },
+        {
+          "id": "totem-11",
+          "kind": "collectible",
+          "category": "Sarentu totem",
+          "name": "Totem 11: The Cut",
+          "where": "Clouded Forest > The Cut. Follow the blue kite sticking out of the totem, then the trail of blue kites, to the viewpoint, and look at the totem from there.",
+          "trophyIds": [
+            26
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-11-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-11-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            }
+          ]
+        },
+        {
+          "id": "totem-12",
+          "kind": "collectible",
+          "category": "Sarentu totem",
+          "name": "Totem 12: Stone Cloud Valley",
+          "where": "Clouded Forest > Stone Cloud Valley. Follow the blue kite sticking out of the totem, then the trail of blue kites, to the viewpoint, and look at the totem from there.",
+          "trophyIds": [
+            26
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-12-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-sarentu-totem-12-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-sarentu-totem-locations/"
+            }
+          ]
+        },
+        {
+          "id": "totems",
+          "kind": "trophy",
+          "name": "Vision of the Ancestors",
+          "where": "Pops with the twelfth totem.",
+          "trophyIds": [
+            26
+          ]
+        },
+        {
+          "id": "moth-10",
+          "kind": "collectible",
+          "category": "Bladewing moth trail",
+          "name": "Moth trail 10",
+          "where": "Clouded Forest, at the spot in the pictures. The moths fly off: follow them back to their nest.",
+          "trophyIds": [
+            28
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-9-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-9-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            }
+          ],
+          "heading": "Moth trails",
+          "headingNote": "Where you are: Clouded Forest."
+        },
+        {
+          "id": "moth-11",
+          "kind": "collectible",
+          "category": "Bladewing moth trail",
+          "name": "Moth trail 11",
+          "where": "Clouded Forest, at the spot in the pictures. The moths fly off: follow them back to their nest.",
+          "trophyIds": [
+            28
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-10-1.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-bladewing-trail-location-10-2.jpg",
+              "caption": "location",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-bladewing-moth-trail-locations/"
+            }
+          ]
+        },
+        {
+          "id": "moths",
+          "kind": "trophy",
+          "name": "Fleet-Footed",
+          "where": "Pops at the eleventh nest.",
+          "trophyIds": [
+            28
+          ]
+        },
+        {
+          "id": "recon-6",
+          "kind": "collectible",
+          "category": "Recon retrieval",
+          "name": "Recon retrieval 6",
+          "where": "Clouded Forest. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing).",
+          "trophyIds": [
+            13
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-6-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-6-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            }
+          ],
+          "heading": "Recon retrievals",
+          "headingNote": "Where you are: Clouded Forest."
+        },
+        {
+          "id": "recon-7",
+          "kind": "collectible",
+          "category": "Recon retrieval",
+          "name": "Recon retrieval 7",
+          "where": "Clouded Forest. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing).",
+          "trophyIds": [
+            13
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-7-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-7-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            }
+          ]
+        },
+        {
+          "id": "recon-8",
+          "kind": "collectible",
+          "category": "Recon retrieval",
+          "name": "Recon retrieval 8",
+          "where": "Clouded Forest. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing).",
+          "trophyIds": [
+            13
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-8-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-8-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            }
+          ]
+        },
+        {
+          "id": "recon-9",
+          "kind": "collectible",
+          "category": "Recon retrieval",
+          "name": "Recon retrieval 9",
+          "where": "Clouded Forest. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing). Then talk to Alexander at Resistance HQ.",
+          "trophyIds": [
+            13
+          ],
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-9-1.jpg",
+              "caption": "view 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-9-2.jpg",
+              "caption": "view 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
+            }
+          ]
+        },
+        {
+          "id": "clan-kametire",
+          "kind": "step",
+          "name": "Kame'tire Community Contributions: after the story",
+          "where": "Same baskets and deliveries as the other clans (Kame'tire needs fewer). Wait until the campaign is finished: PowerPyx says making all the Kame'tire contributions before progressing the story can leave Part 3 stuck at 0/5 for good, and One with the Clans with it.",
+          "trophyIds": [
+            29
+          ],
+          "heading": "Kame'tire camps",
+          "headingNote": "Where you are: the Clouded Forest camps, after the campaign."
+        },
+        {
+          "id": "clans",
+          "kind": "trophy",
+          "name": "One with the Clans",
+          "where": "Pops when Part 3 is done for all three clans.",
+          "trophyIds": [
+            29
+          ]
+        }
+      ]
+    },
+    {
       "id": "comics",
       "short": "Co",
       "title": "Treasure hunt comics",
@@ -797,7 +2109,9 @@
               "credit": "PowerPyx",
               "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-treasure-hunt-comic-locations-computer-terminals/"
             }
-          ]
+          ],
+          "heading": "Comics",
+          "headingNote": "Where you are: all three regions. Each computer terminal shows on the map once the fog is cleared and starts one hunt; PowerPyx gives pictures, not regions."
         },
         {
           "id": "comic-2",
@@ -1102,642 +2416,41 @@
       ]
     },
     {
-      "id": "flutes",
-      "short": "Fl",
-      "title": "Wind flutes",
-      "items": [
-        {
-          "id": "flute-1",
-          "kind": "collectible",
-          "category": "Wind flute",
-          "name": "Flute 1",
-          "where": "Upper Plains. Part of Main Quest 18 \"The Weeping Gorge\": tuned during the story.",
-          "trophyIds": [
-            25
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-1-1.jpg",
-              "caption": "flute 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            }
-          ]
-        },
-        {
-          "id": "flute-2",
-          "kind": "collectible",
-          "category": "Wind flute",
-          "name": "Flute 2",
-          "where": "Upper Plains. Part of Main Quest 18 \"The Weeping Gorge\": tuned during the story.",
-          "trophyIds": [
-            25
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-2.jpg",
-              "caption": "flute 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            }
-          ]
-        },
-        {
-          "id": "flute-3",
-          "kind": "collectible",
-          "category": "Wind flute",
-          "name": "Flute 3",
-          "where": "Upper Plains. Part of Main Quest 18 \"The Weeping Gorge\": tuned during the story.",
-          "trophyIds": [
-            25
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-3.jpg",
-              "caption": "flute 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            }
-          ]
-        },
-        {
-          "id": "flute-4",
-          "kind": "collectible",
-          "category": "Wind flute",
-          "name": "Flute 4",
-          "where": "Upper Plains. Part of Main Quest 18 \"The Weeping Gorge\": tuned during the story.",
-          "trophyIds": [
-            25
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-4.jpg",
-              "caption": "flute 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            }
-          ]
-        },
-        {
-          "id": "flute-5",
-          "kind": "collectible",
-          "category": "Wind flute",
-          "name": "Flute 5",
-          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
-          "trophyIds": [
-            25
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-5-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-5-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            }
-          ]
-        },
-        {
-          "id": "flute-6",
-          "kind": "collectible",
-          "category": "Wind flute",
-          "name": "Flute 6",
-          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
-          "trophyIds": [
-            25
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-6-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-6-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            }
-          ]
-        },
-        {
-          "id": "flute-7",
-          "kind": "collectible",
-          "category": "Wind flute",
-          "name": "Flute 7",
-          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
-          "trophyIds": [
-            25
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-7-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-7-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            }
-          ]
-        },
-        {
-          "id": "flute-8",
-          "kind": "collectible",
-          "category": "Wind flute",
-          "name": "Flute 8",
-          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
-          "trophyIds": [
-            25
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-8-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-8-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            }
-          ]
-        },
-        {
-          "id": "flute-9",
-          "kind": "collectible",
-          "category": "Wind flute",
-          "name": "Flute 9",
-          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
-          "trophyIds": [
-            25
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-9-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-9-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            }
-          ]
-        },
-        {
-          "id": "flute-10",
-          "kind": "collectible",
-          "category": "Wind flute",
-          "name": "Flute 10",
-          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
-          "trophyIds": [
-            25
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-10-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-10-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            }
-          ]
-        },
-        {
-          "id": "flute-11",
-          "kind": "collectible",
-          "category": "Wind flute",
-          "name": "Flute 11",
-          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
-          "trophyIds": [
-            25
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-11-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-11-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            }
-          ]
-        },
-        {
-          "id": "flute-12",
-          "kind": "collectible",
-          "category": "Wind flute",
-          "name": "Flute 12",
-          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
-          "trophyIds": [
-            25
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-12-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-12-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            }
-          ]
-        },
-        {
-          "id": "flute-13",
-          "kind": "collectible",
-          "category": "Wind flute",
-          "name": "Flute 13",
-          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
-          "trophyIds": [
-            25
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-13-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-13-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            }
-          ]
-        },
-        {
-          "id": "flute-14",
-          "kind": "collectible",
-          "category": "Wind flute",
-          "name": "Flute 14",
-          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
-          "trophyIds": [
-            25
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-14-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-14-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            }
-          ]
-        },
-        {
-          "id": "flute-15",
-          "kind": "collectible",
-          "category": "Wind flute",
-          "name": "Flute 15",
-          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
-          "trophyIds": [
-            25
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-15-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-15-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            }
-          ]
-        },
-        {
-          "id": "flute-16",
-          "kind": "collectible",
-          "category": "Wind flute",
-          "name": "Flute 16",
-          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
-          "trophyIds": [
-            25
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-16-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-16-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            }
-          ]
-        },
-        {
-          "id": "flute-17",
-          "kind": "collectible",
-          "category": "Wind flute",
-          "name": "Flute 17",
-          "where": "Upper Plains, open world (on the map once the fog is cleared). Pull the lever to tune it.",
-          "trophyIds": [
-            25
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-17-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-aeolian-wind-flute-17-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "recon",
-      "short": "Re",
-      "title": "Recon retrievals",
-      "items": [
-        {
-          "id": "recon-1",
-          "kind": "collectible",
-          "category": "Recon retrieval",
-          "name": "Recon retrieval 1",
-          "where": "Kinglor Forest. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing).",
-          "trophyIds": [
-            13
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-1-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-1-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            }
-          ]
-        },
-        {
-          "id": "recon-2",
-          "kind": "collectible",
-          "category": "Recon retrieval",
-          "name": "Recon retrieval 2",
-          "where": "Kinglor Forest. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing).",
-          "trophyIds": [
-            13
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-2-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-2-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            }
-          ]
-        },
-        {
-          "id": "recon-3",
-          "kind": "collectible",
-          "category": "Recon retrieval",
-          "name": "Recon retrieval 3",
-          "where": "Upper Plains. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing).",
-          "trophyIds": [
-            13
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-3-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-3-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            }
-          ]
-        },
-        {
-          "id": "recon-4",
-          "kind": "collectible",
-          "category": "Recon retrieval",
-          "name": "Recon retrieval 4",
-          "where": "Upper Plains. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing).",
-          "trophyIds": [
-            13
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-4-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-4-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            }
-          ]
-        },
-        {
-          "id": "recon-5",
-          "kind": "collectible",
-          "category": "Recon retrieval",
-          "name": "Recon retrieval 5",
-          "where": "Upper Plains. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing).",
-          "trophyIds": [
-            13
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-5-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-5-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            }
-          ]
-        },
-        {
-          "id": "recon-6",
-          "kind": "collectible",
-          "category": "Recon retrieval",
-          "name": "Recon retrieval 6",
-          "where": "Clouded Forest. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing).",
-          "trophyIds": [
-            13
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-6-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-6-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            }
-          ]
-        },
-        {
-          "id": "recon-7",
-          "kind": "collectible",
-          "category": "Recon retrieval",
-          "name": "Recon retrieval 7",
-          "where": "Clouded Forest. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing).",
-          "trophyIds": [
-            13
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-7-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-7-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            }
-          ]
-        },
-        {
-          "id": "recon-8",
-          "kind": "collectible",
-          "category": "Recon retrieval",
-          "name": "Recon retrieval 8",
-          "where": "Clouded Forest. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing).",
-          "trophyIds": [
-            13
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-8-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-8-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            }
-          ]
-        },
-        {
-          "id": "recon-9",
-          "kind": "collectible",
-          "category": "Recon retrieval",
-          "name": "Recon retrieval 9",
-          "where": "Clouded Forest. Hack the station terminal and scan it, then scan the 3 or 4 antennas within about 30 m (listen for the buzzing). Then talk to Alexander at Resistance HQ.",
-          "trophyIds": [
-            13
-          ],
-          "images": [
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-9-1.jpg",
-              "caption": "view 1",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            },
-            {
-              "url": "https://www.powerpyx.com/wp-content/uploads/avatar-frontiers-of-pandora-recon-retrieval-location-9-2.jpg",
-              "caption": "view 2",
-              "credit": "PowerPyx",
-              "sourcePage": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "sky-breaker",
       "short": "SB",
       "title": "DLC: The Sky Breaker",
       "items": [
         {
-          "id": "sb-end",
+          "id": "sb-fire",
           "kind": "trophy",
-          "name": "End Song",
-          "where": "Finish the quest \"The Bitter End\". Location not confirmed: no guide found for this DLC.",
+          "name": "Rain of Fire",
+          "where": "Finish the quest \"The Sky Breaker\". No full guide found for this DLC, so the quest order is not confirmed.",
           "trophyIds": [
-            32
+            35
+          ],
+          "locationConfirmed": false,
+          "heading": "The Heart of the Plains",
+          "headingNote": "Where you are: a new area of Upper Plains that the DLC opens."
+        },
+        {
+          "id": "sb-zakru",
+          "kind": "trophy",
+          "name": "Migration",
+          "where": "Finish the quest \"When the Zakru Walk\". No full guide found for this DLC, so the quest order is not confirmed.",
+          "trophyIds": [
+            36
           ],
           "locationConfirmed": false
         },
         {
-          "id": "sb-craft",
+          "id": "sb-end",
           "kind": "trophy",
-          "name": "Legendary Artisan",
-          "where": "Craft a legendary weapon or gear piece.",
+          "name": "End Song",
+          "where": "Finish the quest \"The Bitter End\". No full guide found for this DLC, so the quest order is not confirmed.",
           "trophyIds": [
-            33
-          ]
+            32
+          ],
+          "locationConfirmed": false
         },
         {
           "id": "sb-research",
@@ -1750,24 +2463,13 @@
           "locationConfirmed": false
         },
         {
-          "id": "sb-fire",
+          "id": "sb-craft",
           "kind": "trophy",
-          "name": "Rain of Fire",
-          "where": "Finish the quest \"The Sky Breaker\". Location not confirmed: no guide found for this DLC.",
+          "name": "Legendary Artisan",
+          "where": "Craft a legendary weapon or gear piece.",
           "trophyIds": [
-            35
-          ],
-          "locationConfirmed": false
-        },
-        {
-          "id": "sb-zakru",
-          "kind": "trophy",
-          "name": "Migration",
-          "where": "Finish the quest \"When the Zakru Walk\". Location not confirmed: no guide found for this DLC.",
-          "trophyIds": [
-            36
-          ],
-          "locationConfirmed": false
+            33
+          ]
         }
       ]
     },
@@ -1780,17 +2482,19 @@
           "id": "ss-sky",
           "kind": "trophy",
           "name": "No Easy Path",
-          "where": "Finish the quest \"Skybound\". Location not confirmed: no guide found for this DLC.",
+          "where": "Finish the quest \"Skybound\". No full guide found for this DLC, so the quest order is not confirmed.",
           "trophyIds": [
             37
           ],
-          "locationConfirmed": false
+          "locationConfirmed": false,
+          "heading": "The Spires",
+          "headingNote": "Where you are: the Secrets of the Spires story."
         },
         {
           "id": "ss-mountain",
           "kind": "trophy",
           "name": "Reconnection",
-          "where": "Finish the quest \"Into the Mountain\". Location not confirmed: no guide found for this DLC.",
+          "where": "Finish the quest \"Into the Mountain\". No full guide found for this DLC, so the quest order is not confirmed.",
           "trophyIds": [
             38
           ],
@@ -1800,7 +2504,7 @@
           "id": "ss-home",
           "kind": "trophy",
           "name": "A New Future",
-          "where": "Finish the quest \"The Fight for Home\". Location not confirmed: no guide found for this DLC.",
+          "where": "Finish the quest \"The Fight for Home\". No full guide found for this DLC, so the quest order is not confirmed.",
           "trophyIds": [
             39
           ],
@@ -1829,7 +2533,7 @@
     {
       "id": "ashes",
       "short": "FA",
-      "title": "DLC: From the Ashes",
+      "title": "DLC: From the Ashes, story",
       "items": [
         {
           "id": "fa-import",
@@ -1838,7 +2542,9 @@
           "where": "When starting From the Ashes, import your own Sarentu character from the main game.",
           "trophyIds": [
             48
-          ]
+          ],
+          "heading": "Start",
+          "headingNote": "Where you are: the From the Ashes start screen, before you play."
         },
         {
           "id": "fa-stealth",
@@ -1895,16 +2601,6 @@
           ]
         },
         {
-          "id": "fa-fruit",
-          "kind": "trophy",
-          "name": "Eywa's Blessing",
-          "where": "Find all 8 Zeykoma fruits (they raise max health). Location not confirmed: the guide I could read does not list where they are.",
-          "trophyIds": [
-            45
-          ],
-          "locationConfirmed": false
-        },
-        {
           "id": "fa-gear",
           "kind": "trophy",
           "name": "Fashion-Forward",
@@ -1932,50 +2628,216 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ashes-fruit",
+      "short": "FF",
+      "title": "DLC: From the Ashes, Zeykoma fruit",
+      "items": [
+        {
+          "id": "fruit-1",
+          "kind": "collectible",
+          "category": "Zeykoma fruit",
+          "name": "Zeykoma fruit 1",
+          "where": "Near Fort Prometheus, in the mountains: fly there on your ikran. On top of a cliff, ringed by tana'ring flowers.",
+          "trophyIds": [
+            45
+          ],
+          "images": [
+            {
+              "url": "https://patchcrazy.co.uk/wp-content/uploads/2025/12/image-197.jpeg",
+              "caption": "location",
+              "credit": "Patch Crazy",
+              "sourcePage": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/"
+            },
+            {
+              "url": "https://patchcrazy.co.uk/wp-content/uploads/2025/12/image-196.jpeg",
+              "caption": "location",
+              "credit": "Patch Crazy",
+              "sourcePage": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/"
+            }
+          ],
+          "heading": "Zeykoma fruit",
+          "headingNote": "Where you are: Kinglor Forest, where the expansion is set. Each fruit adds a health segment. Fruit 7 comes during the main quest A Blessing."
+        },
+        {
+          "id": "fruit-2",
+          "kind": "collectible",
+          "category": "Zeykoma fruit",
+          "name": "Zeykoma fruit 2",
+          "where": "Between Spinner's Circle and Rising Spires, close to Nangi's Longing: a ring of tana'ring flowers with the plant in the middle.",
+          "trophyIds": [
+            45
+          ],
+          "images": [
+            {
+              "url": "https://patchcrazy.co.uk/wp-content/uploads/2025/12/image-195.jpeg",
+              "caption": "location",
+              "credit": "Patch Crazy",
+              "sourcePage": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/"
+            },
+            {
+              "url": "https://patchcrazy.co.uk/wp-content/uploads/2025/12/image-202.jpeg",
+              "caption": "location",
+              "credit": "Patch Crazy",
+              "sourcePage": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/"
+            }
+          ]
+        },
+        {
+          "id": "fruit-3",
+          "kind": "collectible",
+          "category": "Zeykoma fruit",
+          "name": "Zeykoma fruit 3",
+          "where": "Near Spinner's Circle, at the Fallen Grotto: a cave entrance under the roots of a huge tree. Go in, keep left, and drop through the opening in the ground.",
+          "trophyIds": [
+            45
+          ],
+          "images": [
+            {
+              "url": "https://patchcrazy.co.uk/wp-content/uploads/2025/12/image-1977.png",
+              "caption": "location",
+              "credit": "Patch Crazy",
+              "sourcePage": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/"
+            },
+            {
+              "url": "https://patchcrazy.co.uk/wp-content/uploads/2025/12/image-1975.png",
+              "caption": "location",
+              "credit": "Patch Crazy",
+              "sourcePage": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/"
+            }
+          ]
+        },
+        {
+          "id": "fruit-4",
+          "kind": "collectible",
+          "category": "Zeykoma fruit",
+          "name": "Zeykoma fruit 4",
+          "where": "At the RDA site Teylan mentions, close to The Ravines. Lots of enemies: hop up the left side to the top.",
+          "trophyIds": [
+            45
+          ],
+          "images": [
+            {
+              "url": "https://patchcrazy.co.uk/wp-content/uploads/2025/12/image-203.jpeg",
+              "caption": "location",
+              "credit": "Patch Crazy",
+              "sourcePage": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/"
+            },
+            {
+              "url": "https://patchcrazy.co.uk/wp-content/uploads/2025/12/image-198.jpeg",
+              "caption": "location",
+              "credit": "Patch Crazy",
+              "sourcePage": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/"
+            }
+          ]
+        },
+        {
+          "id": "fruit-5",
+          "kind": "collectible",
+          "category": "Zeykoma fruit",
+          "name": "Zeykoma fruit 5",
+          "where": "Near Spinner's Circle, toward Shadow Hollow: trees around a pool. A Mangkwan raider, Zatslew, may show up; beat him first.",
+          "trophyIds": [
+            45
+          ],
+          "images": [
+            {
+              "url": "https://patchcrazy.co.uk/wp-content/uploads/2025/12/image-1978.png",
+              "caption": "location",
+              "credit": "Patch Crazy",
+              "sourcePage": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/"
+            },
+            {
+              "url": "https://patchcrazy.co.uk/wp-content/uploads/2025/12/image-1979.png",
+              "caption": "location",
+              "credit": "Patch Crazy",
+              "sourcePage": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/"
+            }
+          ]
+        },
+        {
+          "id": "fruit-6",
+          "kind": "collectible",
+          "category": "Zeykoma fruit",
+          "name": "Zeykoma fruit 6",
+          "where": "Toward Gossamer Lakes by The Boundless Range: fly there and look on the left side of the mountains.",
+          "trophyIds": [
+            45
+          ],
+          "images": [
+            {
+              "url": "https://patchcrazy.co.uk/wp-content/uploads/2025/12/image-201.jpeg",
+              "caption": "location",
+              "credit": "Patch Crazy",
+              "sourcePage": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/"
+            },
+            {
+              "url": "https://patchcrazy.co.uk/wp-content/uploads/2025/12/image-199.jpeg",
+              "caption": "location",
+              "credit": "Patch Crazy",
+              "sourcePage": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/"
+            }
+          ]
+        },
+        {
+          "id": "fruit-7",
+          "kind": "collectible",
+          "category": "Zeykoma fruit",
+          "name": "Zeykoma fruit 7",
+          "where": "During the main quest A Blessing: while searching for Teylan in Dawn's Glade, follow the trail of white tana'ring flowers.",
+          "trophyIds": [
+            45
+          ],
+          "images": [
+            {
+              "url": "https://patchcrazy.co.uk/wp-content/uploads/2025/12/image-204.jpeg",
+              "caption": "location",
+              "credit": "Patch Crazy",
+              "sourcePage": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/"
+            },
+            {
+              "url": "https://patchcrazy.co.uk/wp-content/uploads/2025/12/image-205.jpeg",
+              "caption": "location",
+              "credit": "Patch Crazy",
+              "sourcePage": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/"
+            }
+          ]
+        },
+        {
+          "id": "fruit-8",
+          "kind": "collectible",
+          "category": "Zeykoma fruit",
+          "name": "Zeykoma fruit 8",
+          "where": "Glade of Light, near Silk Woods: beside a stream running down the mountain. Fly there.",
+          "trophyIds": [
+            45
+          ],
+          "images": [
+            {
+              "url": "https://patchcrazy.co.uk/wp-content/uploads/2025/12/image-206.jpeg",
+              "caption": "location",
+              "credit": "Patch Crazy",
+              "sourcePage": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/"
+            },
+            {
+              "url": "https://patchcrazy.co.uk/wp-content/uploads/2025/12/image-200.jpeg",
+              "caption": "location",
+              "credit": "Patch Crazy",
+              "sourcePage": "https://patchcrazy.co.uk/all-8-zeykoma-fruits-locations-eywas-blessing-trophy-avatar-from-the-ashes/"
+            }
+          ]
+        },
+        {
+          "id": "fa-fruit",
+          "kind": "trophy",
+          "name": "Eywa's Blessing",
+          "where": "Pops with the eighth fruit.",
+          "trophyIds": [
+            45
+          ]
+        }
+      ]
     }
-  ],
-  "trophyTips": [
-    {
-      "trophyId": 24,
-      "tip": "All 57 RDA sites: 35 installations, 19 outposts, 3 bases."
-    }
-  ],
-  "sources": [
-    {
-      "title": "PowerPyx: Avatar trophy guide",
-      "url": "https://www.powerpyx.com/avatar-frontiers-of-pandora-trophy-guide-roadmap/",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: windswept kites",
-      "url": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-windswept-kite-locations/",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: windswept dolls",
-      "url": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-windswept-doll-locations/",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: treasure hunt comics",
-      "url": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-treasure-hunt-comic-locations-computer-terminals/",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: aeolian wind flutes",
-      "url": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-aeolian-wind-flute-locations/",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: recon retrievals",
-      "url": "https://www.powerpyx.com/avatar-frontiers-of-pandora-all-recon-retrieval-locations-data-collector/",
-      "kind": "guide"
-    },
-    {
-      "title": "TheGamer: trophy guide (From the Ashes)",
-      "url": "https://www.thegamer.com/avatar-frontiers-of-pandora-trophies-achievements-complete-guide/",
-      "kind": "guide"
-    }
-  ],
-  "platform": "PS5"
+  ]
 }

@@ -10,7 +10,7 @@
     "playthroughs": "One, then Expedition mode",
     "onlineTrophies": "None",
     "missableTrophies": "None: story levels can be replayed in Expedition mode after the story",
-    "notes": "Story difficulty and assist options (even invulnerability) do not affect trophies. After the story the Apex Hunting Grounds cannot be replayed, but Expedition mode covers everything you need.",
+    "notes": "Story difficulty and assist options (even invulnerability) do not affect trophies. The first two parts are things to do all through the story; Expedition mode covers anything you miss.",
     "platinumEstimate": {
       "difficulty": 2,
       "hoursMin": 15,
@@ -24,7 +24,7 @@
       "steps": [
         {
           "id": "s1-1",
-          "text": "Play the story. Take Tallneck and Cauldron paths when you can, and open every merchant chest halfway through each level."
+          "text": "Play the story. Take Tallneck and Cauldron paths, open every merchant chest, and buy XP upgrades early."
         },
         {
           "id": "s1-2",
@@ -34,11 +34,11 @@
     },
     {
       "id": "stage-2",
-      "title": "Clean-up",
+      "title": "After the story",
       "steps": [
         {
           "id": "s2-1",
-          "text": "Buy the gold XP upgrades, then replay the second Expedition until all 4 heroes reach level 20."
+          "text": "Do the Apex Hunting Grounds once, then replay the second Expedition until all 4 heroes reach level 20."
         },
         {
           "id": "s2-2",
@@ -47,82 +47,43 @@
       ]
     }
   ],
-  "sections": [
+  "sources": [
     {
-      "id": "story",
-      "short": "St",
-      "title": "Story levels",
-      "items": [
-        {
-          "id": "mountain",
-          "kind": "trophy",
-          "name": "Climb Every Mountain",
-          "where": "Finish the story level \"Thunder in the Mountains\" (end of chapter 2). Comes with the story.",
-          "trophyIds": [
-            3
-          ]
-        },
-        {
-          "id": "jungle",
-          "kind": "trophy",
-          "name": "Farewell to the Jungle",
-          "where": "Finish \"Desperately Seeking Sawtooths\" (end of chapter 3).",
-          "trophyIds": [
-            4
-          ]
-        },
-        {
-          "id": "dune",
-          "kind": "trophy",
-          "name": "Dune and Dusted",
-          "where": "Finish \"Drawing Out Helis\" (end of chapter 4).",
-          "trophyIds": [
-            5
-          ]
-        },
-        {
-          "id": "spire",
-          "kind": "trophy",
-          "name": "Light My Spire",
-          "where": "Finish the last story level, \"The Buried Shadow\".",
-          "trophyIds": [
-            6
-          ]
-        },
-        {
-          "id": "team",
-          "kind": "trophy",
-          "name": "Together At Last",
-          "where": "Unlock all 4 heroes (Aloy, Teersa, Varl and Erend). Happens through the story.",
-          "trophyIds": [
-            12
-          ]
-        },
-        {
-          "id": "rare",
-          "kind": "trophy",
-          "name": "A Rare Treat",
-          "where": "Halfway through each level a merchant offers three chests, each with a Rare Weapon or a Gadget. Open them all. If you miss any, the merchant also turns up in Expedition levels.",
-          "trophyIds": [
-            21
-          ]
-        },
-        {
-          "id": "gadgets",
-          "kind": "trophy",
-          "name": "All the Toys",
-          "where": "Same merchant chests as A Rare Treat: discover every Gadget.",
-          "trophyIds": [
-            22
-          ]
-        }
-      ]
+      "title": "PowerPyx: LEGO Horizon Adventures trophy guide",
+      "url": "https://powerpyx.com/?p=262545",
+      "kind": "guide"
     },
     {
-      "id": "paths",
-      "short": "Pa",
-      "title": "Tallnecks and Cauldrons",
+      "title": "GameLeap: trophy guide",
+      "url": "https://www.gameleap.com/articles/lego-horizon-adventures-trophy-achievement-guide",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: difficulty and time to platinum",
+      "url": "https://www.powerpyx.com/lego-horizon-adventures-trophy-guide-roadmap/",
+      "kind": "guide"
+    }
+  ],
+  "platform": "PS5,PSPC",
+  "sections": [
+    {
+      "id": "levels",
+      "short": "Lv",
+      "title": "In every level",
+      "anyTime": true,
       "items": [
+        {
+          "id": "path-pick",
+          "kind": "step",
+          "name": "Pick the Tallneck or Cauldron path",
+          "where": "When a level splits into paths, take the Tallneck or the Cauldron one. Three different of each are needed.",
+          "trophyIds": [
+            8,
+            10
+          ],
+          "heading": "Every story level",
+          "headingNote": "Where you are: any level, from now to the end of the story."
+        },
         {
           "id": "tallnecks",
           "kind": "trophy",
@@ -149,14 +110,59 @@
           "trophyIds": [
             10
           ]
+        },
+        {
+          "id": "merchant",
+          "kind": "step",
+          "name": "Open all three merchant chests",
+          "where": "Halfway through every level a merchant offers three chests; each holds a Rare Weapon or a Gadget. Open all three every time.",
+          "trophyIds": [
+            21,
+            22
+          ],
+          "heading": "Halfway through each level",
+          "headingNote": "Where you are: the merchant spot in the middle of each level."
+        },
+        {
+          "id": "rare",
+          "kind": "trophy",
+          "name": "A Rare Treat",
+          "where": "Halfway through each level a merchant offers three chests, each with a Rare Weapon or a Gadget. Open them all. If you miss any, the merchant also turns up in Expedition levels.",
+          "trophyIds": [
+            21
+          ]
+        },
+        {
+          "id": "gadgets",
+          "kind": "trophy",
+          "name": "All the Toys",
+          "where": "Same merchant chests as A Rare Treat: discover every Gadget.",
+          "trophyIds": [
+            22
+          ]
         }
       ]
     },
     {
       "id": "town",
       "short": "MH",
-      "title": "Mother's Heart (studs and jobs)",
+      "title": "Mother's Heart, between levels",
+      "anyTime": true,
       "items": [
+        {
+          "id": "xp-upgrades",
+          "kind": "step",
+          "name": "Buy the gold XP upgrades",
+          "where": "At the All-Mother Tree, buy the XP upgrades as soon as you can afford them, up to the gold tier. They make the end grind much shorter.",
+          "heading": "All-Mother Tree",
+          "headingNote": "Where you are: Mother's Heart, the hub village between levels."
+        },
+        {
+          "id": "coop",
+          "kind": "step",
+          "name": "Optional: a second controller",
+          "where": "After the prologue you can add a second controller and play local co-op. The second hero gets XP too, even if nobody touches it, which halves the grind at the end."
+        },
         {
           "id": "outfits",
           "kind": "trophy",
@@ -164,7 +170,9 @@
           "where": "After you meet the Tailor in the story, buy 75 different outfits from the Tailor in Mother's Heart. They are cheap.",
           "trophyIds": [
             15
-          ]
+          ],
+          "heading": "Shops and stations",
+          "headingNote": "Where you are: Mother's Heart. Spend studs as you go: outfits, roofs or yards and decorations are all cheap."
         },
         {
           "id": "roofs",
@@ -191,7 +199,9 @@
           "where": "Once the Community Jobs noticeboard unlocks, finish 20 jobs. There are many more than 20, so pick the quick ones.",
           "trophyIds": [
             18
-          ]
+          ],
+          "heading": "Community Jobs",
+          "headingNote": "Where you are: the noticeboard in Mother's Heart, once the story unlocks it."
         },
         {
           "id": "bricks",
@@ -205,15 +215,77 @@
       ]
     },
     {
-      "id": "grind",
-      "short": "XP",
-      "title": "Level grind",
+      "id": "story",
+      "short": "St",
+      "title": "Story, chapters 2 to 5",
       "items": [
         {
-          "id": "xp-upgrades",
+          "id": "mountain",
+          "kind": "trophy",
+          "name": "Climb Every Mountain",
+          "where": "Finish \"Thunder in the Mountains\", the last level of chapter 2.",
+          "trophyIds": [
+            3
+          ],
+          "heading": "Chapter 2",
+          "headingNote": "Where you are: the mountains."
+        },
+        {
+          "id": "jungle",
+          "kind": "trophy",
+          "name": "Farewell to the Jungle",
+          "where": "Finish \"Desperately Seeking Sawtooths\", the last level of chapter 3.",
+          "trophyIds": [
+            4
+          ],
+          "heading": "Chapter 3",
+          "headingNote": "Where you are: the jungle."
+        },
+        {
+          "id": "dune",
+          "kind": "trophy",
+          "name": "Dune and Dusted",
+          "where": "Finish \"Drawing Out Helis\", the last level of chapter 4.",
+          "trophyIds": [
+            5
+          ],
+          "heading": "Chapter 4",
+          "headingNote": "Where you are: the desert."
+        },
+        {
+          "id": "team",
+          "kind": "trophy",
+          "name": "Together At Last",
+          "where": "Teersa and Erend join through the story (you have Aloy and Varl). Pops with the last one.",
+          "trophyIds": [
+            12
+          ],
+          "heading": "Chapter 5",
+          "headingNote": "Where you are: the last, shorter chapter."
+        },
+        {
+          "id": "spire",
+          "kind": "trophy",
+          "name": "Light My Spire",
+          "where": "Finish \"The Buried Shadow\", the last story level.",
+          "trophyIds": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grind",
+      "short": "XP",
+      "title": "After the story: the level grind",
+      "items": [
+        {
+          "id": "apex-hunts",
           "kind": "step",
-          "name": "Buy the gold XP upgrades",
-          "where": "At the All-Mother Tree, buy the gold tier XP upgrades and equip them before grinding."
+          "name": "Apex Hunting Grounds (optional XP)",
+          "where": "Quick challenges that open after the story. They cannot be replayed, so do them once for the XP before you grind.",
+          "heading": "Expedition mode",
+          "headingNote": "Where you are: Mother's Heart after the story. The second Expedition's gate is in the northernmost part of the village."
         },
         {
           "id": "max-one",
@@ -235,23 +307,5 @@
         }
       ]
     }
-  ],
-  "sources": [
-    {
-      "title": "PowerPyx: LEGO Horizon Adventures trophy guide",
-      "url": "https://powerpyx.com/?p=262545",
-      "kind": "guide"
-    },
-    {
-      "title": "GameLeap: trophy guide",
-      "url": "https://www.gameleap.com/articles/lego-horizon-adventures-trophy-achievement-guide",
-      "kind": "guide"
-    },
-    {
-      "title": "PowerPyx: difficulty and time to platinum",
-      "url": "https://www.powerpyx.com/lego-horizon-adventures-trophy-guide-roadmap/",
-      "kind": "guide"
-    }
-  ],
-  "platform": "PS5,PSPC"
+  ]
 }
