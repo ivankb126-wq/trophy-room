@@ -382,13 +382,14 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
             class="button-outline"
             href={href(next)}
             onClick={(e) => {
+              // Go there ourselves. Saving the new chapter redraws this link at once, and the
+              // browser would then follow the redrawn link, one chapter too far.
+              e.preventDefault();
               if (missables.length) {
                 const names = missables.map((m) => `- ${m.name}`).join('\n');
-                if (!confirm(`${missables.length === 1 ? 'This missable is' : 'These missables are'} still open in ${selected.title}:\n\n${names}\n\nGo to the next ${one} anyway?`)) {
-                  e.preventDefault();
-                  return;
-                }
+                if (!confirm(`${missables.length === 1 ? 'This missable is' : 'These missables are'} still open in ${selected.title}:\n\n${names}\n\nGo to the next ${one} anyway?`)) return;
               }
+              location.hash = href(next);
               // Moving on means he is on the next chapter now.
               if (!next.anyTime && (!current || current === selected.id)) setCurrentSection(slug, next.id);
             }}

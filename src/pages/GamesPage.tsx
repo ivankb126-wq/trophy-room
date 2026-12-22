@@ -1,6 +1,6 @@
 ﻿import { useState } from 'preact/hooks';
 import type { Grade, TitlesFile, TrackedGame } from '../shared/psn-types.ts';
-import { Chip, Cover, PlatinumBadge, Ring, SlidersIcon, SyncBanner } from '../components/ui.tsx';
+import { Chip, Cover, PlatinumBadge, Ring, SearchBox, SlidersIcon, SyncBanner } from '../components/ui.tsx';
 import { formatDay, formatEstimate, formatSyncTime, hasData, hasPlatinum, isFinishedGame, sortGames, total, type GamesSort } from '../lib/games.ts';
 import { guideFor } from '../lib/guides.ts';
 import { matches, normalizeText } from '../lib/search.ts';
@@ -156,15 +156,14 @@ export function GamesPage({ data }: { data: TitlesFile }) {
         </div>
       </section>
 
-      <input
-        type="search"
-        class="search-input game-search"
+      <SearchBox
+        class="game-search"
+        label="Find a game by name"
         placeholder="Find a game by name"
-        aria-label="Find a game by name"
         value={query}
-        onInput={(e) => {
-          lastQuery = e.currentTarget.value;
-          setQuery(lastQuery);
+        onSearch={(text) => {
+          lastQuery = text;
+          setQuery(text);
         }}
       />
 

@@ -1699,11 +1699,15 @@ button.button-outline {
 }
 
 /* Search */
+.search-box {
+  position: relative;
+  margin-top: 16px;
+}
+
 .search-input {
   width: 100%;
   min-height: 52px;
-  margin-top: 16px;
-  padding: 0 18px;
+  padding: 0 52px 0 18px;
   border-radius: 999px;
   border: 1.5px solid var(--border);
   background: var(--surface);
@@ -1714,6 +1718,26 @@ button.button-outline {
 .search-input:focus {
   outline: none;
   border-color: var(--accent);
+}
+
+/* The browser's own X only shows in some browsers; ours shows everywhere. */
+.search-input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.search-clear {
+  position: absolute;
+  top: calc(50% - 22px);
+  right: 4px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--muted);
 }
 
 .result-list {
@@ -1915,6 +1939,9 @@ a.polaroid-link .polaroid-photo {
 /* Games screen: name search and the Finished list */
 .game-search {
   margin: 4px 0 12px;
+}
+
+.game-search .search-input {
   min-height: 46px;
   font-size: 16px;
 }

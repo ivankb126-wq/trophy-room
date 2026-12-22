@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { Guide } from '../shared/guide-types.ts';
 import type { GameTrophiesFile, TitlesFile } from '../shared/psn-types.ts';
+import { SearchBox } from '../components/ui.tsx';
 import { loadGameTrophies } from '../lib/data.ts';
 import { allGuideEntries, loadGuide } from '../lib/guides.ts';
 import { matches, normalizeText } from '../lib/search.ts';
@@ -42,6 +43,11 @@ export function SearchPage({ data }: { data: TitlesFile }) {
       alive = false;
     };
   }, [data]);
+
+  const search = (text: string) => {
+    lastQuery = text;
+    setQuery(text);
+  };
 
   const names = new Map(data.games.map((g) => [g.slug, g.name]));
   const showSpoilers = getSetting('showSpoilers');
@@ -87,19 +93,7 @@ export function SearchPage({ data }: { data: TitlesFile }) {
   return (
     <main class="page has-tabbar">
       <h1 class="app-title">Search</h1>
-      <input
-        ref={input}
-        class="search-input"
-        type="search"
-        placeholder="Trophy, collectible or chapter"
-        value={query}
-        enterKeyHint="search"
-        autocomplete="off"
-        onInput={(e) => {
-          lastQuery = e.currentTarget.value;
-          setQuery(lastQuery);
-        }}
-      />
+      <SearchBox inputRef={input} label="Search" placeholder="Trophy, collectible or chapter" value={query} onSearch={search} />
       {!searching ? (
         <p class="section-note">
           Searches the trophies of all {data.games.length} games and every guide. Hidden trophies you have not earned stay out of the results

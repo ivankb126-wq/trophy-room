@@ -1,5 +1,5 @@
-import type { ComponentChildren } from 'preact';
-import { useEffect, useState } from 'preact/hooks';
+import type { ComponentChildren, RefObject } from 'preact';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import type { SyncStatus, TrackedGame } from '../shared/psn-types.ts';
 import { SYNC_WORKFLOW_URL } from '../config.ts';
 import { formatSyncTime, hasPlatinum, initials, isStale, tokenDaysOld, TOKEN_REMIND_DAYS } from '../lib/games.ts';
@@ -65,11 +65,54 @@ export const PinIcon = ({ size = 22, filled = false }: IconProps & { filled?: bo
   </svg>
 );
 export const BackIcon = ({ size = 22 }: IconProps) => svg(size, <path d="m15 5-7 7 7 7" />);
+export const CloseIcon = ({ size = 20 }: IconProps) => svg(size, <path d="m6 6 12 12M18 6 6 18" />);
 export const CheckIcon = ({ size = 18 }: IconProps) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path d="m5 12.5 4.5 4.5L19 7.5" />
   </svg>
 );
+
+// ---- Search box with an X to clear it --------------------------------------
+
+export function SearchBox(props: {
+  value: string;
+  onSearch: (text: string) => void;
+  label: string;
+  placeholder: string;
+  class?: string;
+  inputRef?: RefObject<HTMLInputElement | null>;
+}) {
+  const own = useRef<HTMLInputElement>(null);
+  const input = props.inputRef ?? own;
+  return (
+    <div class={`search-box ${props.class ?? ''}`}>
+      <input
+        ref={input}
+        class="search-input"
+        type="search"
+        aria-label={props.label}
+        placeholder={props.placeholder}
+        value={props.value}
+        enterKeyHint="search"
+        autocomplete="off"
+        onInput={(e) => props.onSearch(e.currentTarget.value)}
+      />
+      {props.value ? (
+        <button
+          type="button"
+          class="search-clear"
+          aria-label="Clear search"
+          onClick={() => {
+            props.onSearch('');
+            input.current?.focus();
+          }}
+        >
+          <CloseIcon />
+        </button>
+      ) : null}
+    </div>
+  );
+}
 
 // ---- Cover tile and progress ring ------------------------------------------
 
