@@ -1,11 +1,12 @@
-import { useEffect, useLayoutEffect, useState } from 'preact/hooks';
+import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import type { TitlesFile } from './shared/psn-types.ts';
 import { TabBar, type MainTab } from './components/ui.tsx';
-import { loadTitles } from './lib/data.ts';
+import { forgetTrophies, loadTitles } from './lib/data.ts';
 import { loadGuideIndex } from './lib/guides.ts';
 import { isFinishedGame } from './lib/games.ts';
 import { noteScreen } from './lib/nav.ts';
-import { getSetting, isPinned, setPinned, setSetting } from './lib/store.ts';
+import { rememberScroll, restoreScroll, saveScroll } from './lib/scroll.ts';
+import { getCurrentSection, getLastTab, getSetting, isPinned, setPinned, setSetting } from './lib/store.ts';
 import { newVersionAvailable } from './lib/update.ts';
 import { GamePage } from './pages/GamePage.tsx';
 import { GamesPage } from './pages/GamesPage.tsx';
@@ -13,6 +14,8 @@ import { RenewTokenPage } from './pages/RenewTokenPage.tsx';
 import { SearchPage } from './pages/SearchPage.tsx';
 import { SettingsPage } from './pages/SettingsPage.tsx';
 import { UpNextPage } from './pages/UpNextPage.tsx';
+
+const REFRESH_AFTER_MS = 60_000;
 
 type Load = { state: 'loading' } | { state: 'error'; message: string } | { state: 'ready'; data: TitlesFile };
 
@@ -39,11 +42,12 @@ export function parseRoute(hash: string): Route {
   }
 }
 
-// Scroll position per screen, so "back" returns to the same spot in the list.
-const scrollMemory = new Map<string, number>();
+// Name of a screen for its scroll position. A bare game link counts as the tab and chapter it opens.
 const screenKey = (hash: string) => {
   const r = parseRoute(hash);
-  return r.name === 'game' ? `game/${r.slug}/${r.tab ?? ''}/${r.sub[0] ?? ''}` : r.name;
+  if (r.name !== 'game') return r.name;
+  const tab = r.tab ?? getLastTab(r.slug) ?? '';
+  return `game/${r.slug}/${tab}/${r.sub[0] ?? (tab === 'chapters' ? getCurrentSection(r.slug) : undefined) ?? ''}`;
 };
 
 function useHash(): string {
@@ -52,16 +56,26 @@ function useHash(): string {
     let current = location.hash;
     noteScreen(current);
     const onChange = () => {
-      scrollMemory.set(screenKey(current), window.scrollY);
+      rememberScroll(screenKey(current));
       current = location.hash;
       noteScreen(current);
       setHash(current);
     };
+    const onHide = () => {
+      if (document.visibilityState === 'hidden') saveScroll(screenKey(current));
+    };
     window.addEventListener('hashchange', onChange);
-    return () => window.removeEventListener('hashchange', onChange);
+    document.addEventListener('visibilitychange', onHide);
+    return () => {
+      window.removeEventListener('hashchange', onChange);
+      document.removeEventListener('visibilitychange', onHide);
+    };
   }, []);
   useLayoutEffect(() => {
-    window.scrollTo(0, scrollMemory.get(screenKey(hash)) ?? 0);
+    const r = parseRoute(hash);
+    // A link to one guide card scrolls to that card itself.
+    if (r.name === 'game' && r.tab === 'chapters' && r.sub[1]) window.scrollTo(0, 0);
+    else restoreScroll(screenKey(hash));
   }, [hash]);
   useEffect(() => {
     // Remember the screen, but not a single item from a link (it may be done by next time).
@@ -146,6 +160,28 @@ export function App() {
       .then(([data]) => data)
       .then((data) => setLoad({ state: 'ready', data }))
       .catch((err: Error) => setLoad({ state: 'error', message: err.message }));
+  }, []);
+
+  // Back from the background: fetch the trophies again, so a sync that ran meanwhile shows up.
+  const shown = useRef<TitlesFile | null>(null);
+  shown.current = load.state === 'ready' ? load.data : null;
+  useEffect(() => {
+    let last = Date.now();
+    const check = () => {
+      if (document.visibilityState !== 'visible' || !navigator.onLine || Date.now() - last < REFRESH_AFTER_MS) return;
+      last = Date.now();
+      Promise.all([loadTitles(), loadGuideIndex()]).then(
+        ([data]) => {
+          const old = shown.current;
+          if (old && old.syncedAt === data.syncedAt && old.status.attemptedAt === data.status.attemptedAt) return;
+          forgetTrophies();
+          setLoad({ state: 'ready', data });
+        },
+        () => undefined,
+      );
+    };
+    document.addEventListener('visibilitychange', check);
+    return () => document.removeEventListener('visibilitychange', check);
   }, []);
 
   const data = load.state === 'ready' ? load.data : null;

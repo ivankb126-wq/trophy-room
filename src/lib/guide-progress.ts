@@ -134,9 +134,21 @@ export function collectibleGroups(guide: Guide): CollectibleGroup[] {
   return [...groups].map(([category, entries]) => ({ category, entries }));
 }
 
+/** The text of a guide card, saying so when no source confirmed the spot (unless the text already does). */
+export function whereText(item: GuideItem | undefined): string | undefined {
+  if (!item) return undefined;
+  const pick = item.choice ? `Pick: ${item.choice.pick}.` : '';
+  const text = [pick, item.where].filter(Boolean).join(' ');
+  if (item.locationConfirmed !== false || /not confirmed/i.test(text)) return text || undefined;
+  return `Location not confirmed. ${text}`.trim();
+}
+
+/** Marked missable, or a choice whose other option locks a trophy out. */
+export const isMissable = (item: GuideItem): boolean => Boolean(item.missable || item.choice?.flags?.includes('missable'));
+
 /** Items in a chapter that are missable and still open. */
 export function openMissables(section: GuideSection, lookup: Lookup): GuideItem[] {
-  return section.items.filter((i) => i.missable && !isDone(itemStatus(i, lookup)));
+  return section.items.filter((i) => isMissable(i) && !isDone(itemStatus(i, lookup)));
 }
 
 /** Items linked to a trophy: from the trophy tip, or items listing the trophy id. */

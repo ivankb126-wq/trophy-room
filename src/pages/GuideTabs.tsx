@@ -10,6 +10,7 @@ import {
   guideProgress,
   isDone,
   isFinished,
+  isMissable,
   itemBlocks,
   itemStatus,
   openMissables,
@@ -165,6 +166,9 @@ export function RoadmapTab({ ctx }: { ctx: GameContext }) {
 
 // ---- Chapters --------------------------------------------------------------
 
+/** Guides with more parts than this also get a list with the full names. */
+const JUMP_FROM = 8;
+
 function chipLabel(section: GuideSection, i: number): string {
   return section.short ?? String(i + 1);
 }
@@ -222,6 +226,12 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
   const openTypes = [
     ...new Set(selected.items.filter((i) => i.kind === 'collectible' && i.category && !isDone(itemStatus(i, lookup))).map((i) => i.category!)),
   ];
+  const jumpOption = (s: GuideSection, i: number) => (
+    <option key={s.id} value={s.id}>
+      {isFinished(sectionProgress(s, lookup)) ? '✓ ' : ''}
+      {chipLabel(s, i)}: {s.title}
+    </option>
+  );
   const shown = (item: GuideItem) => !hideDone || expanded === item.id || !isDone(itemStatus(item, lookup));
 
   return (
@@ -256,6 +266,21 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
         })}
       </nav>
 
+      {guide.sections.length > JUMP_FROM ? (
+        <label class="on-chapter-select jump-select">
+          <span>Go to</span>
+          <select value={selected.id} onChange={(e) => (location.hash = `#/game/${slug}/chapters/${e.currentTarget.value}`)}>
+            {guide.runs
+              ? guide.runs.map((r) => (
+                  <optgroup key={r.id} label={r.title}>
+                    {sectionsInRun(guide, r.id).map(jumpOption)}
+                  </optgroup>
+                ))
+              : guide.sections.map(jumpOption)}
+          </select>
+        </label>
+      ) : null}
+
       <div class="chapter-head">
         <h2 class="chapter-title">{selected.title}</h2>
         <span class="hand accent nowrap">
@@ -263,7 +288,7 @@ export function ChaptersTab({ ctx, sectionId, itemId }: { ctx: GameContext; sect
         </span>
       </div>
       <ProgressBar done={progress.done} total={progress.total} />
-      {selected.missableNote && (missables.length || !selected.items.some((i) => i.missable)) ? (
+      {selected.missableNote && (missables.length || !selected.items.some(isMissable)) ? (
         <MissableBanner text={selected.missableNote} />
       ) : null}
 
@@ -415,6 +440,8 @@ export function plural(category: string): string {
   return `${category}s`;
 }
 
+const groupId = (category: string) => `type-${category.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
+
 export function CollectiblesTab({ ctx }: { ctx: GameContext }) {
   const gallery = useGallery();
   const ticker = useItemTicker(ctx);
@@ -434,11 +461,20 @@ export function CollectiblesTab({ ctx }: { ctx: GameContext }) {
           Hide done
         </label>
       </div>
+      {groups.length > 1 ? (
+        <nav class="chip-row jump-row" aria-label="Go to a type">
+          {groups.map((g) => (
+            <button key={g.category} type="button" class="chip" onClick={() => document.getElementById(groupId(g.category))?.scrollIntoView({ block: 'start' })}>
+              {plural(g.category)} {g.entries.filter((e) => !isOpen(e.item)).length}/{g.entries.length}
+            </button>
+          ))}
+        </nav>
+      ) : null}
       {groups.map((g) => {
         const done = g.entries.filter((e) => !isOpen(e.item)).length;
         const shown = g.entries.filter((e) => !hideDone || expanded === e.item.id || isOpen(e.item));
         return (
-          <div key={g.category} class="collectible-group">
+          <div key={g.category} id={groupId(g.category)} class="collectible-group">
             <div class="chapter-head">
               <h2 class="stage-title">{plural(g.category)}</h2>
               <span class={`hand nowrap ${done === g.entries.length ? 'done' : 'accent'}`}>

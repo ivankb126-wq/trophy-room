@@ -3,7 +3,7 @@ import type { Grade, TitlesFile, TrackedGame } from '../shared/psn-types.ts';
 import { Chip, Cover, PlatinumBadge, Ring, SearchBox, SlidersIcon, SyncBanner } from '../components/ui.tsx';
 import { formatDay, formatEstimate, formatSyncTime, hasData, hasPlatinum, isFinishedGame, sortGames, total, type GamesSort } from '../lib/games.ts';
 import { guideFor } from '../lib/guides.ts';
-import { matches, normalizeText } from '../lib/search.ts';
+import { findGames, normalizeText } from '../lib/search.ts';
 import { getSetting, manualTicksFor, setSetting, useStore } from '../lib/store.ts';
 import { pendingManualIds } from '../lib/trophies.ts';
 
@@ -107,7 +107,8 @@ export function GamesPage({ data }: { data: TitlesFile }) {
   const [onlyMissables, setOnlyMissables] = useState(false);
   const [query, setQuery] = useState(lastQuery);
   const searching = normalizeText(query) !== '';
-  const named = (g: TrackedGame) => !searching || matches(g.name, query);
+  const found = new Set(searching ? findGames(data.games, query).map((g) => g.slug) : []);
+  const named = (g: TrackedGame) => !searching || found.has(g.slug);
 
   const pinnedSlugs = getSetting('pinnedGames');
   const pinnedGames = pinnedSlugs

@@ -9,6 +9,15 @@ export async function loadTitles(): Promise<TitlesFile> {
 }
 
 const gameCache = new Map<string, Promise<GameTrophiesFile>>();
+let version = 0;
+
+/** Changes when a newer sync arrived, so open screens load their trophies again. */
+export const trophyVersion = () => version;
+
+export function forgetTrophies(): void {
+  gameCache.clear();
+  version++;
+}
 
 export function loadGameTrophies(npCommunicationId: string): Promise<GameTrophiesFile> {
   let p = gameCache.get(npCommunicationId);

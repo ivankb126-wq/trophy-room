@@ -380,7 +380,9 @@
           },
           "trophyIds": [
             33
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m1-pistol",
@@ -401,7 +403,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m1-sliding",
@@ -427,7 +431,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m1-galvani",
@@ -436,7 +442,9 @@
           "where": "The safe is in the same room as the painting. The combination is written on the back of the painting, so take the painting first, then open the safe.",
           "trophyIds": [
             25
-          ]
+          ],
+          "missable": true,
+          "missableNote": "The safe must be robbed in Mission 1 and again in Mission 9."
         }
       ]
     },
@@ -476,7 +484,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m2-painting-2",
@@ -491,7 +501,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m2-painting-3",
@@ -506,7 +518,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m2-painting-4",
@@ -521,7 +535,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m2-souvenir",
@@ -536,7 +552,9 @@
           },
           "trophyIds": [
             33
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m2-heartbeat",
@@ -547,7 +565,9 @@
           "trophyIds": [
             27
           ],
-          "headingNote": "Where you are: the station before the Institute."
+          "headingNote": "Where you are: the station before the Institute.",
+          "missable": true,
+          "missableNote": "Only here, with the grenades from the armory. Save first."
         }
       ]
     },
@@ -572,7 +592,9 @@
             36
           ],
           "heading": "Addermire Institute",
-          "headingNote": "Where you are: Dr. Hypatia's institute."
+          "headingNote": "Where you are: Dr. Hypatia's institute.",
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m3-painting-2",
@@ -587,7 +609,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m3-painting-3",
@@ -602,7 +626,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m3-souvenir",
@@ -617,7 +643,9 @@
           },
           "trophyIds": [
             33
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         }
       ]
     },
@@ -636,7 +664,9 @@
           "where": "Visit the black market shop at the start of the mission. When you step out, Paolo confronts you: kill him here.",
           "trophyIds": [
             14
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Paolo can only be killed here and in the other mission named in this guide."
         },
         {
           "id": "m4-painting-1",
@@ -651,7 +681,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m4-painting-2",
@@ -666,7 +698,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m4-painting-3",
@@ -681,7 +715,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m4-plate-1",
@@ -693,7 +729,9 @@
           "where": "Destroy any hostile Clockwork Soldier and pick up the plate from its rubble.",
           "trophyIds": [
             37
-          ]
+          ],
+          "missable": true,
+          "missableNote": "Only in this mission. All 3 plates in one go."
         },
         {
           "id": "m4-plate-2",
@@ -703,7 +741,9 @@
           "where": "A second Clockwork Soldier, same method.",
           "trophyIds": [
             37
-          ]
+          ],
+          "missable": true,
+          "missableNote": "Only in this mission. All 3 plates in one go."
         },
         {
           "id": "m4-plate-3",
@@ -713,7 +753,9 @@
           "where": "A third Clockwork Soldier, same method.",
           "trophyIds": [
             37
-          ]
+          ],
+          "missable": true,
+          "missableNote": "Only in this mission. All 3 plates in one go."
         },
         {
           "id": "m4-souvenir",
@@ -728,7 +770,9 @@
           },
           "trophyIds": [
             33
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m4-painting-4",
@@ -743,7 +787,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m4-painting-5",
@@ -758,7 +804,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m4-painting-6",
@@ -773,7 +821,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         }
       ]
     },
@@ -798,7 +848,9 @@
             36
           ],
           "heading": "The Royal Conservatory",
-          "headingNote": "Where you are: Breanna Ashworth's conservatory and the streets before it."
+          "headingNote": "Where you are: Breanna Ashworth's conservatory and the streets before it.",
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m5-painting-2",
@@ -813,7 +865,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m5-souvenir",
@@ -828,7 +882,9 @@
           },
           "trophyIds": [
             33
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m5-painting-3",
@@ -843,7 +899,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         }
       ]
     },
@@ -883,7 +941,9 @@
           "where": "Pops when you deliver Byrne to Paolo.",
           "trophyIds": [
             17
-          ]
+          ],
+          "missable": true,
+          "missableNote": "Only in this mission. Save first."
         },
         {
           "id": "m6-reload",
@@ -907,7 +967,9 @@
           "where": "In the Howlers' hideout (the Crone's Hand Saloon), kill Paolo. He turns into rats and comes back upstairs by his shrine.",
           "trophyIds": [
             14
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Paolo can only be killed here and in the other mission named in this guide."
         },
         {
           "id": "m6-paolo-3",
@@ -916,7 +978,9 @@
           "where": "He turns into rats and comes back upstairs by his shrine: kill him there for the third time. This time he stays dead.",
           "trophyIds": [
             14
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Paolo can only be killed here and in the other mission named in this guide."
         },
         {
           "id": "m6-painting-1",
@@ -933,7 +997,9 @@
             36
           ],
           "heading": "In the saloon",
-          "headingNote": "Where you are: Paolo's rooms upstairs, on the same visit."
+          "headingNote": "Where you are: Paolo's rooms upstairs, on the same visit.",
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m6-painting-2",
@@ -948,7 +1014,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m6-painting-3",
@@ -965,7 +1033,9 @@
             36
           ],
           "heading": "The rest of the district",
-          "headingNote": "Where you are: the Overseer Outpost and the streets between the gangs."
+          "headingNote": "Where you are: the Overseer Outpost and the streets between the gangs.",
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m6-souvenir-1",
@@ -980,7 +1050,9 @@
           },
           "trophyIds": [
             33
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m6-souvenir-2",
@@ -995,7 +1067,9 @@
           },
           "trophyIds": [
             33
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         }
       ],
       "missableNote": "Save at the start of this mission. Paolo dies twice here for Place of Three Deaths, and you also need to side with the Howlers. Two Souvenirs are here too."
@@ -1021,7 +1095,9 @@
             33
           ],
           "heading": "Stilton's Manor",
-          "headingNote": "Where you are: the manor in the present and, with the Timepiece, in 1849."
+          "headingNote": "Where you are: the manor in the present and, with the Timepiece, in 1849.",
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m7-painting-1",
@@ -1036,7 +1112,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m7-painting-2",
@@ -1051,7 +1129,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         }
       ]
     },
@@ -1076,7 +1156,9 @@
             36
           ],
           "heading": "The Grand Palace",
-          "headingNote": "Where you are: the streets before the palace, then inside."
+          "headingNote": "Where you are: the streets before the palace, then inside.",
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m8-painting-2",
@@ -1091,7 +1173,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m8-painting-3",
@@ -1106,7 +1190,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         },
         {
           "id": "m8-souvenir",
@@ -1121,7 +1207,9 @@
           },
           "trophyIds": [
             33
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you leave this mission."
         }
       ]
     },
@@ -1140,7 +1228,9 @@
             25
           ],
           "heading": "Dunwall",
-          "headingNote": "Where you are: the harbour and Dunwall Tower, the last mission."
+          "headingNote": "Where you are: the harbour and Dunwall Tower, the last mission.",
+          "missable": true,
+          "missableNote": "The safe must be robbed in Mission 1 and again in Mission 9."
         },
         {
           "id": "m9-painting",
@@ -1155,7 +1245,9 @@
           },
           "trophyIds": [
             36
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you finish the game."
         },
         {
           "id": "m9-souvenir",
@@ -1170,7 +1262,9 @@
           },
           "trophyIds": [
             33
-          ]
+          ],
+          "missable": true,
+          "missableNote": "There is no mission select. Take it before you finish the game."
         },
         {
           "id": "m9-end",
@@ -1214,7 +1308,9 @@
             "certainty": "confirmed"
           },
           "heading": "Mission 2",
-          "headingNote": "Where you are: a new game; rush through, no collectibles needed."
+          "headingNote": "Where you are: a new game; rush through, no collectibles needed.",
+          "missable": true,
+          "missableNote": "Reject the mark at the start of Mission 2 and never use powers in this run."
         },
         {
           "id": "np-finish",
@@ -1223,7 +1319,9 @@
           "where": "Finish the game without powers. Runes turn into money in this mode, so it is also a backup for Well Funded.",
           "trophyIds": [
             41
-          ]
+          ],
+          "missable": true,
+          "missableNote": "Reject the mark at the start of Mission 2 and never use powers in this run."
         }
       ]
     }

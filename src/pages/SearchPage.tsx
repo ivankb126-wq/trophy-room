@@ -4,7 +4,7 @@ import type { GameTrophiesFile, TitlesFile } from '../shared/psn-types.ts';
 import { SearchBox } from '../components/ui.tsx';
 import { loadGameTrophies } from '../lib/data.ts';
 import { allGuideEntries, loadGuide } from '../lib/guides.ts';
-import { matches, normalizeText } from '../lib/search.ts';
+import { findGames, matchesInGame, normalizeText, searchable, type Searchable } from '../lib/search.ts';
 import { sectionName } from '../lib/guide-progress.ts';
 import { getSetting, manualTicksFor, useStore } from '../lib/store.ts';
 
@@ -14,6 +14,13 @@ interface Result {
   title: string;
   detail: string;
   href: string;
+}
+
+interface Entry {
+  kind: 'trophy' | 'item' | 'chapter';
+  game: Searchable;
+  text: Searchable;
+  result: Result;
 }
 
 const LIMIT = 40;
@@ -52,37 +59,61 @@ export function SearchPage({ data }: { data: TitlesFile }) {
   const names = new Map(data.games.map((g) => [g.slug, g.name]));
   const showSpoilers = getSetting('showSpoilers');
 
-  const results = useMemo(() => {
-    const q = query.trim();
-    const out = { trophies: [] as Result[], items: [] as Result[], chapters: [] as Result[] };
-    if (normalizeText(q).length < 2) return out;
-
+  // Everything that can be found, prepared once so typing stays quick.
+  const entries = useMemo(() => {
+    const out: Entry[] = [];
     for (const { slug, guide } of guides) {
-      const game = names.get(slug) ?? guide.title;
+      const name = names.get(slug) ?? guide.title;
+      const game = searchable(name);
       for (const s of guide.sections) {
         const title = sectionName(guide, s);
-        if (matches(title, q)) out.chapters.push({ key: `${slug}/${s.id}`, title, detail: game, href: `#/game/${slug}/chapters/${s.id}` });
+        out.push({ kind: 'chapter', game, text: searchable(title), result: { key: `${slug}/${s.id}`, title, detail: name, href: `#/game/${slug}/chapters/${s.id}` } });
         for (const i of s.items) {
-          if (matches(`${i.name} ${i.category ?? ''} ${i.where ?? ''} ${i.choice?.pick ?? ''}`, q)) {
-            out.items.push({ key: `${slug}/${i.id}`, title: i.name, detail: `${game} · ${title}`, href: `#/game/${slug}/chapters/${s.id}/${i.id}` });
-          }
+          out.push({
+            kind: 'item',
+            game,
+            text: searchable(`${i.name} ${i.category ?? ''}`, `${i.where ?? ''} ${i.choice?.pick ?? ''}`),
+            result: { key: `${slug}/${i.id}`, title: i.name, detail: `${name} · ${title}`, href: `#/game/${slug}/chapters/${s.id}/${i.id}` },
+          });
         }
       }
     }
     for (const { slug, name, file } of files) {
       const manual = manualTicksFor(file.npCommunicationId);
+      const game = searchable(name);
       for (const t of file.trophies) {
         const secret = t.hidden && !t.earned && !manual.has(t.id) && !showSpoilers;
         if (secret) continue;
-        if (matches(`${t.name} ${t.detail}`, q)) {
-          out.trophies.push({ key: `${slug}/${t.id}`, title: t.name, detail: `${name} · ${t.grade}${t.earned ? ' · earned' : ''}`, href: `#/game/${slug}/trophies/${t.id}` });
-        }
+        out.push({
+          kind: 'trophy',
+          game,
+          text: searchable(t.name, t.detail),
+          result: { key: `${slug}/${t.id}`, title: t.name, detail: `${name} · ${t.grade}${t.earned ? ' · earned' : ''}`, href: `#/game/${slug}/trophies/${t.id}` },
+        });
       }
     }
     return out;
-  }, [query, guides, files, showSpoilers]);
+  }, [guides, files, showSpoilers, data]);
+
+  const results = useMemo(() => {
+    const q = query.trim();
+    const none = { games: [] as Result[], trophies: [] as Result[], items: [] as Result[], chapters: [] as Result[] };
+    if (normalizeText(q).length < 2) return none;
+
+    const games = (guess: boolean) => findGames(data.games, q, guess).map((g) => ({ key: g.slug, title: g.name, detail: 'open the game', href: `#/game/${g.slug}` }));
+    const pick = (loose: boolean) => {
+      const of = (kind: Entry['kind']) => entries.filter((e) => e.kind === kind && matchesInGame(e.text, e.game, q, loose)).map((e) => e.result);
+      return { trophies: of('trophy'), items: of('item'), chapters: of('chapter') };
+    };
+    // Small typing mistakes only count when nothing fits exactly, and a guess at the game comes last.
+    const any = (r: ReturnType<typeof pick>) => r.trophies.length + r.items.length + r.chapters.length > 0;
+    let found = pick(false);
+    if (!any(found) && !games(false).length) found = pick(true);
+    return { games: games(!any(found)), ...found };
+  }, [query, entries, data]);
 
   const groups: [string, Result[]][] = [
+    ['Games', results.games],
     ['Trophies', results.trophies],
     ['Collectibles and steps', results.items],
     ['Chapters', results.chapters],
@@ -93,7 +124,7 @@ export function SearchPage({ data }: { data: TitlesFile }) {
   return (
     <main class="page has-tabbar">
       <h1 class="app-title">Search</h1>
-      <SearchBox inputRef={input} label="Search" placeholder="Trophy, collectible or chapter" value={query} onSearch={search} />
+      <SearchBox inputRef={input} label="Search" placeholder="Game, trophy or collectible" value={query} onSearch={search} />
       {!searching ? (
         <p class="section-note">
           Searches the trophies of all {data.games.length} games and every guide. Hidden trophies you have not earned stay out of the results

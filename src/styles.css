@@ -1869,6 +1869,19 @@ a.polaroid-link .polaroid-photo {
   margin: 0;
 }
 
+/* Quick jump in long guides */
+.jump-select {
+  margin: 0 0 16px;
+}
+
+.jump-row {
+  margin-top: 6px;
+}
+
+.collectible-group {
+  scroll-margin-top: 12px;
+}
+
 .hide-done {
   display: inline-flex;
   align-items: center;

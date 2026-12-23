@@ -4602,7 +4602,9 @@
           "where": "Pops once you have operator access.",
           "trophyIds": [
             12
-          ]
+          ],
+          "missable": true,
+          "missableNote": "Do not call backup with the lift. Save before you use it."
         },
         {
           "id": "x-oa",
@@ -4611,7 +4613,9 @@
           "where": "Finish \"Complications with the Computronic Cerebrum\" (repair Thermal Transfer, restart the lift to Spireton), \"Methods of Applied Force\" (Calcaduceus to Junior Seer Amaryllis), \"Agenda for Altered States\", \"Advanced Tessellation Theory\" and \"The Final Lesson\" (kill Auntie Cleo). Save in a new slot, then reload the branch save.",
           "trophyIds": [
             20
-          ]
+          ],
+          "missable": true,
+          "missableNote": "Needs the branch save. Keep it until both sides are done."
         },
         {
           "id": "x-ac-start",
@@ -4690,7 +4694,9 @@
           "where": "Finish \"Complications with the Computronic Cerebrum\", \"Recall Order for the Trifurcated Brain\" (Calcaduceus to VP Ursula Ormsby), \"The Last Day of William Wray\", \"The Mechanical Matriarch\" and \"Head Games of the Marketing Maven\" (kill Bishop Ruth Basar). Save in a new slot.",
           "trophyIds": [
             21
-          ]
+          ],
+          "missable": true,
+          "missableNote": "Needs the branch save. Keep it until both sides are done."
         },
         {
           "id": "x-companions",

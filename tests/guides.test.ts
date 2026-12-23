@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { indexEntry, validateGuide } from '../scripts/guides/validate.ts';
-import type { Guide } from '../src/shared/guide-types.ts';
+import type { Guide, GuideItem, GuideSection } from '../src/shared/guide-types.ts';
 import {
   collectibleGroups,
   firstUnfinishedSection,
@@ -11,16 +11,18 @@ import {
   itemStatus,
   itemsForTrophy,
   itemsNeeded,
+  openMissables,
   runOf,
   sectionName,
   sectionProgress,
   sectionsInRun,
   trophiesCompletedBy,
   videoLink,
+  whereText,
   type Lookup,
 } from '../src/lib/guide-progress.ts';
 import type { TrophyState } from '../src/lib/trophies.ts';
-import { matches } from '../src/lib/search.ts';
+import { findGames, matches, matchesInGame, searchable } from '../src/lib/search.ts';
 
 const demo = JSON.parse(readFileSync('fixtures/guides/mafia-the-old-country/guide.json', 'utf8')) as Guide;
 const clone = (): Guide => JSON.parse(JSON.stringify(demo)) as Guide;
@@ -256,5 +258,48 @@ describe('video links and search', () => {
     expect(matches("Saints' Card: San Bernardo", 'bernardo card')).toBe(true);
     expect(matches('Čakovec café', 'cakovec cafe')).toBe(true);
     expect(matches('Newspaper', 'card')).toBe(false);
+  });
+
+  it('finds games the way he says them', () => {
+    const games = (JSON.parse(readFileSync(new URL('../config/games.json', import.meta.url), 'utf8')) as { games: { slug: string; name: string }[] }).games;
+    const find = (q: string) => findGames(games, q).map((g) => g.slug);
+    const wanted: [string, string][] = [
+      ['assassins creed', 'assassins-creed-iii'], ["assassin's creed 3", 'assassins-creed-iii'], ['asassin', 'assassins-creed-iii'], ['ac3', 'assassins-creed-iii'],
+      ['gta', 'grand-theft-auto-vi'], ['GTA 6', 'grand-theft-auto-vi'], ['alan wake 2', 'alan-wake-2'], ['mafia 3', 'mafia-iii'], ['watchdogs', 'watch-dogs'], ['watch dogs two', 'watch-dogs-2'],
+      ['astrobot', 'astro-bot'], ['outerworlds', 'the-outer-worlds'], ['indiana jons', 'indiana-jones'], ['kina', 'kena'], ['dishonoured', 'dishonored-2'],
+      ['plague tail', 'plague-tale-requiem'], ['directive eighty twenty', 'directive-8020'], ['directive 80 20', 'directive-8020'], ['cyber punk', 'cyberpunk-2077'],
+      ['double exposure', 'life-is-strange-double-exposure'],
+    ];
+    const missed = wanted.filter(([q, slug]) => !find(q).some((s) => s === slug || s.includes(slug)));
+    expect(missed.map(([q]) => `${q}: ${find(q).join(', ')}`)).toEqual([]);
+    expect(find('mafia 3')).toHaveLength(1);
+    expect(find('watch dogs two')).toHaveLength(1);
+    expect(find('zelda')).toEqual([]);
+  });
+
+  it('finds guide items with a missing space, a typing mistake or the game name', () => {
+    const box = searchable('Safe Box 12 Safe', 'Behind the desk');
+    const game = searchable('Pragmata');
+    expect(matchesInGame(box, game, 'safebox 12')).toBe(true);
+    expect(matchesInGame(box, game, 'pragmata safe box 12')).toBe(true);
+    expect(matchesInGame(box, game, 'pragmata')).toBe(false);
+    expect(matchesInGame(box, game, 'mafia safe box 12')).toBe(false);
+    expect(matchesInGame(searchable('Escape Hatch'), game, 'escape hach')).toBe(false);
+    expect(matchesInGame(searchable('Escape Hatch'), game, 'escape hach', true)).toBe(true);
+  });
+});
+
+describe('missable choices and trophy tips', () => {
+  const choice = { id: 'x', kind: 'step', name: 'Answer her', choice: { pick: 'Stay', flags: ['missable'] } } as unknown as GuideItem;
+  it('counts a choice that can lose a trophy as an open missable', () => {
+    const section = { id: 's', title: 'S', items: [choice, { id: 'y', kind: 'step', name: 'Walk' }] } as unknown as GuideSection;
+    const none = { itemTicked: () => false, trophy: () => 'missing' as const };
+    expect(openMissables(section, none).map((i) => i.id)).toEqual(['x']);
+    expect(openMissables(section, { ...none, itemTicked: () => true })).toEqual([]);
+  });
+  it('says "not confirmed" once', () => {
+    expect(whereText({ ...choice, where: 'By the door.' })).toBe('Pick: Stay. By the door.');
+    expect(whereText({ id: 'z', kind: 'trophy', name: 'Z', where: 'In the hall.', locationConfirmed: false } as GuideItem)).toBe('Location not confirmed. In the hall.');
+    expect(whereText({ id: 'z', kind: 'trophy', name: 'Z', where: 'Spot not confirmed.', locationConfirmed: false } as GuideItem)).toBe('Spot not confirmed.');
   });
 });

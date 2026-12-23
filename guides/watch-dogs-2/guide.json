@@ -10,7 +10,7 @@
     "playthroughs": "One. Free roam stays open after the story",
     "onlineTrophies": "One of the Gang, Natural Born Killer, Please Marcus, Hold My Hand, Troll'r and the Showd0wn DLC trophy need online play. Whether those modes still find players in 2026 is not confirmed",
     "missableTrophies": "None",
-    "notes": "The DLC trophies (Human Conditions, No Compromise, Showd0wn) have no guide yet: they are listed with the mission names only. The Key Data list gives the skill each one unlocks plus a jump into the PowerPyx video, because the written guide has no spot descriptions.",
+    "notes": "The 24 Key Data now have written directions and pictures from Game Pressure, plus the jump into the PowerPyx video. The DLC operations have short steps and a full video each. No Key Data is missable.",
     "platinumEstimate": {
       "difficulty": 2,
       "hoursMin": 20,
@@ -39,7 +39,7 @@
         },
         {
           "id": "s2-2",
-          "text": "Work through the 24 Key Data with the video (each one plays the clip from its puzzle)."
+          "text": "Work through the 24 Key Data. Get Speed Boost (1) and Enhanced Spring (2) first: they make two of the others possible."
         },
         {
           "id": "s2-3",
@@ -53,7 +53,7 @@
       "steps": [
         {
           "id": "s3-1",
-          "text": "Play the Human Conditions and No Compromise operations from the map."
+          "text": "Play the Human Conditions and No Compromise operations. Off the Hook and Showd0wn need online play."
         }
       ]
     }
@@ -86,6 +86,36 @@
     {
       "title": "PowerPyx: Key Data video",
       "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
+      "kind": "video"
+    },
+    {
+      "title": "Game Pressure: Key Data 1 to 12",
+      "url": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6",
+      "kind": "guide"
+    },
+    {
+      "title": "Game Pressure: Key Data 13 to 24",
+      "url": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7",
+      "kind": "guide"
+    },
+    {
+      "title": "Watch Dogs Wiki: which skill each Key Data unlocks",
+      "url": "https://watchdogs.fandom.com/wiki/Key_Data",
+      "kind": "guide"
+    },
+    {
+      "title": "Watch Dogs Wiki: Moscow Gambit",
+      "url": "https://watchdogs.fandom.com/wiki/Moscow_Gambit",
+      "kind": "guide"
+    },
+    {
+      "title": "Steam guide: It's the Final Showd0wn",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3764030294",
+      "kind": "guide"
+    },
+    {
+      "title": "Tikar: Bad Medicine",
+      "url": "https://www.youtube.com/watch?v=pPZnuJN7fOg",
       "kind": "video"
     }
   ],
@@ -316,166 +346,290 @@
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 1: Speed Boost",
-          "where": "Unlocks the Remote Ctrl skill \"Speed Boost\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Alcatraz island. Climb the ladder to the roof of the main prison building and find the small hole. Drive the Jumper into it, stop it at the spot in the second picture and hack the suitcase from there. Unlocks the skill \"Speed Boost\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 5,
             "credit": "PowerPyx"
           },
           "heading": "Remote Ctrl",
-          "headingNote": "Where you are: open the Research app and press Triangle on a Key Data skill: the map shows the rough search area. Many puzzles need the RC Jumper or the Quadcopter (bought at Hacker HQ); one needs the Environmental RC skill (2 research points). Nothing is missable."
+          "headingNote": "Where you are: open the Research app and press Triangle on a Key Data skill: the map shows the rough search area. Many puzzles need the RC Jumper or the Quadcopter (bought at Hacker HQ); one needs the Environmental RC skill (2 research points). Nothing is missable.",
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471496.jpg",
+              "caption": "hole in the roof",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471511.jpg",
+              "caption": "Jumper spot",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            }
+          ]
         },
         {
           "id": "key-2",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 2: Enhanced Spring",
-          "where": "Unlocks the Remote Ctrl skill \"Enhanced Spring\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Palo Alto. Next to the big building, clear away the boxes (use the forklift, or ram them with a car) and hack the terminal behind them. Then fly the Quadcopter to the tower and hack the antenna. Unlocks the skill \"Enhanced Spring\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 68,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471402.jpg",
+              "caption": "boxes",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471418.jpg",
+              "caption": "antenna",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            }
+          ]
         },
         {
           "id": "key-3",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 3: Expert RC Engineering",
-          "where": "Unlocks the Remote Ctrl skill \"Expert RC Engineering\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Crystal Springs Dam, a guarded area. Take out the guards first. Hack the crane and lower its cage, step in, then hack the crane again to lift yourself onto the roof of the main building. Clear the things that cover the hole in the roof, drop in and take the suitcase. A terminal inside opens the door out. Unlocks the skill \"Expert RC Engineering\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 122,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516608886.jpg",
+              "caption": "crane",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516608901.jpg",
+              "caption": "hole in the roof",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516608917.jpg",
+              "caption": "suitcase",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            }
+          ]
         },
         {
           "id": "key-4",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 4: Remote Gadgets",
-          "where": "Unlocks the Remote Ctrl skill \"Remote Gadgets\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "The Ferry Building in San Francisco. Fly the Quadcopter up to the tower and hack the antenna on its wall. That is all. Unlocks the skill \"Remote Gadgets\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 156,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516609088.jpg",
+              "caption": "antenna",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            }
+          ]
         },
         {
           "id": "key-5",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 5: Engine Override",
-          "where": "Unlocks the Vehicle Hacking skill \"Engine Override\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Embarcadero Center. Drive into the underground car park from the east side and open the gate. A few guards stand near the suitcase: shoot the red containers next to them, or hack the parked cars into them. Unlocks the skill \"Engine Override\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 190,
             "credit": "PowerPyx"
           },
           "heading": "Vehicle Hacking",
-          "headingNote": "Where you are: the same Research app list, next tree."
+          "headingNote": "Where you are: the same Research app list, next tree.",
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471589.jpg",
+              "caption": "car park entrance",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471605.jpg",
+              "caption": "suitcase",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            }
+          ]
         },
         {
           "id": "key-6",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 6: Massive Vehicle Hack",
-          "where": "Unlocks the Vehicle Hacking skill \"Massive Vehicle Hack\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Chinatown. Get the Speed Boost skill first (Key Data 1). In the alley, climb the yellow ladder to the roof and hack the terminal. Then take the Jumper to the highest point of the roof, use the boost and jump into the narrow gap. Drive through the short vent and hack the device at the end. Unlocks the skill \"Massive Vehicle Hack\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 220,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471667.jpg",
+              "caption": "ladder",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471683.jpg",
+              "caption": "gap to aim for",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471698.jpg",
+              "caption": "where you land",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            }
+          ]
         },
         {
           "id": "key-7",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 7: Botnet Savings: Vehicle Hacks",
-          "where": "Unlocks the Vehicle Hacking skill \"Botnet Savings: Vehicle Hacks\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Yerba Buena Island, in a guarded yard with dogs. Send the Jumper in quietly after a look around with the Quadcopter, or clear the guards by hacking cars into them. Take the suitcase. Unlocks the skill \"Botnet Savings: Vehicle Hacks\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 274,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471433.jpg",
+              "caption": "suitcase",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            }
+          ]
         },
         {
           "id": "key-8",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 8: Chopper Retreat Exploit",
-          "where": "Unlocks the Vehicle Hacking skill \"Chopper Retreat Exploit\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "SFMOMA, San Francisco. In the narrow alley between the buildings, take out the one guard. In the dark blue container there is a van: hack it (you need Vehicle Directional Hack) and reverse it out, then walk in and take the suitcase. Unlocks the skill \"Chopper Retreat Exploit\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 313,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471620.jpg",
+              "caption": "alley",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471636.jpg",
+              "caption": "blue container",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            }
+          ]
         },
         {
           "id": "key-9",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 9: Gang War",
-          "where": "Unlocks the Social Engineering skill \"Gang War\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Elmhurst, Oakland. A small back yard with guards and a dog. Stun the dog first, or send in the Jumper. The suitcase stands in the open. Unlocks the skill \"Gang War\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 357,
             "credit": "PowerPyx"
           },
           "heading": "Social Engineering",
-          "headingNote": "Where you are: the same Research app list, next tree."
+          "headingNote": "Where you are: the same Research app list, next tree.",
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516608776.jpg",
+              "caption": "suitcase",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            }
+          ]
         },
         {
           "id": "key-10",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 10: Botnet Savings: Personal Devices",
-          "where": "Unlocks the Social Engineering skill \"Botnet Savings: Personal Devices\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Swan Leavitt Observatory, Silicon Valley. Go to the back. Jump the Jumper over the fence where there is no barbed wire, hack the gate on the right, then go past the guards to the huge antenna. Jump up its ledges to the suitcase. Unlocks the skill \"Botnet Savings: Personal Devices\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 394,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516608745.jpg",
+              "caption": "where to start",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516608761.jpg",
+              "caption": "suitcase",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            }
+          ]
         }
       ]
     },
@@ -489,132 +643,266 @@
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 11: Security System Shutdown",
-          "where": "Unlocks the City Disruption skill \"Security System Shutdown\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "The New Dawn building in San Francisco. Use the Jumper: go around on the water side, jump over the wall and drive to the big patio without being seen. The suitcase is there. Unlocks the skill \"Security System Shutdown\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 433,
             "credit": "PowerPyx"
           },
           "heading": "City Disruption",
-          "headingNote": "Where you are: the Research app list; bring the Quadcopter."
+          "headingNote": "Where you are: the Research app list; bring the Quadcopter.",
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516608823.jpg",
+              "caption": "wall by the water",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516608839.jpg",
+              "caption": "patio",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            }
+          ]
         },
         {
           "id": "key-12",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 12: Botnet Savings: City Hacking",
-          "where": "Unlocks the City Disruption skill \"Botnet Savings: City Hacking\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Fort Point, under the Golden Gate Bridge. The suitcase is in the small locked cabin next to the fort entrance. Open it with the hacking puzzle: its nodes are spread over the bridge, so use the Quadcopter to reach them. When the line is blue, hack the door. Unlocks the skill \"Botnet Savings: City Hacking\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 471,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516608854.jpg",
+              "caption": "cabin",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516608870.jpg",
+              "caption": "nodes on the bridge",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-1-12/z493b6"
+            }
+          ]
         },
         {
           "id": "key-13",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 13: Massive System Crash",
-          "where": "Unlocks the City Disruption skill \"Massive System Crash\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Jack London Square, Oakland. The suitcase is on a guarded roof, up the staircase in the picture. Look around with the Quadcopter first. Clear the roof by hacking things around the guards, or grab the suitcase fast with the Jumper. Unlocks the skill \"Massive System Crash\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 591,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516608792.jpg",
+              "caption": "staircase",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516608808.jpg",
+              "caption": "suitcase",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            }
+          ]
         },
         {
           "id": "key-14",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 14: System Crash Upgrade: Blackout",
-          "where": "Unlocks the City Disruption skill \"System Crash Upgrade: Blackout\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "The Gates Houseboats, Marin. Take over the forklift, park it against the wall as in the picture and raise it all the way. Jump the Jumper onto the top of the forklift, then onto the roof. Hack the door, drive through the small hole on the right and hack the terminal. Go back one room, open the small grate and take the data. Unlocks the skill \"System Crash Upgrade: Blackout\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 698,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471527.jpg",
+              "caption": "forklift spot",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471542.jpg",
+              "caption": "first jump",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471558.jpg",
+              "caption": "terminal",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471574.jpg",
+              "caption": "the data",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            }
+          ]
         },
         {
           "id": "key-15",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 15: Tweaked Blast",
-          "where": "Unlocks the Tinkering skill \"Tweaked Blast\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Lombard Street, San Francisco. On a roof next to the street, under a wooden frame. Fly the Quadcopter to the spot in the picture and hack it from there. Unlocks the skill \"Tweaked Blast\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 735,
             "credit": "PowerPyx"
           },
           "heading": "Tinkering",
-          "headingNote": "Where you are: the same Research app list, next tree."
+          "headingNote": "Where you are: the same Research app list, next tree.",
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471714.jpg",
+              "caption": "Quadcopter spot",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            }
+          ]
         },
         {
           "id": "key-16",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 16: Explosive Optimization",
-          "where": "Unlocks the Tinkering skill \"Explosive Optimization\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Galilei, Silicon Valley, a big guarded site with a sniper on the tower. Climb the blue hut to the right of the site and jump the Jumper over the fence. Drive it to the terminal on the right and hack that. Then go in as Marcus, climb the yellow ladder on the middle tower and hack the red terminal. Last, fly the Quadcopter up to the antenna and hack it. Unlocks the skill \"Explosive Optimization\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 764,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516608932.jpg",
+              "caption": "blue hut",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516608948.jpg",
+              "caption": "jump over the fence",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516608964.jpg",
+              "caption": "red terminal",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516608979.jpg",
+              "caption": "antenna",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            }
+          ]
         },
         {
           "id": "key-17",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 17: Expert Tinkering",
-          "where": "Unlocks the Tinkering skill \"Expert Tinkering\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Vista Point in Marin, by Horseshoe Bay. It is high on the big scaffolding under the road. Take out the guard who walks on top. With the Jumper, climb the group of containers, then jump across to the scaffolding. Follow it to the far end and drop one level to the suitcase. The Enhanced Spring skill (Key Data 2) makes the jump possible. Unlocks the skill \"Expert Tinkering\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 824,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471745.jpg",
+              "caption": "guard on top",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471761.jpg",
+              "caption": "containers",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471776.jpg",
+              "caption": "jump",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471792.jpg",
+              "caption": "suitcase",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            }
+          ]
         },
         {
           "id": "key-18",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 18: Electro Shock Optimization",
-          "where": "Unlocks the Tinkering skill \"Electro Shock Optimization\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Sutro Tower, San Francisco. The suitcase is in a small building in one corner of the guarded area. Come from the rocky side and jump the Jumper over the fence. Find the small hole at the bottom of the building's side wall and drive in. Unlocks the skill \"Electro Shock Optimization\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 866,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516609057.jpg",
+              "caption": "fence",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516609073.jpg",
+              "caption": "hole in the wall",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            }
+          ]
         }
       ]
     },
@@ -628,98 +916,158 @@
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 19: Stun Amp Up",
-          "where": "Unlocks the Marksmanship skill \"Stun Amp Up\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Stanford University, Silicon Valley. On the lower level, open the vent and drive the Jumper in. Hack the terminal inside to start the puzzle. Then fly the Quadcopter around the building and turn each node. Two nodes are under white vans: hack the vans to move them. The last node is by the green door. When it opens, walk in and take the suitcase. Unlocks the skill \"Stun Amp Up\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 969,
             "credit": "PowerPyx"
           },
           "heading": "Marksmanship",
-          "headingNote": "Where you are: the last tree in the Research app list."
+          "headingNote": "Where you are: the last tree in the Research app list.",
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471449.jpg",
+              "caption": "vent",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471464.jpg",
+              "caption": "white van",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471480.jpg",
+              "caption": "green door",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            }
+          ]
         },
         {
           "id": "key-20",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 20: Fast Trigger Finger",
-          "where": "Unlocks the Marksmanship skill \"Fast Trigger Finger\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Prescott, Oakland. A small guarded yard. Look around with the Quadcopter, then drive the Jumper straight to the suitcase and grab it before they destroy it. Unlocks the skill \"Fast Trigger Finger\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 1206,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516609042.jpg",
+              "caption": "suitcase",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            }
+          ]
         },
         {
           "id": "key-21",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 21: Steady Hands",
-          "where": "Unlocks the Marksmanship skill \"Steady Hands\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Kirby Cove, Marin. Find the small guarded tunnel. Drive the Jumper in, or clear the guards first. The suitcase is inside. Unlocks the skill \"Steady Hands\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 1230,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516608995.jpg",
+              "caption": "tunnel",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            }
+          ]
         },
         {
           "id": "key-22",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 22: Keen Eye",
-          "where": "Unlocks the Marksmanship skill \"Keen Eye\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Nudle Park, San Francisco. A small guarded square with only one guard. Drive the Jumper to the orange container, jump over the boxes in its opening and take the suitcase. Unlocks the skill \"Keen Eye\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 1255,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471652.jpg",
+              "caption": "orange container",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            }
+          ]
         },
         {
           "id": "key-23",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 23: Strong Grip",
-          "where": "Unlocks the Marksmanship skill \"Strong Grip\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Coit Tower, San Francisco. A few gangsters guard a small area. The suitcase is behind the wooden frame between the stairs and the hedge. The Jumper is the quiet way in. Unlocks the skill \"Strong Grip\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 1288,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516471730.jpg",
+              "caption": "suitcase (red box)",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            }
+          ]
         },
         {
           "id": "key-24",
           "kind": "collectible",
           "category": "Key Data",
           "name": "Key Data 24: Target Weakness",
-          "where": "Unlocks the Marksmanship skill \"Target Weakness\". The map marks each Key Data spot; the written guide gives no spot description, so use the video at this point for the puzzle solution.",
+          "where": "Cliff House, on the coast in the west of San Francisco. The suitcase is on the upper balcony on the water side. There are many strong guards and a sniper, so do not fight. Call the police or a gang on them as a distraction, then drive the Jumper up the stairs to the balcony. Unlocks the skill \"Target Weakness\".",
           "trophyIds": [
             12
           ],
-          "locationConfirmed": false,
           "video": {
             "url": "https://www.youtube.com/watch?v=TH1hVF7012Q",
             "startSeconds": 1312,
             "credit": "PowerPyx"
-          }
+          },
+          "images": [
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516609010.jpg",
+              "caption": "suitcase",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            },
+            {
+              "url": "https://www.gamepressure.com/watchdogs2/gfx/word/516609026.jpg",
+              "caption": "stairs",
+              "credit": "Game Pressure",
+              "sourcePage": "https://www.gamepressure.com/watchdogs2/key-data-locations-13-24/z593b7"
+            }
+          ]
         }
       ]
     },
@@ -768,63 +1116,79 @@
           "id": "bad-medicine",
           "kind": "trophy",
           "name": "Not the Pizza Guy",
-          "where": "Human Conditions DLC: finish Operation \"Bad Medicine\". Location not confirmed: no guide found.",
+          "where": "Opens after the story mission Eye for an Eye. Start Operation \"Bad Medicine\" (Human Conditions DLC) and play it to the end: follow the Bratva member, meet Jordi at the Hackerspace, get the hackers' data at the construction site while Jordi snipes, then reach the computer on the yacht. While you follow the red truck, do not kill its passenger or the mission ends. The video shows every step.",
           "trophyIds": [
             50
           ],
-          "locationConfirmed": false,
-          "heading": "DLC operations",
-          "headingNote": "Where you are: the DLC operations on your phone."
+          "video": {
+            "url": "https://www.youtube.com/watch?v=pPZnuJN7fOg",
+            "credit": "Tikar"
+          },
+          "heading": "Operations you play alone",
+          "headingNote": "Where you are: free roam. Each one shows in the DedSec app once its story mission is done."
         },
         {
           "id": "automata",
           "kind": "trophy",
           "name": "The Score of Your Life",
-          "where": "Human Conditions DLC: finish Operation \"Automata\". Location not confirmed: no guide found.",
+          "where": "Opens after the story mission Limp Nudle. Start Operation \"Automata\" and play it to the end: meet Wrench on the roof on Russian Hill, get the eye scan and voice files from Azzam's house, steal the car at the WKZ news station and get away from the police.",
           "trophyIds": [
             51
           ],
-          "locationConfirmed": false
+          "video": {
+            "url": "https://www.youtube.com/watch?v=qH2ItlNyKu4",
+            "credit": "Tikar"
+          }
         },
         {
           "id": "caustic",
           "kind": "trophy",
           "name": "Nanotriumph",
-          "where": "Human Conditions DLC: finish Operation \"Caustic Progress\". Location not confirmed: no guide found.",
+          "where": "Opens after the story mission Hacker War. Start Operation \"Caustic Progress\" and play it to the end: you and Lenni look into the company RenSense, then sneak into its lab.",
           "trophyIds": [
             52
           ],
-          "locationConfirmed": false
-        },
-        {
-          "id": "off-hook",
-          "kind": "trophy",
-          "name": "Prize Catch",
-          "where": "Human Conditions DLC: finish Operation \"Off the Hook\". Location not confirmed: no guide found.",
-          "trophyIds": [
-            53
-          ],
-          "locationConfirmed": false
+          "video": {
+            "url": "https://www.youtube.com/watch?v=cU7jllDTC58",
+            "credit": "Tikar"
+          }
         },
         {
           "id": "moscow",
           "kind": "trophy",
           "name": "That Escalated Quickly",
-          "where": "No Compromise DLC: finish Operation \"Moscow Gambit\". Location not confirmed: no guide found.",
+          "where": "Opens after the first part of the story mission Hacker War. Five missions in a row (No Compromise DLC): meet Sitara at the pawn shop and beat Alan, escape the junkyard, get your gear back, destroy the Bratva's drugs and fake DedSec cars near Nudle Park, then the timed race across Marin and the boat.",
           "trophyIds": [
             54
           ],
-          "locationConfirmed": false
+          "video": {
+            "url": "https://www.youtube.com/watch?v=9ev25jio4Ic",
+            "credit": "Tikar"
+          }
+        },
+        {
+          "id": "off-hook",
+          "kind": "trophy",
+          "name": "Prize Catch",
+          "where": "An online co-op operation; it opens after you start the story mission A Walk in the Park. Keep playing the \"Off the Hook\" jobs from the map, alone or with a friend (faster). They repeat. After roughly 10 to 15 of them you get a call and the last job, \"All You Can Eat\", appears. Finish that one. Guides disagree on the exact number.",
+          "trophyIds": [
+            53
+          ],
+          "video": {
+            "url": "https://www.youtube.com/watch?v=r_KUXmXM2wg",
+            "credit": "upnorth77"
+          },
+          "heading": "Online",
+          "headingNote": "Where you are: free roam with an online connection."
         },
         {
           "id": "showdown",
           "kind": "trophy",
           "name": "It's the Final Showd0wn",
-          "where": "Showd0wn (online player vs player) DLC: reach the top win streak bonus. No guide found, and whether this mode still has players in 2026 is unknown.",
+          "where": "Win 4 Showd0wn matches in a row. It is an online mode, two players against two. Play with a good partner, or find 3 other people, take turns and let each pair win 4. For that, everyone goes to Alcatraz and the two pairs queue at the same time, and people in opposite pairs must not be friends on Ubisoft Connect. A win sometimes does not count, so you may need a few more. The trophy can pop a few minutes after the last win. Players still got it in July 2026 on PC; on PlayStation that is not confirmed.",
           "trophyIds": [
             55
-          ],
-          "locationConfirmed": false
+          ]
         }
       ]
     }

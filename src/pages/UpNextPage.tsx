@@ -100,6 +100,7 @@ export function UpNextPage({ data }: { data: TitlesFile }) {
           const next = guide.sections[idx + 1];
           const now = openMissables(section, lookup);
           const soon = next ? openMissables(next, lookup) : [];
+          const later = guide.sections.slice(idx + 2).flatMap((s) => openMissables(s, lookup).map((item) => ({ item, section: s })));
           const label = entry.sectionLabel.toLowerCase().replace(/s$/, '');
           return (
             <div key={entry.slug} class="upnext-card">
@@ -124,7 +125,7 @@ export function UpNextPage({ data }: { data: TitlesFile }) {
                   {now.map((item) => (
                     <li key={item.id}>
                       <a href={`#/game/${entry.slug}/chapters/${section.id}/${item.id}`}>{item.name}</a>
-                      <span class="warn-text small"> · {item.missableNote ?? 'missable'}</span>
+                      <span class="warn-text small"> · {item.missableNote ?? (item.choice ? `pick ${item.choice.pick}` : 'missable')}</span>
                     </li>
                   ))}
                   {soon.map((item) => (
@@ -135,7 +136,16 @@ export function UpNextPage({ data }: { data: TitlesFile }) {
                   ))}
                 </ul>
               ) : (
-                <p class="small done">No missables left in this {label} or the next one.</p>
+                <>
+                  <p class="small done">No missables left in this {label} or the next one.</p>
+                  {later[0] ? (
+                    <p class="small">
+                      Further on:{' '}
+                      <a href={`#/game/${entry.slug}/chapters/${later[0].section.id}/${later[0].item.id}`}>{later[0].item.name}</a> (
+                      {sectionName(guide, later[0].section)}){later.length > 1 ? ` and ${later.length - 1} more` : ''}.
+                    </p>
+                  ) : null}
+                </>
               )}
             </div>
           );

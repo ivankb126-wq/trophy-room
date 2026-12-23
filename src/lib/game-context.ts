@@ -3,7 +3,7 @@
 
 import type { Guide, GuideItem } from '../shared/guide-types.ts';
 import type { GameTrophiesFile, TrackedGame, TrophyInfo } from '../shared/psn-types.ts';
-import { loadGameTrophies } from './data.ts';
+import { loadGameTrophies, trophyVersion } from './data.ts';
 import { provesWholeSet, trophiesCompletedBy, type Lookup } from './guide-progress.ts';
 import { guideFor, loadGuide, useLoaded, type Loaded } from './guides.ts';
 import { isItemTicked, manualTicksFor, setItemTicked, setManualTick, useStore } from './store.ts';
@@ -41,7 +41,7 @@ export function makeLookup(slug: string, gameId: string | undefined, trophyById:
 export function useGameContext(game: TrackedGame): Loaded<GameContext> {
   useStore();
   const guide = useLoaded(guideFor(game.slug) ? game.slug : undefined, loadGuide);
-  const trophies = useLoaded(game.npCommunicationId, loadGameTrophies);
+  const trophies = useLoaded(game.npCommunicationId, loadGameTrophies, trophyVersion());
   if (guide.state !== 'ready') return guide;
   // Trophy data is optional for guide screens: they still work offline without it.
   const file = trophies.state === 'ready' ? trophies.value : null;

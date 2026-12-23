@@ -1,7 +1,7 @@
 // Guides are checked and written to data/guides/ at build time (scripts/guides/build.ts).
 // The small index is loaded at start-up; a full guide is loaded when its game is opened.
 
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import type { Guide, GuideIndexEntry, GuideIndexFile } from '../shared/guide-types.ts';
 
 const base = import.meta.env.BASE_URL;
@@ -43,8 +43,12 @@ export function loadGuide(slug: string): Promise<Guide> {
 
 export type Loaded<T> = { state: 'loading' } | { state: 'error'; message: string } | { state: 'ready'; value: T };
 
-/** Loads something once per key and re-renders when it arrives. */
-export function useLoaded<T>(key: string | undefined, load: (key: string) => Promise<T>): Loaded<T> {
+/**
+ * Loads something once per key and re-renders when it arrives. A new `version` loads it again
+ * in the background: what is on screen stays until the new data is there.
+ */
+export function useLoaded<T>(key: string | undefined, load: (key: string) => Promise<T>, version = 0): Loaded<T> {
+  const shownKey = useRef<string | undefined>(undefined);
   const [result, setResult] = useState<Loaded<T>>({ state: 'loading' });
   useEffect(() => {
     if (!key) {
@@ -52,13 +56,18 @@ export function useLoaded<T>(key: string | undefined, load: (key: string) => Pro
       return;
     }
     let alive = true;
-    setResult({ state: 'loading' });
+    const refresh = shownKey.current === key;
+    if (!refresh) setResult({ state: 'loading' });
     load(key)
-      .then((value) => alive && setResult({ state: 'ready', value }))
-      .catch((err: Error) => alive && setResult({ state: 'error', message: err.message }));
+      .then((value) => {
+        if (!alive) return;
+        shownKey.current = key;
+        setResult({ state: 'ready', value });
+      })
+      .catch((err: Error) => alive && !refresh && setResult({ state: 'error', message: err.message }));
     return () => {
       alive = false;
     };
-  }, [key]);
+  }, [key, version]);
   return result;
 }

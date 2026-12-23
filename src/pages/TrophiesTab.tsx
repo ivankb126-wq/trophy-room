@@ -1,16 +1,15 @@
 ﻿import { useEffect, useState } from 'preact/hooks';
 import type { Guide } from '../shared/guide-types.ts';
-import type { GameTrophiesFile, TrackedGame, TrophyInfo } from '../shared/psn-types.ts';
+import type { TrackedGame, TrophyInfo } from '../shared/psn-types.ts';
 import { Chip, Sheet, TickBox } from '../components/ui.tsx';
-import { loadGameTrophies } from '../lib/data.ts';
+import { loadGameTrophies, trophyVersion } from '../lib/data.ts';
 import { formatDay } from '../lib/games.ts';
-import { itemsForTrophy, itemStatus, isDone } from '../lib/guide-progress.ts';
+import { isDone, isMissable, itemsForTrophy, itemStatus, whereText } from '../lib/guide-progress.ts';
 import { makeLookup } from '../lib/game-context.ts';
 import { guideFor, loadGuide, useLoaded } from '../lib/guides.ts';
 import { getManualTick, getSetting, manualTicksFor, setManualTick, useStore } from '../lib/store.ts';
 import { filterTrophies, formatRarity, trophyState, type TrophyFilter } from '../lib/trophies.ts';
 
-type Load = { state: 'loading' } | { state: 'error'; message: string } | { state: 'ready'; file: GameTrophiesFile };
 
 const GRADE_LABEL = { platinum: 'Platinum', gold: 'Gold', silver: 'Silver', bronze: 'Bronze' } as const;
 
@@ -47,7 +46,6 @@ function TrophyMeta({ t, manual, online }: { t: TrophyInfo; manual: boolean; onl
 export function TrophiesTab({ game, openTrophyId }: { game: TrackedGame; openTrophyId?: number }) {
   useStore();
   const gameId = game.npCommunicationId;
-  const [load, setLoad] = useState<Load>({ state: 'loading' });
   const [filter, setFilterState] = useState<TrophyFilter>(filterMemory.get(game.slug) ?? 'missing');
   const [openId, setOpenId] = useState<number | null>(openTrophyId ?? null);
   const guideLoad = useLoaded(guideFor(game.slug) ? game.slug : undefined, loadGuide);
@@ -57,17 +55,7 @@ export function TrophiesTab({ game, openTrophyId }: { game: TrackedGame; openTro
   }, [openTrophyId]);
   const [, setRevealTick] = useState(0);
 
-  useEffect(() => {
-    if (!gameId) return;
-    let alive = true;
-    setLoad({ state: 'loading' });
-    loadGameTrophies(gameId)
-      .then((file) => alive && setLoad({ state: 'ready', file }))
-      .catch((err: Error) => alive && setLoad({ state: 'error', message: err.message }));
-    return () => {
-      alive = false;
-    };
-  }, [gameId]);
+  const loaded = useLoaded(gameId, loadGameTrophies, trophyVersion());
 
   if (!gameId)
     return (
@@ -76,10 +64,10 @@ export function TrophiesTab({ game, openTrophyId }: { game: TrackedGame; openTro
         on your PlayStation.
       </p>
     );
-  if (load.state === 'loading') return <p class="empty">Loading trophies...</p>;
-  if (load.state === 'error') return <p class="empty">Could not load the trophies ({load.message}). Check your connection and try again.</p>;
+  if (loaded.state === 'loading') return <p class="empty">Loading trophies...</p>;
+  if (loaded.state === 'error') return <p class="empty">Could not load the trophies ({loaded.message}). Check your connection and try again.</p>;
 
-  const { file } = load;
+  const file = loaded.value;
   const showSpoilers = getSetting('showSpoilers');
   const manual = manualTicksFor(gameId);
   const manualIds = new Set(manual.keys());
@@ -286,15 +274,28 @@ function TipBox(props: { t: TrophyInfo; gameId: string; slug: string; guide: Gui
   const online = guide.onlineTrophyIds?.includes(t.id) ?? false;
   const linked = itemsForTrophy(guide, t.id);
   const lookup = makeLookup(props.slug, props.gameId, new Map(props.trophies.map((x) => [x.id, x])), guide);
+  // No separate tip: show what the guide card for this trophy says.
+  const card = (linked.find((l) => l.item.kind === 'trophy') ?? (linked.length === 1 ? linked[0] : undefined))?.item;
+  const missable = tip?.missable || linked.some((l) => isMissable(l.item));
+  const tipText =
+    tip?.tip ??
+    whereText(card) ??
+    (t.grade === 'platinum'
+      ? 'Comes on its own once you have every other trophy of the base game.'
+      : linked.length
+        ? 'Do these steps in the guide:'
+        : 'The guide has no tip for this trophy yet.');
+  const note = !tip && card?.missable ? card.missableNote : undefined;
   const doneCount = linked.filter((l) => isDone(itemStatus(l.item, lookup))).length;
   return (
     <div class="tip-box">
       <p class="tip-title">
-        How to get it{tip?.missable ? <span class="warn-text"> · missable</span> : null}
+        How to get it{missable ? <span class="warn-text"> · missable</span> : null}
         {online ? <span class="online-tag"> · needs online play</span> : null}
       </p>
       {online && guide.overview.onlineTrophies ? <p class="small">{guide.overview.onlineTrophies.replace(/\.$/, '')}.</p> : null}
-      {props.hidden ? <p>Reveal the trophy to see the tip.</p> : <p>{tip?.tip ?? 'The guide has no tip for this trophy yet.'}</p>}
+      {props.hidden ? <p>Reveal the trophy to see the tip.</p> : <p>{tipText}</p>}
+      {note && !props.hidden ? <p class="warn-text small">Missable: {note}</p> : null}
       {linked.length && !props.hidden ? (
         <>
           <p class="tip-linked hand">

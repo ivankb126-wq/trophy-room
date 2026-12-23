@@ -60,7 +60,7 @@ export function ItemCard(props: {
       {props.expanded ? (
         <div class="item-body">
           {item.where ? (
-            <p class={`item-where${unconfirmed ? ' unconfirmed' : ''}`}>{unconfirmed ? `Location not confirmed. ${item.where}` : item.where}</p>
+            <p class={`item-where${unconfirmed ? ' unconfirmed' : ''}`}>{unconfirmed && !/not confirmed/i.test(item.where) ? `Location not confirmed. ${item.where}` : item.where}</p>
           ) : unconfirmed ? (
             <p class="item-where unconfirmed">Location not confirmed.</p>
           ) : null}

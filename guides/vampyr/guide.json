@@ -488,7 +488,9 @@
           "where": "Pops at the end if no named, non-hostile citizen was embraced or killed, on Normal or Hard.",
           "trophyIds": [
             22
-          ]
+          ],
+          "missable": true,
+          "missableNote": "One embraced or killed citizen loses it for this playthrough."
         }
       ]
     },

@@ -11,7 +11,7 @@
     "onlineTrophies": "Breach needs a connection. Whether its servers still work in 2026 is not confirmed",
     "missableTrophies": "Many: there is no mission select. Each missable item says when it is lost",
     "difficultyTrophies": "I Never Asked For This (hardest, permadeath)",
-    "notes": "The DLC trophies (System Rift, A Criminal Past and the Breach DLC) have no guide that I could reach: they are listed with their trophy text only, marked \"Location not confirmed\". Helle's side story (01011000) now has steps from Gamer Guides.",
+    "notes": "System Rift and A Criminal Past now have full steps from the Prima Games walkthrough. The Breach DLC steps come from the Prima pages and trophy videos; two of them (Ghost servers and Expansion Items) have no written guide. Helle's side story (01011000) now has steps from Gamer Guides.",
     "platinumEstimate": {
       "difficulty": 4.5,
       "hoursMin": 50,
@@ -61,7 +61,7 @@
         },
         {
           "id": "s3-2",
-          "text": "System Rift and A Criminal Past from the main menu."
+          "text": "System Rift and A Criminal Past from the main menu. In both, kill nobody and save before every risky room, so one playthrough of each is enough."
         }
       ]
     }
@@ -115,6 +115,31 @@
       "title": "PowerPyx: eBook video",
       "url": "https://www.youtube.com/watch?v=kZZZs8BtB3U",
       "kind": "video"
+    },
+    {
+      "title": "Prima Games: System Rift walkthrough",
+      "url": "https://primagames.com/eguides/deus-ex-mankind-divided-eguide/dlc/system-rift-dlc/gain-access-to-the-palisade-bank",
+      "kind": "guide"
+    },
+    {
+      "title": "Prima Games: A Criminal Past walkthrough",
+      "url": "https://primagames.com/eguides/deus-ex-mankind-divided-eguide/dlc/a-criminal-past-dlc/get-to-cellblock-b",
+      "kind": "guide"
+    },
+    {
+      "title": "Prima Games: Breach",
+      "url": "https://primagames.com/eguides/deus-ex-mankind-divided-eguide/into-the-breach/the-basics-of-breach",
+      "kind": "guide"
+    },
+    {
+      "title": "Deus Ex Wiki: A Criminal Past walkthrough",
+      "url": "https://deusex.fandom.com/wiki/A_Criminal_Past_walkthrough",
+      "kind": "guide"
+    },
+    {
+      "title": "DTG Reviews: the basketball in A Criminal Past",
+      "url": "https://www.dtgre.com/2017/03/find-basketball-in-deus-ex-mankind.html",
+      "kind": "guide"
     }
   ],
   "platform": "PS4",
@@ -781,124 +806,133 @@
       "run": "r3",
       "items": [
         {
-          "id": "hourglass",
-          "kind": "trophy",
-          "name": "Hourglass",
-          "where": "Breach: complete 10 Santeau servers. Location not confirmed: no guide found for this DLC.",
-          "trophyIds": [
-            59
-          ],
-          "locationConfirmed": false,
-          "heading": "Breach expansion",
-          "headingNote": "Where you are: the main menu, Breach mode."
-        },
-        {
-          "id": "ashes",
-          "kind": "trophy",
-          "name": "Ashes to Ashes",
-          "where": "Breach: complete the Santeau darknet file. Location not confirmed: no guide found for this DLC.",
-          "trophyIds": [
-            60
-          ],
-          "locationConfirmed": false
-        },
-        {
-          "id": "baggage",
-          "kind": "trophy",
-          "name": "Excess Baggage Fees",
-          "where": "Breach: finish a server with 6 expansion items active at once. Location not confirmed: no guide found for this DLC.",
-          "trophyIds": [
-            61
-          ],
-          "locationConfirmed": false
-        },
-        {
           "id": "emperor",
           "kind": "trophy",
           "name": "Data Emperor",
-          "where": "Breach: complete 5 Tier 4 servers. Location not confirmed: no guide found for this DLC.",
+          "where": "Open Tier 4, the network after Tier 3, and finish any 5 of its servers. Only the main goal of each server counts, so skip the extra goals.",
           "trophyIds": [
             62
           ],
-          "locationConfirmed": false
-        },
-        {
-          "id": "dash-40",
-          "kind": "trophy",
-          "name": "The 40-Yard Digital Dash",
-          "where": "Breach: succeed at 3 Data Sphere deliveries. Location not confirmed: no guide found for this DLC.",
-          "trophyIds": [
-            63
-          ],
-          "locationConfirmed": false
-        },
-        {
-          "id": "picus-file",
-          "kind": "trophy",
-          "name": "Camera, Action, Red-Handed",
-          "where": "Breach: complete the PICUS darknet file. Location not confirmed: no guide found for this DLC.",
-          "trophyIds": [
-            64
-          ],
-          "locationConfirmed": false
+          "heading": "Servers to finish",
+          "headingNote": "Where you are: the main menu, Breach mode. This all needs an online connection, and whether Breach still works in 2026 is not confirmed, so check that first."
         },
         {
           "id": "picus",
           "kind": "trophy",
           "name": "A Heist of Olympic Proportions",
-          "where": "Breach: complete 5 PICUS servers. Location not confirmed: no guide found for this DLC.",
+          "where": "Finish 5 servers marked PICUS. Each server on the network map shows its company when you select it. Only the main goal counts.",
           "trophyIds": [
             65
-          ],
-          "locationConfirmed": false
+          ]
         },
         {
           "id": "ghost",
           "kind": "trophy",
           "name": "Bad Sector",
-          "where": "Breach: complete 5 Ghost servers. Location not confirmed: no guide found for this DLC.",
+          "where": "Finish 5 servers marked Ghost on the network map. No written guide explains them, so select a server to see its company and rules before you start.",
           "trophyIds": [
             66
           ],
           "locationConfirmed": false
         },
         {
+          "id": "hourglass",
+          "kind": "trophy",
+          "name": "Hourglass",
+          "where": "Finish 10 servers marked Santeau on the network map. Only the main goal of each one counts.",
+          "trophyIds": [
+            59
+          ]
+        },
+        {
+          "id": "picus-file",
+          "kind": "trophy",
+          "name": "Camera, Action, Red-Handed",
+          "where": "A Darknet File is a small story: talk to the Ripper who offers it, pay the credits, then clear all of its servers. Do the PICUS one from start to end. The video shows all of it.",
+          "trophyIds": [
+            64
+          ],
+          "video": {
+            "url": "https://www.youtube.com/watch?v=JbucGLZKSMc",
+            "credit": "Fire Hawk Plays"
+          },
+          "heading": "Darknet Files",
+          "headingNote": "Where you are: Breach, the network map. A Darknet File shows as a message from another Ripper."
+        },
+        {
+          "id": "ashes",
+          "kind": "trophy",
+          "name": "Ashes to Ashes",
+          "where": "The Santeau Darknet File, the last and hardest one. Do it after the PICUS file, with your best weapons and augmentations. The video shows all of it (48 minutes).",
+          "trophyIds": [
+            60
+          ],
+          "video": {
+            "url": "https://www.youtube.com/watch?v=LlxOGBPXAf0",
+            "credit": "Fire Hawk Plays"
+          }
+        },
+        {
+          "id": "dash-40",
+          "kind": "trophy",
+          "name": "The 40-Yard Digital Dash",
+          "where": "Some Tier 4 servers ask you to carry a Data Sphere to a drop point. Do that 3 times. The video shows one.",
+          "trophyIds": [
+            63
+          ],
+          "video": {
+            "url": "https://www.youtube.com/watch?v=tHZTzZCZV-s",
+            "credit": "PSTHC"
+          },
+          "heading": "Things to do inside a server",
+          "headingNote": "Where you are: any server with the right thing in it. Look at the planner screen before you start."
+        },
+        {
           "id": "cube",
           "kind": "trophy",
           "name": "Fire Sale",
-          "where": "Breach: destroy 2 enemies at once with a red Unstable Cube. Location not confirmed: no guide found for this DLC.",
+          "where": "Find a server with red, explosive cubes. Wait until two enemies stand next to one, then shoot it so both die in the same blast. It does not always count, so try again if nothing pops.",
           "trophyIds": [
             67
           ],
-          "locationConfirmed": false
+          "video": {
+            "url": "https://www.youtube.com/watch?v=n34d7eV2ivI",
+            "credit": "Starfish"
+          }
         },
         {
           "id": "titan-aug",
           "kind": "trophy",
           "name": "Burning Neodymium",
-          "where": "Breach: kill a Prime Unit while Titan.aug is active. Location not confirmed: no guide found for this DLC.",
+          "where": "A Prime Unit is the boss in servers with the goal \"Boss\". Put Titan.aug in your loadout, get the boss almost dead, turn Titan on and finish it while it is still active.",
           "trophyIds": [
             68
           ],
-          "locationConfirmed": false
+          "video": {
+            "url": "https://www.youtube.com/watch?v=swg3QdN7kBs",
+            "credit": "cr1s"
+          }
         },
         {
           "id": "alarm-cancel",
           "kind": "trophy",
           "name": "Not The Rippers You Are Looking For",
-          "where": "Breach: use Alarm_Cancel.pkg in a server. Location not confirmed: no guide found for this DLC.",
+          "where": "Alarm_Cancel.pkg is an item from Booster Packs in the Breach store. Put it in your loadout before a server and use it there. If nothing pops, set off an alarm first, then use it.",
           "trophyIds": [
             69
           ],
-          "locationConfirmed": false
+          "video": {
+            "url": "https://www.youtube.com/watch?v=0b0dQW65J9w",
+            "credit": "Starfish"
+          }
         },
         {
-          "id": "win-challenges",
+          "id": "baggage",
           "kind": "trophy",
-          "name": "Now I'm Feeling A Little Motivated",
-          "where": "Breach: win 3 challenges against other players. Location not confirmed: no guide found for this DLC.",
+          "name": "Excess Baggage Fees",
+          "where": "Expansion Items are the newer items added with the Breach updates. They come from Booster Packs. Once you own 6, put all 6 into your loadout on the planner screen and finish one easy server. No written guide lists which items count.",
           "trophyIds": [
-            70
+            61
           ],
           "locationConfirmed": false
         },
@@ -906,11 +940,21 @@
           "id": "send-challenges",
           "kind": "trophy",
           "name": "You're Not Worthy As My Opponent",
-          "where": "Breach: send 3 challenges. Location not confirmed: no guide found for this DLC.",
+          "where": "After you finish a server, the results screen has a button to send it as a challenge to another player. Send 3 (that is also the limit for one day). The button only appears after you have played a fair part of the Breach story.",
           "trophyIds": [
             71
           ],
-          "locationConfirmed": false
+          "heading": "Challenges",
+          "headingNote": "Where you are: the results screen after a server, and the challenge list on the network map."
+        },
+        {
+          "id": "win-challenges",
+          "kind": "trophy",
+          "name": "Now I'm Feeling A Little Motivated",
+          "where": "Win 3 challenges. You win one you received by beating its score or time in at most 3 tries. You also win one you sent when the other player fails. Open your challenges from the network map. They run out after five days.",
+          "trophyIds": [
+            70
+          ]
         }
       ]
     },
@@ -921,86 +965,102 @@
       "run": "r3",
       "items": [
         {
-          "id": "rift-data",
+          "id": "rift-pacifist",
           "kind": "trophy",
-          "name": "Extract The Data...",
-          "where": "Get the data Pritchard wants from inside the Palisade Blade. Location not confirmed: no guide found for this DLC.",
+          "name": "Clean Sweep",
+          "where": "Kill nobody in the whole DLC. Knock people out with a stun gun or a quiet takedown instead, or sneak past. Put your first Praxis points into quiet legs, the arm upgrades (punch through walls, move heavy things) and hacking level 3. Keep a manual save before every risky room.",
           "trophyIds": [
-            51
+            58
           ],
-          "locationConfirmed": false,
-          "heading": "System Rift",
-          "headingNote": "Where you are: the main menu, Jensen Stories."
-        },
-        {
-          "id": "rift-truth",
-          "kind": "trophy",
-          "name": "Expose The Truth!",
-          "where": "Decide what to do with the evidence you found. Location not confirmed: no guide found for this DLC.",
-          "trophyIds": [
-            52
-          ],
-          "locationConfirmed": false
-        },
-        {
-          "id": "rift-murder",
-          "kind": "trophy",
-          "name": "Murder He Wrote",
-          "where": "Find every piece of evidence about the Saridakis murder. Location not confirmed: no guide found for this DLC.",
-          "trophyIds": [
-            53
-          ],
-          "locationConfirmed": false
-        },
-        {
-          "id": "rift-desk",
-          "kind": "trophy",
-          "name": "Help Desk",
-          "where": "Get the Blade lobby desk clerk to help you past security. Location not confirmed: no guide found for this DLC.",
-          "trophyIds": [
-            54
-          ],
-          "locationConfirmed": false
-        },
-        {
-          "id": "rift-figure",
-          "kind": "trophy",
-          "name": "Go Figure",
-          "where": "Plant ShadowChild's figurine. Location not confirmed: no guide found for this DLC.",
-          "trophyIds": [
-            55
-          ],
-          "locationConfirmed": false
+          "missable": true,
+          "missableNote": "One kill anywhere in System Rift loses it for this playthrough.",
+          "heading": "Whole DLC: no kills",
+          "headingNote": "Where you are: the main menu, Jensen Stories, System Rift. Keep this one in mind from the first minute."
         },
         {
           "id": "rift-slaw",
           "kind": "trophy",
           "name": "Knock Knock",
-          "where": "Get Slaw to open the security door inside the Palisade Blade. Location not confirmed: no guide found for this DLC.",
+          "where": "In the Zátopek bar at the start, do not threaten or hurt Slaw. Much later, inside the Palisade Blade on floor 2F, sneak across the atrium to the door \"West Corridor Maintenance and Utilities\" and walk around the corner. Slaw is there and opens the security door for you. Then knock him out, as he asks, or he alerts the guards. If you hurt him in the bar, you need the Social Enhancer: pick Scold, then bring him the personnel file from Sonja Kratochvil's desk in Human Resources.",
           "trophyIds": [
             56
           ],
-          "locationConfirmed": false
+          "video": {
+            "url": "https://www.youtube.com/watch?v=LHKRt3omUSU",
+            "credit": "ThePlatinumCollector"
+          },
+          "missable": true,
+          "missableNote": "It depends on how you treat Slaw in the Zátopek bar at the very start. If you kill him there, it is gone.",
+          "heading": "Outside: before you enter the Blade",
+          "headingNote": "Where you are: Blade Plaza, with the Zátopek bar, Konverz Kafé and ShadowChild's apartment. All three depend on what you do here."
+        },
+        {
+          "id": "rift-desk",
+          "kind": "trophy",
+          "name": "Help Desk",
+          "where": "In ShadowChild's apartment, pick \"Help how?\" when you talk to her. She tells you about a contact called Baba-Yaga 50. Then walk into the Blade lobby, talk to the clerk at the front desk and pick \"Baba-Yaga 50\". The clerk turns off the laser gate.",
+          "trophyIds": [
+            54
+          ],
+          "video": {
+            "url": "https://www.youtube.com/watch?v=KqdKQ02gwX8",
+            "credit": "ThePlatinumCollector"
+          },
+          "missable": true,
+          "missableNote": "You must pick \"Help how?\" with ShadowChild first, or the option with the clerk never shows."
+        },
+        {
+          "id": "rift-murder",
+          "kind": "trophy",
+          "name": "Murder He Wrote",
+          "where": "Four pieces of evidence. First start the quest: after the Konverz Kafé, talk to Niko Saridakis on the front steps of the Palisade Blade and ask him everything (he only comes if you caused no fight in the street). Then, inside: 1) Leona Rosolova's computer on 3F, password TRUSTNO1, read her mail. 2) That mail sends you to Server Chamber 209. 3) In chamber 209 (upper left on the server plan, up the stairs on the left, door B) take the Pocket Secretary on the floor by the back wall. The room is full of gas, so have the Implanted Rebreather. 4) In Masaaki Oshiro's private workstation, move the two archive boxes on the cabinet to the right and take the Pocket Secretary.",
+          "trophyIds": [
+            53
+          ],
+          "missable": true,
+          "missableNote": "Talk to Niko before you go into the Blade, and get the last evidence before you sit in the NSN chair."
+        },
+        {
+          "id": "rift-figure",
+          "kind": "trophy",
+          "name": "Go Figure",
+          "where": "Say yes when ShadowChild asks you to plant her figurine. In the Blade, go to Leona Rosolova's office on floor 3F: past the guard and the worker in the east corridor, crawl through the stack of crates, then punch through the heavy grate at the end. Put the figurine on the marked spot on her desk. Do it before you use her computer, because ShadowChild then gives you the password (TRUSTNO1).",
+          "trophyIds": [
+            55
+          ],
+          "missable": true,
+          "missableNote": "Plant it while you are on floor 3F, before you go on to the server chambers.",
+          "heading": "Inside the Palisade Blade",
+          "headingNote": "Where you are: floors 1F to 3F, then the server chambers. The code for the airshaft doors is 8153."
         },
         {
           "id": "rift-heateye",
           "kind": "trophy",
           "name": "Too Hot to Handle",
-          "where": "Get through the server chamber without being seen by HeatEye cameras or enemies. Location not confirmed: no guide found for this DLC.",
+          "where": "This is the room above the funicular, with three ceiling turrets and one walking robot. They see heat. Save first. Run right at once to the red crate, then move only over the red floor panels, which hide your heat, until you reach the far door. If you are seen, reload the save.",
           "trophyIds": [
             57
           ],
-          "locationConfirmed": false
+          "missable": true,
+          "missableNote": "Save before you enter. If a camera or enemy detects you, reload."
         },
         {
-          "id": "rift-pacifist",
+          "id": "rift-data",
           "kind": "trophy",
-          "name": "Clean Sweep",
-          "where": "Finish System Rift without killing anyone. Location not confirmed: no guide found for this DLC.",
+          "name": "Extract The Data...",
+          "where": "Story, you cannot miss it. In the server farm, open chamber 204 from the control console (hack the two blue terminals), then use the Pass-Port on the terminal inside. Take the new Pass-Port, open Oshiro's workstation, use his voice recording on the wall panel and use the Pass-Port on the mainframe. After that, sit in the NSN chair and follow the story.",
           "trophyIds": [
-            58
-          ],
-          "locationConfirmed": false
+            51
+          ]
+        },
+        {
+          "id": "rift-truth",
+          "kind": "trophy",
+          "name": "Expose The Truth!",
+          "where": "Story, you cannot miss it. After you escape through the hatch in the floor, you talk to Pritchard in Jensen's apartment. Any answer gives the trophy.",
+          "trophyIds": [
+            52
+          ]
         }
       ]
     },
@@ -1011,106 +1071,126 @@
       "run": "r3",
       "items": [
         {
-          "id": "cp-finish",
-          "kind": "trophy",
-          "name": "A Criminal Past",
-          "where": "Finish the DLC. Location not confirmed: no guide found for this DLC.",
-          "trophyIds": [
-            72
-          ],
-          "locationConfirmed": false,
-          "heading": "A Criminal Past",
-          "headingNote": "Where you are: the main menu, Jensen Stories."
-        },
-        {
           "id": "cp-clean",
           "kind": "trophy",
           "name": "Winners Don't Use Drugs (or Biocells)",
-          "where": "Finish without using the Fixer Pill or the Altered Biocell. Location not confirmed: no guide found for this DLC.",
+          "where": "Two things to refuse in one playthrough: say no when the Fixer offers you his pill in the yard, and never use the Altered Biocell (give it to Red Shoes instead, see A Just Cause). You can still accept the Fixer's delivery job. Without the pill or the Biocell, using your augmentations hurts, so play the DLC with weapons, stealth and hacking.",
           "trophyIds": [
             73
           ],
-          "locationConfirmed": false
+          "missable": true,
+          "missableNote": "Refuse the Fixer's pill and never use the Altered Biocell.",
+          "heading": "Whole DLC: two rules",
+          "headingNote": "Where you are: the main menu, Jensen Stories, A Criminal Past. Decide on these before you start."
         },
         {
           "id": "cp-nokill",
           "kind": "trophy",
           "name": "Code of Conduct",
-          "where": "Finish without killing anyone. Location not confirmed: no guide found for this DLC.",
+          "where": "Kill nobody in the whole DLC: stun gun and takedowns only. Do not turn the turrets on the guards; whether those deaths count is not confirmed. At the end, on the landing pad, avoid the fight with Guerrero: pick Challenge, then Persuade or Blackmail. Those two only appear if you found evidence (see the Fixer card below).",
           "trophyIds": [
             74
           ],
-          "locationConfirmed": false
-        },
-        {
-          "id": "cp-ball",
-          "kind": "trophy",
-          "name": "Don't Reach, Kid",
-          "where": "Find the basketball and put it in the hoop. Location not confirmed: no guide found for this DLC.",
-          "trophyIds": [
-            75
-          ],
-          "locationConfirmed": false
-        },
-        {
-          "id": "cp-mejia",
-          "kind": "trophy",
-          "name": "Smooth Like Soap",
-          "where": "Reach Mejia in Cell Block B without an alarm. Location not confirmed: no guide found for this DLC.",
-          "trophyIds": [
-            76
-          ],
-          "locationConfirmed": false
-        },
-        {
-          "id": "cp-confess",
-          "kind": "trophy",
-          "name": "Objection!",
-          "where": "Get Mejia to confess to killing Wilburg. Location not confirmed: no guide found for this DLC.",
-          "trophyIds": [
-            77
-          ],
-          "locationConfirmed": false
+          "video": {
+            "url": "https://www.youtube.com/watch?v=aAmXuQmsAAg",
+            "credit": "nekov4ego"
+          },
+          "missable": true,
+          "missableNote": "One kill loses it for this playthrough. The last risk is Guerrero on the landing pad."
         },
         {
           "id": "cp-trade",
           "kind": "trophy",
           "name": "Quid Pro Quo",
-          "where": "Help an inmate by making a trade. Location not confirmed: no guide found for this DLC.",
+          "where": "Right at the start. In cell A-315, on your floor (3), open the secret panel and take the whiskey. Go down to level 1 and talk to the prisoner by the door to the yard. Trade him the whiskey for a Multi-Tool.",
           "trophyIds": [
             78
           ],
-          "locationConfirmed": false
+          "heading": "Cell Block A and the yard",
+          "headingNote": "Where you are: your cell, A-318 on level 3. You have no augmentations yet."
         },
         {
-          "id": "cp-jumpsuit",
+          "id": "cp-ball",
           "kind": "trophy",
-          "name": "Dressed for the Occasion",
-          "where": "Blend in with the right prisoner jumpsuit. Location not confirmed: no guide found for this DLC.",
+          "name": "Don't Reach, Kid",
+          "where": "The basketball is in the locked Laundry Room on level 1 of Cell Block A, next to the showers. Open it with the Multi-Tool from Quid Pro Quo, or with the code 6014 (from the toy fox in the shower room towel hamper). It is a restricted room, so wait until no guard or camera is looking. Carry the ball out to the yard and throw it into the hoop.",
           "trophyIds": [
-            79
+            75
           ],
-          "locationConfirmed": false
+          "video": {
+            "url": "https://www.youtube.com/watch?v=xLMikga7HY4",
+            "credit": "ThePlatinumCollector"
+          }
         },
         {
           "id": "cp-biocell",
           "kind": "trophy",
           "name": "A Just Cause",
-          "where": "Decide what to do with the Altered Biocell. Location not confirmed: no guide found for this DLC.",
+          "where": "In the yard, talk to the Fixer, pick Dig Deeper and accept his delivery. Search the toy fox in cell A-309, then the one in the shower room towel hamper (code 6014), then the one in the Laundry Room: that one holds the Altered Biocell. Now decide. Best choice: tell Flossy in cell A-212 about it, then give it to Red Shoes, who is in the cage in the Block B yard. That makes the later part of the prison easier and keeps \"Winners Don't Use Drugs\" possible.",
           "trophyIds": [
             80
+          ]
+        },
+        {
+          "id": "cp-jumpsuit",
+          "kind": "trophy",
+          "name": "Dressed for the Occasion",
+          "where": "Put on the yellow Block B jumpsuit. It hangs in a locker in the Maintenance Room between Cell Blocks A and B. Flossy's map leads there, and his keycard opens the gate. The door code is 3499 (from the Pocket Secretary on the main desk in the Block A Security Office). A camera watches the door, so stay crouched and move behind a crate.",
+          "trophyIds": [
+            79
           ],
-          "locationConfirmed": false
+          "heading": "Into Cell Block B",
+          "headingNote": "Where you are: the alley between the two cell blocks."
+        },
+        {
+          "id": "cp-mejia",
+          "kind": "trophy",
+          "name": "Smooth Like Soap",
+          "where": "Mejia is in the Block B Shower Room on level 1. Reach him with no alarm. Wear the yellow jumpsuit first. Go to cell B-204, remove the panel behind the toilet and follow the vent to the Supply Room next to the showers. Turn off the cameras and turrets in the Block B Security Office before (back door code 3014). Then step across into the Shower Room and go downstairs.",
+          "trophyIds": [
+            76
+          ],
+          "video": {
+            "url": "https://www.youtube.com/watch?v=THdVsHFPPGY",
+            "credit": "ThePlatinumCollector"
+          },
+          "missable": true,
+          "missableNote": "Save before you enter Block B. If an alarm goes off, reload."
+        },
+        {
+          "id": "cp-confess",
+          "kind": "trophy",
+          "name": "Objection!",
+          "where": "Find two Pocket Secretaries before you open Guerrero's cell. 1) \"Schedule Change\": in a drawer in the Processing security office in the Tower. 2) \"Recovered Turret Command Logs\": in the floor safe in the security office upstairs from Solitary Confinement. Read both. Then unlock cell S-04, ask Mejia (Guerrero) everything, and he admits it.",
+          "trophyIds": [
+            77
+          ],
+          "video": {
+            "url": "https://www.youtube.com/watch?v=Mt991Fb5Vdc",
+            "credit": "ThePlatinumCollector"
+          },
+          "missable": true,
+          "missableNote": "Get and read both Pocket Secretaries before you release Guerrero from cell S-04.",
+          "heading": "After the riot",
+          "headingNote": "Where you are: the Tower, then Administration and the roof."
         },
         {
           "id": "cp-fixer",
           "kind": "trophy",
           "name": "Umlauts or no Umlauts",
-          "where": "Decide the Fixer's fate. Location not confirmed: no guide found for this DLC.",
+          "where": "Story, on the landing pad at the end. The Fixer lives or dies depending on how you handle Guerrero. To save the Fixer and avoid a fight: pick Challenge, then any answer, then Blackmail (with all three pieces of evidence) or Persuade (with one or two; then Identify, and Identify again). The evidence: his psychology file (floor of Room 106, Administration), the weekly list on Stenger's body in the Infirmary, and the recording in Stenger's office safe.",
           "trophyIds": [
             81
-          ],
-          "locationConfirmed": false
+          ]
+        },
+        {
+          "id": "cp-finish",
+          "kind": "trophy",
+          "name": "A Criminal Past",
+          "where": "Story, you cannot miss it. Shut down the tracking system in the Warden's Office (code 2027), turn off both anti-aircraft guns on the roof, meet Guerrero on the landing pad, then walk under the transport and pick Take Off.",
+          "trophyIds": [
+            72
+          ]
         }
       ]
     }

@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { Ajv } from 'ajv';
+import { isMissable } from '../../src/lib/guide-progress.ts';
 import type { Guide, GuideIndexEntry } from '../../src/shared/guide-types.ts';
 
 const schemaPath = fileURLToPath(new URL('../../guides/guide.schema.json', import.meta.url));
@@ -128,14 +129,14 @@ export function validateGuide(data: unknown, ctx: GuideContext): GuideReport {
 export function indexEntry(slug: string, guide: Guide): GuideIndexEntry {
   const items = guide.sections.flatMap((s) => s.items);
   const missableTrophyIds = new Set<number>();
-  for (const item of items) if (item.missable) for (const t of item.trophyIds ?? []) missableTrophyIds.add(t);
+  for (const item of items) if (isMissable(item)) for (const t of item.trophyIds ?? []) missableTrophyIds.add(t);
   for (const tip of guide.trophyTips ?? []) if (tip.missable) missableTrophyIds.add(tip.trophyId);
   return {
     slug,
     title: guide.title,
     ...(guide.npCommunicationId ? { npCommunicationId: guide.npCommunicationId } : {}),
     sectionLabel: guide.sectionLabel ?? 'Chapters',
-    missableItemCount: items.filter((i) => i.missable).length,
+    missableItemCount: items.filter(isMissable).length,
     missableTrophyIds: [...missableTrophyIds].sort((a, b) => a - b),
     onlineTrophyIds: [...(guide.onlineTrophyIds ?? [])].sort((a, b) => a - b),
     coopOnly: guide.coopOnly ?? false,
