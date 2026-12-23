@@ -13,7 +13,7 @@
     "onlineTrophies": "None",
     "glitchyTrophies": "None listed; readers say Archivist can be fussy about notes",
     "difficultyTrophies": "None: play on the easiest difficulty if you like",
-    "notes": "The Vatican, Gizeh, Sukhothai and The Order of Giants are split into parts in the order you walk them (V1, G1, S1, R1 and so on), with every collectible, mystery and fieldwork mission in the part where you meet it. Nothing is missable: whatever you skip can be picked up in free roam.",
+    "notes": "The Vatican, Gizeh, Sukhothai and The Order of Giants are split into parts in the order you walk them (V1, G1, S1, R1 and so on), with every collectible, mystery and fieldwork mission in the part where you meet it. Nothing is missable: whatever you skip can be picked up in free roam. Every puzzle, safe and mystery has its solution on its own card.",
     "platinumEstimate": {
       "difficulty": 3,
       "hoursMin": 40,
@@ -699,7 +699,21 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: The Bulls of Blood",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "1. Read the notes on the previous cards.\n2. In Sale di Clemente go to the north wall. A hidden door has a painting on each side.\n3. Turn both paintings 180 degrees (upside down), so the red bulls are on top and face each other. The door opens.\n4. Take the letter on the small table inside.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-313.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-bulls-of-blood-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-314.jpg",
+              "caption": "hidden door",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-bulls-of-blood-walkthrough/"
+            }
+          ],
           "trophyIds": [
             16
           ]
@@ -1600,7 +1614,21 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: A Snake in the Garden",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "1. Go to the bookcase on the north side of the office.\n2. Pull the books in this order: Crown, Triangle, Wheel, Sun.\n3. A panel opens and a platform rises with the last note. Take it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1171.jpg",
+              "caption": "bookcase",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-snake-in-the-garden-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1172.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-snake-in-the-garden-walkthrough/"
+            }
+          ],
           "trophyIds": [
             16
           ]
@@ -2214,6 +2242,32 @@
             23,
             24,
             45
+          ]
+        },
+        {
+          "id": "v-p-wounds",
+          "kind": "step",
+          "name": "Five wounds puzzle",
+          "where": "1. Pour wine in the basin in front of the big mural of Jesus on the cross. Five levers appear.\n2. Pour wine in the basin at each of the other murals too. Each one shows a number.\n3. Room with the statue of Longinus: the gate shuts behind you. Take a candlestick from the wall and smash the weak wall to get out.\n4. Set the levers. Both hands: II. The side: III. Foot on your left: III. Foot on your right: IV.\n5. The mural turns and a tunnel opens. Take the old bust from the Holy Chalice basin with you.\n6. In the tunnel go right at the T-junction and put the bust on the empty pedestal. The gate next to it opens.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-777.jpg",
+              "caption": "hand lever",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-779.jpg",
+              "caption": "foot levers",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-783.jpg",
+              "caption": "pedestal",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/"
+            }
           ]
         },
         {
@@ -2913,7 +2967,7 @@
           "kind": "collectible",
           "category": "Adventure Book",
           "name": "Adventure Book: Cutman",
-          "where": "In the safe you open in the Secret of Secrets mystery. Learning it costs 200 AP.",
+          "where": "In the safe you open in the Secret of Secrets mystery (code 4471). Learning it costs 200 AP.",
           "images": [
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1428.jpg",
@@ -2962,7 +3016,15 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: Secret of Secrets",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "The safe code is 4471. Take both books: the last note lies under the second one.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1413.jpg",
+              "caption": "safe",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-secret-of-secrets-walkthrough/"
+            }
+          ],
           "trophyIds": [
             16
           ]
@@ -3347,7 +3409,27 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: House of God",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "1. Go to the model of the church. Slide the lever all the way to the right and take the medallion from the left panel.\n2. Slide the lever all the way to the left and put the medallion in the right panel.\n3. Take the golden chalice from the left side.\n4. Put the chalice in the square space on top. The front opens: take the book.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1288.jpg",
+              "caption": "step 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-house-of-god-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1293.jpg",
+              "caption": "step 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-house-of-god-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1296.jpg",
+              "caption": "step 4",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-house-of-god-walkthrough/"
+            }
+          ],
           "trophyIds": [
             16
           ]
@@ -3718,7 +3800,7 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: Father and Son",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "1. Go to the third floor of Borgia Tower. Open the door in the north wall with Giuliana's Key (you get the key during A Nun in Trouble).\n2. Cross the balcony and open the second door with the same key.\n3. Read all the notes in the office.\n4. The safe code is 5873.",
           "trophyIds": [
             16
           ]
@@ -4801,7 +4883,15 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: A Free Spirit",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "1. Take a photo of the black cat. It is on the roof west of the scaffolding in the Museum Gardens.\n2. Go to the notice board across from the Tower of Nicholas V. Pin the photo on the Missing Cat flyer.\nThe other four cats only give notes.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1200.jpg",
+              "caption": "notice board",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-free-spirit-walkthrough/"
+            }
+          ],
           "trophyIds": [
             16
           ]
@@ -5118,7 +5208,7 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: A Date to Remember",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "Read the Secret Delivery Letter first. The code for the foot locker by the Museum Wing tent is 6380.",
           "trophyIds": [
             16
           ]
@@ -5258,7 +5348,7 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: Signs of Trouble",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "1. Read Gina's note in the Bible on the altar of the Sistine Chapel.\n2. Open the safe in the Excavation Site tent. The code is 1891. Take the message.\n3. Go back to the Sistine Chapel and put the message in the Bible.",
           "trophyIds": [
             16
           ]
@@ -5425,6 +5515,26 @@
           ]
         },
         {
+          "id": "v-p-dragons",
+          "kind": "step",
+          "name": "Turn the two dragons",
+          "where": "1. Take the Fountain Gate Key from the foot locker, a little west of the stone benches.\n2. Go through the gate, whip up one floor, swing across and go out of the window. The light dragon has lost a claw.\n3. Drop to the lower scaffolding and take the Dragon Claw. The book on the next card is there too.\n4. Go back up. Put the claw on the light dragon, turn the claw, and use the bar to turn the light dragon to the dark one.\n5. Swing over to the dark dragon. Turn its claw and turn it to face the light dragon.\n6. The dragon below turns round. Whip the ring on its back.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1497.jpg",
+              "caption": "key",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1536.jpg",
+              "caption": "light dragon",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/"
+            }
+          ]
+        },
+        {
           "id": "v-ab25",
           "kind": "collectible",
           "category": "Adventure Book",
@@ -5503,6 +5613,26 @@
           ]
         },
         {
+          "id": "v-p-baptism",
+          "kind": "step",
+          "name": "The Baptism puzzle",
+          "where": "1. Below the platform, turn the big bar all the way to the left. Take the photo on the card above first.\n2. Push the statue of the child all the way to the right.\n3. Whip the ring to fill the priest's bucket with water.\n4. Push the priest all the way to the left. The water pours on the child.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1557.jpg",
+              "caption": "steps 2 and 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1559.jpg",
+              "caption": "step 4",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/"
+            }
+          ]
+        },
+        {
           "id": "v-an27",
           "kind": "collectible",
           "category": "Adventure Note",
@@ -5526,6 +5656,44 @@
             23,
             24,
             45
+          ]
+        },
+        {
+          "id": "v-p-ark",
+          "kind": "step",
+          "name": "The Ark puzzle",
+          "where": "1. Turn the big bar below the platform the other way. Take the photo on the card above first.\n2. Turn the inner ring counterclockwise twice. The first wooden slat drops to the bottom.\n3. Turn the inner ring clockwise twice. The second slat drops too.\n4. Turn the middle ring counterclockwise once.\n5. Whip the right ring: the boat sails until it hits the slat.\n6. Turn the middle ring half way round (180 degrees) clockwise.\n7. Whip the right ring again. The boat reaches the end.\n8. Push the statue in front of the gate back. The stairs down open.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1584.jpg",
+              "caption": "after step 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1587.jpg",
+              "caption": "after step 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1591.jpg",
+              "caption": "after step 4",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1596.jpg",
+              "caption": "after step 6",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1597.jpg",
+              "caption": "solved",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/"
+            }
           ]
         },
         {
@@ -5721,6 +5889,26 @@
           "headingNote": "Where you are: the Silver Path to its forge."
         },
         {
+          "id": "v-p-silver",
+          "kind": "step",
+          "name": "Silver Path puzzle",
+          "where": "1. Pull the left switch by the gate to open the Silver Path. Follow it until Gina stops at a closed door.\n2. Take the stone tablet from the floor west of that door. Put it on the altar in the room before it. The exits shut and the fire starts.\n3. Swing to the east side and take the second tablet. Give it to Gina through the bars.\n4. Swing to the west side. Take the tablet back from Gina and put it on the altar there. The north door opens.\n5. In the forge, pull the chain until the forge runs.\n6. In the next room whip the ring to cool the key, take it and put it on the big door.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1646.jpg",
+              "caption": "east tablet",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1656.jpg",
+              "caption": "key",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/"
+            }
+          ]
+        },
+        {
           "id": "v-an32",
           "kind": "collectible",
           "category": "Adventure Note",
@@ -5796,6 +5984,32 @@
             23,
             24,
             45
+          ]
+        },
+        {
+          "id": "v-p-gold",
+          "kind": "step",
+          "name": "Gold Path puzzle",
+          "where": "1. Pull the right switch by the gate to open the Gold Path.\n2. In the big room go to the far side, but do not touch the switch there yet. Go through the west door: two chains move two of the hanging pillars.\n3. Pull each chain until the fire under its pillar flares up. That means it is in the right place.\n4. Whip up the beam on the west side and swing north onto the pillar. Gina moves you across. Swing off on the east side.\n5. Drop through the hole in the floor and open the door with the winch. Do the same with the two chains here.\n6. Pull the switch by the door. It opens only when all four fires are burning.\n7. Pull the chain in the forge, whip the ring to cool the key, and put it on the big door.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1669.jpg",
+              "caption": "west chains",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1672.jpg",
+              "caption": "ride the pillar",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1677.jpg",
+              "caption": "east chains",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/"
+            }
           ]
         },
         {
@@ -6490,7 +6704,21 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: Fortune's Reach",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "1. From the tent with Nawal's poster (north), follow the road south to the spilled red paint.\n2. Follow the trail of paint to a half-buried dig.\n3. Take the note there, and the book True Grit.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2096.jpg",
+              "caption": "paint trail",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-fortunes-reach-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2098.jpg",
+              "caption": "dig",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-fortunes-reach-walkthrough/"
+            }
+          ],
           "trophyIds": [
             18
           ]
@@ -6913,7 +7141,21 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: The Haunting",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "1. Take the Haunted Tomb Key. It lies under the Hauntings Report.\n2. The tomb door is just west of the Workers' Camp, north-west of the row of parked trucks.\n3. Go down the stairs, turn left and crawl through the hole.\n4. Take the note and the relic.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1869.jpg",
+              "caption": "tomb door",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-haunting-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-1868.jpg",
+              "caption": "in game",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-haunting-walkthrough/"
+            }
+          ],
           "trophyIds": [
             18
           ]
@@ -7780,7 +8022,33 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: Seat of Eternity",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "1. The tomb is south of the abandoned camp west of the village (three dogs guard it). Drop in and go straight ahead.\n2. Whip the ring above the gate, crawl under and take the Jackal jar.\n3. Go back to the side passage. Throw the jar over the pit to the east side.\n4. Drop into the pit. Throw the Human jar and the metal club up to the same side. Whip up and swing across.\n5. Put the Human jar in front of the picture that matches it.\n6. Smash the wall at the east end of the passage with the club. Take the Baboon jar and put it at the baboon picture.\n7. The Falcon jar is in the sarcophagus room. Put it at the falcon picture.\n8. Put the Jackal jar at the worn picture. The sarcophagus opens: take the relic.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2224.jpg",
+              "caption": "weak wall",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-seat-of-eternity-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2221.jpg",
+              "caption": "baboon jar",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-seat-of-eternity-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2232.jpg",
+              "caption": "falcon jar",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-seat-of-eternity-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2234.jpg",
+              "caption": "all four jars",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-seat-of-eternity-walkthrough/"
+            }
+          ],
           "trophyIds": [
             18
           ]
@@ -7973,7 +8241,7 @@
           "kind": "collectible",
           "category": "Ancient Relic",
           "name": "Ancient Relic: Laundry room safe",
-          "where": "In the safe on the first floor of the Nazi HQ; the code is on a note in the same building.",
+          "where": "In the safe on the first floor of the Nazi HQ. The code is 40926.",
           "trophyIds": [
             22
           ],
@@ -9368,7 +9636,7 @@
           "kind": "collectible",
           "category": "Discovery Note",
           "name": "Discovery Note: Winning Hand",
-          "where": "Inside that Wehrmacht area: take a photo of the hand of cards on the desk.",
+          "where": "Inside that Wehrmacht area: take a photo of the hand of cards on the desk. The cards are also the code for the foot locker here: 13218 (money inside, not needed).",
           "images": [
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2596.jpg",
@@ -9512,7 +9780,21 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: Bright Future",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "1. Read Pohl's Letter and the Nazi Note.\n2. Heal to full health first: the foot locker is a trap.\n3. Go to the road next to Professor Omar's tent. The foot locker is by a table and chairs, south of the truck.\n4. Open it with the code 0926 and run away at once. The explosion finishes the mystery.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2586.jpg",
+              "caption": "map",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-bright-future-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2587.jpg",
+              "caption": "foot locker",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-bright-future-walkthrough/"
+            }
+          ],
           "trophyIds": [
             18
           ]
@@ -9818,7 +10100,7 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: Cloud Atlas",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "The code is 0609 (Cirrus 0, Stratus 6, Cirrus 0, Cumulonimbus 9). The foot locker is in the west building.",
           "trophyIds": [
             18
           ]
@@ -9947,7 +10229,7 @@
           "kind": "collectible",
           "category": "Ancient Relic",
           "name": "Ancient Relic: Sealed building",
-          "where": "In a foot locker in a sealed building south of the previous one; get in through the westmost window.",
+          "where": "In a foot locker in a sealed building south of the previous one; get in through the westmost window. The code is 3262.",
           "trophyIds": [
             22
           ],
@@ -10509,6 +10791,20 @@
           ]
         },
         {
+          "id": "g-p-power1",
+          "kind": "step",
+          "name": "Dig power: first switch",
+          "where": "From the foot locker, climb the crates and the platform to the east. Flip the switch at the top. A gate opens below: a short way back to the elevator.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2502.jpg",
+              "caption": "switch",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-secret-of-the-queen-mother-walkthrough/"
+            }
+          ]
+        },
+        {
           "id": "g-a-aduno",
           "kind": "collectible",
           "category": "Lost Artifact",
@@ -10557,6 +10853,20 @@
           "trophyIds": [
             23,
             24
+          ]
+        },
+        {
+          "id": "g-p-power2",
+          "kind": "step",
+          "name": "Dig power: second switch",
+          "where": "Go back to the middle of the room and swing to the east platform. Go up the ramp and flip the switch: the lights go on. Take the photo on the next card. Then flip the switch at the elevator and ride down to -1.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2506.jpg",
+              "caption": "switch",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-secret-of-the-queen-mother-walkthrough/"
+            }
           ]
         },
         {
@@ -10643,6 +10953,26 @@
             23,
             24,
             45
+          ]
+        },
+        {
+          "id": "g-p-mural",
+          "kind": "step",
+          "name": "Mural stones",
+          "where": "1. Collect the three round stones: the snake on the table on the left, the eagle on the ground by the mural, the fish on the east side of the room.\n2. Put them in the mural: eagle on top, snake in the middle, fish at the bottom.\n3. A light shines on the cracked south wall. Take the sledgehammer by the tomb entrance and smash the wall there.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2552.jpg",
+              "caption": "mural",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-secret-of-the-queen-mother-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2558.jpg",
+              "caption": "weak wall",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-secret-of-the-queen-mother-walkthrough/"
+            }
           ]
         },
         {
@@ -10769,7 +11099,21 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: A Thief's Promise",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "1. Read the Desertion Report (table under the awning at Zelte, Khentkawes dig).\n2. Go to the dig west of the Water Pumping Station and follow the tunnel north.\n3. Take the pickaxe at the end, smash the west wall and take the note.\nBe ready for a fight: Anton attacks when you leave.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2722.jpg",
+              "caption": "dig",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-thiefs-promise-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2725.jpg",
+              "caption": "weak wall",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-thiefs-promise-walkthrough/"
+            }
+          ],
           "trophyIds": [
             18
           ]
@@ -11242,6 +11586,20 @@
           ]
         },
         {
+          "id": "g-p-mirrors",
+          "kind": "step",
+          "name": "First mirror room",
+          "where": "1. Point the north-east mirror at the south-west mirror.\n2. Point the south-east mirror at the north-west mirror.\n3. Point the north-west mirror at the dish near the right stairs.\n4. Take the mask.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2638.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-sanctuary-of-the-guardians-walkthrough/"
+            }
+          ]
+        },
+        {
           "id": "g-fn24",
           "kind": "collectible",
           "category": "Fieldwork Note",
@@ -11265,6 +11623,26 @@
             23,
             24,
             45
+          ]
+        },
+        {
+          "id": "g-p-mirrors2",
+          "kind": "step",
+          "name": "Scorpion room and second mirror room",
+          "where": "1. The floor drops into a room with scorpions. Pull the chain: the door it opens has a torch.\n2. Use the switch on the other side: the door it opens has a metal bar. Smash the weak wall with the bar.\n3. Burn the junk in the tunnel and go on to the next mirror room. Take the photo on the next card before you start.\n4. Turn the statue so the light hits the dish on the left. Look at the broken mirror in the room that opens.\n5. Turn the statue to the dish on the other side. The door gets stuck.\n6. Boost Gina up to the gap in the wall. She slides a mirror under the door.\n7. Take the mirror to the first small room. The light now shines back into the main room.\n8. Gina holds a second dish. Bounce the light off her to the last dish. The way out opens.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2644.jpg",
+              "caption": "weak wall",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-sanctuary-of-the-guardians-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2646.jpg",
+              "caption": "tunnel",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-sanctuary-of-the-guardians-walkthrough/"
+            }
           ]
         },
         {
@@ -11701,6 +12079,20 @@
           ]
         },
         {
+          "id": "g-p-resonance",
+          "kind": "step",
+          "name": "Chamber of Resonance puzzle",
+          "where": "1. Take photos of all six words (the cards above).\n2. Go to the table at the foot of the statue in the middle.\n3. Pick the photos in this order: Lezeem, Hat sha-Athon, Vuha, Leneph, Eo-shohd, Al haht sheram.\nIt means: heed the Lord's oath, protect the secret of the name.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2758.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-idol-of-ra-walkthrough/"
+            }
+          ]
+        },
+        {
           "id": "g-an23",
           "kind": "collectible",
           "category": "Adventure Note",
@@ -11961,6 +12353,44 @@
           ]
         },
         {
+          "id": "g-p-gate",
+          "kind": "step",
+          "name": "Three Eyed Gate puzzle",
+          "where": "There are six dishes beside the gate: top, middle and bottom on the left, and the same on the right.\n1. Point the mirror at the dish with the same symbol as the nearby door (top right). The left door opens.\n2. Follow the tunnel to the next mirror. Point it through the crack in the broken door. You now have two beams.\n3. For the right door, light two dishes together: middle right and top left.\n4. Follow that tunnel. Take the brass mirror, carry it back and put it in the mount in the north-east room. You now have three beams.\n5. Lock 1: top left, bottom left, middle right.\n6. Lock 2: middle left, bottom left, top right.\n7. Lock 3: middle left, middle right, bottom right.\nThe right mirror cannot reach the dishes on the right side, so use the other two for those.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2793.jpg",
+              "caption": "right door",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-idol-of-ra-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2796.jpg",
+              "caption": "brass mirror",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-idol-of-ra-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2798.jpg",
+              "caption": "lock 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-idol-of-ra-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2799.jpg",
+              "caption": "lock 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-idol-of-ra-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2800.jpg",
+              "caption": "lock 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-idol-of-ra-walkthrough/"
+            }
+          ]
+        },
+        {
           "id": "g-an31",
           "kind": "collectible",
           "category": "Adventure Note",
@@ -12036,11 +12466,14 @@
           "kind": "collectible",
           "category": "Ancient Relic",
           "name": "Ancient Relic: Bridge Cavern door",
-          "where": "Behind the stone door that opens to the right after the relic puzzle in the Bridge Cavern.",
-          "trophyIds": [
-            22
-          ],
+          "where": "Bridge Cavern, by the wall with round holes. Put relics in the holes: turned left, a relic pops the holes around it. Turned right, it pops its whole row and column. Four relics are enough. Count rows from the top and holes from the left:\n1. Row 3, hole 1: turn right.\n2. Row 4, hole 3: turn left.\n3. Row 6, hole 2: turn right.\n4. Row 7, hole 2: turn right.\nThe stone door on the right opens. You get your relics back.",
           "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2821.jpg",
+              "caption": "puzzle wall",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-idol-of-ra-walkthrough/"
+            },
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2826.jpg",
               "caption": "map",
@@ -12053,6 +12486,9 @@
               "credit": "PowerPyx",
               "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-gizeh-collectible-locations/"
             }
+          ],
+          "trophyIds": [
+            22
           ]
         },
         {
@@ -12507,6 +12943,20 @@
             23,
             24,
             45
+          ]
+        },
+        {
+          "id": "h-p-cipher",
+          "kind": "step",
+          "name": "Captain's cipher",
+          "where": "1. Put the four wheels in the machine: the one with J in slot 1, the one with Ö in slot 2 (not the plain O), G in slot 3, M in slot 4.\n2. Close the lid and turn the wheels until the top line says JÖGM. The bottom line says BLUT.\n3. The code table on the desk gives the number for BLUT. The door code is 3666.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-2993.jpg",
+              "caption": "machine",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-harsh-climb-walkthrough/"
+            }
           ]
         },
         {
@@ -13185,7 +13635,33 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: Child's Play",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "1. Bottle 1: in the river at the village.\n2. Bottle 2: in the tree by the shrine with the yellow banner, north-east. Whip it down.\n3. Bottle 3: on a rock in the water by the tallest bridge. Smash it on the stone.\n4. Go south to the ladder with the yellow banner, climb up and cross the bridge.\n5. Open the box behind the boulder. Take the book, then the statuette from the same box.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3212.jpg",
+              "caption": "bottle 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-childs-play-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3226.jpg",
+              "caption": "bottle 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-childs-play-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3235.jpg",
+              "caption": "bottle 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-childs-play-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3242.jpg",
+              "caption": "box",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-childs-play-walkthrough/"
+            }
+          ],
           "trophyIds": [
             20
           ]
@@ -13778,7 +14254,33 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: A Game of Wits",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "The safe code is 3186. That is all you need. The pictures show the four Mak-Yek moves that give the numbers.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3344.jpg",
+              "caption": "move 1",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-game-of-wits-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3345.jpg",
+              "caption": "move 2",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-game-of-wits-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3346.jpg",
+              "caption": "move 3",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-game-of-wits-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3347.jpg",
+              "caption": "move 4",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-game-of-wits-walkthrough/"
+            }
+          ],
           "trophyIds": [
             20
           ]
@@ -14157,7 +14659,7 @@
           "kind": "collectible",
           "category": "Fieldwork Note",
           "name": "Fieldwork Note: Bribe Letter",
-          "where": "Voss's office, next to the safe.",
+          "where": "Voss's office, next to the safe. The safe code is 5484: gold worth 2000 baht, good for books.",
           "images": [
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3374.jpg",
@@ -14314,7 +14816,39 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: Elephant in the Room",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "There are three elephant statuettes. The spaces for them are LEFT, CENTER and RIGHT in the platform under the Buddha, one in the WALL, and one at the ENTRANCE of the secret room.\n1. Take a photo of the Buddha statue.\n2. Take the elephant from the right side of the room. Put it in the RIGHT space in the platform. A space opens in the WALL.\n3. Burn the straw on the left side of the room and take the second elephant. Put it in the WALL space. The LEFT space opens.\n4. Move the elephant from the RIGHT space to the LEFT space. The secret room opens.\n5. In the secret room take the Rebel Journal and the book. Whip up the inside wall, shimmy left and swing across to the third elephant.\n6. Put the third elephant in the space at the ENTRANCE of the secret room.\n7. Now shuffle them: ENTRANCE to RIGHT.\n8. WALL to ENTRANCE.\n9. RIGHT to CENTER.\n10. ENTRANCE to RIGHT. The north door opens.\n11. Take a photo of the elephant skeleton inside.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4064.jpg",
+              "caption": "after step 6",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-elephant-in-the-room-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4066.jpg",
+              "caption": "step 7",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-elephant-in-the-room-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4068.jpg",
+              "caption": "step 8",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-elephant-in-the-room-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4071.jpg",
+              "caption": "step 9",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-elephant-in-the-room-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4072.jpg",
+              "caption": "step 10",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-elephant-in-the-room-walkthrough/"
+            }
+          ],
           "trophyIds": [
             20
           ]
@@ -14569,6 +15103,32 @@
               "caption": "in game",
               "credit": "PowerPyx",
               "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-sukhothai-collectible-locations/"
+            }
+          ]
+        },
+        {
+          "id": "su-p-gears",
+          "kind": "step",
+          "name": "Left and right gear trains",
+          "where": "1. Left side: crawl through the gap on its right. Climb up for Small Cogwheel 3, then whip the ring to start the water.\n2. Fill the left gear train with two large and three small cogwheels as in the picture. Pull the lever.\n3. Take the three small cogwheels back.\n4. Fill the right gear train with one large and three small cogwheels as in the picture. Pull the lever.\n5. Take the small cogwheels back again. You need them for the puzzles later.\n6. Turn the wheel on the east side of the room to open the gates.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3450.jpg",
+              "caption": "left side solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3451.jpg",
+              "caption": "right side solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3457.jpg",
+              "caption": "wheel",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
             }
           ]
         },
@@ -14978,6 +15538,26 @@
           "headingNote": "Where you are: the top of the tower: the game board."
         },
         {
+          "id": "su-p-game",
+          "kind": "step",
+          "name": "Nephilim game puzzle",
+          "where": "Stand on the entrance side of the board. It is 5 by 5 and the corners have no hole. Count rows from the far side and holes from the left, and count a tower as a hole too. A piece turns every tower right next to it one step.\n1. Take the two pieces from the wall on the left. There is one more on the board.\n2. Place three pieces. Row 2, hole 5. Row 3, hole 3 (the middle of the board). Row 4, hole 2. All towers now face right and three more pieces appear.\n3. Leave those three. Add: Row 2, hole 3. Row 3, hole 1. Row 4, hole 4. All towers now face away from you.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3612.jpg",
+              "caption": "first three pieces",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3614.jpg",
+              "caption": "all six pieces",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            }
+          ]
+        },
+        {
           "id": "su-an11",
           "kind": "collectible",
           "category": "Adventure Note",
@@ -15062,11 +15642,14 @@
           "kind": "collectible",
           "category": "Ancient Relic",
           "name": "Ancient Relic: Waterfall Puzzle",
-          "where": "Behind the waterfall.",
-          "trophyIds": [
-            22
-          ],
+          "where": "Behind the waterfall, through a narrow passage. It is a wall with round holes for your relics. Seven relics open the door. Count rows from the top and holes from the left:\n1. Row 2, hole 2: turn left.\n2. Row 3, last hole: turn right.\n3. Row 5, hole 3: turn left.\n4. Row 5, last hole: turn left.\n5. Row 8, hole 3: turn left.\n6. Row 8, last hole: turn left.\n7. Row 9, hole 1: turn right.\nYou get your relics back.",
           "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3436.jpg",
+              "caption": "puzzle wall",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3427.jpg",
               "caption": "map",
@@ -15079,6 +15662,9 @@
               "credit": "PowerPyx",
               "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-sukhothai-collectible-locations/"
             }
+          ],
+          "trophyIds": [
+            22
           ]
         },
         {
@@ -15315,7 +15901,27 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: The Serpent's Chest",
-          "where": "Solve it here. Its first note (Voss's Letter) is in Voss's Camp. PowerPyx has a step-by-step page for every mystery.",
+          "where": "The chest needs three keys. They are under water in earlier places: use Travels in the journal to go back. Each key is saved as soon as you take it.\n1. Vatican, Excavation Site: go into the Underworld to the bulldozer. At the end of the hall go left into the water, to the deep flooded room. Swim through the hole in the west wall and lift the beam.\n2. Gizeh, Funerary Temple Dig: take the elevator to 0. Go to the flooded room next to the generator, swim west and lift the beam.\n3. Shanghai, canal: under the broken bridge, in the south-west corner, lift the beam.\n4. Go back to the chest in Voss's Camp and put in all three keys.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4266.jpg",
+              "caption": "Vatican key",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-serpents-chest-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4270.jpg",
+              "caption": "Gizeh key",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-serpents-chest-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4273.jpg",
+              "caption": "Shanghai key",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-serpents-chest-walkthrough/"
+            }
+          ],
           "trophyIds": [
             20
           ]
@@ -15667,6 +16273,20 @@
           ]
         },
         {
+          "id": "su-p-pipes1",
+          "kind": "step",
+          "name": "Elevator pipe and Giant Cogwheels puzzle",
+          "where": "1. At the first pipe slot, take the straight pipe from the ground and put it in the slot. The door opens. Ride the elevator down.\n2. In the room with the Giant Cogwheels, turn the switch on the wall to start the water.\n3. Put the straight pipe in the four way slot. The north door opens. Take the elbow pipe inside.\n4. Push the Giant Cogwheels forward with Gina until they lock.\n5. Move the straight pipe to the other slot. Put the elbow pipe in the four way slot, pointing the water to the cogwheels.\n6. Pull the lever next to the cogwheels.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3687.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-kid-who-vanished-walkthrough/"
+            }
+          ]
+        },
+        {
           "id": "su-fn7",
           "kind": "collectible",
           "category": "Fieldwork Note",
@@ -15798,6 +16418,44 @@
           ]
         },
         {
+          "id": "su-p-pipes2",
+          "kind": "step",
+          "name": "Pipe puzzle in front of the statue",
+          "where": "1. Collect the pipes: one elbow on the floor downstairs by the relic, one elbow and the T pipe on the two balconies.\n2. Put one elbow in the slot nearest the north door and one in the slot nearest the entrance. Both face east.\n3. Climb the ladder by the entrance and turn the switch to start the water. The north door opens.\n4. Jump through the big waterwheel and take the straight pipe behind it.\n5. Take all the pipes out again. Now place: the T pipe facing north, the straight pipe facing west, one elbow facing north, the last elbow facing south.\nThe last picture shows the finished layout. The statue is at the top.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3734.jpg",
+              "caption": "T pipe",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-kid-who-vanished-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3735.jpg",
+              "caption": "straight pipe",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-kid-who-vanished-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3736.jpg",
+              "caption": "first elbow",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-kid-who-vanished-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3737.jpg",
+              "caption": "second elbow",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-kid-who-vanished-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3738.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-kid-who-vanished-walkthrough/"
+            }
+          ]
+        },
+        {
           "id": "su-fn9",
           "kind": "collectible",
           "category": "Fieldwork Note",
@@ -15889,7 +16547,7 @@
           "kind": "collectible",
           "category": "Adventure Book",
           "name": "Adventure Book: Jumbo Grip",
-          "where": "Path of Tigers mystery: in the safe you open. Learning it costs 500 AP.",
+          "where": "Path of Tigers mystery: in the safe you open (code 2480). Learning it costs 500 AP.",
           "images": [
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3762.jpg",
@@ -15940,7 +16598,21 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: Path of Tigers",
-          "where": "Solve it here at the safe. Its clues are in the abandoned hut (S9) and on the way to Wat Si Sawai (S10).",
+          "where": "The safe code is 2480. If you want to see the clue: at Wat Si Sawai go up the path on the left. The numbers are painted on the left side of the base of the Buddha statue.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3764.jpg",
+              "caption": "clue",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-path-of-tigers-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3759.jpg",
+              "caption": "safe",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-path-of-tigers-walkthrough/"
+            }
+          ],
           "trophyIds": [
             20
           ]
@@ -16109,6 +16781,20 @@
           ]
         },
         {
+          "id": "su-p-ped1",
+          "kind": "step",
+          "name": "First pedestal",
+          "where": "How all pedestals work: a key stops the ring with its symbol. Pull the key out when that symbol is in line with the others.\n1. Burn the straw right of the door and turn the switch behind it. The pedestal starts to turn.\n2. Put in the Circle Key. It holds the circle ring still.\n3. Pull it out at the moment all three symbols are in one line.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3793.jpg",
+              "caption": "pedestal",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-study-in-fear-walkthrough/"
+            }
+          ]
+        },
+        {
           "id": "su-r11",
           "kind": "collectible",
           "category": "Ancient Relic",
@@ -16168,6 +16854,26 @@
             23,
             24,
             45
+          ]
+        },
+        {
+          "id": "su-p-ped2",
+          "kind": "step",
+          "name": "Second pedestal and the spike trap",
+          "where": "1. Take the Cross and Circle Key from the ground. Whip the ring in the south-east to start the water.\n2. Circle Key: pull it out when circle and cross are in line.\n3. Cross and Circle Key: pull it out when the diamond is in line too. The door opens.\n4. Later, at the sarcophagus: turn both switches on the sides of the dais and open the lid.\n5. The ceiling comes down. Grab a fallen spike and smash the brick wall. The room fills with water.\n6. Swim to the light in the wall and move the big beam in front of it.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3808.jpg",
+              "caption": "circle and cross",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-study-in-fear-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3815.jpg",
+              "caption": "spike and wall",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-study-in-fear-walkthrough/"
+            }
           ]
         },
         {
@@ -16315,6 +17021,32 @@
           "trophyIds": [
             23,
             24
+          ]
+        },
+        {
+          "id": "su-p-burial",
+          "kind": "step",
+          "name": "Burial Chamber: three pedestals",
+          "where": "These pedestals also have a short line on the outer ring. All three symbols must point at that line.\n1. Whip the ring on the platform where you got the relic, to start the water. The bird's nest gives the Cross and Diamond Key.\n2. East pedestal. Circle Key: circle in line with cross. Then Cross and Circle Key: both in line with the diamond.\n3. West pedestal. Cross and Circle Key: both in line with the diamond.\n4. South pedestal. Cross and Diamond Key: diamond in line with the short line. Circle Key: circle in line with cross. Cross and Circle Key: everything in line.\n5. Put the three keys in the pillar in the middle and pull the lever.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3845.jpg",
+              "caption": "east solved",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-study-in-fear-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3848.jpg",
+              "caption": "west solved",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-study-in-fear-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3854.jpg",
+              "caption": "south solved",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-study-in-fear-walkthrough/"
+            }
           ]
         },
         {
@@ -16609,6 +17341,12 @@
             24,
             45
           ]
+        },
+        {
+          "id": "su-p-dream",
+          "kind": "step",
+          "name": "Dream puzzles and the prayer wheel",
+          "where": "1. Indy's desk: cat mummy on the left, idol in the middle, headpiece on the right. Take a photo of the word on the board.\n2. The mural of the five wounds, same as in the Vatican: both hands 2, the side 3, foot on your left 3, foot on your right 4.\n3. On the ceiling: take the V, then the X. Put the X on the door that has an I, so it says XI.\n4. Back at the prayer wheel, turn the three words into place. Indy says a word out loud when it is right.\nPowerPyx gives the order Gira'ahn-matu, Heh-zam-eesh, Heh'k-dashu. GameRanx has the first two the other way round, so listen to Indy."
         },
         {
           "id": "su-fn26",
@@ -17045,7 +17783,21 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: Monkey Business",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "1. Take a photo of the monkey warning poster and read the two notes.\n2. Leave the armory by the north gate. On the east side of the road go through the passage in the bushes.\n3. Cross the swamp to the big tree. The ruins are just behind it.\n4. The monkeys run away. Take the equipment room key from their pile.\n5. Unlock the equipment room door on the second floor of the armory.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3975.jpg",
+              "caption": "passage",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-monkey-business-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-3976.jpg",
+              "caption": "key",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-monkey-business-walkthrough/"
+            }
+          ],
           "trophyIds": [
             20
           ]
@@ -17417,7 +18169,7 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: Timely Arrival",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "The code for the box in the camp is 59404. (The note gives the word GIADA and Saturday; the table turns it into numbers.)",
           "trophyIds": [
             20
           ]
@@ -17584,11 +18336,14 @@
           "kind": "collectible",
           "category": "Ancient Relic",
           "name": "Ancient Relic: Cogwheel: Waterfall Ruins",
-          "where": "Reward for the cogwheel puzzle at the Waterfall Ruins.",
-          "trophyIds": [
-            22
-          ],
+          "where": "Reward for the cogwheel puzzle at the Waterfall Ruins. Go west up the river and leave the boat on the north side before the rapids. Set the cogwheels as in the first picture and pull the lever. Take the small cogwheels back when you are done.",
           "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4085.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4087-1.jpg",
               "caption": "map",
@@ -17601,6 +18356,9 @@
               "credit": "PowerPyx",
               "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-sukhothai-collectible-locations/"
             }
+          ],
+          "trophyIds": [
+            22
           ]
         },
         {
@@ -17682,11 +18440,26 @@
           "kind": "collectible",
           "category": "Ancient Relic",
           "name": "Ancient Relic: Cogwheel: Village",
-          "where": "Reward for the village cogwheel puzzle.",
-          "trophyIds": [
-            22
-          ],
+          "where": "Reward for the village cogwheel puzzle. South of the village is a wall with a crack in the water. Dive with the breathing device, move the beam and swim through. You need 5 small cogwheels. The two wheels marked M (or W) turn together. Set them as in the first picture and pull the lever. Take the small cogwheels back when you are done.",
           "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4122.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4116.jpg",
+              "caption": "wall",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4119.jpg",
+              "caption": "entrance",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4123.jpg",
               "caption": "map",
@@ -17699,6 +18472,9 @@
               "credit": "PowerPyx",
               "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-sukhothai-collectible-locations/"
             }
+          ],
+          "trophyIds": [
+            22
           ]
         },
         {
@@ -17830,11 +18606,14 @@
           "kind": "collectible",
           "category": "Ancient Relic",
           "name": "Ancient Relic: Cogwheel: Wat Mahathat",
-          "where": "Reward for the cogwheel puzzle at Wat Mahathat.",
-          "trophyIds": [
-            22
-          ],
+          "where": "Reward for the cogwheel puzzle at Wat Mahathat. From the River Buddha go north-west through the broken wall, then west up the hill. Set the cogwheels as in the first picture and pull the lever. Take the small cogwheels back when you are done.",
           "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4151.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4153.jpg",
               "caption": "map",
@@ -17847,6 +18626,9 @@
               "credit": "PowerPyx",
               "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-sukhothai-collectible-locations/"
             }
+          ],
+          "trophyIds": [
+            22
           ]
         },
         {
@@ -17939,11 +18721,26 @@
           "kind": "collectible",
           "category": "Ancient Relic",
           "name": "Ancient Relic: Cogwheel: Wat Si Sawai",
-          "where": "Reward for the cogwheel puzzle at Wat Si Sawai.",
-          "trophyIds": [
-            22
-          ],
+          "where": "Reward for the cogwheel puzzle at Wat Si Sawai. From the dock north of the temple go south through the shallow water to the big rock. Go left of it, under the fallen tree, and take the hidden path on the left. You need 6 small cogwheels. Set them as in the first picture and pull the lever. Take the small cogwheels back when you are done.",
           "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4159.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4154.jpg",
+              "caption": "big rock",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4155.jpg",
+              "caption": "hidden path",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4161.jpg",
               "caption": "map",
@@ -17956,6 +18753,9 @@
               "credit": "PowerPyx",
               "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-sukhothai-collectible-locations/"
             }
+          ],
+          "trophyIds": [
+            22
           ]
         },
         {
@@ -18006,11 +18806,26 @@
           "kind": "collectible",
           "category": "Ancient Relic",
           "name": "Ancient Relic: Cogwheel: Hidden Platform",
-          "where": "Reward for the Hidden Platform cogwheel puzzle.",
-          "trophyIds": [
-            22
-          ],
+          "where": "Reward for the Hidden Platform cogwheel puzzle. It is north of the Jungle-Bruiser Pit, south of Voss's Camp and east of Wat Chana Songkhram. Dive at the wall with the small hole, move the beam and follow the path up the hill. You need 7 small cogwheels. Set them as in the first picture and pull the lever. Take the small cogwheels back when you are done.",
           "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4168.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4162.jpg",
+              "caption": "wall",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4164.jpg",
+              "caption": "entrance",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4170.jpg",
               "caption": "map",
@@ -18023,6 +18838,9 @@
               "credit": "PowerPyx",
               "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-sukhothai-collectible-locations/"
             }
+          ],
+          "trophyIds": [
+            22
           ]
         },
         {
@@ -18058,11 +18876,26 @@
           "kind": "collectible",
           "category": "Ancient Relic",
           "name": "Ancient Relic: Cogwheel: River Bank",
-          "where": "Reward for the River Bank cogwheel puzzle.",
-          "trophyIds": [
-            22
-          ],
+          "where": "Reward for the River Bank cogwheel puzzle. In the river west of Voss's Camp, look for a small beach with a trail. You need all 10 small cogwheels. Set them as in the first picture and pull the lever.",
           "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4177.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4172.jpg",
+              "caption": "beach",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4173.jpg",
+              "caption": "trail",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            },
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4179.jpg",
               "caption": "map",
@@ -18075,6 +18908,9 @@
               "credit": "PowerPyx",
               "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-sukhothai-collectible-locations/"
             }
+          ],
+          "trophyIds": [
+            22
           ]
         },
         {
@@ -18197,7 +19033,7 @@
           "kind": "collectible",
           "category": "Mystery",
           "name": "Mystery: Counting Letters",
-          "where": "Solve it here: the notes for it are in this part. PowerPyx has a step-by-step page for every mystery.",
+          "where": "The foot locker code is 4134. You do not need to use the cipher machine.",
           "trophyIds": [
             20
           ]
@@ -18207,7 +19043,7 @@
           "kind": "collectible",
           "category": "Adventure Book",
           "name": "Adventure Book: Street Scrapper III",
-          "where": "West side of the Wat Mahathat dig: dig tent, in the locked foot locker. Learning it costs 1500 AP.",
+          "where": "West side of the Wat Mahathat dig: dig tent, in the locked foot locker (code 4134). Learning it costs 1500 AP.",
           "images": [
             {
               "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4206.jpg",
@@ -18427,6 +19263,20 @@
           ],
           "heading": "Where you are",
           "headingNote": "Story: inside Wat Mahathat, the water and the Messenger Statue."
+        },
+        {
+          "id": "su-p-great",
+          "kind": "step",
+          "name": "The Great Game puzzle",
+          "where": "The board is 5 by 5, like the small game. Count rows from the north side and spaces from the west (left). Count corners and towers too.\n1. On the way in, boost Gina up to the high ledge. Light a torch from the jar by the door and throw it to her.\n2. Talk to a villager, then use a space to send them there. Four villagers go on four of these spaces and you stand on the fifth.\n3. Row 1, space 4.\n4. Row 2, space 5.\n5. Row 4, space 1.\n6. Row 4, space 3.\n7. Row 5, space 2.\nThe picture shows it from above: the hexagons are people, the filled shapes are towers.",
+          "images": [
+            {
+              "url": "https://www.powerpyx.com/wp-content/uploads/ijlc-collectibles-4216.jpg",
+              "caption": "solution",
+              "credit": "PowerPyx",
+              "sourcePage": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/"
+            }
+          ]
         },
         {
           "id": "su-an18",
@@ -19017,7 +19867,33 @@
           "id": "i-vault",
           "kind": "step",
           "name": "The Secret Vault",
-          "where": "After the story, with all Ancient Relics, solve the Secret Vault puzzle. Its notes count for Archivist.",
+          "where": "You need all 50 Ancient Relics.\n1. Get the last relic from Voss's tent. You can reach it after the credits.\n2. Go to the bottom of the elevator shaft and take the way to the right (east).\n3. Fill the four walls, from left to right, as in the pictures. They need 11, 11, 13 and 15 relics.\n4. R in a picture means turn the relic right. L means turn it left.\nThis opens the vault and plays a secret scene. It also gives the last Adventure Note, which counts for Archivist.",
+          "images": [
+            {
+              "url": "https://www.videogamer.com/wp-content/uploads/indiana-jones-secret-vault-1.jpg",
+              "caption": "wall 1, far left",
+              "credit": "VideoGamer",
+              "sourcePage": "https://www.videogamer.com/guides/indiana-jones-and-the-great-circle-secret-vault"
+            },
+            {
+              "url": "https://www.videogamer.com/wp-content/uploads/indiana-jones-secret-vault-2.jpg",
+              "caption": "wall 2",
+              "credit": "VideoGamer",
+              "sourcePage": "https://www.videogamer.com/guides/indiana-jones-and-the-great-circle-secret-vault"
+            },
+            {
+              "url": "https://www.videogamer.com/wp-content/uploads/indiana-jones-secret-vault-3.jpg",
+              "caption": "wall 3",
+              "credit": "VideoGamer",
+              "sourcePage": "https://www.videogamer.com/guides/indiana-jones-and-the-great-circle-secret-vault"
+            },
+            {
+              "url": "https://www.videogamer.com/wp-content/uploads/indiana-jones-secret-vault-4.jpg",
+              "caption": "wall 4, far right",
+              "credit": "VideoGamer",
+              "sourcePage": "https://www.videogamer.com/guides/indiana-jones-and-the-great-circle-secret-vault"
+            }
+          ],
           "trophyIds": [
             24
           ]
@@ -22621,6 +23497,96 @@
     {
       "title": "GameRanx: Sukhothai boxing ring",
       "url": "https://gameranx.com/features/id/527467/article/indiana-jones-and-the-great-circle-how-to-enter-the-sukhothai-boxing-ring/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: The Stolen Cat Mummy walkthrough",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-stolen-cat-mummy-walkthrough/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: The Idol of Ra walkthrough",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-idol-of-ra-walkthrough/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: A Harsh Climb walkthrough",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-harsh-climb-walkthrough/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: The Blessed Pearl walkthrough",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-blessed-pearl-walkthrough/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: The Kid Who Vanished walkthrough",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-kid-who-vanished-walkthrough/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: A Study in Fear walkthrough",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-a-study-in-fear-walkthrough/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Lost in the Past walkthrough",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-lost-in-the-past-walkthrough/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Sanctuary of the Guardians walkthrough",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-sanctuary-of-the-guardians-walkthrough/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Secret of the Queen Mother walkthrough",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-secret-of-the-queen-mother-walkthrough/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: Elephant in the Room walkthrough",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-elephant-in-the-room-walkthrough/",
+      "kind": "guide"
+    },
+    {
+      "title": "PowerPyx: The Serpent's Chest walkthrough",
+      "url": "https://www.powerpyx.com/indiana-jones-and-the-great-circle-the-serpents-chest-walkthrough/",
+      "kind": "guide"
+    },
+    {
+      "title": "GameRanx: all chest and safe codes",
+      "url": "https://gameranx.com/features/id/520934/article/indiana-jones-and-the-great-circle-all-chest-safe-codes/",
+      "kind": "guide"
+    },
+    {
+      "title": "GameRanx: Three Eyed Gate puzzle",
+      "url": "https://gameranx.com/features/id/525348/article/indiana-jones-and-the-great-circle-the-three-eyed-gate-puzzle-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "GameRanx: Nephilim Game puzzle",
+      "url": "https://gameranx.com/features/id/527851/article/indiana-jones-and-the-great-circle-the-nephilim-game-puzzle-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "GameRanx: Big Board Game puzzle",
+      "url": "https://gameranx.com/features/id/527852/article/indiana-jones-and-the-great-circle-the-big-board-game-puzzle-guide/",
+      "kind": "guide"
+    },
+    {
+      "title": "GameRanx: Khmer cogwheel puzzles",
+      "url": "https://gameranx.com/features/id/527853/article/indiana-jones-and-the-great-circle-all-khmer-cogwheel-locations-and-puzzle-solutions/",
+      "kind": "guide"
+    },
+    {
+      "title": "GameRanx: secret ending",
+      "url": "https://gameranx.com/features/id/527907/article/indiana-jones-and-the-great-circle-how-to-get-the-secret-ending/",
+      "kind": "guide"
+    },
+    {
+      "title": "VideoGamer: Secret Vault",
+      "url": "https://www.videogamer.com/guides/indiana-jones-and-the-great-circle-secret-vault",
       "kind": "guide"
     }
   ]

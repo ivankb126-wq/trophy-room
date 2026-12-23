@@ -1239,6 +1239,7 @@ button.button-outline {
 .item-where {
   margin: 0;
   color: var(--explain);
+  white-space: pre-line;
 }
 
 .item-where.unconfirmed {
