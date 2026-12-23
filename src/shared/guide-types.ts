@@ -201,7 +201,7 @@ export interface Guide {
   /** Left out only while the game is not pinned in config/games.json yet (not started on PSN). */
   npCommunicationId?: string;
   platform: string;
-  /** Name of the Chapters tab: "Chapters", "Missions" or "Areas". */
+  /** Name of the Chapters tab: "Chapters", "Missions", "Areas" or "Levels". */
   sectionLabel?: string;
   overview: GuideOverview;
   /** One video with every collectible, with chapter timestamps. */

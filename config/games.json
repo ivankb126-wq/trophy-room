@@ -36,6 +36,7 @@
     {"slug": "directive-8020", "name": "The Dark Pictures Anthology: Directive 8020", "npCommunicationId": "NPWR38611_00", "psnName": "Directive 8020", "group": "barely"},
     {"slug": "pragmata", "name": "Pragmata", "npCommunicationId": "NPWR53259_00", "psnName": "Pragmata", "group": "barely"},
     {"slug": "007-first-light", "name": "007 First Light", "aliases": ["007: First Light", "007 First Light"], "platform": "PS5", "group": "barely"},
-    {"slug": "assassins-creed-shadows", "name": "Assassin's Creed Shadows", "aliases": ["Assassin's Creed Shadows", "Assassin’s Creed Shadows"], "platform": "PS5", "group": "barely"}
+    {"slug": "assassins-creed-shadows", "name": "Assassin's Creed Shadows", "aliases": ["Assassin's Creed Shadows", "Assassin’s Creed Shadows"], "platform": "PS5", "group": "barely"},
+    {"slug": "astro-bot", "name": "Astro Bot", "aliases": ["ASTRO BOT"], "platform": "PS5", "group": "barely"}
   ]
 }
